@@ -3582,7 +3582,10 @@ function icon(key: string): HTMLCanvasElement | null {
   if (c) return c;
   const r = mk(96, 96);
   if (!r) return null;
-  r[1].scale(2, 2); paintIcon(r[1], key);
+  r[1].scale(2, 2);
+  const ar = ART.ok && ART.im ? ARTR['ic_' + key] : undefined;
+  if (ar && ART.im) { const [sx = 0, sy = 0, sw = 1, sh = 1] = ar, s0 = 44 / Math.max(sw, sh); r[1].drawImage(ART.im, sx, sy, sw, sh, 24 - (sw * s0) / 2, 24 - (sh * s0) / 2, sw * s0, sh * s0); }
+  else paintIcon(r[1], key);
   ICONS[key] = r[0];
   return r[0];
 }
@@ -3961,6 +3964,131 @@ function heroFrame(L: Look, v: number, pose: number, fr: number): { cv: HTMLCanv
   return e;
 }
 function warmHero(L: Look): void { for (let v = 0; v <= 4; v++) { for (let f = 0; f < 4; f++) heroFrame(L, v, 0, f); for (let f = 0; f < 8; f++) heroFrame(L, v, 1, f); } }
+// ===== 新美術試看（Codex 風格樣稿，選擇性開啟）=====
+const ARTR: Record<string, number[]> = {"shop":[0,0,400,341,200.0,340.9],"oak":[402,0,223,300,111.5,295.9],"cobble":[627,0,256,256,0,0],"npcSmith":[0,343,167,240,83.4,238.3],"mStaff":[169,343,29,220,16.0,57.9],"mBody":[200,343,155,206,70.6,206.1],"ic_g0":[357,343,88,87,0.0,-1.4],"ic_g38":[447,343,88,87,0.0,-2.2],"mArm":[537,343,23,78,5.3,3.9],"wBody":[562,343,192,77,99.5,112.7],"wLeg2":[756,343,26,46,10.4,2.6],"wLeg0":[784,343,29,41,23.9,2.6],"wLeg3":[815,343,43,41,7.8,2.6],"wLeg1":[860,343,30,34,13.0,2.6],"mBootL":[892,343,31,27,11.2,1.6],"mBootR":[925,343,61,20,13.2,1.6]};
+const ART = { init: false, on: false, ok: false, fail: false, im: null as HTMLImageElement | null };
+const ARTMV = new Map<Mon, [number, number]>();
+function artInit(): void {
+  if (ART.init) return; ART.init = true;
+  if (typeof window === 'undefined' || typeof Image === 'undefined') return;
+  let on = false;
+  try { const q = new URLSearchParams(window.location.search).get('art'); if (q === 'new') localStorage.setItem('sm_artnew', '1'); else if (q === 'old') localStorage.setItem('sm_artnew', '0'); on = localStorage.getItem('sm_artnew') === '1'; } catch { on = false; }
+  ART.on = on; if (!on) return;
+  const im = new Image(); ART.im = im;
+  im.onload = () => { ART.ok = im.naturalWidth > 0; for (const k of ['g0', 'g38']) { delete ICONS[k]; delete ICON_URL[k]; } CHUNKS.clear(); };
+  im.onerror = () => { ART.fail = true; ART.ok = false; };
+  const src = 'assets/art-preview/batch1.webp?v=1';
+  try { im.src = new URL(src, document.baseURI).href; } catch { im.src = src; }
+}
+function artToggle(on: boolean): void {
+  try { localStorage.setItem('sm_artnew', on ? '1' : '0'); const u = new URL(window.location.href); u.searchParams.set('art', on ? 'new' : 'old'); window.location.href = u.href; } catch { /* ignore */ }
+}
+function artP(ctx: CanvasRenderingContext2D, n: string, x: number, y: number, k: number): void {
+  const r = ARTR[n], im = ART.im; if (!r || !im) return;
+  const [sx = 0, sy = 0, sw = 1, sh = 1, px = 0, py = 0] = r;
+  ctx.drawImage(im, sx, sy, sw, sh, x - px * k, y - py * k, sw * k, sh * k);
+}
+// 法師分層：身體、持杖、右臂、左右靴；座標為原圖像素 → SC 縮放
+const MSC = 240 / 1459, MBP = [470, 1290], MST = [265, 445], MAR = [640, 392], MBL = [400, 1300], MBR = [600, 1300];
+function mo(a: number[]): [number, number] { return [((a[0] ?? 0) - (MBP[0] ?? 0)) * MSC, ((a[1] ?? 0) - (MBP[1] ?? 0)) * MSC]; }
+function artHero(ctx: CanvasRenderingContext2D, x: number, y: number, face: number, walk: number, moving: boolean, swing: number, hurt: number, time: number, haste: boolean, dead: number, cls: number): boolean {
+  if (!ART.ok || !ART.im) return false;
+  const im = ART.im, dir = Math.cos(face) < -0.01 ? -1 : 1, K = 0.31;
+  const ph = walk * 12, mv = moving && dead <= 0 ? 1 : 0;
+  const atk = swing > 0 && dead <= 0 ? 1 - Math.min(swing, 0.22) / 0.22 : -1, as = atk >= 0 ? Math.sin(atk * Math.PI) : 0;
+  shadow(ctx, x, y, dead > 0 ? 24 : 16);
+  if (haste) { ctx.globalAlpha = 0.25 + Math.sin(time * 8) * 0.1; ell(ctx, x, y, 18, 6, '#60ff90'); ctx.globalAlpha = 1; }
+  if (hurt > 0 && Math.floor(time * 30) % 2 === 0) ctx.globalAlpha = 0.6;
+  ctx.save(); ctx.translate(x, y); ctx.scale(dir * K, K);
+  // 腳底 = 原圖 y≈1445；人物中心 x≈500
+  const fy = (1445 - (MBP[1] ?? 0)) * MSC, fx = (500 - (MBP[0] ?? 0)) * MSC;
+  if (dead > 0) { ctx.rotate(-Math.PI / 2 * 0.92); ctx.translate(10, 0); }
+  const bob = mv ? -Math.abs(Math.sin(ph)) * 5 : Math.sin(time * 2.1) * 0.8;
+  const lean = mv * 0.07 + as * 0.1 - (hurt > 0.12 ? 0.1 : 0);
+  ctx.rotate(lean);
+  ctx.translate(-fx, -fy + bob);
+  // 靴子：交替前後踏步 + 抬腳
+  const sL = mv ? Math.sin(ph) : 0, sR = -sL;
+  const lL = mv ? Math.max(0, -Math.cos(ph)) * 8 : 0, lR = mv ? Math.max(0, Math.cos(ph)) * 8 : 0;
+  const [blx, bly] = mo(MBL), [brx, bry] = mo(MBR);
+  const boot = (n: string, bx: number, by: number, s: number, l: number): void => { ctx.save(); ctx.translate(bx + s * 11, by - l - bob * 0.85); ctx.rotate(-l * 0.03); artP(ctx, n, 0, 0, 1); ctx.restore(); };
+  boot('mBootR', brx, bry, sR, lR);
+  boot('mBootL', blx, bly, sL, lL);
+  // 身體：上半身直接畫，下擺分條做布料擺動
+  const r = ARTR.mBody;
+  if (r) {
+    const [sx = 0, sy = 0, sw = 1, sh = 1, px = 0, py = 0] = r, x0 = -px, y0 = -py, cut = Math.round(sh * 0.5);
+    const breath = mv ? 0 : Math.sin(time * 2.1) * 0.012;
+    ctx.save(); ctx.translate(0, 0); ctx.scale(1, 1 + breath);
+    ctx.drawImage(im, sx, sy, sw, cut, x0, y0, sw, cut + 0.6);
+    const N = 10, hh = (sh - cut) / N;
+    for (let i = 0; i < N; i++) {
+      const t = (i + 1) / N, sw0 = (mv ? Math.sin(ph - 0.5) * 9 : Math.sin(time * 1.3) * 1.2) * t * t + as * 4 * t * t, sp = mv ? 1 + Math.abs(Math.sin(ph)) * 0.05 * t : 1;
+      const yy = cut + i * hh;
+      ctx.drawImage(im, sx, sy + yy, sw, hh + 0.8, x0 + sw0 - (sw * (sp - 1)) / 2, y0 + yy, sw * sp, hh + 0.9);
+    }
+    ctx.restore();
+  }
+  // 右臂（空手）：走路前後擺、施法時往前伸
+  const [ax, ay] = mo(MAR), armA = mv ? Math.sin(ph) * 0.28 : Math.sin(time * 1.6) * 0.04;
+  ctx.save(); ctx.translate(ax, ay); ctx.rotate(armA - as * 1.15); artP(ctx, 'mArm', 0, 0, 1); ctx.restore();
+  // 法杖：繞握點擺動；攻擊時舉杖往前揮
+  const [tx, ty] = mo(MST), stA = (mv ? -Math.sin(ph) * 0.1 : Math.sin(time * 1.4) * 0.02) + as * 0.45, stD = as * 3;
+  ctx.save(); ctx.translate(tx + stD, ty - as * 3); ctx.rotate(stA); artP(ctx, 'mStaff', 0, 0, 1);
+  if (dead <= 0) {
+    const ox = (240 - (MST[0] ?? 0)) * MSC, oy = (150 - (MST[1] ?? 0)) * MSC, pu = 1 + Math.sin(time * 5) * 0.15 + as * 1.2;
+    ctx.globalCompositeOperation = 'lighter'; ball(ctx, ox, oy, 14 * pu, cls === 2 ? '#c8a0ff88' : '#a0d8ff66', 'rgba(0,0,0,0)'); ctx.globalCompositeOperation = 'source-over';
+  }
+  ctx.restore();
+  ctx.restore(); ctx.globalAlpha = 1;
+  if (as > 0) { ctx.save(); ctx.globalAlpha = as * 0.8; ctx.strokeStyle = '#d8b8ff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.ellipse(x, y - 1, 19, 6.5, 0, 0, TAU); ctx.stroke(); ctx.restore(); }
+  return true;
+}
+// 灰狼：身體 + 4 條腿以髖部為軸做小跑步態
+const WSC = 0.13, WLEG = [440, 640, 880, 1060], WHIP = 605;
+function artWolf(ctx: CanvasRenderingContext2D, m: Mon, S: number, time: number): boolean {
+  if (!ART.ok || !ART.im) return false;
+  const lst = ARTMV.get(m), now = time; let mvT = 0;
+  if (lst) { mvT = lst[0] !== m.anim ? 1 : now - lst[1] < 0.15 ? 0.6 : 0; }
+  if (!lst || lst[0] !== m.anim) ARTMV.set(m, [m.anim, now]);
+  if (ARTMV.size > 400) ARTMV.clear();
+  const d = md(m), q = Math.max(0, m.anim) * (3 + d.sp / 25) / 6 * TAU, amp = (mvT > 0 ? 0.34 : 0.0) + (m.atkT > 0 ? 0.15 : 0);
+  const k = (S * 0.6) / 197; // 與舊圖同尺寸（約 MHT×mvk 高）
+  ctx.save(); ctx.translate(0, S * 0.02); ctx.scale(k, k);
+  const fy = (918 - 900) * WSC, fx = (790 - 800) * WSC; // 身體軸心 (800,900)
+  const bob = mvT > 0 ? -Math.abs(Math.sin(q)) * 3 : Math.sin(time * 2.4) * 0.5;
+  ctx.translate(-fx, -fy);
+  const ph = [q, q + Math.PI, q + Math.PI, q];
+  for (const i of [1, 0, 3, 2]) {
+    const a = Math.sin(ph[i] ?? 0) * amp, l = mvT > 0 ? Math.max(0, Math.cos(ph[i] ?? 0)) * 4 : 0;
+    ctx.save(); ctx.translate(((WLEG[i] ?? 0) - 800) * WSC, (WHIP - 900) * WSC + bob * 0.5 - l); ctx.rotate(a); artP(ctx, 'wLeg' + i, 0, 0, 1); ctx.restore();
+  }
+  ctx.save(); ctx.translate(0, bob); if (m.atkT > 0) ctx.rotate(0.06); artP(ctx, 'wBody', 0, 0, 1);
+  if (m.hit > 0) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.45; artP(ctx, 'wBody', 0, 0, 1); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; }
+  ctx.restore();
+  ctx.restore();
+  return true;
+}
+function artNpc(ctx: CanvasRenderingContext2D, n: Npc, time: number): boolean {
+  if (!ART.ok || !ART.im || !n.n.startsWith('鐵匠')) return false;
+  shadow(ctx, n.x, n.y, 14);
+  const br = Math.sin(time * 2 + n.x) * 0.014, tap = Math.max(0, Math.sin(time * 2.6)) ** 6;
+  ctx.save(); ctx.translate(n.x, n.y); ctx.scale(0.31, 0.31 * (1 + br)); ctx.rotate(tap * 0.025); artP(ctx, 'npcSmith', 0, 0, 1); ctx.restore();
+  return true;
+}
+function artBld(ctx: CanvasRenderingContext2D, b: Bld, bx: number, by: number, w: number): number {
+  if (!ART.ok || !ART.im || b.k !== 0) return -1;
+  const r = ARTR.shop; if (!r) return -1;
+  const k = w / (r[2] ?? 400), h = (r[3] ?? 341) * k;
+  artP(ctx, 'shop', bx + w / 2, by + 4, k);
+  return by - h + 4;
+}
+function artTree(ctx: CanvasRenderingContext2D, t: number, x: number, y: number, time: number): boolean {
+  if (!ART.ok || !ART.im || t !== 0) return false;
+  const sk = Math.sin(time * 0.9 + x * 0.05) * 0.025, fl = (Math.floor(x / 7) + Math.floor(y / 5)) % 2 ? -1 : 1;
+  ctx.save(); ctx.translate(x, y + 4); ctx.transform(1, 0, sk, 1, 0, 0); ctx.scale(fl * 0.47, 0.47); artP(ctx, 'oak', 0, 0, 1); ctx.restore();
+  return true;
+}
 function drawHero(ctx: CanvasRenderingContext2D, L: Look, x: number, y: number, face: number, walk: number, moving: boolean, swing: number, hurt: number, time: number, haste: boolean, dead?: number): void {
   const dir = Math.cos(face) < -0.01 ? -1 : 1, an = Math.atan2(Math.sin(face), Math.abs(Math.cos(face)));
   const v = clamp(Math.round((Math.PI / 2 - an) / (Math.PI / 4)), 0, 4);
@@ -4998,7 +5126,8 @@ function drawMon2(ctx: CanvasRenderingContext2D, m: Mon, sel: boolean, font: str
   if (m.hit > 0 && !dying) { ctx.translate(-face * 3, 0); ctx.rotate(-0.07 * face); }
   if (m.el && !dying) { ctx.scale(1.35, 1.35); ctx.globalCompositeOperation = 'lighter'; ball(ctx, 0, -r, r * 1.6, 'rgba(190,90,255,0.35)', 'rgba(0,0,0,0)'); ctx.globalCompositeOperation = 'source-over'; }
   ctx.scale(face * (1 - br * 0.6), 1 + br);
-  if (img) {
+  if (m.d === 3 && artWolf(ctx, m, S, time)) { /* 新美術 */ }
+  else if (img) {
     ctx.drawImage(img, -S / 2, -S * 0.84, S, S);
     if (m.hit > 0) { ctx.globalCompositeOperation = "lighter"; ctx.globalAlpha = 0.6; ctx.drawImage(img, -S / 2, -S * 0.84, S, S); ctx.globalCompositeOperation = "source-over"; }
   }
@@ -5130,6 +5259,7 @@ function chunk(cx: number, cy: number): HTMLCanvasElement | null {
     const im0 = T[gt]?.[0]; if (im0 && im0 !== im) { x.drawImage(im0, px, py, TS + 0.35, TS + 0.35); x.globalAlpha = 0.5; }
     if (im) x.drawImage(im, px, py, TS + 0.35, TS + 0.35);
     x.globalAlpha = 1;
+    if (gt === 1 && ART.ok && ART.im && ARTR.cobble) { const cr = ARTR.cobble, sx0 = ((gx * 128) % 256), sy0 = ((gy * 128) % 256); x.globalAlpha = 0.92; x.drawImage(ART.im, (cr[0] ?? 0) + sx0, (cr[1] ?? 0) + sy0, 128, 128, px, py, TS + 0.35, TS + 0.35); x.globalAlpha = 1; }
     if (pr < 9) for (const [dx, dy, sd] of NB) {
       const nx = gx + dx, ny = gy + dy;
       if (nx < 0 || ny < 0 || nx >= MW || ny >= MH) continue;
@@ -5465,8 +5595,8 @@ function drawBld(ctx: CanvasRenderingContext2D, i: number, font: string, time: n
   if (!b) return;
   const bi = bldImg(b);
   if (!bi) return;
-  const im = bi[0], H = bi[1], by = (b.y + b.h) * TS, bx = b.x * TS - 12, top = by - H + 6;
-  ctx.drawImage(im, bx, top);
+  const im = bi[0], H = bi[1], by = (b.y + b.h) * TS, bx = b.x * TS - 12, at0 = artBld(ctx, b, bx, by, im.width), top = at0 >= 0 ? at0 : by - H + 6;
+  if (at0 < 0) ctx.drawImage(im, bx, top);
   if (b.k === 1) for (let k = 0; k < 4; k++) { const t = (time * 0.4 + k / 4) % 1; circ(ctx, bx + im.width - 40 + Math.sin(t * 6 + k) * 4, top + 2 - t * 34, 3 + t * 7, `rgba(150,150,160,${0.45 * (1 - t)})`); }
   label(ctx, BKN[b.k] ?? '', bx + im.width / 2, top + (b.k === 4 ? 4 : 14), '#fff4c0', 12, font, 'center');
 }
@@ -5875,8 +6005,9 @@ function drawNpcI(ctx: CanvasRenderingContext2D, i: number, font: string, time: 
   const n = NPCS[i];
   if (!n) return;
   if (n.k === 13) { drawStatue(ctx, n.x, n.y, time); label(ctx, n.n, n.x, n.y - 206, '#ffe08a', 12, font, 'center'); label(ctx, '▼', n.x, n.y - 220 + Math.sin(time * 3) * 2, '#ffe060', 9, font, 'center'); return; }
-  drawPerson(ctx, n.x, n.y, n.lk, 0.4, 0, false, time);
-  label(ctx, n.n, n.x, n.y - 66, '#a0ffa0', 11, font, 'center');
+  const na = artNpc(ctx, n, time);
+  if (!na) drawPerson(ctx, n.x, n.y, n.lk, 0.4, 0, false, time);
+  label(ctx, n.n, n.x, n.y - (na ? 82 : 66), '#a0ffa0', 11, font, 'center');
   if (n.k === 6 && QRT.indexOf(n.t) >= 0) {
     const by = n.y - 90 + Math.sin(time * 4) * 3;
     ball(ctx, n.x, by, 15, 'rgba(255,230,90,0.55)', 'rgba(255,200,40,0)');
@@ -5924,6 +6055,7 @@ function bar(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: 
 }
 
 function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr: number, font: string, play: boolean): void {
+  artInit();
   const z = g.zoom, p = g.p, T = tiles(), TR = trees();
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.fillStyle = "#101418"; ctx.fillRect(0, 0, cw, ch);
@@ -5972,7 +6104,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
     else if (v.t === -2) {
       const pf = POLY[p.poly ?? -1];
       if ((p.polyT ?? 0) > 0 && pf && p.dead <= 0) { const pr = MD[pf.m]?.r ?? 14; shadow(ctx, p.x, p.y + 1, pr * 1.2); if (p.hurt > 0) ctx.globalAlpha = 0.7; drawSpr(ctx, pf.m, p.x + (p.swing > 0 ? Math.cos(p.face) * 6 : 0), p.y, 1, Math.cos(p.face) < 0 ? -1 : 1, p.swing > 0 ? 6 : p.moving ? Math.floor(p.walk * 8) % 6 : 0); ctx.globalAlpha = 1; }
-      else drawHero(ctx, look, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0);
+      else if (!artHero(ctx, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0, p.cls)) drawHero(ctx, look, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0);
       const dl = DOLL[p.doll ?? -1]; if (dl && p.dead <= 0) { const bob = Math.sin(g.time * 2.4) * 4, dx0 = p.x - 28, dy0 = p.y - 34 + bob; ball(ctx, dx0, dy0 - 8, 16, 'rgba(200,180,255,0.25)', 'rgba(0,0,0,0)'); drawSpr(ctx, dl.m, dx0, dy0, 0.42, 1, Math.floor(g.time * 4) % 6); } const rk = rankOf(p.kc ?? 0); if (rk > 0 && p.dead <= 0) label(ctx, `【${RKN[rk] ?? ''}】`, p.x, p.y - 76, '#ffd860', 11, font, 'center'); const pvr = PVR[pvpRank(p.pk ?? 0)]; if (pvr && p.dead <= 0) label(ctx, `⚔${pvr.n}`, p.x, p.y - (rk > 0 ? 91 : 76), pvpRank(p.pk ?? 0) >= 3 ? '#ff3030' : '#ff7a6a', 11, font, 'center'); }
     else if (v.t === -3) { const b = BLDS[v.x], fd = b ? hid(b.x * TS - 10, (b.x + b.w) * TS + 10, b.y * TS - 64 - (b.k === 4 ? 60 : 0) + 24, (b.y + b.h) * TS - 2) : false; if (fd) ctx.globalAlpha = 0.45; drawBld(ctx, v.x, font, g.time); ctx.globalAlpha = 1; }
     else if (v.t === -4) drawProp(ctx, v.x, g.time);
@@ -5982,7 +6114,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
     else if (v.t === -7) drawPet(ctx, g, font);
     else if (v.t === -9) drawBPet(ctx, g, font);
     else if (v.t === -8) drawBot(ctx, g, v.x, font);
-    else { const im = TR[v.t]; if (im) { const fd = hid(v.x - 36, v.x + 36, v.y - 104, v.y - 3); if (fd) ctx.globalAlpha = 0.45; ctx.drawImage(im, v.x - 48, v.y - 120); ctx.globalAlpha = 1; } }
+    else { const im = TR[v.t]; if (im) { const fd = hid(v.x - 36, v.x + 36, v.y - 104, v.y - 3); if (fd) ctx.globalAlpha = 0.45; if (!artTree(ctx, v.t, v.x, v.y, g.time)) ctx.drawImage(im, v.x - 48, v.y - 120); ctx.globalAlpha = 1; } }
   }
   for (const pr of g.proj) {
     if ((pr.dl ?? 0) > 0) continue;
@@ -7229,6 +7361,9 @@ export default function App() {
                   <button style={{ ...sb, borderColor: BGM_ON ? '#60ff90' : 'rgba(255,255,255,0.28)', color: BGM_ON ? '#80ffa0' : '#eef2f8' }} onClick={() => { BGM_ON = !BGM_ON; audioInit(); bump(); }}>{BGM_ON ? '開' : '關'}</button>
                 </div>
                 <div style={subS}>音效用瀏覽器即時合成。手機若沒聲音，請先關閉靜音模式並點一下畫面。音樂會依城鎮、野外、地城切換。</div>
+                <div style={sec}>美術</div>
+                <div style={rowS}><div style={{ flex: '1 1 160px' }}>新美術試看（Codex 風格樣稿：法師主角、灰狼、鐵匠、雜貨店、橡樹、石板路、短劍／皮甲圖示）</div><button style={{ ...sb, borderColor: ART.on ? '#60ff90' : 'rgba(255,255,255,0.28)', color: ART.on ? '#80ffa0' : '#eef2f8' }} onClick={() => { persist(g); artToggle(!ART.on); }}>{ART.on ? (ART.ok ? '開' : ART.fail ? '開（圖檔載入失敗）' : '開（載入中）') : '關'}</button></div>
+                <div style={subS}>試看版：所有職業暫時都用法師圖；目前只有一個面向（3/4 正面），左右走會翻面、上下走同一個面向。切換會重新載入頁面（先自動存檔）。網址加 ?art=new 也能開啟、?art=old 關閉。</div>
                 <div style={sec}>存檔</div>
                 <div style={{ ...subS, color: mode === "local" ? "#a0e0b0" : "#ffb080", margin: "4px 0" }}>{modeText}</div>
                 <div style={rowS}><button style={{ ...sb, background: "#2a5aa8", borderColor: "transparent" }} onClick={exportCode}>複製存檔碼</button><button style={sb} onClick={() => { persist(g); setNote("已存檔。"); }}>立即存檔</button></div>
