@@ -1,0 +1,5 @@
+*.local.json
+*.local.log
+localjobs/
+gif-frames/
+alpha-check.png
