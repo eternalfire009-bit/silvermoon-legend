@@ -60,15 +60,20 @@ const ARENAS: ADef[] = [
   { n: '水龍 法利昂', mi: 42, lv: 43, th: 1, d: '四大龍之一，掌控深海與寒冰。' },
   { n: '火龍 巴拉卡斯', mi: 43, lv: 46, th: 2, d: '四大龍之首，烈焰的化身。最強的挑戰。' },
 ];
-const ACD = 300;
+const ACD = 1200, DBCD_S = 1200;
 function arenaId(i: number): number { const a = ARENAS[i]; if (!a) return 0; let k = 0; for (let j = 0; j < i; j++) if (ARENAS[j]?.th === a.th) k++; return 1 + a.th * 10 + 5 + k; }
 function arenaOf(id: number): number { if (id <= 0 || (id - 1) % 10 < 5) return -1; for (let i = 0; i < ARENAS.length; i++) if (arenaId(i) === id) return i; return -1; }
 let ARCD: Record<string, number> = {}, ARET: { x: number; y: number } | null = null;
 try { ARCD = JSON.parse((typeof localStorage !== 'undefined' ? localStorage.getItem('sm_arena') : null) ?? '{}') as Record<string, number>; } catch { ARCD = {}; }
+let DBCD: Record<string, number> = {};
+try { const o: unknown = JSON.parse((typeof localStorage !== 'undefined' ? localStorage.getItem('sm_dboss') : null) ?? '{}'); if (o && typeof o === 'object') DBCD = o as Record<string, number>; } catch { DBCD = {}; }
+function dbSave(): void { try { localStorage.setItem('sm_dboss', JSON.stringify(DBCD)); } catch { /* ignore */ } }
+function dbLeft(mi: number): number { return Math.max(0, ((DBCD[String(mi)] ?? 0) - Date.now()) / 1000); }
+function clk(t0: number): string { const t = Math.ceil(t0), m = Math.floor(t / 60), s = t % 60; return `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`; }
 function arenaLeft(i: number): number { return Math.max(0, ((ARCD[String(i)] ?? 0) - Date.now()) / 1000); }
 interface CDef { n: string; d: string; hp: number; mp: number; atk: number; def: number; hpL: number; mpL: number; atkL: number; rng: number; cd: number; sp: number; mpReg: number; sk: string; skMp: number; c: string }
 const CL: CDef[] = [
-  { n: "騎士", d: "近戰·血厚·技能「猛擊」", hp: 150, mp: 20, atk: 11, def: 4, hpL: 16, mpL: 2, atkL: 2.2, rng: 30, cd: 0.75, sp: 125, mpReg: 0.6, sk: "猛擊", skMp: 8, c: "#c8d0dc" },
+  { n: "騎士", d: "近戰·血厚·技能「猛擊」", hp: 150, mp: 20, atk: 15, def: 4, hpL: 16, mpL: 2, atkL: 2.7, rng: 30, cd: 0.58, sp: 125, mpReg: 0.6, sk: "猛擊", skMp: 8, c: "#c8d0dc" },
   { n: "妖精", d: "弓箭遠程·移動快·技能「三連箭」", hp: 100, mp: 40, atk: 9, def: 2, hpL: 10, mpL: 4, atkL: 2.0, rng: 220, cd: 0.62, sp: 145, mpReg: 1, sk: "三連箭", skMp: 10, c: "#6fdc8c" },
   { n: "法師", d: "魔法飛彈耗魔·技能「治癒術」", hp: 80, mp: 90, atk: 14, def: 1, hpL: 7, mpL: 9, atkL: 2.6, rng: 200, cd: 0.85, sp: 118, mpReg: 2.2, sk: "治癒術", skMp: 15, c: "#b48cff" },
 ];
@@ -528,6 +533,7 @@ function goWorld(g: G, id: number, x: number, y: number, near: boolean): void {
     if (WID === 0) g.owMons = g.mons;
     setWorld(id);
     g.mons = id === 0 ? g.owMons ?? spawnMons([0, 1, 2, 3, 4, 5, 6, 7]) : spawnDun(id);
+    if (id !== 0 && arenaOf(id) < 0) for (const m of g.mons) if (md(m).b === 1 && dbLeft(m.d) > 0) { m.dead = 1e9; m.dieT = 0; m.hp = 0; }
     if (id === 0) g.owMons = null;
     g.drops = []; g.proj = []; g.zone = -99;
   }
@@ -598,6 +604,7 @@ function noise(dur: number, vol: number, freq: number, q: number, delay?: number
 }
 function arp(fs: number[], step: number, dur: number, type: OscillatorType, vol: number): void { fs.forEach((f: number, i: number) => tone(f, f, dur, type, vol, i * step)); }
 function sfx(k: string): void {
+  if (typeof document !== 'undefined' && document.hidden) return;
   const A = ACX;
   if (!A || MUTE || A.state !== 'running') return;
   const now = A.currentTime;
@@ -684,26 +691,29 @@ function stats(p: Pl): St {
   if (dkk >= 4) { sets.push('死亡騎士套裝（4件）：傷害 +10%、生命 +150'); dmgB += 0.1; hp += 150; }
   if (lgn >= 2) { sets.push('傳說共鳴（2件金色）：傷害 +6%'); dmgB += 0.06; }
   if (lgn >= 4) { sets.push('傳說共鳴（4件金色）：生命 +120、暴擊 +6%'); hp += 120; crit += 0.06; }
+  const ac0 = ac;
   if (p.blessT > 0) ac += 3;
   const bf = p.bf;
   const L = (k: string): number => bfL(p, k) - 1;
   if ((bf['ac'] ?? 0) > 0) ac += 4 + Math.floor(L('ac') / 2);
   if ((bf['sh'] ?? 0) > 0) ac += 3 + Math.floor(L('sh') / 2);
-  if ((bf['at'] ?? 0) > 0) dmgB += 0.2 + 0.025 * L('at');
+  if ((bf['at'] ?? 0) > 0) dmgB += 0.25 + 0.025 * L('at');
+  if ((bf['bl'] ?? 0) > 0) vamp += 0.1 + 0.01 * L('bl');
   if ((bf['sp'] ?? 0) > 0) spd += 0.25 + 0.025 * L('sp');
-  if ((bf['dg'] ?? 0) > 0) dodge += 0.15 + 0.0125 * L('dg');
+  if ((bf['dg'] ?? 0) > 0) { dodge += 0.08; mr += 0.2 + 0.01 * L('dg'); }
   if ((bf['hb'] ?? 0) > 0) ac += 6 + Math.floor(L('hb') / 2);
   if ((bf['fw'] ?? 0) > 0) dmgB += 0.15 + 0.025 * L('fw');
   if ((bf['pc'] ?? 0) > 0) crit += 0.15 + 0.0125 * L('pc');
   if ((bf['mb'] ?? 0) > 0) mr += 0.15 + 0.0125 * L('mb');
-  if ((bf['tw'] ?? 0) > 0) { dmgB += 0.12 + 0.02 * L('tw'); crit += 0.05 + 0.0075 * L('tw'); }
+  if ((bf['tw'] ?? 0) > 0) { dmgB += 0.12 + 0.02 * L('tw'); crit += 0.05 + 0.0075 * L('tw'); vamp += 0.04; }
   let hitB = 0;
   if ((bf['he'] ?? 0) > 0) { crit += 0.1 + 0.01 * L('he'); hitB = 0.1 + 0.01 * L('he'); }
   if ((bf['ma'] ?? 0) > 0) dmgB += 0.2 + 0.025 * L('ma');
-  if ((bf['cp'] ?? 0) > 0) { if (p.cls === 1) mpR += 0.5; else if (p.cls === 2) { dmgB += 0.15; mpR += 1; } }
+  if ((bf['cp'] ?? 0) > 0) { if (p.cls === 1) mpR += 0.5; else if (p.cls === 2) { dmgB += 0.2; mpR += 1; } }
   if ((p.pa ?? -1) >= 0 && (p.pets ?? []).length > 0) { hp += 30; ac += 1; }
   { const dw = p.doll ?? -1; if (dw === 0) ac += 3; else if (dw === 1) watk += 3; else if (dw === 2) { mpR += 0.5; hp += 40; } else if (dw === 3) { crit += 0.04; mpR += 0.4; } else if (dw === 4) { dmgB += 0.06; hp += 100; } }
   if ((p.polyT ?? 0) > 0 && (p.poly ?? -1) >= 0) { const f = p.poly ?? 0; dmgB += 0.03 * (f + 1); ac += f; spd += 0.03 * f; }
+  mr += Math.min(0.3, (ac - ac0) * 0.02);
   { const rb = rkBonus(rankOf(p.kc ?? 0)); hp += rb[0] ?? 0; mp += rb[1] ?? 0; watk += rb[2] ?? 0; ac += rb[3] ?? 0; crit += (rb[4] ?? 0) / 100; dodge += (rb[5] ?? 0) / 100; dmgB += (rb[6] ?? 0) / 100; }
   { const pv = PVR[pvpRank(p.pk ?? 0)]; if (pv) { watk += pv.a; hp += pv.h; crit += pv.c / 100; ac += pv.ac; } }
   const pas = (i: number): boolean => p.sk.indexOf(i) >= 0;
@@ -716,13 +726,13 @@ function stats(p: Pl): St {
     mmp: Math.round((c.mp + c.mpL * l + (W - 10) * (2 + l * 0.25) + (I - 10) + mp) * (pas(39) ? 1.1 + 0.01 * L('pm') : 1)),
     atk: c.atk + c.atkL * l + (main - 10) * 0.9 + (p.cls === 0 ? 0 : (S - 10) * 0.2) + watk,
     def: c.def + l * 0.45 + ac * 0.85, ac, a,
-    hit: (D - 10) * 0.01 + hitB, dodge: Math.min(0.45, dodge + (D - 10) * 0.004), crit: crit + (p.cls === 1 ? (D - 10) * 0.004 : 0), vamp, dmgB, mr: Math.min(0.5, mr), spd,
+    hit: (D - 10) * 0.01 + hitB, dodge: Math.min(0.45, dodge + (D - 10) * 0.004), crit: crit + (p.cls === 1 ? (D - 10) * 0.004 : 0), vamp, dmgB, mr: Math.min(0.6, mr), spd,
     hpR: hpR * (1 + (C - 10) * 0.05), mpR: mpR * (1 + (W - 10) * 0.06), sets,
   };
 }
 function ptsLeft(p: Pl): number { return Math.max(0, p.lv - 1 - p.bs.reduce((a: number, b: number) => a + b, 0)); }
 function addStat(g: G, i: number): void { const p = g.p; if (ptsLeft(p) <= 0) return; p.bs[i] = (p.bs[i] ?? 0) + 1; }
-function speed(p: Pl): number { return 0.7 * cl(p.cls).sp * stats(p).spd * (p.hasteT > 0 ? 1.35 : 1); }
+function speed(p: Pl): number { return 0.7 * cl(p.cls).sp * stats(p).spd * (p.hasteT > 0 ? 1.4 : 1); }
 const ASPD = 2.3;
 let BOWT = -99, FASTT = 0, LOGT = 0, BUFR: { x: number; y: number; t: string }[] = [], BTIP: { x: number; y: number } | null = null, LOGOFF = 0, TIPEL: HTMLDivElement | null = null, TIPIT: Item | null = null;
 function placeTip(el: HTMLDivElement, x: number, y: number): void { const vw = window.innerWidth, vh = window.innerHeight; el.style.left = `${Math.max(4, Math.min(x + 16, vw - 276))}px`; el.style.top = `${y + 16 > vh - 200 ? Math.max(4, y - 190) : y + 16}px`; }
@@ -874,11 +884,28 @@ function lvrCheck(g: G): void {
   while ((p.lr ?? 0) + 5 <= top) { p.lr = (p.lr ?? 0) + 5; lvrGrant(g, p.lr); got.push(p.lr); }
   if (got.length > 0) { g.banner = { t: got.length > 1 ? `補發等級獎勵 Lv.${got[0]}～${got[got.length - 1]}！` : `獲得等級獎勵 Lv.${got[0]}！`, c: '#ffe08a', l: 3 }; addText(g, p.x, p.y - 70, '等級獎勵！', '#ffe08a', 18); sfx('rare'); }
 }
+function bossTimers(g: G): void {
+  const now = Date.now();
+  for (const k of Object.keys(DBCD)) {
+    if ((DBCD[k] ?? 0) > now) continue;
+    delete DBCD[k]; dbSave();
+    const mi = Number(k), d = MD[mi]; if (!d) continue;
+    for (const m of g.mons) if (m.d === mi && m.dead > 1e8) m.dead = 0.01;
+    addLog(g, `【副本首領】${d.n} 已經復活了！`, '#ffb070'); g.banner = { t: `副本首領 ${d.n} 復活了！`, c: '#ffb070', l: 3 }; sfx('rare');
+  }
+  for (const k of Object.keys(ARCD)) {
+    if ((ARCD[k] ?? 0) > now) continue;
+    delete ARCD[k]; try { localStorage.setItem('sm_arena', JSON.stringify(ARCD)); } catch { /* ignore */ }
+    const a = ARENAS[Number(k)]; if (!a) continue;
+    addLog(g, `【BOSS 挑戰】${a.n} 已經復活，可以挑戰了！`, '#ff9070'); g.banner = { t: `BOSS 挑戰：${a.n} 復活了！`, c: '#ff9070', l: 3 }; sfx('rare');
+  }
+}
 function killMon(g: G, m: Mon): void {
   const d = md(m), p = g.p;
   m.dead = d.b ? 300 : m.el ? 90 : rnd(10, 18); m.hp = 0; m.dieT = 0.7;
   const aix = d.b ? arenaOf(WID) : -1;
   if (aix >= 0) { m.dead = 1e9; ARCD[String(aix)] = Date.now() + ACD * 1000; try { localStorage.setItem('sm_arena', JSON.stringify(ARCD)); } catch { /* ignore */ } addLog(g, `挑戰成功！${d.n} 將在 ${ACD / 60} 分鐘後再次出現。走下方的階梯離開挑戰場。`, '#ffd860'); }
+  else if (d.b === 1 && WID !== 0 && !m.wb) { m.dead = 1e9; DBCD[String(m.d)] = Date.now() + DBCD_S * 1000; dbSave(); addLog(g, `擊敗副本首領 ${d.n}！它將在 ${DBCD_S / 60} 分鐘後復活（副本管理員可查看倒數）。`, '#ffd860'); }
   if (p.tgt === m) p.tgt = null;
   let exp = Math.round(d.exp * (m.el ? 5 : 1) * (d.b ? 1 : 0.85) * xbMul(p));
   for (const sid of p.sk) { const ss = SK[sid]; if (!ss) continue; if (ss.k === 12) skUse(g, sid, 0.3); else if ((ss.k === 11 || ss.k === 1) && (p.bf[ss.b] ?? 0) > 0) skUse(g, sid, ss.k === 11 ? 0.5 : 0.3); }
@@ -1037,7 +1064,7 @@ function drinkGreen(g: G, quiet: boolean): void {
   p.green--; p.hasteT = HASTE; sfx('buff');
   addText(g, p.x, p.y - 50, "加速！", "#60ff90", 16);
   ring(g, p.x, p.y, "#60ff90", 120, 0.5); emit(g, p.x, p.y - 15, 20, "#60ff90", 110, 0.6, 3);
-  addLog(g, "喝下綠色加速藥水，移動與攻擊速度提升。", "#80ffa0");
+  addLog(g, "喝下綠色加速藥水：攻擊速度 +33%、移動速度 +40%（2 分鐘）。", "#80ffa0");
 }
 function castSkill(g: G): void {
   const p = g.p, c = cl(p.cls), s = stats(p);
@@ -1046,8 +1073,8 @@ function castSkill(g: G): void {
   if (p.mp < c.skMp) { addLog(g, `魔力不足，無法施放${c.sk}。`, "#90b0ff"); return; }
   if (p.cls === 2) {
     if (p.hp >= s.mhp) { addLog(g, "生命已經是滿的。", "#c0c8d0"); return; }
-    const v = Math.round((35 + p.lv * 7 + s.atk) * skM(p, 13));
-    skUse(g, 13); p.mp -= c.skMp; p.skCd = 1.2; p.hp = Math.min(s.mhp, p.hp + v); p.swing = 0.3; sfx('e5');
+    const v = Math.round((35 + p.lv * 7 + s.atk) * 1.8 * skM(p, 13));
+    skUse(g, 13); p.mp -= c.skMp; p.skCd = SK[13]?.cd ?? 3; p.hp = Math.min(s.mhp, p.hp + v); p.swing = 0.3; sfx('e5');
     addText(g, p.x, p.y - 44, `+${v}`, "#60ff80", 18);
     ring(g, p.x, p.y - 12, "#80ffa0", 90, 0.5); ring(g, p.x, p.y, "#ffffff", 60, 0.4); emit(g, p.x, p.y - 15, 30, "#a0ffb0", 80, 0.9, 3);
     return;
@@ -1057,16 +1084,16 @@ function castSkill(g: G): void {
   const d = md(m);
   p.tgt = m;
   if (Math.hypot(m.x - p.x, m.y - p.y) > prng(p) + d.r + 24) { addLog(g, "目標太遠了，先靠近一點。", "#c0c8d0"); return; }
-  p.mp -= c.skMp; p.skCd = 1.5; p.cd = c.cd * ASPD; p.swing = 0.3; p.combatT = 0; skUse(g, BSK[p.cls] ?? 0);
+  p.mp -= c.skMp; p.skCd = SK[BSK[p.cls] ?? 0]?.cd ?? 3; p.cd = Math.max(p.cd, atkInt(p, true) * 0.5); p.swing = 0.3; p.combatT = 0; skUse(g, BSK[p.cls] ?? 0);
   p.face = Math.atan2(m.y - p.y, m.x - p.x);
   sfx(p.cls === 0 ? 'e0' : 'bow');
   if (p.cls === 0) {
-    hitMon(g, m, 2.4 * skM(p, 0)); ring(g, m.x, m.y - d.r, "#ffb040", 160, 0.35); ring(g, m.x, m.y - d.r, "#ffffff", 90, 0.25); emit(g, m.x, m.y - d.r, 26, "#ffb040", 220, 0.5, 3.5);
+    hitMon(g, m, (SK[0]?.v ?? 3.2) * skM(p, 0)); ring(g, m.x, m.y - d.r, "#ffb040", 160, 0.35); ring(g, m.x, m.y - d.r, "#ffffff", 90, 0.25); emit(g, m.x, m.y - d.r, 26, "#ffb040", 220, 0.5, 3.5);
     g.shake = Math.max(g.shake, 0.15);
     addText(g, p.x, p.y - 50, "猛擊！", "#ffb040", 15);
   } else {
     const h = hand(p);
-    for (let i = 0; i < 3; i++) g.proj.push({ x: h.x, y: h.y, t: m, k: 0, mult: 0.9 * skM(p, 6), sp: 560 - i * 70, life: 2, a: p.face + (i - 1) * 0.2, dl: h.dl + i * 0.05 });
+    for (let i = 0; i < 3; i++) g.proj.push({ x: h.x, y: h.y, t: m, k: 0, mult: (SK[6]?.v ?? 1.3) * skM(p, 6), sp: 560 - i * 70, life: 2, a: p.face + (i - 1) * 0.2, dl: h.dl + i * 0.05 });
     addText(g, p.x, p.y - 50, "三連箭！", "#80ffa0", 15);
   }
 }
@@ -1168,21 +1195,21 @@ function monHit(g: G, m: Mon, mult: number): void {
 /* ---------- skills ---------- */
 interface SDef { c: number; n: string; lv: number; mp: number; cd: number; k: number; v: number; e: number; b: string; d: string; p: number }
 const SK: SDef[] = [
-  { c: 0, n: '猛擊', lv: 1, mp: 8, cd: 1.5, k: 0, v: 2.4, e: 0, b: '', d: '強力一擊，造成 240% 傷害', p: 0 },
+  { c: 0, n: '猛擊', lv: 1, mp: 8, cd: 3, k: 0, v: 3.2, e: 0, b: '', d: '強力一擊，造成 320% 傷害', p: 0 },
   { c: 0, n: '堅韌護甲', lv: 5, mp: 15, cd: 30, k: 1, v: 120, e: 1, b: 'ac', d: 'AC -4，持續 2 分鐘', p: 800 },
-  { c: 0, n: '狂暴', lv: 10, mp: 20, cd: 60, k: 1, v: 120, e: 2, b: 'at', d: '傷害 +20%，持續 2 分鐘', p: 3000 },
-  { c: 0, n: '衝擊之暈', lv: 15, mp: 20, cd: 8, k: 0, v: 1.8, e: 4, b: 'stun', d: '180% 傷害並暈眩目標 2 秒', p: 8000 },
-  { c: 0, n: '旋風斬', lv: 20, mp: 25, cd: 6, k: 4, v: 1.6, e: 0, b: '', d: '對周圍所有敵人造成 160% 傷害', p: 20000 },
-  { c: 0, n: '堅守', lv: 25, mp: 30, cd: 60, k: 1, v: 60, e: 1, b: 'dg', d: '閃避 +15%，持續 1 分鐘', p: 40000 },
-  { c: 1, n: '三連箭', lv: 1, mp: 10, cd: 1.5, k: 6, v: 0.9, e: 0, b: '', d: '連射三箭，每箭 90% 傷害', p: 0 },
+  { c: 0, n: '狂暴', lv: 10, mp: 20, cd: 60, k: 1, v: 120, e: 2, b: 'at', d: '傷害 +25%、攻擊速度 +15%，持續 2 分鐘', p: 3000 },
+  { c: 0, n: '衝擊之暈', lv: 15, mp: 20, cd: 6, k: 0, v: 3.0, e: 4, b: 'stun', d: '300% 傷害並暈眩目標 2 秒（首領 1 秒）', p: 8000 },
+  { c: 0, n: '旋風斬', lv: 20, mp: 25, cd: 4, k: 4, v: 2.4, e: 0, b: '', d: '對周圍大範圍所有敵人造成 240% 傷害', p: 20000 },
+  { c: 0, n: '堅守', lv: 25, mp: 30, cd: 60, k: 1, v: 60, e: 1, b: 'dg', d: '受到傷害 -20%、閃避 +8%，持續 1 分鐘', p: 40000 },
+  { c: 1, n: '三連箭', lv: 1, mp: 10, cd: 3, k: 6, v: 1.3, e: 0, b: '', d: '連射三箭，每箭 130% 傷害', p: 0 },
   { c: 1, n: '風之疾走', lv: 5, mp: 15, cd: 30, k: 1, v: 120, e: 6, b: 'sp', d: '移動速度 +25%，持續 2 分鐘', p: 800 },
   { c: 1, n: '火焰箭', lv: 8, mp: 15, cd: 3, k: 3, v: 2.2, e: 2, b: '', d: '燃燒之箭，造成 220% 傷害', p: 2000 },
   { c: 1, n: '大地屏障', lv: 12, mp: 20, cd: 30, k: 1, v: 120, e: 1, b: 'ac', d: 'AC -4，持續 2 分鐘', p: 4000 },
   { c: 1, n: '冰霜之箭', lv: 15, mp: 18, cd: 5, k: 3, v: 1.8, e: 3, b: 'slow', d: '180% 傷害並緩速 3 秒', p: 8000 },
   { c: 1, n: '箭雨', lv: 20, mp: 30, cd: 8, k: 5, v: 1.5, e: 6, b: '', d: '目標周圍的敵人受到 150% 傷害', p: 20000 },
   { c: 1, n: '生命之泉', lv: 25, mp: 30, cd: 20, k: 2, v: 0.4, e: 5, b: '', d: '回復 40% 生命', p: 40000 },
-  { c: 2, n: '治癒術', lv: 1, mp: 15, cd: 1.2, k: 2, v: 0, e: 5, b: '', d: '回復生命（隨等級提升）', p: 0 },
-  { c: 2, n: '光箭', lv: 1, mp: 6, cd: 1, k: 3, v: 1.8, e: 4, b: '', d: '射出光之箭，180% 傷害', p: 100 },
+  { c: 2, n: '治癒術', lv: 1, mp: 15, cd: 3, k: 2, v: 0, e: 5, b: '', d: '回復大量生命（隨等級提升）', p: 0 },
+  { c: 2, n: '光箭', lv: 1, mp: 6, cd: 3, k: 3, v: 2.6, e: 4, b: '', d: '射出光之箭，260% 傷害', p: 100 },
   { c: 2, n: '日光術', lv: 2, mp: 5, cd: 5, k: 1, v: 600, e: 4, b: 'lt', d: '照亮四周 10 分鐘（夜晚與地城視野更好）', p: 200 },
   { c: 2, n: '保護罩', lv: 4, mp: 12, cd: 10, k: 1, v: 180, e: 1, b: 'sh', d: 'AC -3，持續 3 分鐘', p: 600 },
   { c: 2, n: '火球術', lv: 8, mp: 20, cd: 3, k: 5, v: 2.0, e: 2, b: '', d: '爆炸火球，目標周圍 200% 傷害', p: 2500 },
@@ -1202,16 +1229,19 @@ const SK: SDef[] = [
   { c: 2, n: '龍捲風', lv: 26, mp: 35, cd: 7, k: 5, v: 2.2, e: 6, b: '', d: '在目標處捲起龍捲風，範圍 220% 傷害', p: 40000 },
   { c: 2, n: '聖結界', lv: 28, mp: 30, cd: 60, k: 1, v: 120, e: 4, b: 'hb', d: 'AC -6，持續 2 分鐘', p: 50000 },
   { c: 2, n: '隕石', lv: 32, mp: 50, cd: 10, k: 5, v: 3.2, e: 2, b: '', d: '召喚隕石砸向目標，範圍 320% 傷害', p: 80000 },
-  { c: 0, n: '戰鬥意志', lv: 22, mp: 10, cd: 1, k: 11, v: 0.8, e: 2, b: 'tw', d: '切換技能：開啟時傷害 +12%、暴擊 +5%，每秒消耗 0.8 MP（再按一次關閉）', p: 25000 },
+  { c: 0, n: '戰鬥意志', lv: 22, mp: 10, cd: 1, k: 11, v: 0.8, e: 2, b: 'tw', d: '切換技能：開啟時傷害 +12%、暴擊 +5%、吸血 +4%，每秒消耗 0.8 MP（再按一次關閉）', p: 25000 },
   { c: 0, n: '重甲精通', lv: 16, mp: 0, cd: 0, k: 12, v: 0, e: 1, b: 'pk', d: '被動技能：AC -3、最大生命 +8%', p: 10000 },
   { c: 1, n: '鷹眼', lv: 20, mp: 10, cd: 1, k: 11, v: 0.8, e: 4, b: 'he', d: '切換技能：開啟時暴擊 +10%、命中 +10%，每秒消耗 0.8 MP（再按一次關閉）', p: 20000 },
   { c: 1, n: '弓術精通', lv: 16, mp: 0, cd: 0, k: 12, v: 0, e: 0, b: 'pe', d: '被動技能：傷害 +8%、暴擊 +5%', p: 10000 },
   { c: 2, n: '魔力增幅', lv: 24, mp: 15, cd: 1, k: 11, v: 2, e: 7, b: 'ma', d: '切換技能：開啟時魔法傷害 +20%，每秒消耗 2 MP（再按一次關閉）', p: 30000 },
   { c: 2, n: '魔力精通', lv: 16, mp: 0, cd: 0, k: 12, v: 0, e: 7, b: 'pm', d: '被動技能：最大魔力 +10%、魔力回復 +40%', p: 10000 },
-  { c: 0, n: '審判之劍', lv: 20, mp: 30, cd: 6, k: 0, v: 4.0, e: 4, b: 'stun', d: '聖光斬擊，400% 傷害並暈眩（鑽石兌換限定）', p: 0 },
+  { c: 0, n: '審判之劍', lv: 20, mp: 30, cd: 6, k: 0, v: 5.0, e: 4, b: 'stun', d: '聖光斬擊，500% 傷害並暈眩（鑽石兌換限定）', p: 0 },
   { c: 1, n: '暴風三連矢', lv: 20, mp: 28, cd: 4, k: 6, v: 1.9, e: 6, b: '', d: '連射三支暴風箭，每箭 190% 傷害（鑽石兌換限定）', p: 0 },
   { c: 2, n: '冰雪暴', lv: 24, mp: 45, cd: 8, k: 5, v: 3.0, e: 3, b: '', d: '在目標處降下冰雪暴，範圍 300% 傷害（鑽石兌換限定）', p: 0 },
+  { c: 0, n: '血之渴望', lv: 12, mp: 20, cd: 45, k: 1, v: 60, e: 2, b: 'bl', d: '攻擊時吸取傷害 10% 轉為生命，持續 1 分鐘', p: 5000 },
+  { c: 0, n: '粉碎打擊', lv: 28, mp: 35, cd: 10, k: 0, v: 5.0, e: 0, b: 'boss', d: '全力一擊，500% 傷害；對首領再 +50%', p: 50000 },
 ];
+for (const s0 of SK) if (s0.k !== 12) s0.cd = Math.max(3, s0.cd);
 const SKC = ['#ffb040', '#ffe08a', '#ff7030', '#80e0ff', '#fff6a0', '#80ffa0', '#a0ffd0', '#c0a0ff', '#a0d0ff'];
 const PJC = ['#ffffff', '#c9a0ff', '#ff8a30', '#a0e8ff', '#fff6a0', '#c8f4ff', '#ff8a30'];
 const BSK = [0, 6, 13], HK = ['Q', 'E', 'R', 'T', 'G', 'Z', 'X', 'V'];
@@ -1234,7 +1264,7 @@ function skLvText(p: Pl, id: number): string {
   const s = SK[id]; if (!s) return ''; const l = skLv(p, id), L = l - 1;
   if (s.k === 0 || s.k === 3 || s.k === 4 || s.k === 5 || s.k === 6 || s.k === 7) return `目前效果：傷害 ${Math.round(s.v * skM(p, id) * 100)}%（每級 +${Math.round(s.v * 100 / 12)}%）`;
   if (s.k === 2) return `目前效果：回復量 ×${skM(p, id).toFixed(2)}`;
-  const tab: Record<string, string> = { ac: `AC -${4 + Math.floor(L / 2)}`, sh: `AC -${3 + Math.floor(L / 2)}`, at: `傷害 +${Math.round((0.2 + 0.025 * L) * 100)}%`, sp: `移動速度 +${Math.round((0.25 + 0.025 * L) * 100)}%`, dg: `閃避 +${Math.round((0.15 + 0.0125 * L) * 1000) / 10}%`, hb: `AC -${6 + Math.floor(L / 2)}`, fw: `傷害 +${Math.round((0.15 + 0.025 * L) * 100)}%`, pc: `暴擊 +${Math.round((0.15 + 0.0125 * L) * 1000) / 10}%`, mb: `受到傷害 -${Math.round((0.15 + 0.0125 * L) * 1000) / 10}%`, tw: `傷害 +${Math.round((0.12 + 0.02 * L) * 100)}%、暴擊 +${Math.round((0.05 + 0.0075 * L) * 1000) / 10}%`, he: `暴擊 +${10 + L}%、命中 +${10 + L}%`, ma: `魔法傷害 +${Math.round((0.2 + 0.025 * L) * 100)}%`, cb: `反擊機率 ${Math.round((0.25 + 0.025 * L) * 100)}%`, ws: `攻擊速度 +${Math.round((1 / (0.75 - 0.0125 * L) - 1) * 100)}%`, pk: `AC -${3 + Math.floor(L / 2)}、最大生命 +${8 + L}%`, pe: `傷害 +${8 + L}%、暴擊 +${5 + L * 0.5}%`, pm: `最大魔力 +${10 + L}%、魔力回復 +${40 + L * 5}%` };
+  const tab: Record<string, string> = { ac: `AC -${4 + Math.floor(L / 2)}（受到傷害約 -${(4 + Math.floor(L / 2)) * 2}%）`, sh: `AC -${3 + Math.floor(L / 2)}（受到傷害約 -${(3 + Math.floor(L / 2)) * 2}%）`, at: `傷害 +${Math.round((0.25 + 0.025 * L) * 100)}%、攻擊速度 +15%`, bl: `吸血 +${10 + L}%`, sp: `移動速度 +${Math.round((0.25 + 0.025 * L) * 100)}%`, dg: `受到傷害 -${20 + L}%、閃避 +8%`, hb: `AC -${6 + Math.floor(L / 2)}（受到傷害約 -${(6 + Math.floor(L / 2)) * 2}%）`, fw: `傷害 +${Math.round((0.15 + 0.025 * L) * 100)}%`, pc: `暴擊 +${Math.round((0.15 + 0.0125 * L) * 1000) / 10}%`, mb: `受到傷害 -${Math.round((0.15 + 0.0125 * L) * 1000) / 10}%`, tw: `傷害 +${Math.round((0.12 + 0.02 * L) * 100)}%、暴擊 +${Math.round((0.05 + 0.0075 * L) * 1000) / 10}%、吸血 +4%`, he: `暴擊 +${10 + L}%、命中 +${10 + L}%`, ma: `魔法傷害 +${Math.round((0.2 + 0.025 * L) * 100)}%`, cb: `反擊機率 ${Math.round((0.25 + 0.025 * L) * 100)}%`, ws: `攻擊速度 +${Math.round((1 / (0.75 - 0.0125 * L) - 1) * 100)}%`, pk: `AC -${3 + Math.floor(L / 2)}、最大生命 +${8 + L}%`, pe: `傷害 +${8 + L}%、暴擊 +${5 + L * 0.5}%`, pm: `最大魔力 +${10 + L}%、魔力回復 +${40 + L * 5}%` };
   const t = tab[s.b]; const dur = s.k === 1 || s.k === 9 || s.k === 10 ? `，持續 ${fmtT(Math.round(s.v * (1 + 0.1 * L)))}` : '';
   return t ? `目前效果：${t}${dur}` : dur ? `目前效果${dur}` : '';
 }
@@ -1271,7 +1301,7 @@ function castSk(g: G, id: number): boolean {
   else if (s.k === 9) { g.pet = { x: p.x - 24, y: p.y + 6, life: Math.round(s.v * (1 + 0.1 * (skLv(p, id) - 1))), cd: 0, face: 1, walk: 0, tg: null, sp: id === 28 }; ring(g, p.x - 24, p.y, col, 140, 0.6); emit(g, p.x - 24, p.y - 10, 30, col, 120, 0.8, 3); }
   else if (s.k === 4) {
     let n = 0;
-    for (const m of g.mons) if (m.dead <= 0 && Math.hypot(m.x - p.x, m.y - p.y) < 95 + md(m).r) { hitMon(g, m, s.v * skM(p, id)); n++; }
+    for (const m of g.mons) if (m.dead <= 0 && Math.hypot(m.x - p.x, m.y - p.y) < (id === 4 ? 150 : 95) + md(m).r) { hitMon(g, m, s.v * skM(p, id)); n++; }
     if (!n) { if (!g.auto) addLog(g, '附近沒有敵人。', '#c0c8d0'); return false; }
     ring(g, p.x, p.y - 10, col, 260, 0.45); ring(g, p.x, p.y - 10, '#ffffff', 180, 0.35); emit(g, p.x, p.y - 12, 40, col, 260, 0.5, 3.5); g.shake = Math.max(g.shake, 0.15); p.combatT = 0;
   } else {
@@ -1281,7 +1311,7 @@ function castSk(g: G, id: number): boolean {
     if (Math.hypot(m.x - p.x, m.y - p.y) > rng) { if (!g.auto) addLog(g, '目標太遠了，先靠近一點。', '#c0c8d0'); p.tgt = m; return false; }
     p.tgt = m; p.face = Math.atan2(m.y - p.y, m.x - p.x); p.combatT = 0; p.cd = Math.max(p.cd, 0.4);
     const km = skM(p, id);
-    if (s.k === 0) { hitMon(g, m, s.v * km); if (s.b === 'stun' && m.dead <= 0) m.stun = 2; ring(g, m.x, m.y - d.r, col, 160, 0.35); emit(g, m.x, m.y - d.r, 26, col, 220, 0.5, 3.5); g.shake = Math.max(g.shake, 0.12); }
+    if (s.k === 0) { hitMon(g, m, s.v * km * (s.b === 'boss' && d.b ? 1.5 : 1)); if (s.b === 'stun' && m.dead <= 0) m.stun = d.b ? 1 : 2; ring(g, m.x, m.y - d.r, col, 160, 0.35); emit(g, m.x, m.y - d.r, 26, col, 220, 0.5, 3.5); g.shake = Math.max(g.shake, 0.12); }
     else if (s.k === 6) { const h = hand(p); for (let i = 0; i < 3; i++) g.proj.push({ x: h.x, y: h.y, t: m, k: 0, mult: s.v * km, sp: 560 - i * 70, life: 2, a: p.face + (i - 1) * 0.2, dl: h.dl + i * 0.05 }); }
     else if (s.k === 7) {
       hitMon(g, m, s.v * km); g.bolts.push({ x1: m.x + rnd(-20, 20), y1: m.y - 260, x2: m.x, y2: m.y - d.r, l: 0.35 }); ring(g, m.x, m.y, col, 150, 0.4); emit(g, m.x, m.y - d.r, 24, col, 200, 0.5, 3);
@@ -1906,6 +1936,7 @@ function update(g: G, inp: Inp, dt: number): void {
       p.face = Math.atan2(iy, ix); p.walk += dt; p.moving = true;
     } else {
       if ((p.lr ?? 0) + 5 <= Math.min(80, p.lv)) lvrCheck(g);
+      if (Math.floor(g.time) !== Math.floor(g.time - dt)) bossTimers(g);
       if (PVP < 0) autoHunt(g, dt); else p.tgt = null;
       if (inp.down && !p.tgt && PVP < 0) { inp.rt -= dt; if (inp.rt <= 0) { inp.rt = 0.25; goTo(g, g.camX + inp.sx / g.zoom, g.camY + inp.sy / g.zoom); } }
       const m = p.tgt;
@@ -1930,6 +1961,7 @@ function update(g: G, inp: Inp, dt: number): void {
     const zz = zoneAt(p.x, p.y), town = zz === -1;
     if (zz !== g.zone) {
       g.zone = zz;
+      if (town && WID === 0 && g.auto) { g.auto = false; g.retreat = false; g.autoPause = 0; p.tgt = null; p.path = []; p.dest = null; addLog(g, '回到城鎮，自動掛機已自動關閉。', '#a0d0ff'); }
       if (town) { const tw = townIdx(p.x, p.y), t0 = TOWNS[tw]; if (t0) { SPAWN_X = (t0.x + 18) * TS; SPAWN_Y = (t0.y + 15.5) * TS; p.home = tw; } }
       if (!g.banner || g.banner.l < 0.5) g.banner = { t: town ? `${townName(p.x, p.y)} · 安全區域` : WID !== 0 ? `${dunName()}（建議 Lv.${ZLV[zz] ?? 1}+）` : `進入 ${ZN[zz + 1] ?? ''}（建議 Lv.${ZLV[zz] ?? 1}+）`, c: ZC[zz + 1] ?? '#ffffff', l: 2 };
     }
@@ -2047,9 +2079,10 @@ function rollItem(lv: number, slots: number[], boss: boolean, cls: number, wb?: 
   if (!pool.length) pool = ids.filter((i: number) => { const d = IT[i] as IDef; return d.r === 0 && d.t <= t1; });
   return pickC(pool, boss ? 0.75 : 0.65);
 }
-function normQ(_lv: number): number { const r = Math.random(); return r < 0.55 ? 0 : r < 0.8 ? 1 : r < 0.92 ? 2 : r < 0.975 ? 3 : r < 0.995 ? 4 : 5; }
+function normQ(_lv: number): number { const r = Math.random(); return r < 0.6 ? 0 : r < 0.88 ? 1 : 2; }
+function fieldQ(): number { return Math.random() < 0.4 ? 1 : 2; }
 function bossQ(): number { const r = Math.random(); return r < 0.1 ? 5 : r < 0.3 ? 4 : r < 0.6 ? 3 : 2; }
-const XSP = [15, 20, 25], XSM = [5, 10, 20], XSC = [30, 55, 100, 45, 80, 150, 60, 110, 200];
+const XBMAX = 86400, XSP = [15, 20, 25], XSM = [5, 10, 20], XSC = [30, 55, 100, 45, 80, 150, 60, 110, 200];
 function xsName(i: number): string { return `經驗卷軸 +${XSP[Math.floor(i / 3)] ?? 15}%（${XSM[i % 3] ?? 5} 分鐘）`; }
 function xsArr(p: Pl): number[] { if (!p.xs || p.xs.length < 9) p.xs = [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i: number) => p.xs?.[i] ?? 0); return p.xs; }
 function xbMul(p: Pl): number { const b = p.xb; return b && (b[1] ?? 0) > 0 ? 1 + (b[0] ?? 0) / 100 : 1; }
@@ -2057,13 +2090,15 @@ function useXs(g: G, i: number): string {
   const p = g.p, a = xsArr(p);
   if ((a[i] ?? 0) <= 0) return '沒有這種經驗卷軸。';
   const pct = XSP[Math.floor(i / 3)] ?? 15, sec = (XSM[i % 3] ?? 5) * 60, b = p.xb ?? [0, 0];
-  if ((b[1] ?? 0) > 0 && (b[0] ?? 0) > pct) return `目前的經驗加成（+${b[0] ?? 0}%）比較高，等它結束再使用吧。`;
-  a[i] = (a[i] ?? 0) - 1; p.xb = [pct, ((b[0] ?? 0) === pct ? (b[1] ?? 0) : 0) + sec];
+  if ((b[1] ?? 0) > 0 && (b[0] ?? 0) !== pct) return `正在使用 +${b[0] ?? 0}% 經驗卷軸（剩餘 ${fmtT(b[1] ?? 0)}）。不同百分比的經驗卷軸不能同時使用，請等效果結束後再使用。`;
+  const cur = (b[0] ?? 0) === pct ? (b[1] ?? 0) : 0;
+  if (cur + sec > XBMAX) return `同一種經驗卷軸最多累積 1440 分鐘（目前剩餘 ${fmtT(cur)}），無法再疊加。`;
+  a[i] = (a[i] ?? 0) - 1; p.xb = [pct, cur + sec];
   sfx('buff'); ring(g, p.x, p.y - 12, '#ffe08a', 140, 0.6); emit(g, p.x, p.y - 15, 26, '#ffe08a', 110, 0.8, 3);
   const t = `使用${xsName(i)}：獲得經驗 +${pct}%（剩餘 ${fmtT(p.xb[1] ?? 0)}）。`; addLog(g, t, '#ffe08a'); return t;
 }
 function giveXs(g: G, src: string): void { const r1 = Math.random(), r2 = Math.random(), i = (r1 < 0.5 ? 0 : r1 < 0.85 ? 1 : 2) * 3 + (r2 < 0.5 ? 0 : r2 < 0.85 ? 1 : 2), a = xsArr(g.p); a[i] = (a[i] ?? 0) + 1; addLog(g, `${src} 掉落了 ${xsName(i)}！`, '#ffe08a'); }
-const CPN = ['勇敢藥水', '精靈餅乾', '慎重藥水'], CPD = ['攻擊速度 +25%，持續 5 分鐘（騎士專用）', '攻擊速度 +18%、魔力回復 +50%，持續 5 分鐘（妖精專用）', '魔法傷害 +15%、魔力回復 +100%，持續 5 分鐘（法師專用）'];
+const CPN = ['勇敢藥水', '精靈餅乾', '慎重藥水'], CPD = ['攻擊速度 +33%，持續 5 分鐘（騎士專用，可與綠水疊加）', '攻擊速度 +30%、魔力回復 +50%，持續 5 分鐘（妖精專用，可與綠水疊加）', '魔法傷害 +20%、施法速度 +18%、魔力回復 +100%，持續 5 分鐘（法師專用）'];
 function drinkCp(g: G, quiet: boolean): void {
   const p = g.p; if (p.dead > 0) return;
   if ((p.cpn ?? 0) <= 0) { if (!quiet) addLog(g, `沒有${CPN[p.cls] ?? ''}了（雜貨店有賣）。`, '#ff9090'); return; }
@@ -2113,9 +2148,10 @@ function dropLoot(g: G, m: Mon): void {
   if (d.b === 1 && !m.wb && Math.random() < 0.6) giveXs(g, d.n);
   const gear: Item[] = [];
   const mkG = (q: number, uq: boolean): void => { const it = mkItem(rollItem(d.lv, slots, boss, g.p.cls, !!m.wb, uq)); if (!uq && Math.random() < 0.08) it.en = 1 + Math.floor(Math.random() * 2); rollQ(it, boss, q); gear.push(it); };
-  if (d.b === 1) { if (Math.random() < (big ? 0.4 : 0.3)) { mkG(bossQ(), true); if (Math.random() < 0.4) mkG(bossQ(), false); } else { const n = (big ? 3 : 2) + (Math.random() < 0.4 ? 1 : 0); for (let i = 0; i < n; i++) mkG(bossQ(), false); } }
-  else if (m.el) mkG(bossQ(), false);
-  else if (Math.random() < Math.min(0.095, 0.06 + d.lv * 0.0012)) mkG(normQ(d.lv), false);
+  const bq = (): number => (big ? bossQ() : fieldQ());
+  if (d.b === 1) { if (Math.random() < (big ? 0.4 : 0.3)) { mkG(bq(), true); if (Math.random() < 0.4) mkG(bq(), false); } else { const n = (big ? 3 : 2) + (Math.random() < 0.4 ? 1 : 0); for (let i = 0; i < n; i++) mkG(bq(), false); } }
+  else if (m.el) mkG(fieldQ(), false);
+  else if (Math.random() < Math.min(0.095, 0.06 + d.lv * 0.0012) / 2) mkG(normQ(d.lv), false);
   for (const it of gear) {
     if ((it.q ?? 0) >= 3) { sfx('rare'); addLog(g, `【${QN[it.q ?? 0] ?? ''}】品質裝備：${itemName(it)}！`, QC[it.q ?? 0] ?? '#ffffff'); g.banner = { t: `${QN[it.q ?? 0] ?? ''}裝備：${itemName(it)}`, c: QC[it.q ?? 0] ?? '#ffffff', l: 2.4 }; ring(g, m.x, m.y, QC[it.q ?? 0] ?? '#ffffff', 160, 0.7); }
     put(4, it);
@@ -2292,23 +2328,25 @@ function questAct(g: G, i: number): void {
 }
 interface MQ { n: string; d: string; m: number; c: number; lv: number }
 const MQS: MQ[] = [
-  { n: '初來乍到', d: '村長哈丁：「年輕人，先在村子附近練練身手，到 3 級再來找我。」', m: -1, c: 0, lv: 3 },
-  { n: '村外的騷動', d: '村長哈丁：「綠史萊姆把麥田弄得一團糟，幫我清掉一些。」', m: 0, c: 15, lv: 1 },
-  { n: '狼群的威脅', d: '村長哈丁：「荒狼平原的灰狼開始攻擊旅人了。」', m: 3, c: 20, lv: 4 },
-  { n: '成長的試煉', d: '村長哈丁：「要對付獸人，你得先到 8 級。」', m: -1, c: 0, lv: 8 },
-  { n: '獸人的陰謀', d: '村長哈丁：「獸人戰士在平原集結，他們背後似乎有人指使。」', m: 5, c: 20, lv: 8 },
-  { n: '深入洞窟', d: '村長哈丁：「線索指向妖魔洞窟，去看看裡面有什麼。」', m: 26, c: 25, lv: 10 },
-  { n: '妖魔之王', d: '村長哈丁：「洞窟最深處的妖魔王卡司特就是幕後黑手之一，打倒它！」', m: 30, c: 1, lv: 14 },
-  { n: '幽暗森林', d: '村長哈丁：「森林裡的狼人在夜裡嚎叫，好像在呼應什麼。」', m: 8, c: 20, lv: 14 },
-  { n: '前往楓木城', d: '村長哈丁：「你已經是可靠的冒險者了。到 18 級後，去楓木城一帶看看。」', m: -1, c: 0, lv: 18 },
-  { n: '赤土的毒蠍', d: '村長哈丁：「楓木城的商隊被沙漠蠍襲擊，他們需要你。」', m: 12, c: 25, lv: 17 },
-  { n: '霜雪的異變', d: '村長哈丁：「霜雪高原的雪怪變得異常兇暴。」', m: 16, c: 25, lv: 21 },
-  { n: '象牙塔之主', d: '村長哈丁：「象牙塔頂的惡魔巴風特在召喚魔物，阻止它！」', m: 35, c: 1, lv: 22 },
-  { n: '火山的低語', d: '村長哈丁：「熔岩火山的炎魔正在聚集力量。」', m: 20, c: 20, lv: 26 },
-  { n: '深淵甦醒', d: '村長哈丁：「古代遺跡的深淵魔王醒了，這是最終決戰前的一戰。」', m: 24, c: 1, lv: 28 },
-  { n: '屠龍傳說', d: '村長哈丁：「傳說中的地龍安塔瑞斯……只有你能打倒它了。」', m: 40, c: 1, lv: 32 },
+  { n: '狼群的威脅', d: '村長哈丁：「荒狼平原的灰狼開始攻擊旅人了，去討伐 20 隻灰狼。」', m: 3, c: 20, lv: 5 },
+  { n: '獸人的陰謀', d: '村長哈丁：「獸人戰士在平原集結，他們背後似乎有人指使。」', m: 5, c: 25, lv: 10 },
+  { n: '妖魔之王', d: '村長哈丁：「線索指向妖魔洞窟。洞窟最深處的妖魔王卡司特就是幕後黑手之一，打倒它！」', m: 30, c: 1, lv: 15 },
+  { n: '赤土的毒蠍', d: '村長哈丁：「楓木城的商隊被沙漠蠍襲擊，他們需要你。」', m: 12, c: 30, lv: 20 },
+  { n: '霜雪的異變', d: '村長哈丁：「霜雪高原的雪怪變得異常兇暴。」', m: 16, c: 30, lv: 25 },
+  { n: '象牙塔之主', d: '村長哈丁：「象牙塔頂的惡魔巴風特在召喚魔物，阻止它！」', m: 35, c: 1, lv: 30 },
+  { n: '深淵甦醒', d: '村長哈丁：「古代遺跡的深淵魔王醒了，大陸的封印正在鬆動。」', m: 24, c: 1, lv: 35 },
+  { n: '屠龍傳說', d: '村長哈丁：「傳說中的地龍安塔瑞斯……只有你能打倒它了。」', m: 40, c: 1, lv: 40 },
+  { n: '傲慢之塔', d: '村長哈丁：「傲慢之塔的主人自稱是新的神，去讓他知道什麼叫謙卑。」', m: 48, c: 1, lv: 45 },
+  { n: '赤翼之災', d: '村長哈丁：「火龍窟的赤翼飛龍開始襲擊邊境村莊，討伐 30 隻。」', m: 52, c: 30, lv: 50 },
+  { n: '炎之龍王', d: '村長哈丁：「赤翼飛龍背後的炎之龍王才是真正的威脅。」', m: 53, c: 1, lv: 55 },
+  { n: '冰封的女王', d: '村長哈丁：「最後的試煉——冰龍女王甦醒了。銀月大陸的命運就交給你了！」', m: 58, c: 1, lv: 60 },
 ];
-function mqRw(i: number): { g: number; e: number; dia: number } { return { g: Math.round(100 * Math.pow(i + 1, 1.7)), e: Math.round(300 * Math.pow(i + 1, 1.9)), dia: 2 + Math.floor(i / 3) }; }
+const MQ_OLDM = [-1, 0, 3, -1, 5, 26, 30, 8, -1, 12, 16, 35, 20, 24, 40], MQ_MAP = [0, 0, 0, 1, 1, 2, 2, 3, 3, 3, 4, 5, 6, 6, 7, 8];
+function mqMigrate(a: number[]): number[] {
+  const oi = clamp(a[0] ?? 0, 0, MQ_MAP.length - 1), ni = MQ_MAP[oi] ?? 0, same = (MQ_OLDM[oi] ?? -9) === (MQS[ni]?.m ?? -8);
+  return same ? [ni, a[1] ?? 0, a[2] ?? 0] : [ni, 0, 0];
+}
+function mqRw(i: number): { g: number; e: number; dia: number } { const lv = MQS[i]?.lv ?? 5; return { g: Math.round(120 * Math.pow(lv, 1.5)), e: Math.round(needExp(lv) * 0.5), dia: 5 + i * 3 }; }
 function mqs(p: Pl): number[] { if (!p.mq || p.mq.length < 3) p.mq = [0, 0, 0]; return p.mq; }
 function mqReady(p: Pl): boolean { const s = mqs(p), q = MQS[s[0] ?? 0]; if (!q || s[2] !== 1) return false; return q.m < 0 ? p.lv >= q.lv : (s[1] ?? 0) >= q.c; }
 function mqAct(g: G): { ok: boolean; t: string } {
@@ -2614,17 +2652,17 @@ function legacyItem(a: unknown): Item | null {
   const k = num(a[0], 0), tr = clamp(Math.floor(num(a[1], 0)), 0, 4), c = clamp(Math.floor(num(a[3], 0)), 0, 2);
   return mkItem(byName(k === 0 ? LEGW[c]?.[tr] ?? '短劍' : LEGA[tr] ?? '皮甲'), clamp(Math.floor(num(a[2], 0)), 0, 30));
 }
-function extSave(g: G): Record<string, unknown> { const p = g.p; return { v: 3, w: 2, lr: p.lr ?? 0, kc: p.kc ?? 0, pets: p.pets ?? [], pa: p.pa ?? -1, dl: p.dolls ?? [], dw: p.doll ?? -1, pf: [p.poly ?? -1, Math.round(p.polyT ?? 0)], mt: p.mt ?? [], dia: p.dia ?? 0, dq: p.dq ?? [], dqd: p.dqd ?? '', mq: p.mq ?? [0, 0, 0], bt: p.bt ?? null, bc: p.bc ?? 0, rs: p.rs ?? 0, s: WSEED, h: p.home, q: p.q, bk: p.bank.map(packItem), bl: Math.round(p.blessT), sk: p.sk, hb: p.hb, t: Date.now(), ab: p.ab ?? 0, xs: p.xs ?? [], xb: p.xb ?? [0, 0], cpn: p.cpn ?? 0, skx: Object.keys(p.skx ?? {}).map((k: string) => [Number(k), Math.round((p.skx?.[Number(k)] ?? 0) * 10) / 10]), bx: p.bagX ?? 0, wx: p.wareX ?? 0, r13: 1, au: [VOL, MUTE ? 1 : 0, BGM_ON ? 1 : 0], ai: g.bots.map((b: Bot) => [b.cls, b.lv, Math.round(b.exp), Math.floor(b.kc ?? 0), b.en ?? 0]), pk: p.pk ?? 0 }; }
+function extSave(g: G): Record<string, unknown> { const p = g.p; return { v: 3, w: 2, lr: p.lr ?? 0, kc: p.kc ?? 0, pets: p.pets ?? [], pa: p.pa ?? -1, dl: p.dolls ?? [], dw: p.doll ?? -1, pf: [p.poly ?? -1, Math.round(p.polyT ?? 0)], mt: p.mt ?? [], dia: p.dia ?? 0, dq: p.dq ?? [], dqd: p.dqd ?? '', mq: p.mq ?? [0, 0, 0], mqv: 2, bt: p.bt ?? null, bc: p.bc ?? 0, rs: p.rs ?? 0, s: WSEED, h: p.home, q: p.q, bk: p.bank.map(packItem), bl: Math.round(p.blessT), sk: p.sk, hb: p.hb, t: Date.now(), ab: p.ab ?? 0, xs: p.xs ?? [], xb: p.xb ?? [0, 0], cpn: p.cpn ?? 0, skx: Object.keys(p.skx ?? {}).map((k: string) => [Number(k), Math.round((p.skx?.[Number(k)] ?? 0) * 10) / 10]), bx: p.bagX ?? 0, wx: p.wareX ?? 0, r13: 1, au: [VOL, MUTE ? 1 : 0, BGM_ON ? 1 : 0], ai: g.bots.map((b: Bot) => [b.cls, b.lv, Math.round(b.exp), Math.floor(b.kc ?? 0), b.en ?? 0]), pk: p.pk ?? 0 }; }
 function extLoad(g: G, e: Record<string, unknown>): void {
   const p = g.p;
   p.dia = Math.max(0, Math.floor(num(e.dia, 0)));
   p.ab = Math.max(0, Math.floor(num(e.ab, 0))); p.cpn = Math.max(0, Math.floor(num(e.cpn, 0)));
   p.bagX = clamp(Math.floor(num(e.bx, 0)), 0, 15); p.wareX = clamp(Math.floor(num(e.wx, 0)), 0, 10);
   if (Array.isArray(e.xs)) { const xa = e.xs as unknown[]; p.xs = [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i: number) => Math.max(0, Math.floor(num(xa[i], 0)))); }
-  if (Array.isArray(e.xb)) { const xa = e.xb as unknown[]; p.xb = [clamp(Math.floor(num(xa[0], 0)), 0, 25), clamp(num(xa[1], 0), 0, 7200)]; }
+  if (Array.isArray(e.xb)) { const xa = e.xb as unknown[]; p.xb = [clamp(Math.floor(num(xa[0], 0)), 0, 25), clamp(num(xa[1], 0), 0, 86400)]; }
   if (Array.isArray(e.skx)) { const sx: Record<number, number> = {}; for (const r of e.skx as unknown[]) { if (!Array.isArray(r)) continue; const ra = r as unknown[], id = Math.floor(num(ra[0], -1)), v = Math.max(0, num(ra[1], 0)); if (SK[id]) sx[id] = v; } p.skx = sx; }
   p.kc = Math.max(0, Math.floor(num(e.kc, 0))); p.pk = Math.max(0, Math.floor(num(e.pk, 0))); p.lr = clamp(Math.floor(num(e.lr, 0) / 5) * 5, 0, 80);
-  if (Array.isArray(e.mq)) { const a = e.mq as unknown[]; p.mq = [clamp(Math.floor(num(a[0], 0)), 0, MQS.length), Math.max(0, Math.floor(num(a[1], 0))), num(a[2], 0) === 1 ? 1 : 0]; }
+  if (Array.isArray(e.mq)) { const a = e.mq as unknown[], raw = [Math.max(0, Math.floor(num(a[0], 0))), Math.max(0, Math.floor(num(a[1], 0))), num(a[2], 0) === 1 ? 1 : 0], mg = num(e.mqv, 0) === 2 ? raw : mqMigrate(raw); p.mq = [clamp(mg[0] ?? 0, 0, MQS.length), mg[1] ?? 0, mg[2] ?? 0]; }
   { const bt = e.bt as { d?: unknown; n?: unknown; b?: unknown } | null | undefined; if (bt && typeof bt === 'object' && typeof bt.d === 'string' && Array.isArray(bt.b)) p.bt = { d: bt.d, n: clamp(Math.floor(num(bt.n, 1)), 1, BT_MAX), b: (bt.b as unknown[]).filter((r: unknown) => Array.isArray(r)).slice(0, 3).map((r: unknown) => [0, 1, 2, 3, 4, 5].map((k: number) => Math.max(0, Math.floor(num((r as unknown[])[k], 0))))) }; }
   p.bc = Math.max(0, Math.floor(num(e.bc, 0))); p.rs = Math.max(0, Math.floor(num(e.rs, 0)));
   if (Array.isArray(e.pets)) p.pets = (e.pets as unknown[]).filter((a: unknown) => Array.isArray(a)).slice(0, 8).map((a: unknown) => { const r = a as unknown[]; return [clamp(Math.floor(num(r[0], 0)), 0, 4), clamp(Math.floor(num(r[1], 1)), 1, 50), Math.max(0, num(r[2], 0))]; });
@@ -3317,6 +3355,8 @@ function paintSk(x: CanvasRenderingContext2D, id: number): void {
     case '狂暴': { glow(x, 24, 26, 20, '#ff2000', 0.6); for (const [fx, fs] of [[14, 7], [34, 7], [24, 9]] as [number, number][]) gFlame(x, fx, 30 - fs * 0.6, fs, '#e02000', '#ffd060'); shape(x, [14, 30, 15, 18, 24, 13, 33, 18, 34, 30, 30, 36, 18, 36], lg(x, 14, 13, 34, 36, '#8a8a96', '#2a2a34'), OL, 1.2); shape(x, [15, 20, 8, 10, 12, 22], '#e8dcc0', OL, 0.8); shape(x, [33, 20, 40, 10, 36, 22], '#e8dcc0', OL, 0.8); shape(x, [17, 25, 22, 26, 22, 28, 17, 27], '#ff3020'); shape(x, [31, 25, 26, 26, 26, 28, 31, 27], '#ff3020'); seg(x, 24, 18, 24, 34, 'rgba(0,0,0,0.5)', 1); break; }
     case '衝擊之暈': { x.strokeStyle = 'rgba(255,240,150,0.7)'; x.lineWidth = 1.4; x.beginPath(); x.ellipse(24, 16, 15, 5, 0, 0, TAU); x.stroke(); for (const [sx, sy] of [[10, 16], [24, 11], [37, 18]] as [number, number][]) gStar(x, sx, sy, 4.6, '#ffc020'); x.save(); x.translate(24, 32); x.rotate(-0.5); box(x, -2, -4, 4, 16, 1, '#6a4020', OL); box(x, -9, -11, 18, 9, 2, lg(x, 0, -11, 0, -2, '#e0e4ec', '#6a7080'), OL); x.restore(); break; }
     case '旋風斬': { for (let k = 0; k < 3; k++) { x.strokeStyle = `rgba(255,${200 - k * 30},120,${0.85 - k * 0.2})`; x.lineWidth = 2.6 - k * 0.6; x.beginPath(); x.arc(24, 24, 16 - k * 4, k * 1.2, k * 1.2 + Math.PI * 1.4); x.stroke(); } gSword(x, 24, 26, -Math.PI * 0.3, 15, '#ffffff', '#8a96a6', '#b08020'); break; }
+    case '血之渴望': { glow(x, 24, 26, 20, '#ff1020', 0.6); gSword(x, 18, 30, Math.PI / 4, 17, '#ffe0e0', '#a03040', '#b08020'); x.fillStyle = lg(x, 26, 10, 38, 38, '#ff8a8a', '#7a0010'); x.strokeStyle = OL; x.lineWidth = 1.3; x.beginPath(); x.moveTo(32, 9); x.bezierCurveTo(40, 22, 41, 28, 41, 31); x.arc(32, 31, 9, 0, Math.PI); x.bezierCurveTo(23, 28, 24, 22, 32, 9); x.fill(); x.stroke(); ball(x, 29, 28, 2.6, 'rgba(255,255,255,0.85)', 'rgba(255,255,255,0)'); for (const [dx, dy] of [[10, 12], [14, 38], [40, 40]] as [number, number][]) ball(x, dx, dy, 1.8, '#ff5060', '#8a0010'); break; }
+    case '粉碎打擊': { glow(x, 24, 30, 22, '#ffb040', 0.55); for (let k = 0; k < 7; k++) { const a = Math.PI + (k / 6) * Math.PI; seg(x, 24, 36, 24 + Math.cos(a) * 20, 36 + Math.sin(a) * 9 + 4, 'rgba(255,220,140,0.85)', 1.4); } shape(x, [8, 40, 16, 35, 22, 39, 27, 34, 33, 39, 40, 36, 40, 42, 8, 42], 'rgba(90,60,30,0.8)', OL, 1); gSword(x, 24, 18, Math.PI, 13, '#ffffff', '#8a96a6', '#c89020'); gRays(x, 24, 36, 4, 14, 10, '#fff0b0', 1.6); gStar(x, 24, 36, 5, '#ffd060'); break; }
     case '堅守': gShield(x, 24, 22, 13, '#d8e4f4', '#506488', '#e8c860'); box(x, 22, 13, 4, 20, 1, '#c8a040', OL); box(x, 16, 19, 16, 4, 1, '#c8a040', OL); break;
     case '三連箭': for (const o of [-7, 0, 7]) gArrow(x, 10 + o, 38 - o * 0.2 + (o === 0 ? 0 : 2), 34 + o, 12 + (o === 0 ? 0 : 2) - o * 0.2, '#e0e8f0', '#f0f0f0'); break;
     case '風之疾走': { for (const yy of [16, 22, 28]) seg(x, 6, yy, 14, yy, 'rgba(200,255,230,0.8)', 1.4); shape(x, [17, 10, 27, 10, 27, 28, 38, 31, 38, 38, 15, 38, 15, 30], lg(x, 15, 10, 38, 38, '#a8784a', '#4a2a14'), OL, 1.2); box(x, 15, 35, 23, 4, 1.5, '#2a1a0a'); shape(x, [27, 15, 42, 8, 38, 15, 44, 16, 36, 21, 27, 21], lg(x, 27, 8, 44, 21, '#ffffff', '#7ae0c0'), OL, 1); seg(x, 30, 15, 39, 11, 'rgba(40,120,100,0.5)', 0.8); break; }
@@ -5994,11 +6034,25 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
   warmStep(g);
 }
 
-const HBT: Record<string, string> = { pot: '紅色藥水\n立即回復生命', green: '綠色加速藥水\n移動與攻擊速度 +25%，持續 2 分鐘', blue: '藍色藥水\n回復魔力', recall: '回城卷軸\n傳送回最後造訪的城鎮', map: '大地圖\n開啟／關閉大地圖（可縮放）', auto: '自動掛機\n自動尋找並攻擊附近的怪物', atk: '攻擊\n攻擊最近的目標', skills: '技能視窗\n設定快捷欄與自動施放', bag: '背包', char: '角色資訊', set: '設定', shop: '商店' };
-const ITIP: Record<string, string> = { pr: '紅色藥水\n立即回復生命', pg: '綠色加速藥水\n移動與攻擊速度 +25%，持續 2 分鐘', pb: '藍色藥水\n回復魔力', sr: '回城卷軸（藍）\n傳送回最後造訪的城鎮', sw: '武器強化卷軸（紅）\n武器 +1；安定值 +6，超過可能爆掉', sa: '防具強化卷軸（綠）\n防具 +1；安定值 +4，超過可能爆掉；飾品沒有安定值', sx: '祝福的武器強化卷軸（金）\n武器一次 +1～3；失敗時一半機率保住裝備', sy: '祝福的防具強化卷軸（金）\n防具／飾品一次 +1～3；失敗時一半機率保住裝備' };
+const HBT: Record<string, string> = { pot: '紅色藥水\n立即回復生命', green: '綠色加速藥水\n攻擊速度 +33%、移動速度 +40%，持續 2 分鐘', blue: '藍色藥水\n回復魔力', recall: '回城卷軸\n傳送回最後造訪的城鎮', map: '大地圖\n開啟／關閉大地圖（可縮放）', auto: '自動掛機\n自動尋找並攻擊附近的怪物', atk: '攻擊\n攻擊最近的目標', skills: '技能視窗\n設定快捷欄與自動施放', bag: '背包', char: '角色資訊', set: '設定', shop: '商店' };
+const ITIP: Record<string, string> = { pr: '紅色藥水\n立即回復生命', pg: '綠色加速藥水\n攻擊速度 +33%、移動速度 +40%，持續 2 分鐘', pb: '藍色藥水\n回復魔力', sr: '回城卷軸（藍）\n傳送回最後造訪的城鎮', sw: '武器強化卷軸（紅）\n武器 +1；安定值 +6，超過可能爆掉', sa: '防具強化卷軸（綠）\n防具 +1；安定值 +4，超過可能爆掉；飾品沒有安定值', sx: '祝福的武器強化卷軸（金）\n武器一次 +1～3；失敗時一半機率保住裝備', sy: '祝福的防具強化卷軸（金）\n防具／飾品一次 +1～3；失敗時一半機率保住裝備' };
 const HBC: Record<string, (p: Pl) => number> = { pot: (p: Pl) => p.pots, green: (p: Pl) => p.green, blue: (p: Pl) => p.blue, recall: (p: Pl) => p.scrolls };
 function fmtT(t0: number): string { const t = Math.ceil(t0), m = Math.floor(t / 60), x = t % 60; return m > 0 ? `${m} 分 ${x} 秒` : `${Math.ceil(t)} 秒`; }
-function atkInt(p: Pl, buff: boolean): number { const c = cl(p.cls); return c.cd * ASPD * (buff && p.hasteT > 0 ? 0.75 : 1) * (buff && (p.bf['ws'] ?? 0) > 0 ? 0.75 - 0.0125 * (bfL(p, 'ws') - 1) : 1) * (buff && (p.polyT ?? 0) > 0 ? 1 - 0.04 * ((p.poly ?? 0) + 1) : 1) * (buff && (p.bf['cp'] ?? 0) > 0 && p.cls !== 2 ? (p.cls === 0 ? 0.8 : 0.85) : 1); }
+function atkInt(p: Pl, buff: boolean): number { const c = cl(p.cls); return c.cd * ASPD * (buff && p.hasteT > 0 ? 0.75 : 1) * (buff && (p.bf['ws'] ?? 0) > 0 ? 0.75 - 0.0125 * (bfL(p, 'ws') - 1) : 1) * (buff && (p.polyT ?? 0) > 0 ? 1 - 0.04 * ((p.poly ?? 0) + 1) : 1) * (buff && (p.bf['cp'] ?? 0) > 0 ? (p.cls === 0 ? 0.75 : p.cls === 1 ? 0.77 : 0.85) : 1) * (buff && (p.bf['at'] ?? 0) > 0 ? 0.87 : 1); }
+function buffList(p: Pl): { n: string; t: string; r: string }[] {
+  const out: { n: string; t: string; r: string }[] = [];
+  if (p.hasteT > 0) out.push({ n: '加速（綠水／加速術）', t: '攻擊速度 +33%、移動速度 +40%', r: fmtT(p.hasteT) });
+  if ((p.bf['cp'] ?? 0) > 0) out.push({ n: CPN[p.cls] ?? '', t: (CPD[p.cls] ?? '').replace(/，持續.*$/, ''), r: fmtT(p.bf['cp'] ?? 0) });
+  if (p.blessT > 0) out.push({ n: '神聖祝福', t: 'AC -3（受到傷害 -6%）', r: fmtT(p.blessT) });
+  if (p.xb && (p.xb[1] ?? 0) > 0) out.push({ n: '經驗卷軸', t: `獲得經驗 +${p.xb[0] ?? 0}%`, r: fmtT(p.xb[1] ?? 0) });
+  SK.forEach((s: SDef, id: number) => { if (s.c !== p.cls || (s.k !== 1 && s.k !== 11) || !s.b || s.b === 'cp') return; const t = p.bf[s.b] ?? 0; if (t <= 0 || p.sk.indexOf(id) < 0) return; out.push({ n: s.n, t: skLvText(p, id).replace(/^目前效果：/, '').replace(/，持續.*$/, ''), r: s.k === 11 ? '開啟中' : fmtT(t) }); });
+  { const pf = POLY[p.poly ?? -1]; if ((p.polyT ?? 0) > 0 && pf) out.push({ n: `變身：${pf.n}`, t: polyText(p.poly ?? 0), r: fmtT(p.polyT ?? 0) }); }
+  { const dl = DOLL[p.doll ?? -1]; if (dl) out.push({ n: `魔法娃娃：${dl.n}`, t: dl.d.replace(/（鑽石兌換）/, ''), r: '常駐' }); }
+  if ((p.pa ?? -1) >= 0 && (p.pets ?? []).length > 0) out.push({ n: '寵物同行', t: '生命 +30、AC -1（寵物另外會協助攻擊）', r: '常駐' });
+  { const rk = rankOf(p.kc ?? 0); if (rk > 0) out.push({ n: `聲望：${RKN[rk] ?? ''}`, t: rkText(rk), r: '常駐' }); }
+  { const pv = pvpRank(p.pk ?? 0); if (pv >= 0) out.push({ n: `擊殺聲望：${PVR[pv]?.n ?? ''}`, t: pvText(pv), r: '常駐' }); }
+  return out;
+}
 function noBuff(p: Pl): St { return stats({ ...p, bf: {}, hasteT: 0, polyT: 0, blessT: 0 }); }
 function bp(d: number, suf?: string): string { const r = Math.abs(d) < 0.005 ? 0 : d; return r === 0 ? '' : `（${r > 0 ? '+' : ''}${Number.isInteger(r) ? r : r.toFixed(2)}${suf ?? ''}）`; }
 function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: string): void {
@@ -6023,7 +6077,7 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
     if (ic) ctx.drawImage(ic, bx + 3, BY + 3, 24, 24);
     ctx.fillStyle = "rgba(0,0,0,0.5)"; ctx.beginPath(); ctx.moveTo(bx + 15, BY + 15); ctx.arc(bx + 15, BY + 15, 14, -Math.PI / 2, -Math.PI / 2 + TAU * (1 - p.hasteT / HASTE)); ctx.closePath(); ctx.fill();
     label(ctx, `${Math.ceil(p.hasteT)}`, bx + 15, BY + 36, "#a0ffb0", 10, font, "center");
-    BUFR.push({ x: bx, y: BY, t: `綠色加速藥水\n移動速度與攻擊速度提升 25%\n剩餘 ${Math.ceil(p.hasteT)} 秒` });
+    BUFR.push({ x: bx, y: BY, t: `綠色加速藥水\n攻擊速度 +33%、移動速度 +40%\n剩餘 ${Math.ceil(p.hasteT)} 秒` });
     bx += 36;
   }
   if (p.blessT > 0) {
@@ -6031,7 +6085,7 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
     const ib = icon('sy');
     if (ib) ctx.drawImage(ib, bx + 3, BY + 3, 24, 24);
     label(ctx, `${Math.ceil(p.blessT / 60)}分`, bx + 15, BY + 36, '#ffe08a', 10, font, 'center');
-    BUFR.push({ x: bx, y: BY, t: `神聖祝福\nAC -3\n剩餘 ${fmtT(p.blessT)}` });
+    BUFR.push({ x: bx, y: BY, t: `神聖祝福\nAC -3（受到傷害 -6%）\n剩餘 ${fmtT(p.blessT)}` });
     bx += 36;
   }
   if (p.xb && (p.xb[1] ?? 0) > 0) {
@@ -6046,7 +6100,7 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
     label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + 15, BY + 36, '#ffd080', 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `${CPN[p.cls] ?? ''}\n${(CPD[p.cls] ?? '').replace(/，持續.*$/, '')}\n剩餘 ${fmtT(t)}` }); bx += 36;
   }
-  for (const [bk, si] of [['ac', p.cls === 1 ? 9 : 1], ['at', 2], ['dg', 5], ['sp', 7], ['sh', 16], ['lt', 15], ['cb', 23], ['hb', p.cls === 0 ? 24 : 32], ['ws', 25], ['fw', 26], ['pc', 27], ['mb', 29], ['tw', 34], ['he', 36], ['ma', 38]] as [string, number][]) {
+  for (const [bk, si] of [['ac', p.cls === 1 ? 9 : 1], ['at', 2], ['dg', 5], ['sp', 7], ['sh', 16], ['lt', 15], ['cb', 23], ['hb', p.cls === 0 ? 24 : 32], ['ws', 25], ['fw', 26], ['pc', 27], ['mb', 29], ['tw', 34], ['he', 36], ['ma', 38], ['bl', 43]] as [string, number][]) {
     const t = p.bf[bk] ?? 0;
     if (t <= 0) continue;
     box(ctx, bx, BY, 30, 30, 6, 'rgba(12,14,22,0.8)', '#c8a8ff');
@@ -6128,8 +6182,8 @@ function miniMap(): HTMLCanvasElement | null {
 }
 function updateCam(g: G): void {
   const p = g.p;
-  g.camX = clamp(p.x - g.vw / 2, 0, Math.max(0, MW * TS - g.vw));
-  g.camY = clamp(p.y - g.vh / 2, 0, Math.max(0, MH * TS - g.vh));
+  g.camX = p.x - g.vw / 2;
+  g.camY = p.y - g.vh / 2;
 }
 
 /* ---------- component ---------- */
@@ -6396,8 +6450,23 @@ export default function App() {
     document.addEventListener("freeze", onHide);
     document.addEventListener("visibilitychange", onVis);
     let raf = 0, last = performance.now(), uiT = 0, saveT = 0, dirtT = 0, lastSig = '';
+    let lastRaf = performance.now(), bgSave = performance.now();
+    const bgTick = (): void => {
+      const now = performance.now();
+      if (!document.hidden && now - lastRaf < 600) return;
+      const g = gRef.current;
+      if (!g || scrRef.current !== 'play' || pauseRef.current) { last = now; return; }
+      let el = Math.min(120, Math.max(0, (now - last) / 1000)); last = now;
+      for (; el > 1e-4; el -= 0.05) update(g, inp, Math.min(0.05, el));
+      updateCam(g);
+      if (now - bgSave > 5000) { bgSave = now; persistRef.current(g); }
+    };
+    const bgIv = window.setInterval(bgTick, 250);
+    let bgWk: Worker | null = null, bgUrl = '';
+    try { bgUrl = URL.createObjectURL(new Blob(['setInterval(function(){postMessage(0)},250);'], { type: 'text/javascript' })); bgWk = new Worker(bgUrl); bgWk.onmessage = () => bgTick(); bgWk.onerror = () => { if (bgWk) bgWk.terminate(); bgWk = null; }; } catch { bgWk = null; }
     const frame = (t: number): void => {
       raf = requestAnimationFrame(frame);
+      lastRaf = performance.now();
       const rdt = Math.min(0.15, Math.max(0, (t - last) / 1000)), dt = Math.min(0.05, rdt);
       last = t;
       const g = gRef.current;
@@ -6421,6 +6490,7 @@ export default function App() {
     raf = requestAnimationFrame(frame);
     return () => {
       cancelAnimationFrame(raf);
+      window.clearInterval(bgIv); if (bgWk) bgWk.terminate(); if (bgUrl) { try { URL.revokeObjectURL(bgUrl); } catch { /* ignore */ } }
       onHide();
       if (ro) ro.disconnect();
       window.removeEventListener("resize", resize);
@@ -6836,14 +6906,14 @@ export default function App() {
             {panel === 'dun' && (
               <div>
                 <div style={{ ...subS, marginBottom: 6 }}>「想挑戰哪個副本？我可以直接送你到任何一層。」</div>
-                <div style={{ ...sec, color: '#ff9070' }}>BOSS 挑戰（單人挑戰場，擊敗後 {ACD / 60} 分鐘復活）</div>
+                <div style={{ ...sec, color: '#ff9070' }}>BOSS 挑戰（單人挑戰場，擊敗後 {ACD / 60} 分鐘復活，復活時會通知）</div>
                 {ARENAS.map((a: ADef, i: number) => { const left = arenaLeft(i), ok = left <= 0, sug = Math.max(a.lv, MD[a.mi]?.lv ?? a.lv); return (
-                  <div key={a.n} style={{ ...rowS, opacity: ok ? 1 : 0.55 }}><div style={{ flex: '1 1 150px' }}><span style={{ color: '#ffb080' }}>{a.n}</span> <span style={subS}>首領 Lv.{MD[a.mi]?.lv ?? a.lv}</span><div style={subS}>{a.d}</div><div style={{ ...subS, color: g.p.lv >= sug ? 'rgba(238,242,248,0.6)' : '#ffc080' }}>建議等級 Lv.{sug}（建議紫色以上裝備＋大量紅水） · {left > 0 ? `復活倒數 ${fmtT(left)}` : '可以挑戰'} · 掉落 2 件以上裝備（或 1 件首領限定）、經驗卷軸、200～500 鑽石</div></div><button style={{ ...sb, borderColor: '#ff8060' }} onClick={() => { setMsg({ t: enterArena(g, i), ok: true }); reqRef.current('close'); bump(); }}>挑戰</button></div>); })}
+                  <div key={a.n} style={{ ...rowS, opacity: ok ? 1 : 0.55 }}><div style={{ flex: '1 1 150px' }}><span style={{ color: '#ffb080' }}>{a.n}</span> <span style={subS}>首領 Lv.{MD[a.mi]?.lv ?? a.lv}</span><div style={subS}>{a.d}</div><div style={{ ...subS, color: g.p.lv >= sug ? 'rgba(238,242,248,0.6)' : '#ffc080' }}>建議等級 Lv.{sug}（建議紫色以上裝備＋大量紅水） · {left > 0 ? `復活倒數 ${fmtT(left)}` : '可以挑戰'} · 掉落 2 件以上裝備（或 1 件首領限定）、經驗卷軸、200～500 鑽石</div></div><div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2 }}><button disabled={!ok} style={{ ...sb, borderColor: ok ? '#ff8060' : 'rgba(255,255,255,0.2)', color: ok ? sb.color : '#a0a0a0', cursor: ok ? 'pointer' : 'not-allowed' }} onClick={() => { if (!ok) return; setMsg({ t: enterArena(g, i), ok: true }); reqRef.current('close'); bump(); }}>{ok ? '挑戰' : '尚未復活'}</button>{!ok && <span style={{ fontSize: 12, fontWeight: 800, color: '#ffb080', fontVariantNumeric: 'tabular-nums' }}>⏱ {clk(left)}</span>}</div></div>); })}
                 {DUNS.map((D: DDef, di: number) => (
                   <div key={D.n}>
                     <div style={sec}>{D.n}（建議 Lv.{D.lv}+）</div>
-                    {Array.from({ length: D.fl }, (_: unknown, f: number) => { const need = Math.max(1, D.lv - 5 + f * 3); return (
-                      <div key={f} style={rowS}><div style={{ flex: '1 1 150px' }}>{D.n} {f + 1}F<div style={{ ...subS, color: g.p.lv >= need ? 'rgba(238,242,248,0.6)' : '#ffc080' }}>建議等級 Lv.{need}</div></div><button style={sb} onClick={() => { setMsg({ t: enterDun(g, di, f), ok: true }); bump(); }}>傳送</button></div>); })}
+                    {Array.from({ length: D.fl }, (_: unknown, f: number) => { const need = Math.max(1, D.lv - 5 + f * 3), bi = f === D.fl - 1 ? MD.findIndex((d0: MDef) => d0.b === 1 && d0.z === 8 + di) : -1, bl = bi >= 0 ? dbLeft(bi) : 0; return (
+                      <div key={f} style={rowS}><div style={{ flex: '1 1 150px' }}>{D.n} {f + 1}F<div style={{ ...subS, color: g.p.lv >= need ? 'rgba(238,242,248,0.6)' : '#ffc080' }}>建議等級 Lv.{need}</div>{bi >= 0 && <div style={{ ...subS, color: bl > 0 ? '#ffb080' : '#a0ffa0' }}>首領：{MD[bi]?.n ?? ''}{bl > 0 ? '（尚未復活，小怪仍可打）' : '（已復活）'}</div>}</div><div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2 }}><button style={sb} onClick={() => { setMsg({ t: enterDun(g, di, f), ok: true }); bump(); }}>傳送</button>{bi >= 0 && <span style={{ fontSize: 12, fontWeight: 800, color: bl > 0 ? '#ffb080' : '#a0ffa0', fontVariantNumeric: 'tabular-nums' }}>{bl > 0 ? `首領 ⏱ ${clk(bl)}` : '首領可挑戰'}</span>}</div></div>); })}
                   </div>
                 ))}
               </div>
@@ -7117,8 +7187,11 @@ export default function App() {
                     </>; })()}
                     <span>生命 <b>{st.mhp}</b></span><span>魔力 <b>{st.mmp}</b></span>
                     {st.vamp > 0 && <span>吸血 <b>{Math.round(st.vamp * 100)}%</b></span>}
-                    {st.mr > 0 && <span>抗魔 <b>{Math.round(st.mr * 100)}%</b></span>}
+                    {st.mr > 0 && <span>受到傷害 <b>-{Math.round(st.mr * 100)}%</b></span>}
                   </div>
+                  <div style={sec}>目前增益效果</div>
+                  {(() => { const bl = buffList(g.p); return bl.length === 0 ? <div style={subS}>目前沒有任何增益效果。</div> : bl.map((b0: { n: string; t: string; r: string }) => (
+                    <div key={b0.n} style={{ display: 'flex', gap: 6, fontSize: 12, padding: '2px 0', borderBottom: '1px dashed rgba(255,255,255,0.08)' }}><b style={{ color: '#c8a8ff', flex: '0 0 auto', minWidth: 96 }}>{b0.n}</b><span style={{ flex: '1 1 auto', color: '#e8f0ff' }}>{b0.t}</span><span style={{ ...subS, flex: '0 0 auto' }}>{b0.r}</span></div>)); })()}
                   {st.sets.map((t: string) => <div key={t} style={{ fontSize: 12, color: '#ffc080', marginTop: 4 }}>✦ {t}</div>)}
                   <div style={{ ...subS, marginTop: 8 }}>AC 越低越硬（天堂規則）。每升一級得到 1 點能力點數；套裝：黑暗 3 件、精靈 3 件、秘銀 2 件有額外效果。</div>
                 </div>
