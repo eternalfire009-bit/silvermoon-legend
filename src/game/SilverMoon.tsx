@@ -47,6 +47,10 @@ const MALIAS: Record<string, string> = {};
     d.exp = monExp(d.lv) * (d.b ? 20 : 1);
   });
 }
+// Round 17：30 級（含）以內的怪物一律不主動攻擊，被打才反擊（含精英、地城、首領）
+const PASSLV = 30;
+for (const d of MD) if (d.lv <= PASSLV) d.ag = false;
+function monLvE(m: Mon): number { const d = md(m); return m.wb ? Math.max(1, Math.round(d.lv * (m.sc ?? 1))) : d.lv; }
 function monExp(lv: number): number { return Math.max(3, Math.round(20 * Math.pow(lv, 2.1) / (6 + lv))); }
 interface ADef { n: string; mi: number; lv: number; th: number; d: string }
 const ARENAS: ADef[] = [
@@ -1987,8 +1991,8 @@ function update(g: G, inp: Inp, dt: number): void {
     const sl = m.slow > 0 ? 0.5 : 1;
     const step = (ux: number, uy: number, v: number): void => { moveBy(m, ux * v * sl, uy * v * sl, d.r * 0.8, true); if (Math.abs(ux) > 0.1) m.face = ux < 0 ? -1 : 1; };
     if (m.st === 0) {
-      if (d.b) { const aim0 = monAim(g, m); if (aim0 && Math.hypot(aim0.x - m.x, aim0.y - m.y) < 220) m.st = 1; }
-      else if (d.ag && !pSafe && dist < 150) m.st = 1;
+      if (d.b) { if (monLvE(m) > PASSLV) { const aim0 = monAim(g, m); if (aim0 && Math.hypot(aim0.x - m.x, aim0.y - m.y) < 220) m.st = 1; } }
+      else if (d.ag && monLvE(m) > PASSLV && !pSafe && dist < 150) m.st = 1;
       m.wt -= dt;
       if (m.wt <= 0) { m.wt = rnd(2, 5); m.wx = m.hx + rnd(-70, 70); m.wy = m.hy + rnd(-70, 70); }
       const wx = m.wx - m.x, wy = m.wy - m.y, wd = Math.hypot(wx, wy);
