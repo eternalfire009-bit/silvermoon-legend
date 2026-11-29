@@ -1,0 +1,90 @@
+[
+  {
+    "sample": "01_mage_style",
+    "title": "法師",
+    "related_asset_id": "char_mage_idle",
+    "file": "01_mage_style.png",
+    "width": 1024,
+    "height": 1536,
+    "png_color_type": 6,
+    "sha256": "6BE8119C63693CA36BAD26EC2D4FD292F9D6D4046803C4B7E1CDCDD2B021B297",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "02_grey_wolf_style",
+    "title": "灰狼",
+    "related_asset_id": "mon_grey_wolf",
+    "file": "02_grey_wolf_style.png",
+    "width": 1536,
+    "height": 1024,
+    "png_color_type": 6,
+    "sha256": "B094420D4C75463F08F251349423DC77E9FC23807F71D9CE4E5332B85F89D49D",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "03_short_sword_style",
+    "title": "短劍",
+    "related_asset_id": "eq_000_short_sword",
+    "file": "03_short_sword_style.png",
+    "width": 1254,
+    "height": 1254,
+    "png_color_type": 6,
+    "sha256": "D91C173970E886E6982F77327F94D2847EB89A3F922F62C27352A4F1622F6B4C",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "04_leather_armor_style",
+    "title": "皮甲",
+    "related_asset_id": "eq_038_leather_armor",
+    "file": "04_leather_armor_style.png",
+    "width": 1254,
+    "height": 1254,
+    "png_color_type": 6,
+    "sha256": "C0202514283B347A9F18F736DC31B239B5C8F69477F6E166E8824A8943290F45",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "05_blacksmith_style",
+    "title": "鐵匠 巴爾德",
+    "related_asset_id": "npc_silvermoon_bald",
+    "file": "05_blacksmith_style.png",
+    "width": 1024,
+    "height": 1536,
+    "png_color_type": 6,
+    "sha256": "ECADACBF0156EB4AE8537E7EEBE521584FC45079A36AD981286F2E8181B0436F",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "06_village_shop_style",
+    "title": "銀月村雜貨店",
+    "related_asset_id": "bld_silvermoon_shop",
+    "file": "06_village_shop_style.png",
+    "width": 1366,
+    "height": 1151,
+    "png_color_type": 6,
+    "sha256": "9261F007DB6CA372A102D0C2482D482AA8E602D45668AF8EFEAEE4E657CDBCEC",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "07_oak_tree_style",
+    "title": "橡樹",
+    "related_asset_id": "prop_tree_oak",
+    "file": "07_oak_tree_style.png",
+    "width": 1086,
+    "height": 1448,
+    "png_color_type": 6,
+    "sha256": "3EB8B127F8B15ABD3E612C2F9A3A6BF42FA09983647C0225EDF7E6D4369458C7",
+    "status": "style_sample_not_production_asset"
+  },
+  {
+    "sample": "08_cobblestone_style",
+    "title": "石板地面",
+    "related_asset_id": "tile_cobble",
+    "file": "08_cobblestone_style.png",
+    "width": 1254,
+    "height": 1254,
+    "png_color_type": 2,
+    "sha256": "7413825003469F48E048573715CE97E86D2A12D46C3FAA88A4EAB14186D11853",
+    "status": "style_sample_not_production_asset"
+  }
+]
