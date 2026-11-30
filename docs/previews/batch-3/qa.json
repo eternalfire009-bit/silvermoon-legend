@@ -4,8 +4,8 @@
   "assets": 156,
   "passed": 156,
   "errors": [],
-  "canonicalBytes": 190251017.0,
-  "animationBytes": 159984324.0,
+  "canonicalBytes": 191625680.0,
+  "animationBytes": 160166276.0,
   "results": [
     {
       "id": "mon_demon_warrior",
@@ -88,9 +88,9 @@
         216,
         216
       ],
-      "transparentPixels": 5178272,
-      "bytes": 4441503,
-      "sha256": "ee92522bbe5095de739cc8ccb63406cf1f540a9e6fd83fe0f6023bb247bd80b3"
+      "transparentPixels": 5275146,
+      "bytes": 4547440,
+      "sha256": "a446f97bb30044c44c9b109df48c527df5fa1d1b9b605d8ac2e6ddb754b1874e"
     },
     {
       "id": "mon_magic_gargoyle",
@@ -253,14 +253,14 @@
         3328
       ],
       "frames": 104,
-      "minimumMargin": 40,
+      "minimumMargin": 32,
       "bottomRange": [
         216,
         216
       ],
-      "transparentPixels": 5075122,
-      "bytes": 4196312,
-      "sha256": "3210cb8e8b0f5044974592ebf4e0a035bce24a8f5a941f0798612f98a4afe460"
+      "transparentPixels": 5005895,
+      "bytes": 4627032,
+      "sha256": "803611c9260bb2260311ea3c896e2671169295f1108499c33b23d39aec25144e"
     },
     {
       "id": "boss_fafurion",
@@ -292,9 +292,9 @@
         216,
         216
       ],
-      "transparentPixels": 4711820,
-      "bytes": 5754781,
-      "sha256": "802a7de9d710b20c6e722f409f48b75feedff2eb49ec06c7f4929b81ab3c941c"
+      "transparentPixels": 4711236,
+      "bytes": 6290178,
+      "sha256": "9f212a88aca8b37d0ba5c9b004d73cbd229129c901e0a24dbb688254c30f5b65"
     },
     {
       "id": "mon_obsidian_knight",
@@ -474,14 +474,14 @@
         3328
       ],
       "frames": 104,
-      "minimumMargin": 28,
+      "minimumMargin": 24,
       "bottomRange": [
         216,
         216
       ],
-      "transparentPixels": 5443975,
-      "bytes": 3971800,
-      "sha256": "67337ee008fd83640e49e612b433ccc0fddcc65771f564f8ca0e15eb81ef479a"
+      "transparentPixels": 5201693,
+      "bytes": 4463788,
+      "sha256": "bd95ac8ad6645dddbadbc1b38fbfc080337cdfdf7e2657ddb88438083626df01"
     },
     {
       "id": "mon_frost_wolf_king",
@@ -2010,8 +2010,8 @@
         256
       ],
       "transparentPixels": 0,
-      "bytes": 511039,
-      "sha256": "d3c1a33b2b48fc09639f07d7d6f892b864078b3db021fff30d24e47d4d5e82bb"
+      "bytes": 502463,
+      "sha256": "e896b3841314b9354be2da8d82fa1b406125941b54d167e69479426cb8070a99"
     },
     {
       "id": "tile_tower_wall",
@@ -2027,8 +2027,8 @@
         256
       ],
       "transparentPixels": 0,
-      "bytes": 634655,
-      "sha256": "e77e43ec6b281afc6298fccc4e8df1b56ad753dd901617e37dc5909ebc481e57"
+      "bytes": 538808,
+      "sha256": "f3ad0fc4934ae86d75adb0568c59a5823b70e5192dcc7c38d8689b0246572d07"
     },
     {
       "id": "tile_dragon_floor",
@@ -2380,12 +2380,12 @@
       "frames": 4,
       "minimumMargin": 8,
       "bottomRange": [
-        82,
+        80,
         88
       ],
-      "transparentPixels": 15869,
-      "bytes": 55826,
-      "sha256": "891c9f6fbaad92c2b6ac75a82d75d1806a3221ca8a10ee69a55115fe35605bb9"
+      "transparentPixels": 25402,
+      "bytes": 39778,
+      "sha256": "dc7473c820d1942c2493b5c29c860048263776cf14540d5f50b039b2791d02d6"
     },
     {
       "id": "fx_precision",
@@ -2431,12 +2431,12 @@
       "frames": 4,
       "minimumMargin": 16,
       "bottomRange": [
-        155,
-        163
+        137,
+        157
       ],
-      "transparentPixels": 76218,
-      "bytes": 168911,
-      "sha256": "60198bc41abfdd4e437d2a953faae7af959560e856d7ce6e03fb32b5ebf0867f"
+      "transparentPixels": 117224,
+      "bytes": 100003,
+      "sha256": "245f9375f76c759134cc89cdaa9d1048ecc9132e96b045de915cc6198f4f1f92"
     },
     {
       "id": "fx_levelup",
@@ -2784,7 +2784,7 @@
     {
       "id": "mon_living_armor_death",
       "frames": 24,
-      "bytes": 898470
+      "bytes": 925168
     },
     {
       "id": "mon_magic_gargoyle_idle",
@@ -3024,7 +3024,7 @@
     {
       "id": "boss_graken_attack",
       "frames": 24,
-      "bytes": 893030
+      "bytes": 946125
     },
     {
       "id": "boss_graken_hit",
@@ -3069,7 +3069,7 @@
     {
       "id": "boss_valakas_walk",
       "frames": 32,
-      "bytes": 1261373
+      "bytes": 1316720
     },
     {
       "id": "boss_valakas_attack",
@@ -3344,22 +3344,22 @@
     {
       "id": "mon_frost_knight_walk",
       "frames": 32,
-      "bytes": 1258320
+      "bytes": 1247305
     },
     {
       "id": "mon_frost_knight_attack",
       "frames": 24,
-      "bytes": 899402
+      "bytes": 945579
     },
     {
       "id": "mon_frost_knight_hit",
       "frames": 8,
-      "bytes": 315148
+      "bytes": 313519
     },
     {
       "id": "mon_frost_knight_death",
       "frames": 24,
-      "bytes": 908760
+      "bytes": 913972
     },
     {
       "id": "mon_frost_wolf_king_idle",
@@ -3689,7 +3689,7 @@
     {
       "id": "fx_flame_weapon",
       "frames": 4,
-      "bytes": 165266
+      "bytes": 170508
     },
     {
       "id": "fx_precision",
@@ -3704,7 +3704,7 @@
     {
       "id": "fx_meteor",
       "frames": 4,
-      "bytes": 162328
+      "bytes": 165153
     },
     {
       "id": "fx_levelup",

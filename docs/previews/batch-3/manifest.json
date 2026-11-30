@@ -303,7 +303,7 @@
         "framesPerDirection": 6
       }
     ],
-    "sha256": "3210cb8e8b0f5044974592ebf4e0a035bce24a8f5a941f0798612f98a4afe460"
+    "sha256": "803611c9260bb2260311ea3c896e2671169295f1108499c33b23d39aec25144e"
   },
   {
     "id": "boss_ice_dragon_queen",
@@ -456,7 +456,7 @@
         "framesPerDirection": 6
       }
     ],
-    "sha256": "802a7de9d710b20c6e722f409f48b75feedff2eb49ec06c7f4929b81ab3c941c"
+    "sha256": "9f212a88aca8b37d0ba5c9b004d73cbd229129c901e0a24dbb688254c30f5b65"
   },
   {
     "id": "buff_battle_will",
@@ -1314,7 +1314,7 @@
       48,
       -1
     ],
-    "sha256": "891c9f6fbaad92c2b6ac75a82d75d1806a3221ca8a10ee69a55115fe35605bb9"
+    "sha256": "dc7473c820d1942c2493b5c29c860048263776cf14540d5f50b039b2791d02d6"
   },
   {
     "id": "fx_heal",
@@ -1512,7 +1512,7 @@
       96,
       -1
     ],
-    "sha256": "60198bc41abfdd4e437d2a953faae7af959560e856d7ce6e03fb32b5ebf0867f"
+    "sha256": "245f9375f76c759134cc89cdaa9d1048ecc9132e96b045de915cc6198f4f1f92"
   },
   {
     "id": "fx_portal_spin",
@@ -2447,7 +2447,7 @@
         "framesPerDirection": 6
       }
     ],
-    "sha256": "67337ee008fd83640e49e612b433ccc0fddcc65771f564f8ca0e15eb81ef479a"
+    "sha256": "bd95ac8ad6645dddbadbc1b38fbfc080337cdfdf7e2657ddb88438083626df01"
   },
   {
     "id": "mon_frost_wolf_king",
@@ -2855,7 +2855,7 @@
         "framesPerDirection": 6
       }
     ],
-    "sha256": "ee92522bbe5095de739cc8ccb63406cf1f540a9e6fd83fe0f6023bb247bd80b3"
+    "sha256": "a446f97bb30044c44c9b109df48c527df5fa1d1b9b605d8ac2e6ddb754b1874e"
   },
   {
     "id": "mon_magic_gargoyle",
@@ -4304,7 +4304,7 @@
       128,
       -1
     ],
-    "sha256": "d3c1a33b2b48fc09639f07d7d6f892b864078b3db021fff30d24e47d4d5e82bb"
+    "sha256": "e896b3841314b9354be2da8d82fa1b406125941b54d167e69479426cb8070a99"
   },
   {
     "id": "tile_ruin_block",
@@ -4348,7 +4348,7 @@
       128,
       -1
     ],
-    "sha256": "e77e43ec6b281afc6298fccc4e8df1b56ad753dd901617e37dc5909ebc481e57"
+    "sha256": "f3ad0fc4934ae86d75adb0568c59a5823b70e5192dcc7c38d8689b0246572d07"
   },
   {
     "id": "ui_auto_hunt",
