@@ -584,6 +584,8 @@ function useStairs(g: G, down: boolean): void {
 }
 function drawGate(ctx: CanvasRenderingContext2D, x: number, y: number, k: number, time: number, font: string): void {
   const col = ['#ff9040', '#a080ff', '#ff4020', '#d080ff', '#ff6a10', '#80d8ff', '#b050ff'][k] ?? '#ffffff', st = ['#7a6a5a', '#c8c4d8', '#4a3a3a', '#8a80a8', '#5a2a1a', '#a8c8e0', '#3a2a4a'][k] ?? '#888888';
+  const gk = ['gate_yaomo', 'gate_ivory', 'gate_dragon_prison', 'gate_pride', 'gate_fire_dragon', 'gate_ice_queen', 'gate_chaos'][k] ?? '';
+  if (gk && ART2.tOk) { shadow(ctx, x, y, 34); if (artTP(ctx, gk, x - 48 * 0.9, y - 126 * 0.9, 0.9)) { ball(ctx, x, y - 52, 30 + Math.sin(time * 3) * 3, col + '33', 'rgba(0,0,0,0)'); label(ctx, DUNS[k]?.n ?? '', x, y - 124, '#ffe0b0', 13, font, 'center'); label(ctx, `建議 Lv.${DUNS[k]?.lv ?? 1}+`, x, y - 140, '#ffb080', 10, font, 'center'); return; } }
   shadow(ctx, x, y, 40);
   ctx.fillStyle = '#0a0608'; ctx.beginPath(); ctx.moveTo(x - 22, y - 4); ctx.lineTo(x - 22, y - 46); ctx.quadraticCurveTo(x, y - 76, x + 22, y - 46); ctx.lineTo(x + 22, y - 4); ctx.closePath(); ctx.fill();
   ball(ctx, x, y - 30, 26 + Math.sin(time * 3) * 3, col + '88', 'rgba(0,0,0,0)');
@@ -3235,7 +3237,7 @@ function reroll(g: G, it: Item, how: number): { ok: boolean; t: string } {
   else if (how === 1) { if ((p.dia ?? 0) < RR_DIA) return { ok: false, t: `鑽石不足（需要 ${RR_DIA}）。` }; p.dia = (p.dia ?? 0) - RR_DIA; }
   else { if ((p.rs ?? 0) < 1) return { ok: false, t: '沒有洗鍊石。首領有機會掉落，也可用懸賞幣兌換。' }; p.rs = (p.rs ?? 0) - 1; }
   const before = afText(it);
-  rfRoll(it);
+  rfRoll(it); RFSET.add(it);
   clampHM(p); sfx('rare');
   const t = `洗鍊 ${itemName(it)}：${before || '無'} → ${afText(it)}`;
   addLog(g, t, '#d0a0ff'); return { ok: true, t };
@@ -3323,15 +3325,73 @@ function synth(g: G, k: string, q: number): { ok: boolean; t: string } {
   if (!grp || grp.its.length < 3) return { ok: false, t: '需要 3 件同顏色、同類型的裝備（身上穿的不算）。' };
   const c = synCost(q); if (p.gold < c) return { ok: false, t: `金幣不足（合成需要 ${c} 金幣）。` };
   const use = grp.its.slice().sort((a: Item, b: Item) => itemScore(a) - itemScore(b)).slice(0, 3);
+  return synth3(g, k, q, use, false);
+}
+function synth3(g: G, k: string, q: number, use: Item[], quiet: boolean): { ok: boolean; t: string; it?: Item } {
+  const p = g.p, c = synCost(q);
   const bt = Math.max(...use.map((it: Item) => idf(it).t));
   const cand = IT.map((_d: IDef, i: number) => i).filter((i: number) => { const d = IT[i] as IDef; return d.r === 0 && d.t === bt && synKey(mkItem(i)) === k; });
   const b0 = cand[Math.floor(Math.random() * cand.length)] ?? use[use.length - 1]?.b ?? 0;
   p.gold -= c; p.inv = p.inv.filter((it: Item) => use.indexOf(it) < 0);
   const it = mkItem(b0); rollQ(it, false, q + 1); p.inv.push(it);
-  sfx('rare'); emit(g, p.x, p.y - 20, 24, QC[q + 1] ?? '#fff', 140, 0.7, 3); ring(g, p.x, p.y - 10, QC[q + 1] ?? '#fff', 120, 0.5);
   const t = `合成成功：3 件${QN[q] ?? ''}${synName(k)} → 【${QN[q + 1] ?? ''}】${itemName(it)}（評分 ${itemScore(it)}）`;
+  if (quiet) return { ok: true, t, it };
+  sfx('rare'); emit(g, p.x, p.y - 20, 24, QC[q + 1] ?? '#fff', 140, 0.7, 3); ring(g, p.x, p.y - 10, QC[q + 1] ?? '#fff', 120, 0.5);
   addLog(g, t, QC[q + 1] ?? '#fff'); g.banner = { t: '合成成功！', c: QC[q + 1] ?? '#fff', l: 1.8 };
-  return { ok: true, t };
+  return { ok: true, t, it };
+}
+/* ---------- R21：一鍵合成（裝備 3 合 1 連鎖、魔法娃娃連鎖覺醒） ---------- */
+interface SynInc { en: boolean; rf: boolean; st: boolean }
+const SYNINC: SynInc = { en: false, rf: false, st: false };
+// 洗鍊過的詞綴：洗鍊才會出現的詞綴種類（自然掉落不會有）
+const RFSET = new WeakSet<Item>();
+function synRf(it: Item): boolean { if (RFSET.has(it)) return true; const s = idf(it).s, nat = s === 0 ? [0, 4, 6, 7, 8, 9, 2] : s === 11 ? [2, 3, 4, 5, 6, 7, 8, 9] : [1, 2, 3, 5, 6, 7, 8, 4]; return (it.af ?? []).some((c0: number) => { const k = Math.floor(c0 / 100); return k >= 13 || (nat.indexOf(k) < 0 && !((it.q ?? 0) >= 4 && k >= 10 && k <= 12)); }); }
+function synOk(p: Pl, it: Item, inc: SynInc): boolean { return (it.q ?? 0) < 5 && p.eq.indexOf(it) < 0 && (inc.en || it.en <= 0) && (inc.rf || !synRf(it)) && (inc.st || !setOf(it)); }
+function synBuckets(p: Pl, inc: SynInc): Record<string, Item[]> { const m: Record<string, Item[]> = {}; for (const it of p.inv) { if (!synOk(p, it, inc)) continue; const k = `${synKey(it)}|${it.q ?? 0}`; (m[k] = m[k] ?? []).push(it); } return m; }
+// 預估：依品質由低到高連鎖，受金幣限制（合成結果視為可再合成）
+function synPlan(p: Pl, inc: SynInc): { n: number; gold: number; skip: number } {
+  const m = synBuckets(p, inc), cnt: Record<string, number> = {}; for (const k of Object.keys(m)) cnt[k] = m[k]?.length ?? 0;
+  let n = 0, gold = 0, left = p.gold;
+  for (let q = 0; q < 5; q++) for (const key of Object.keys(cnt).filter((x: string) => x.endsWith(`|${q}`)).sort()) {
+    const kk = key.split('|')[0] ?? '', c = synCost(q);
+    while ((cnt[key] ?? 0) >= 3 && left >= c) { cnt[key] = (cnt[key] ?? 0) - 3; const nk = `${kk}|${q + 1}`; cnt[nk] = (cnt[nk] ?? 0) + 1; n++; gold += c; left -= c; }
+  }
+  const all = synBuckets(p, { en: true, rf: true, st: true }); let tot = 0, ok = 0; for (const k of Object.keys(all)) tot += all[k]?.length ?? 0; for (const k of Object.keys(m)) ok += m[k]?.length ?? 0;
+  return { n, gold, skip: tot - ok };
+}
+function synAll(g: G, inc: SynInc): { ok: boolean; t: string; n: number } {
+  const p = g.p, made: number[] = [0, 0, 0, 0, 0, 0]; let n = 0, gold = 0, best: Item | null = null, poor = false;
+  for (let guard = 0; guard < 600; guard++) {
+    const m = synBuckets(p, inc), keys = Object.keys(m).filter((k: string) => (m[k]?.length ?? 0) >= 3).sort((a: string, b: string) => Number(a.split('|')[1]) - Number(b.split('|')[1]) || a.localeCompare(b));
+    let did = false;
+    for (const key of keys) {
+      const k = key.split('|')[0] ?? '', q = Number(key.split('|')[1] ?? 0), c = synCost(q);
+      if (p.gold < c) { poor = true; continue; }
+      const use = (m[key] ?? []).slice().sort((a: Item, b: Item) => itemScore(a) - itemScore(b)).slice(0, 3);
+      const r = synth3(g, k, q, use, true); if (!r.ok) continue;
+      n++; gold += c; made[q + 1] = (made[q + 1] ?? 0) + 1; if (r.it && (!best || (r.it.q ?? 0) > (best.q ?? 0) || ((r.it.q ?? 0) === (best.q ?? 0) && itemScore(r.it) > itemScore(best)))) best = r.it;
+      did = true; break;
+    }
+    if (!did) break;
+  }
+  if (n === 0) return { ok: false, n: 0, t: poor ? '金幣不足，無法進行一鍵合成。' : '沒有可以合成的裝備（需要 3 件同顏色、同類型；已穿著、強化過、洗鍊過、套裝預設不合成）。' };
+  const parts = made.map((c0: number, q: number) => (c0 > 0 ? `${QN[q] ?? ''}×${c0}` : '')).filter((s: string) => s).join('、');
+  const t = `一鍵合成完成：共 ${n} 次（${parts}），花費 ${gold.toLocaleString()} 金幣${best ? `；最佳：【${QN[best.q ?? 0] ?? ''}】${itemName(best)}（評分 ${itemScore(best)}）` : ''}${poor ? '。金幣不足，部分未合成' : ''}`;
+  const tq = made.reduce((a: number, c0: number, q: number) => (c0 > 0 ? q : a), 0);
+  sfx('rare'); emit(g, p.x, p.y - 20, 30, QC[tq] ?? '#fff', 150, 0.8, 3); ring(g, p.x, p.y - 10, QC[tq] ?? '#fff', 140, 0.6);
+  addLog(g, t, QC[tq] ?? '#fff'); g.banner = { t: `一鍵合成 ×${n}！`, c: QC[tq] ?? '#fff', l: 2.4 };
+  return { ok: true, t, n };
+}
+function dollPlan(p: Pl): { n: number; gold: number } { const a = (p.dct ?? []).slice(); let n = 0, gold = 0, left = p.gold; for (let t = 0; t < 5; t++) { const c = DSC[t] ?? 0; while ((a[t] ?? 0) >= 3 && left >= c) { a[t] = (a[t] ?? 0) - 3; a[t + 1] = (a[t + 1] ?? 0) + 1; n++; gold += c; left -= c; } } return { n, gold }; }
+function dollSynAll(g: G): { ok: boolean; t: string; n: number } {
+  const p = g.p, a = dcts(p), made: number[] = [0, 0, 0, 0, 0, 0]; let n = 0, gold = 0, poor = false;
+  for (let t = 0; t < 5; t++) { const c = DSC[t] ?? 0; while ((a[t] ?? 0) >= 3) { if (p.gold < c) { poor = true; break; } p.gold -= c; a[t] = (a[t] ?? 0) - 3; a[t + 1] = (a[t + 1] ?? 0) + 1; made[t + 1] = (made[t + 1] ?? 0) + 1; n++; gold += c; } }
+  if (n === 0) return { ok: false, n: 0, t: poor ? '金幣不足，無法一鍵合成娃娃。' : '沒有可以合成的娃娃（需要 3 隻同階魔法娃娃）。' };
+  const tq = made.reduce((x: number, c0: number, q: number) => (c0 > 0 ? q : x), 0);
+  const t = `一鍵合成娃娃：共 ${n} 次（${made.map((c0: number, q: number) => (c0 > 0 ? `${DTN[q] ?? ''}×${c0}` : '')).filter((s: string) => s).join('、')}），花費 ${gold.toLocaleString()} 金幣${poor ? '。金幣不足，部分未合成' : ''}`;
+  sfx('rare'); ring(g, p.x, p.y - 20, QC[tq] ?? '#fff', 160, 0.7); emit(g, p.x, p.y - 30, 30, QC[tq] ?? '#fff', 140, 0.8, 3);
+  addLog(g, t, QC[tq] ?? '#fff'); g.banner = { t: `娃娃覺醒 ×${n}：最高【${DTN[tq] ?? ''}】！`, c: QC[tq] ?? '#fff', l: 2.6 };
+  return { ok: true, t, n };
 }
 function resetStats(g: G): string { const p = g.p; p.bs = [0, 0, 0, 0, 0]; clampHM(p); addLog(g, '能力點數已重置，可以重新分配。', '#a0e0ff'); return `已重置，可分配點數 ${ptsLeft(p)}。`; }
 interface DS { n: string; c: number; d: string; ic: string; q?: boolean; tag?: string; ok?: (g: G) => string; f: (g: G, n: number) => string }
@@ -4394,8 +4454,10 @@ function icon(key: string): HTMLCanvasElement | null {
   const r = mk(96, 96);
   if (!r) return null;
   r[1].scale(2, 2);
+  const a2 = ART2.tOk && ART2.town ? AM2.town['ic_' + key] : undefined;
   const ar = ART.tOk && ART.town ? AM.town['ic_' + key] : undefined;
-  if (ar && ART.town) { const [sx = 0, sy = 0, sw = 1, sh = 1] = ar, s0 = 46 / Math.max(sw, sh); r[1].drawImage(ART.town, sx, sy, sw, sh, 24 - (sw * s0) / 2, 24 - (sh * s0) / 2, sw * s0, sh * s0); }
+  if (a2 && ART2.town) { const [sx = 0, sy = 0, sw = 1, sh = 1] = a2, s0 = 46 / Math.max(sw, sh); r[1].drawImage(ART2.town, sx, sy, sw, sh, 24 - (sw * s0) / 2, 24 - (sh * s0) / 2, sw * s0, sh * s0); }
+  else if (ar && ART.town) { const [sx = 0, sy = 0, sw = 1, sh = 1] = ar, s0 = 46 / Math.max(sw, sh); r[1].drawImage(ART.town, sx, sy, sw, sh, 24 - (sw * s0) / 2, 24 - (sh * s0) / 2, sw * s0, sh * s0); }
   else paintIcon(r[1], key);
   ICONS[key] = r[0];
   return r[0];
@@ -4801,9 +4863,13 @@ function heroFrame(L: Look, v: number, pose: number, fr: number): { cv: HTMLCanv
   return e;
 }
 function warmHero(L: Look): void { for (let v = 0; v <= 4; v++) { for (let f = 0; f < 4; f++) heroFrame(L, v, 0, f); for (let f = 0; f < 8; f++) heroFrame(L, v, 1, f); } }
-// ===== 新美術試看（Codex PR #3 Batch-1 修訂，選擇性開啟）=====
-interface ASM { y: number; cw: number; ch: number; cols: number; ax: number; ay: number; s: number; n: number }
+// ===== 新美術試看（Codex PR #3 Batch-1 + PR #4/#5 P2/P3 通過審核的子集，選擇性開啟）=====
+interface ASM { y: number; cw: number; ch: number; cols: number; ax: number; ay: number; s: number; n: number; g?: number; d3?: number }
 const AM = {"hero":{"knight":{"y":0,"cw":94,"ch":89,"cols":26,"ax":47.0,"ay":88.0,"s":0.5,"n":104},"elf":{"y":358,"cw":96,"ch":89,"cols":26,"ax":47.5,"ay":88.0,"s":0.5,"n":104},"mage":{"y":716,"cw":91,"ch":89,"cols":26,"ax":45.5,"ay":88.0,"s":0.5,"n":104}},"mon":{"0":{"y":0,"cw":85,"ch":68,"cols":26,"ax":42.4,"ay":67.6,"s":0.4,"n":104},"1":{"y":274,"cw":67,"ch":71,"cols":26,"ax":33.6,"ay":70.4,"s":0.4,"n":104},"2":{"y":560,"cw":76,"ch":71,"cols":26,"ax":38.0,"ay":70.4,"s":0.4,"n":104},"3":{"y":846,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":104},"4":{"y":1132,"cw":77,"ch":71,"cols":26,"ax":38.8,"ay":70.4,"s":0.4,"n":104},"5":{"y":1418,"cw":76,"ch":71,"cols":26,"ax":38.0,"ay":70.4,"s":0.4,"n":104}},"town":{"bld_temple":[0,0,184,220,0,0],"bld_shop":[186,0,152,128,0,0],"bld_smith":[340,0,152,128,0,0],"bld_magic_shop":[494,0,152,128,0,0],"bld_warehouse":[648,0,152,128,0,0],"tree_oak":[802,0,96,128,0,0],"tree_apple":[900,0,96,128,0,0],"tile_grass_0":[0,222,128,128,0,0],"tile_grass_1":[130,222,128,128,0,0],"tile_grass_2":[260,222,128,128,0,0],"tile_grass_3":[390,222,128,128,0,0],"tile_dirt_path_0":[520,222,128,128,0,0],"tile_dirt_path_1":[650,222,128,128,0,0],"tile_dirt_path_2":[780,222,128,128,0,0],"tile_dirt_path_3":[0,352,128,128,0,0],"tile_cobble_0":[130,352,128,128,0,0],"tile_cobble_1":[260,352,128,128,0,0],"tile_cobble_2":[390,352,128,128,0,0],"tile_cobble_3":[520,352,128,128,0,0],"npc_bald_0":[650,352,95,119,47.6,102.9],"npc_bald_1":[747,352,95,119,47.6,102.9],"npc_bald_2":[844,352,95,119,47.6,102.9],"npc_bald_3":[0,482,95,119,47.6,102.9],"npc_elisa_0":[97,482,95,119,47.6,102.9],"npc_elisa_1":[194,482,95,119,47.6,102.9],"npc_elisa_2":[291,482,95,119,47.6,102.9],"npc_elisa_3":[388,482,95,119,47.6,102.9],"npc_hardin_0":[485,482,95,119,47.6,102.9],"npc_hardin_1":[582,482,95,119,47.6,102.9],"npc_hardin_2":[679,482,95,119,47.6,102.9],"npc_hardin_3":[776,482,95,119,47.6,102.9],"npc_torey_0":[873,482,95,119,47.6,102.9],"npc_torey_1":[0,603,95,119,47.6,102.9],"npc_torey_2":[97,603,95,119,47.6,102.9],"npc_torey_3":[194,603,95,119,47.6,102.9],"ic_g0":[291,603,96,96,0,0],"ic_g1":[389,603,96,96,0,0],"ic_g2":[487,603,96,96,0,0],"ic_g11":[585,603,96,96,0,0],"ic_g12":[683,603,96,96,0,0],"ic_g13":[781,603,96,96,0,0],"ic_g20":[879,603,96,96,0,0],"ic_g21":[0,724,96,96,0,0],"ic_g22":[98,724,96,96,0,0],"ic_g28":[196,724,96,96,0,0],"ic_g29":[294,724,96,96,0,0],"ic_g31":[392,724,96,96,0,0],"ic_g37":[490,724,96,96,0,0],"ic_g38":[588,724,96,96,0,0],"ic_g39":[686,724,96,96,0,0],"ic_g40":[784,724,96,96,0,0],"ic_g49":[882,724,96,96,0,0],"ic_g50":[0,822,96,96,0,0],"ic_g56":[98,822,96,96,0,0],"ic_g57":[196,822,96,96,0,0],"prop_barrel":[294,822,64,72,0,0],"prop_crate":[360,822,64,72,0,0],"prop_lamp":[426,822,64,72,0,0],"prop_stall":[492,822,64,72,0,0]}} as { hero: Record<string, ASM>; mon: Record<string, ASM>; town: Record<string, number[]> };
+// R21：P2/P3 怪物／首領（4 組，依區域延遲載入；只存 S/E/N，W 由 E 鏡像）、NPC／路人、風木城建築、樹木、道具、副本入口、拱門、道具圖示、地形
+const AM2 = {"mon":{"6":{"y":0,"cw":66,"ch":64,"cols":26,"ax":33.1,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"7":{"y":194,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"8":{"y":388,"cw":73,"ch":64,"cols":26,"ax":36.4,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"9":{"y":582,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.0,"s":0.36,"n":78,"g":0,"d3":1},"10":{"y":776,"cw":68,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"11":{"y":970,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"12":{"y":1164,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"13":{"y":1358,"cw":74,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"14":{"y":1552,"cw":67,"ch":64,"cols":26,"ax":33.5,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"15":{"y":1746,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"16":{"y":1940,"cw":69,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"17":{"y":2134,"cw":71,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"23":{"y":2328,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":0,"d3":1},"18":{"y":0,"cw":70,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"19":{"y":194,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"20":{"y":388,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"24":{"y":582,"cw":77,"ch":71,"cols":26,"ax":38.4,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1},"26":{"y":797,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"28":{"y":991,"cw":70,"ch":64,"cols":26,"ax":34.9,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"29":{"y":1185,"cw":67,"ch":64,"cols":26,"ax":33.1,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"30":{"y":1379,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1},"31":{"y":1594,"cw":71,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"32":{"y":1788,"cw":75,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"33":{"y":1982,"cw":75,"ch":64,"cols":26,"ax":37.4,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"34":{"y":2176,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"35":{"y":2370,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1},"36":{"y":0,"cw":76,"ch":57,"cols":26,"ax":38.2,"ay":55.8,"s":0.36,"n":78,"g":2,"d3":1},"37":{"y":173,"cw":73,"ch":64,"cols":26,"ax":36.4,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"38":{"y":367,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"39":{"y":561,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"40":{"y":755,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1},"42":{"y":970,"cw":81,"ch":71,"cols":26,"ax":40.4,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1},"44":{"y":1185,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"45":{"y":1379,"cw":63,"ch":64,"cols":26,"ax":31.7,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"46":{"y":1573,"cw":72,"ch":64,"cols":26,"ax":35.6,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"47":{"y":1767,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"48":{"y":1961,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1},"49":{"y":0,"cw":74,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"50":{"y":194,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"51":{"y":388,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"52":{"y":582,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"53":{"y":776,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1},"55":{"y":991,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"56":{"y":1185,"cw":68,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"57":{"y":1379,"cw":73,"ch":64,"cols":26,"ax":34.9,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"58":{"y":1573,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1},"59":{"y":1788,"cw":71,"ch":64,"cols":26,"ax":35.6,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"60":{"y":1982,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"61":{"y":2176,"cw":71,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"62":{"y":2370,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"63":{"y":2564,"cw":81,"ch":71,"cols":26,"ax":40.4,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1}},"town":{"bldw_temple":[0,0,216,220,0,0],"cave_yaomo":[218,0,300,170,0,0],"cave_ivory_tower":[520,0,300,170,0,0],"cave_dragon_prison":[822,0,300,170,0,0],"cave_pride_tower":[1124,0,300,170,0,0],"cave_fire_dragon":[1426,0,300,170,0,0],"cave_ice_queen":[1728,0,300,170,0,0],"cave_chaos_temple":[0,222,300,170,0,0],"bldw_shop":[302,222,152,128,0,0],"bldw_smith":[456,222,152,128,0,0],"bldw_magic_shop":[610,222,152,128,0,0],"bldw_warehouse":[764,222,152,128,0,0],"tree_forest_oak":[918,222,96,128,0,0],"tree_spruce":[1016,222,96,128,0,0],"tree_snow_spruce":[1114,222,96,128,0,0],"tree_willow":[1212,222,96,128,0,0],"tree_desert":[1310,222,96,128,0,0],"tree_charred":[1408,222,96,128,0,0],"gate_yaomo":[1506,222,96,128,0,0],"gate_ivory":[1604,222,96,128,0,0],"gate_dragon_prison":[1702,222,96,128,0,0],"gate_pride":[1800,222,96,128,0,0],"gate_fire_dragon":[1898,222,96,128,0,0],"gate_ice_queen":[0,394,96,128,0,0],"gate_chaos":[98,394,96,128,0,0],"npc_duke_0":[196,394,95,119,47.6,102.9],"npc_duke_1":[293,394,95,119,47.6,102.9],"npc_duke_2":[390,394,95,119,47.6,102.9],"npc_duke_3":[487,394,95,119,47.6,102.9],"npc_marian_0":[584,394,95,119,47.6,102.9],"npc_marian_1":[681,394,95,119,47.6,102.9],"npc_marian_2":[778,394,95,119,47.6,102.9],"npc_marian_3":[875,394,95,119,47.6,102.9],"npc_lucia_0":[972,394,95,119,47.6,102.9],"npc_lucia_1":[1069,394,95,119,47.6,102.9],"npc_lucia_2":[1166,394,95,119,47.6,102.9],"npc_lucia_3":[1263,394,95,119,47.6,102.9],"npc_lina_0":[1360,394,95,119,47.6,102.9],"npc_lina_1":[1457,394,95,119,47.6,102.9],"npc_lina_2":[1554,394,95,119,47.6,102.9],"npc_lina_3":[1651,394,95,119,47.6,102.9],"npc_owen_0":[1748,394,95,119,47.6,102.9],"npc_owen_1":[1845,394,95,119,47.6,102.9],"npc_owen_2":[1942,394,95,119,47.6,102.9],"npc_owen_3":[0,524,95,119,47.6,102.9],"npc_philis_0":[97,524,95,119,47.6,102.9],"npc_philis_1":[194,524,95,119,47.6,102.9],"npc_philis_2":[291,524,95,119,47.6,102.9],"npc_philis_3":[388,524,95,119,47.6,102.9],"npc_jimmy_0":[485,524,95,119,47.6,102.9],"npc_jimmy_1":[582,524,95,119,47.6,102.9],"npc_jimmy_2":[679,524,95,119,47.6,102.9],"npc_jimmy_3":[776,524,95,119,47.6,102.9],"npc_grey_0":[873,524,95,119,47.6,102.9],"npc_grey_1":[970,524,95,119,47.6,102.9],"npc_grey_2":[1067,524,95,119,47.6,102.9],"npc_grey_3":[1164,524,95,119,47.6,102.9],"npc_nata_0":[1261,524,95,119,47.6,102.9],"npc_nata_1":[1358,524,95,119,47.6,102.9],"npc_nata_2":[1455,524,95,119,47.6,102.9],"npc_nata_3":[1552,524,95,119,47.6,102.9],"npc_carlo_0":[1649,524,95,119,47.6,102.9],"npc_carlo_1":[1746,524,95,119,47.6,102.9],"npc_carlo_2":[1843,524,95,119,47.6,102.9],"npc_carlo_3":[1940,524,95,119,47.6,102.9],"npc_glenn_0":[0,645,95,119,47.6,102.9],"npc_glenn_1":[97,645,95,119,47.6,102.9],"npc_glenn_2":[194,645,95,119,47.6,102.9],"npc_glenn_3":[291,645,95,119,47.6,102.9],"npc_sephir_0":[388,645,95,119,47.6,102.9],"npc_sephir_1":[485,645,95,119,47.6,102.9],"npc_sephir_2":[582,645,95,119,47.6,102.9],"npc_sephir_3":[679,645,95,119,47.6,102.9],"npc_porter_0":[776,645,95,119,47.6,102.9],"npc_porter_1":[873,645,95,119,47.6,102.9],"npc_porter_2":[970,645,95,119,47.6,102.9],"npc_porter_3":[1067,645,95,119,47.6,102.9],"npc_erin_0":[1164,645,95,119,47.6,102.9],"npc_erin_1":[1261,645,95,119,47.6,102.9],"npc_erin_2":[1358,645,95,119,47.6,102.9],"npc_erin_3":[1455,645,95,119,47.6,102.9],"npc_nova_0":[1552,645,95,119,47.6,102.9],"npc_nova_1":[1649,645,95,119,47.6,102.9],"npc_nova_2":[1746,645,95,119,47.6,102.9],"npc_nova_3":[1843,645,95,119,47.6,102.9],"npc_leo_0":[1940,645,95,119,47.6,102.9],"npc_leo_1":[0,766,95,119,47.6,102.9],"npc_leo_2":[97,766,95,119,47.6,102.9],"npc_leo_3":[194,766,95,119,47.6,102.9],"npc_mia_0":[291,766,95,119,47.6,102.9],"npc_mia_1":[388,766,95,119,47.6,102.9],"npc_mia_2":[485,766,95,119,47.6,102.9],"npc_mia_3":[582,766,95,119,47.6,102.9],"npc_haro_0":[679,766,95,119,47.6,102.9],"npc_haro_1":[776,766,95,119,47.6,102.9],"npc_haro_2":[873,766,95,119,47.6,102.9],"npc_haro_3":[970,766,95,119,47.6,102.9],"npc_lena_0":[1067,766,95,119,47.6,102.9],"npc_lena_1":[1164,766,95,119,47.6,102.9],"npc_lena_2":[1261,766,95,119,47.6,102.9],"npc_lena_3":[1358,766,95,119,47.6,102.9],"npc_bobo_0":[1455,766,95,119,47.6,102.9],"npc_bobo_1":[1552,766,95,119,47.6,102.9],"npc_bobo_2":[1649,766,95,119,47.6,102.9],"npc_bobo_3":[1746,766,95,119,47.6,102.9],"npc_will_0":[1843,766,95,119,47.6,102.9],"npc_will_1":[1940,766,95,119,47.6,102.9],"npc_will_2":[0,887,95,119,47.6,102.9],"npc_will_3":[97,887,95,119,47.6,102.9],"npc_oscar_0":[194,887,95,119,47.6,102.9],"npc_oscar_1":[291,887,95,119,47.6,102.9],"npc_oscar_2":[388,887,95,119,47.6,102.9],"npc_oscar_3":[485,887,95,119,47.6,102.9],"folk_anna_0":[582,887,45,119,22.4,102.9],"folk_anna_1":[629,887,45,119,22.4,102.9],"folk_anna_2":[676,887,45,119,22.4,102.9],"folk_anna_3":[723,887,45,119,22.4,102.9],"folk_anna_4":[770,887,45,119,22.4,102.9],"folk_anna_5":[817,887,45,119,22.4,102.9],"folk_anna_6":[864,887,45,119,22.4,102.9],"folk_anna_7":[911,887,45,119,22.4,102.9],"folk_anna_8":[958,887,45,119,22.4,102.9],"folk_anna_9":[1005,887,45,119,22.4,102.9],"folk_anna_10":[1052,887,45,119,22.4,102.9],"folk_anna_11":[1099,887,45,119,22.4,102.9],"folk_tim_0":[1146,887,34,119,16.8,102.9],"folk_tim_1":[1182,887,34,119,16.8,102.9],"folk_tim_2":[1218,887,34,119,16.8,102.9],"folk_tim_3":[1254,887,34,119,16.8,102.9],"folk_tim_4":[1290,887,34,119,16.8,102.9],"folk_tim_5":[1326,887,34,119,16.8,102.9],"folk_tim_6":[1362,887,34,119,16.8,102.9],"folk_tim_7":[1398,887,34,119,16.8,102.9],"folk_tim_8":[1434,887,34,119,16.8,102.9],"folk_tim_9":[1470,887,34,119,16.8,102.9],"folk_tim_10":[1506,887,34,119,16.8,102.9],"folk_tim_11":[1542,887,34,119,16.8,102.9],"folk_rex_0":[1578,887,36,119,18.2,102.9],"folk_rex_1":[1616,887,36,119,18.2,102.9],"folk_rex_2":[1654,887,36,119,18.2,102.9],"folk_rex_3":[1692,887,36,119,18.2,102.9],"folk_rex_4":[1730,887,36,119,18.2,102.9],"folk_rex_5":[1768,887,36,119,18.2,102.9],"folk_rex_6":[1806,887,36,119,18.2,102.9],"folk_rex_7":[1844,887,36,119,18.2,102.9],"folk_rex_8":[1882,887,36,119,18.2,102.9],"folk_rex_9":[1920,887,36,119,18.2,102.9],"folk_rex_10":[1958,887,36,119,18.2,102.9],"folk_rex_11":[1996,887,36,119,18.2,102.9],"folk_mori_0":[0,1008,52,119,25.9,102.9],"folk_mori_1":[54,1008,52,119,25.9,102.9],"folk_mori_2":[108,1008,52,119,25.9,102.9],"folk_mori_3":[162,1008,52,119,25.9,102.9],"folk_mori_4":[216,1008,52,119,25.9,102.9],"folk_mori_5":[270,1008,52,119,25.9,102.9],"folk_mori_6":[324,1008,52,119,25.9,102.9],"folk_mori_7":[378,1008,52,119,25.9,102.9],"folk_mori_8":[432,1008,52,119,25.9,102.9],"folk_mori_9":[486,1008,52,119,25.9,102.9],"folk_mori_10":[540,1008,52,119,25.9,102.9],"folk_mori_11":[594,1008,52,119,25.9,102.9],"folk_finn_0":[648,1008,47,119,23.8,102.9],"folk_finn_1":[697,1008,47,119,23.8,102.9],"folk_finn_2":[746,1008,47,119,23.8,102.9],"folk_finn_3":[795,1008,47,119,23.8,102.9],"folk_finn_4":[844,1008,47,119,23.8,102.9],"folk_finn_5":[893,1008,47,119,23.8,102.9],"folk_finn_6":[942,1008,47,119,23.8,102.9],"folk_finn_7":[991,1008,47,119,23.8,102.9],"folk_finn_8":[1040,1008,47,119,23.8,102.9],"folk_finn_9":[1089,1008,47,119,23.8,102.9],"folk_finn_10":[1138,1008,47,119,23.8,102.9],"folk_finn_11":[1187,1008,47,119,23.8,102.9],"folk_bruno_0":[1236,1008,48,119,23.8,102.9],"folk_bruno_1":[1286,1008,48,119,23.8,102.9],"folk_bruno_2":[1336,1008,48,119,23.8,102.9],"folk_bruno_3":[1386,1008,48,119,23.8,102.9],"folk_bruno_4":[1436,1008,48,119,23.8,102.9],"folk_bruno_5":[1486,1008,48,119,23.8,102.9],"folk_bruno_6":[1536,1008,48,119,23.8,102.9],"folk_bruno_7":[1586,1008,48,119,23.8,102.9],"folk_bruno_8":[1636,1008,48,119,23.8,102.9],"folk_bruno_9":[1686,1008,48,119,23.8,102.9],"folk_bruno_10":[1736,1008,48,119,23.8,102.9],"folk_bruno_11":[1786,1008,48,119,23.8,102.9],"folk_carter_0":[1836,1008,52,119,25.9,102.9],"folk_carter_1":[1890,1008,52,119,25.9,102.9],"folk_carter_2":[1944,1008,52,119,25.9,102.9],"folk_carter_3":[0,1129,52,119,25.9,102.9],"folk_carter_4":[54,1129,52,119,25.9,102.9],"folk_carter_5":[108,1129,52,119,25.9,102.9],"folk_carter_6":[162,1129,52,119,25.9,102.9],"folk_carter_7":[216,1129,52,119,25.9,102.9],"folk_carter_8":[270,1129,52,119,25.9,102.9],"folk_carter_9":[324,1129,52,119,25.9,102.9],"folk_carter_10":[378,1129,52,119,25.9,102.9],"folk_carter_11":[432,1129,52,119,25.9,102.9],"folk_amy_0":[486,1129,41,119,20.3,102.9],"folk_amy_1":[529,1129,41,119,20.3,102.9],"folk_amy_2":[572,1129,41,119,20.3,102.9],"folk_amy_3":[615,1129,41,119,20.3,102.9],"folk_amy_4":[658,1129,41,119,20.3,102.9],"folk_amy_5":[701,1129,41,119,20.3,102.9],"folk_amy_6":[744,1129,41,119,20.3,102.9],"folk_amy_7":[787,1129,41,119,20.3,102.9],"folk_amy_8":[830,1129,41,119,20.3,102.9],"folk_amy_9":[873,1129,41,119,20.3,102.9],"folk_amy_10":[916,1129,41,119,20.3,102.9],"folk_amy_11":[959,1129,41,119,20.3,102.9],"folk_brown_0":[1002,1129,43,119,21.7,102.9],"folk_brown_1":[1047,1129,43,119,21.7,102.9],"folk_brown_2":[1092,1129,43,119,21.7,102.9],"folk_brown_3":[1137,1129,43,119,21.7,102.9],"folk_brown_4":[1182,1129,43,119,21.7,102.9],"folk_brown_5":[1227,1129,43,119,21.7,102.9],"folk_brown_6":[1272,1129,43,119,21.7,102.9],"folk_brown_7":[1317,1129,43,119,21.7,102.9],"folk_brown_8":[1362,1129,43,119,21.7,102.9],"folk_brown_9":[1407,1129,43,119,21.7,102.9],"folk_brown_10":[1452,1129,43,119,21.7,102.9],"folk_brown_11":[1497,1129,43,119,21.7,102.9],"folk_shion_0":[1542,1129,42,119,21.0,102.9],"folk_shion_1":[1586,1129,42,119,21.0,102.9],"folk_shion_2":[1630,1129,42,119,21.0,102.9],"folk_shion_3":[1674,1129,42,119,21.0,102.9],"folk_shion_4":[1718,1129,42,119,21.0,102.9],"folk_shion_5":[1762,1129,42,119,21.0,102.9],"folk_shion_6":[1806,1129,42,119,21.0,102.9],"folk_shion_7":[1850,1129,42,119,21.0,102.9],"folk_shion_8":[1894,1129,42,119,21.0,102.9],"folk_shion_9":[1938,1129,42,119,21.0,102.9],"folk_shion_10":[1982,1129,42,119,21.0,102.9],"folk_shion_11":[0,1250,42,119,21.0,102.9],"folk_orphe_0":[44,1250,42,119,21.0,102.9],"folk_orphe_1":[88,1250,42,119,21.0,102.9],"folk_orphe_2":[132,1250,42,119,21.0,102.9],"folk_orphe_3":[176,1250,42,119,21.0,102.9],"folk_orphe_4":[220,1250,42,119,21.0,102.9],"folk_orphe_5":[264,1250,42,119,21.0,102.9],"folk_orphe_6":[308,1250,42,119,21.0,102.9],"folk_orphe_7":[352,1250,42,119,21.0,102.9],"folk_orphe_8":[396,1250,42,119,21.0,102.9],"folk_orphe_9":[440,1250,42,119,21.0,102.9],"folk_orphe_10":[484,1250,42,119,21.0,102.9],"folk_orphe_11":[528,1250,42,119,21.0,102.9],"folk_hawk_0":[572,1250,48,119,23.8,102.9],"folk_hawk_1":[622,1250,48,119,23.8,102.9],"folk_hawk_2":[672,1250,48,119,23.8,102.9],"folk_hawk_3":[722,1250,48,119,23.8,102.9],"folk_hawk_4":[772,1250,48,119,23.8,102.9],"folk_hawk_5":[822,1250,48,119,23.8,102.9],"folk_hawk_6":[872,1250,48,119,23.8,102.9],"folk_hawk_7":[922,1250,48,119,23.8,102.9],"folk_hawk_8":[972,1250,48,119,23.8,102.9],"folk_hawk_9":[1022,1250,48,119,23.8,102.9],"folk_hawk_10":[1072,1250,48,119,23.8,102.9],"folk_hawk_11":[1122,1250,48,119,23.8,102.9],"ic_pr":[1172,1250,96,96,0,0],"ic_pb":[1270,1250,96,96,0,0],"ic_pg":[1368,1250,96,96,0,0],"ic_sr":[1466,1250,96,96,0,0],"ic_sw":[1564,1250,96,96,0,0],"ic_sa":[1662,1250,96,96,0,0],"ic_sx":[1760,1250,96,96,0,0],"ic_sy":[1858,1250,96,96,0,0],"ic_bk":[0,1371,96,96,0,0],"ic_pk0":[98,1371,96,96,0,0],"ic_pk1":[196,1371,96,96,0,0],"ic_pk2":[294,1371,96,96,0,0],"ic_sp":[392,1371,96,96,0,0],"ic_se1":[490,1371,96,96,0,0],"ic_se2":[588,1371,96,96,0,0],"ic_se3":[686,1371,96,96,0,0],"ic_xb":[784,1371,96,96,0,0],"ic_xw":[882,1371,96,96,0,0],"ic_rk":[980,1371,96,96,0,0],"ic_mt0":[1078,1371,96,96,0,0],"ic_mt1":[1176,1371,96,96,0,0],"ic_mt2":[1274,1371,96,96,0,0],"ic_mt3":[1372,1371,96,96,0,0],"ic_mt4":[1470,1371,96,96,0,0],"prop_bench":[1568,1371,64,72,0,0],"prop_fence_h":[1634,1371,64,72,0,0],"prop_fence_post":[1700,1371,64,72,0,0],"prop_flag_blue":[1766,1371,64,72,0,0],"prop_flag_red":[1832,1371,64,72,0,0],"prop_flowerbed":[1898,1371,64,72,0,0]},"tile":{"5":0,"9":128,"10":256,"11":384,"12":512,"13":640,"14":768,"19":896,"23":1024}} as { mon: Record<string, ASM>; town: Record<string, number[]>; tile: Record<string, number> };
+const ARTG: { im: HTMLImageElement | null; st: number }[] = [0, 1, 2, 3].map(() => ({ im: null, st: 0 }));
+const ART2 = { town: null as HTMLImageElement | null, tile: null as HTMLImageElement | null, tOk: false, lOk: false };
 const ART = { init: false, on: false, ok: false, fail: false, hero: null as HTMLImageElement | null, mon: null as HTMLImageElement | null, town: null as HTMLImageElement | null, hOk: false, mOk: false, tOk: false };
 const AACT: Record<string, [number, number]> = { idle: [0, 4], walk: [16, 8], attack: [48, 6], hit: [72, 2], death: [80, 6] };
 const ARTMV = new Map<Mon, [number, number, number, number]>(); // anim, x, y, dir
@@ -4815,29 +4881,47 @@ function artInit(): void {
   let on = false;
   try { const q = new URLSearchParams(window.location.search).get('art'); if (q === 'new') localStorage.setItem('sm_artnew', '1'); else if (q === 'old') localStorage.setItem('sm_artnew', '0'); on = localStorage.getItem('sm_artnew') === '1'; } catch { on = false; }
   ART.on = on; if (!on) return;
-  const ld = (f: string, done: (im: HTMLImageElement) => void): HTMLImageElement => {
-    const im = new Image();
-    im.onload = () => { if (im.naturalWidth > 0) { done(im); ART.ok = ART.hOk || ART.mOk || ART.tOk; } };
-    im.onerror = () => { ART.fail = true; };
-    const src = 'assets/art-preview/' + f + '?v=3';
-    try { im.src = new URL(src, document.baseURI).href; } catch { im.src = src; }
-    return im;
-  };
+  const ld = (f: string, done: (im: HTMLImageElement) => void): HTMLImageElement => artLoad(f + '?v=3', done);
   ART.hero = ld('pr3-heroes.webp', () => { ART.hOk = true; });
   ART.mon = ld('pr3-monsters.webp', () => { ART.mOk = true; });
   ART.town = ld('pr3-town.webp', () => { ART.tOk = true; for (const i of AICON) { delete ICONS[`g${i}`]; delete ICON_URL[`g${i}`]; } CHUNKS.clear(); });
+  ART2.town = artLoad('pv-town.webp?v=21', () => { ART2.tOk = true; for (const k of Object.keys(AM2.town)) if (k.startsWith('ic_')) { delete ICONS[k.slice(3)]; delete ICON_URL[k.slice(3)]; } });
+  ART2.tile = artLoad('pv-tiles.webp?v=21', () => { ART2.lOk = true; CHUNKS.clear(); });
+}
+function artLoad(f: string, done: (im: HTMLImageElement) => void, fail?: () => void): HTMLImageElement {
+  const im = new Image();
+  im.onload = () => { if (im.naturalWidth > 0) { done(im); ART.ok = true; } else if (fail) fail(); };
+  im.onerror = () => { ART.fail = true; if (fail) fail(); };
+  const src = 'assets/art-preview/' + f;
+  try { im.src = new URL(src, document.baseURI).href; } catch { im.src = src; }
+  return im;
+}
+// 怪物圖組延遲載入：第一次遇到該組怪物才下載；載入前／失敗時用舊美術
+function artSrc(d: number): [HTMLImageElement, ASM] | null {
+  if (!ART.on) return null;
+  const s2 = AM2.mon[String(d)];
+  if (s2) {
+    const gi = s2.g ?? 0, G0 = ARTG[gi];
+    if (!G0) return null;
+    if (G0.st === 0 && typeof Image !== 'undefined') { G0.st = 1; G0.im = artLoad(`pv-m${gi + 1}.webp?v=21`, () => { G0.st = 2; }, () => { G0.st = 3; }); }
+    return G0.st === 2 && G0.im ? [G0.im, s2] : null;
+  }
+  const s1 = AM.mon[String(d)];
+  return s1 && ART.mOk && ART.mon ? [ART.mon, s1] : null;
 }
 function artToggle(on: boolean): void {
   try { localStorage.setItem('sm_artnew', on ? '1' : '0'); const u = new URL(window.location.href); u.searchParams.set('art', on ? 'new' : 'old'); window.location.href = u.href; } catch { /* ignore */ }
 }
 function dir4(dx: number, dy: number): number { return Math.abs(dx) >= Math.abs(dy) * 0.85 ? (dx >= 0 ? 1 : 3) : (dy > 0 ? 0 : 2); }
 function artFr(ctx: CanvasRenderingContext2D, im: HTMLImageElement, sm: ASM, act: string, dir: number, f: number, x: number, y: number, k: number): void {
-  const [st, n] = AACT[act] ?? [0, 4], i = st + dir * n + clamp(f, 0, n - 1);
+  const [st, n] = AACT[act] ?? [0, 4], mir = !!sm.d3 && dir === 3, dd = mir ? 1 : dir, i = (sm.d3 ? (st * 3) / 4 : st) + dd * n + clamp(f, 0, n - 1);
   const sx = (i % sm.cols) * sm.cw, sy = sm.y + Math.floor(i / sm.cols) * sm.ch;
+  if (mir) { ctx.save(); ctx.translate(x, y); ctx.scale(-1, 1); ctx.drawImage(im, sx, sy, sm.cw, sm.ch, -sm.ax * k, -sm.ay * k, sm.cw * k, sm.ch * k); ctx.restore(); return; }
   ctx.drawImage(im, sx, sy, sm.cw, sm.ch, x - sm.ax * k, y - sm.ay * k, sm.cw * k, sm.ch * k);
 }
-function artTP(ctx: CanvasRenderingContext2D, key: string, x: number, y: number, k = 1): boolean {
-  const r = AM.town[key], im = ART.town; if (!r || !im || !ART.tOk) return false;
+function artTP(ctx: CanvasRenderingContext2D, key: string, x: number, y: number, k = 1, flip = false): boolean {
+  const r2 = AM2.town[key], r = r2 ?? AM.town[key], im = r2 ? ART2.town : ART.town; if (!r || !im || !(r2 ? ART2.tOk : ART.tOk)) return false;
+  if (flip) { const [sx = 0, sy = 0, sw = 1, sh = 1, ax = 0, ay = 0] = r; ctx.save(); ctx.translate(x, y); ctx.scale(-1, 1); ctx.drawImage(im, sx, sy, sw, sh, -ax * k, -ay * k, sw * k, sh * k); ctx.restore(); return true; }
   const [sx = 0, sy = 0, sw = 1, sh = 1, ax = 0, ay = 0] = r;
   ctx.drawImage(im, sx, sy, sw, sh, x - ax * k, y - ay * k, sw * k, sh * k); return true;
 }
@@ -4859,11 +4943,11 @@ function artHero(ctx: CanvasRenderingContext2D, cls: number, x: number, y: numbe
   ctx.globalAlpha = 1;
   return true;
 }
-function artHas(d: number): boolean { return ART.mOk && !!AM.mon[String(d)]; }
+function artHas(d: number): boolean { return !!artSrc(d); }
 // 怪物：4 方向（依移動向量）；待機／走路／攻擊／受擊／死亡
 function artMon(ctx: CanvasRenderingContext2D, m: Mon, time: number, dying: boolean, k: number): boolean {
-  const im = ART.mon, sm = AM.mon[String(m.d)];
-  if (!ART.mOk || !im || !sm) return false;
+  const src = artSrc(m.d); if (!src) return false;
+  const [im, sm] = src;
   const lst = ARTMV.get(m); let dir = lst ? lst[3] : (m.face < 0 ? 3 : 1), mv = false;
   if (lst) { const dx = m.x - lst[1], dy = m.y - lst[2]; if (Math.hypot(dx, dy) > 0.4) { dir = dir4(dx, dy); mv = true; } else if (lst[0] !== m.anim) mv = true; }
   if (m.atkT > 0 && lst && (dir === 1 || dir === 3)) dir = m.face < 0 ? 3 : 1;
@@ -4880,7 +4964,30 @@ function artMon(ctx: CanvasRenderingContext2D, m: Mon, time: number, dying: bool
   if (m.hit > 0 && !dying) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.35; artFr(ctx, im, sm, act, dir, f, 0, 0, kk); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; }
   return true;
 }
+// 變身（怪物形態）：沿用怪物圖組，4 方向
+function artPoly(ctx: CanvasRenderingContext2D, d: number, p: Pl, time: number): boolean {
+  const src = artSrc(d); if (!src || p.dead > 0) return false;
+  const [im, sm] = src, dir = dir4(Math.cos(p.face), Math.sin(p.face));
+  let act = 'idle', f = Math.floor(time * 4) % 4;
+  if (p.swing > 0) { act = 'attack'; f = Math.floor((1 - Math.min(p.swing, 0.22) / 0.22) * 6); }
+  else if (p.hurt > 0.12) { act = 'hit'; f = p.hurt > 0.2 ? 0 : 1; }
+  else if (p.moving) { act = 'walk'; f = ((Math.floor(((p.walk * 12) / TAU) * 8) % 8) + 8) % 8; }
+  const ht = Math.min(110, (MHT[d] ?? 54) * mvk(d) * 0.98), kk = ht / (170 * sm.s);
+  shadow(ctx, p.x, p.y + 1, (MD[d]?.r ?? 14) * 1.2);
+  if (p.hurt > 0 && Math.floor(time * 30) % 2 === 0) ctx.globalAlpha = 0.7;
+  artFr(ctx, im, sm, act, dir, f, p.x, p.y, kk); ctx.globalAlpha = 1;
+  return true;
+}
+const NPCA: Record<string, string> = { 杜克: 'duke', 瑪麗安: 'marian', 露西亞: 'lucia', 莉娜: 'lina', 卡洛: 'carlo', 葛倫: 'glenn', 賽菲爾: 'sephir', 波特: 'porter', 艾琳: 'erin', 諾娃: 'nova', 雷歐: 'leo', 米雅: 'mia', 歐文: 'owen', 菲莉絲: 'philis', 吉米: 'jimmy', 葛雷: 'grey', 娜塔: 'nata', 哈洛: 'haro', 蕾娜: 'lena', 波波: 'bobo', 威爾: 'will', 奥斯卡: 'oscar', 安娜: 'anna', 提姆: 'tim', 雷克斯: 'rex', 莫里: 'mori', 費恩: 'finn', 布魯: 'bruno', 卡特: 'carter', 艾米: 'amy', 布朗: 'brown', 席恩: 'shion', 奧菲: 'orphe', 霍克: 'hawk' };
+function artFolk(ctx: CanvasRenderingContext2D, f: Folk, time: number): boolean {
+  const nm = NPCA[f.n.split(' ')[1] ?? ''] ?? ''; if (!nm || !ART2.tOk) return false;
+  const fr = f.mv ? 4 + (Math.floor(f.walk * 9) % 8) : Math.floor(time * 3 + f.hx * 0.01) % 4;
+  shadow(ctx, f.x, f.y, 12);
+  return artTP(ctx, `folk_${nm}_${fr}`, f.x, f.y, 0.8, f.mv && Math.cos(f.face) < 0);
+}
 function artNpc(ctx: CanvasRenderingContext2D, n: Npc, time: number): boolean {
+  const n2 = NPCA[n.n.split(' ')[1] ?? ''];
+  if (n2 && ART2.tOk) { shadow(ctx, n.x, n.y, 13); return artTP(ctx, `npc_${n2}_${Math.floor(time * 3 + n.x * 0.01) % 4}`, n.x, n.y, 0.8); }
   const nm = n.n.startsWith('鐵匠') ? 'bald' : n.n.startsWith('魔法商人') ? 'elisa' : n.n.startsWith('村長') ? 'hardin' : n.n.startsWith('雜貨商') ? 'torey' : '';
   if (!nm || !ART.tOk) return false;
   shadow(ctx, n.x, n.y, 13);
@@ -4888,15 +4995,20 @@ function artNpc(ctx: CanvasRenderingContext2D, n: Npc, time: number): boolean {
 }
 const ABLD = ['bld_shop', 'bld_smith', 'bld_magic_shop', 'bld_warehouse', 'bld_temple'];
 function artBld(ctx: CanvasRenderingContext2D, b: Bld, bx: number, top: number): boolean {
+  if (b.st === 1) { const k2 = ['bldw_shop', 'bldw_smith', 'bldw_magic_shop', 'bldw_warehouse', 'bldw_temple'][b.k]; return !!k2 && artTP(ctx, k2, bx, top); }
   const key = ABLD[b.k]; if (!key || !ART.tOk || b.st !== 0) return false;
   return artTP(ctx, key, bx, top);
 }
 function artTree(ctx: CanvasRenderingContext2D, t: number, x: number, y: number): boolean {
+  const t2 = ['', '', 'tree_forest_oak', 'tree_spruce', 'tree_snow_spruce', 'tree_willow', 'tree_desert', 'tree_charred'][t] ?? '';
+  if (t2 && ART2.tOk) { shadow(ctx, x, y - 2, 20); return artTP(ctx, t2, x - 48, y - 120); }
   if (!ART.tOk || (t !== 0 && t !== 1)) return false;
   shadow(ctx, x, y - 2, 22);
   return artTP(ctx, t === 0 ? 'tree_oak' : 'tree_apple', x - 48, y - 120);
 }
-function artProp(ctx: CanvasRenderingContext2D, k: number, x: number, y: number): boolean {
+function artProp(ctx: CanvasRenderingContext2D, k: number, x: number, y: number, c = 0): boolean {
+  const k2 = k === 3 ? 'prop_flowerbed' : k === 4 ? 'prop_bench' : k === 7 ? (c === 1 ? 'prop_flag_red' : 'prop_flag_blue') : k === 20 ? 'prop_fence_h' : k === 21 ? 'prop_fence_post' : '';
+  if (k2 && ART2.tOk) { if (k === 3 || k === 4) shadow(ctx, x, y - 3, 14); return artTP(ctx, k2, x - 32, y - 68); }
   const key = k === 0 ? 'prop_lamp' : k === 1 ? 'prop_barrel' : k === 2 ? 'prop_crate' : k === 6 ? 'prop_stall' : '';
   if (!key || !ART.tOk) return false;
   const s = k === 1 || k === 2 ? 0.62 : 1;
@@ -4904,6 +5016,8 @@ function artProp(ctx: CanvasRenderingContext2D, k: number, x: number, y: number)
   return artTP(ctx, key, x - 32 * s, y - 68 * s, s);
 }
 function artTile(x: CanvasRenderingContext2D, gt: number, gx: number, gy: number, px: number, py: number): void {
+  const ty = AM2.tile[String(gt)];
+  if (ty !== undefined && ART2.lOk && ART2.tile) { const bx = Math.floor(gx / 2), by = Math.floor(gy / 2), v = ((bx * 73856093) ^ (by * 19349663)) >>> 0; x.drawImage(ART2.tile, (v % 4) * 128 + (gx % 2) * 64, ty + (gy % 2) * 64, 64, 64, px, py, TS + 0.35, TS + 0.35); return; }
   if (!ART.tOk || !ART.town || WID !== 0) return;
   const nm = gt === 0 || gt === 2 ? 'tile_grass' : gt === 8 ? 'tile_dirt_path' : gt === 1 ? 'tile_cobble' : '';
   if (!nm) return;
@@ -6565,8 +6679,9 @@ function caveArt(i: number, font: string): HTMLCanvasElement | null {
   CAVC[i] = cv; return cv;
 }
 function drawCave(ctx: CanvasRenderingContext2D, i: number, e: Pt, time: number, font: string): void {
-  const im = caveArt(i, font), ox = e.x - 150, oy = e.y + 14 - 150;
-  if (im) ctx.drawImage(im, ox, oy);
+  const ox = e.x - 150, oy = e.y + 14 - 150, ck = ['cave_yaomo', 'cave_ivory_tower', 'cave_dragon_prison', 'cave_pride_tower', 'cave_fire_dragon', 'cave_ice_queen', 'cave_chaos_temple'][i] ?? '';
+  if (ck && ART2.tOk && artTP(ctx, ck, ox, oy)) { const nm = DUNS[i]?.n ?? ''; ctx.fillStyle = 'rgba(30,18,8,0.78)'; ctx.beginPath(); ctx.roundRect(e.x - nm.length * 7.5 - 10, oy - 6, nm.length * 15 + 20, 22, 5); ctx.fill(); label(ctx, nm, e.x, oy + 5, '#ffe8b0', 13, font, 'center'); }
+  else { const im = caveArt(i, font); if (im) ctx.drawImage(im, ox, oy); }
   for (const tx of [-48, 48]) {
     const fx = e.x + tx, fy = e.y - 34, fl = Math.sin(time * 11 + tx) * 1.5 + Math.sin(time * 17 + tx * 2);
     const gl = ctx.createRadialGradient(fx, fy - 6, 2, fx, fy - 6, 46 + fl * 2); gl.addColorStop(0, 'rgba(255,190,90,0.38)'); gl.addColorStop(1, 'rgba(255,140,40,0)'); ctx.fillStyle = gl; ctx.fillRect(fx - 50, fy - 56, 100, 100);
@@ -6590,7 +6705,7 @@ function drawProp(ctx: CanvasRenderingContext2D, i: number, time: number): void 
   if (pp.k === 5) { drawFountain(ctx, pp.x, pp.y, time); return; }
   if (pp.k >= 10 && pp.k < 20) { drawGate(ctx, pp.x, pp.y, pp.k - 10, time, 'sans-serif'); return; }
   const im = propImg(pp.k, pp.c);
-  if (im && !artProp(ctx, pp.k, pp.x, pp.y)) ctx.drawImage(im, pp.x - 32, pp.y - 68);
+  if (im && !artProp(ctx, pp.k, pp.x, pp.y, pp.c)) ctx.drawImage(im, pp.x - 32, pp.y - 68);
   if (pp.k === 0) ball(ctx, pp.x, pp.y - 50, 15 + Math.sin(time * 4 + pp.x) * 1.5, 'rgba(255,210,120,0.32)', 'rgba(255,210,120,0)');
 }
 const PLK: [string, string, string, number, number][] = [['#c07a3a', '#6a3a1a', '#5a3a22', 1, 1], ['#5a5a66', '#2a2a30', '#2a1a10', 0, 2], ['#6a3ab8', '#2a1260', '#e8e0d0', 3, 3], ['#8a7a4a', '#4a3a1a', '#7a5a3a', 1, 5], ['#f0ece0', '#b0a890', '#e8c050', 2, 6], ['#3a6ac0', '#1a2a70', '#c0d0ff', 2, 3], ['#8a2a2a', '#4a1010', '#d8d8d8', 5, 2], ['#d05a8a', '#7a2a4a', '#3a2010', 0, 0], ['#6a9a5a', '#3a5a2a', '#8a5a2a', 0, 0], ['#4a7ac0', '#2a3a70', '#e8c870', 0, 0], ['#9aa4b2', '#4a5260', '#3a2a1a', 4, 4], ['#7a5a3a', '#3a2a1a', '#2a2a2a', 2, 0], ['#a03a6a', '#5a1a3a', '#c0702a', 1, 0], ['#8a7a3a', '#4a3a1a', '#6a4a2a', 1, 5]];
@@ -6841,8 +6956,9 @@ function drawNpcI(ctx: CanvasRenderingContext2D, i: number, font: string, time: 
 function drawFolkI(ctx: CanvasRenderingContext2D, g: G, i: number, font: string): void {
   const f = g.folk[i];
   if (!f) return;
-  drawPerson(ctx, f.x, f.y, f.lk, f.face, f.walk, f.mv, g.time);
-  label(ctx, f.n, f.x, f.y - 64, '#dfe6f0', 10, font, 'center');
+  const fa = artFolk(ctx, f, g.time);
+  if (!fa) drawPerson(ctx, f.x, f.y, f.lk, f.face, f.walk, f.mv, g.time);
+  label(ctx, f.n, f.x, f.y - (fa ? 80 : 64), '#dfe6f0', 10, font, 'center');
   if (f.sayT > 0) bubble(ctx, f.say, f.x, f.y - 82, font);
 }
 function mkFolk(): Folk[] {
@@ -6932,7 +7048,8 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
       const tf = (p.tfT ?? 0) > 0 && p.dead <= 0 ? TFS[p.tf ?? -1] : undefined;
       if (tf) tfBack(ctx, p, tf, p.tf ?? 0, g.time);
       const pf = POLY[p.poly ?? -1];
-      if ((p.polyT ?? 0) > 0 && pf && p.dead <= 0) { const pr = MD[pf.m]?.r ?? 14; shadow(ctx, p.x, p.y + 1, pr * 1.2); if (p.hurt > 0) ctx.globalAlpha = 0.7; drawSpr(ctx, pf.m, p.x + (p.swing > 0 ? Math.cos(p.face) * 6 : 0), p.y, 1, Math.cos(p.face) < 0 ? -1 : 1, p.swing > 0 ? 6 : p.moving ? Math.floor(p.walk * 8) % 6 : 0); ctx.globalAlpha = 1; }
+      if ((p.polyT ?? 0) > 0 && pf && p.dead <= 0 && artPoly(ctx, pf.m, p, g.time)) { /* 新美術變身 */ }
+      else if ((p.polyT ?? 0) > 0 && pf && p.dead <= 0) { const pr = MD[pf.m]?.r ?? 14; shadow(ctx, p.x, p.y + 1, pr * 1.2); if (p.hurt > 0) ctx.globalAlpha = 0.7; drawSpr(ctx, pf.m, p.x + (p.swing > 0 ? Math.cos(p.face) * 6 : 0), p.y, 1, Math.cos(p.face) < 0 ? -1 : 1, p.swing > 0 ? 6 : p.moving ? Math.floor(p.walk * 8) % 6 : 0); ctx.globalAlpha = 1; }
       else if (!artHero(ctx, p.cls, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0, 'p')) drawHero(ctx, look, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0);
       if (tf) tfFront(ctx, p, tf, p.tf ?? 0, g.time, font);
       const dl = DOLL[p.doll ?? -1]; if (dl && p.dead <= 0) { const bob = Math.sin(g.time * 2.4) * 4, dx0 = p.x - 28, dy0 = p.y - 34 + bob, dtr0 = dollTier(p); ball(ctx, dx0, dy0 - 8, 16 + Math.max(0, dtr0) * 1.5, dtr0 >= 0 ? `${QC[dtr0] ?? '#c8b4ff'}66` : 'rgba(200,180,255,0.25)', 'rgba(0,0,0,0)'); drawSpr(ctx, dl.m, dx0, dy0, 0.42, 1, Math.floor(g.time * 4) % 6); } const rk = rankOf(p.kc ?? 0); if (rk > 0 && p.dead <= 0) label(ctx, `【${RKN[rk] ?? ''}】`, p.x, p.y - 76, '#ffd860', 11, font, 'center'); const pvr = PVR[pvpRank(p.pk ?? 0)]; if (pvr && p.dead <= 0) label(ctx, `⚔${pvr.n}`, p.x, p.y - (rk > 0 ? 91 : 76), pvpRank(p.pk ?? 0) >= 3 ? '#ff3030' : '#ff7a6a', 11, font, 'center'); }
@@ -7192,6 +7309,7 @@ export default function App() {
   const [panel, setPanel] = useState<Panel>("none");
   const panelRef = useRef<Panel>("none");
   const [conf, setConf] = useState<{ it: Item; b: boolean } | null>(null);
+  const [bsyn, setBsyn] = useState<{ k: number; n: number; gold: number; skip: number } | null>(null);
   const [selSlot, setSelSlot] = useState<number>(-1);
   const [bagSel, setBagSel] = useState<number>(-1);
   const [bagTab, setBagTab] = useState<number>(0);
@@ -7590,6 +7708,12 @@ export default function App() {
     return (
       <div>
         <div style={{ ...subS, margin: '4px 0 6px' }}>把 3 件「同顏色、同類型」的裝備合成為 1 件更高一階顏色的裝備，種類與屬性隨機。顏色順序：白 → 綠 → 藍 → 紅 → 紫 → 金。身上穿著的裝備不會被拿去合成，會優先消耗評分最低的 3 件。</div>
+        {(() => { const pl = synPlan(g.p, SYNINC); const tg = (k: keyof SynInc, n: string) => <label key={k} style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 12, padding: '4px 6px', minHeight: 28, cursor: 'pointer' }}><input type="checkbox" checked={SYNINC[k]} onChange={() => { SYNINC[k] = !SYNINC[k]; bump(); }} />{n}</label>; return (
+          <div style={{ ...rowS, flexWrap: 'wrap', background: 'rgba(232,192,106,0.08)', border: '1px solid rgba(232,192,106,0.35)', borderRadius: 8 }}>
+            <button style={{ ...sb, color: pl.n > 0 ? '#ffe08a' : '#8890a0', borderColor: '#a8843a', fontWeight: 700 }} onClick={() => { if (pl.n <= 0) { setMsg({ ok: false, t: g.p.gold < synCost(0) ? '金幣不足，無法進行一鍵合成。' : '沒有可以一鍵合成的裝備（需要 3 件同顏色、同類型的可合成裝備）。' }); return; } setBsyn({ k: 0, n: pl.n, gold: pl.gold, skip: pl.skip }); }}>一鍵合成{pl.n > 0 ? `（${pl.n}）` : ''}</button>
+            <div style={{ flex: '1 1 150px', fontSize: 12 }}>自動把所有可合成的 3 件一組合成，並連鎖升階。<div style={subS}>預設跳過：已穿著、強化 +1 以上、洗鍊過、套裝。</div></div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', width: '100%' }}>{tg('en', '包含強化過')}{tg('rf', '包含洗鍊過')}{tg('st', '包含套裝')}</div>
+          </div>); })()}
         {gs.length === 0 && <div style={subS}>背包裡沒有可合成的裝備。</div>}
         {gs.map((x: SynG) => { const can = x.its.length >= 3; return (
           <div key={`${x.k}|${x.q}`} style={{ ...rowS, opacity: can ? 1 : 0.5 }}>
@@ -7867,6 +7991,16 @@ export default function App() {
               <button style={{ ...sb, color: '#ffe08a', borderColor: '#a8843a' }} onClick={() => reqRef.current("close")}>← 返回</button>
             </div>
             {msg && <div style={{ padding: "6px 8px", borderRadius: 8, marginBottom: 8, background: msg.ok ? "rgba(80,180,255,0.18)" : "rgba(255,60,80,0.18)", color: msg.ok ? "#9fdcff" : "#ff8a96" }}>{msg.t}</div>}
+            {bsyn && g && (
+              <div style={{ position: 'fixed', inset: 0, zIndex: 9000, background: 'rgba(0,0,0,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 12 }} onClick={() => setBsyn(null)}><div style={{ padding: 16, maxWidth: 340, borderRadius: 10, background: 'linear-gradient(180deg, #2e2616, #16100a)', border: '2px solid #e8c06a', boxShadow: '0 0 24px rgba(232,192,106,0.4)' }} onClick={(e: { stopPropagation: () => void }) => e.stopPropagation()}>
+                <div style={{ fontSize: 16, fontWeight: 800, color: '#ffe08a', marginBottom: 6 }}>{bsyn.k === 1 ? '一鍵合成娃娃' : '一鍵合成裝備'}</div>
+                <div style={{ marginBottom: 10, fontSize: 13, lineHeight: 1.5 }}>預計合成 <b style={{ color: '#ffe08a' }}>{bsyn.n}</b> 次（含連鎖升階），約花費 <b style={{ color: '#ffd860' }}>{bsyn.gold.toLocaleString()}</b> 金幣。{bsyn.k === 0 ? `將跳過已穿著${SYNINC.en ? '' : '、強化過'}${SYNINC.rf ? '' : '、洗鍊過'}${SYNINC.st ? '' : '、套裝'}的裝備${bsyn.skip > 0 ? `（${bsyn.skip} 件不參與）` : ''}，並優先消耗評分最低的。合成結果隨機，無法復原。` : '依白→綠→藍→紅→紫→金逐階合成，無法復原。'}</div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                  <button style={{ ...sb, background: '#8a6a20', borderColor: '#e8c06a', color: '#fff' }} onClick={() => { const r = bsyn.k === 1 ? dollSynAll(g) : synAll(g, SYNINC); setBsyn(null); setMsg({ ok: r.ok, t: r.t }); setBagSel(-1); persist(g); bump(); }}>確定合成</button>
+                  <button style={sb} onClick={() => setBsyn(null)}>取消</button>
+                </div>
+              </div></div>
+            )}
             {conf && (
               <div style={{ position: 'fixed', inset: 0, zIndex: 9000, background: 'rgba(0,0,0,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center' }} onClick={() => setConf(null)}><div style={{ padding: 16, maxWidth: 340, borderRadius: 10, background: "linear-gradient(180deg, #3a2a18, #1a120a)", border: "2px solid #ff9a40", boxShadow: '0 0 24px rgba(255,120,40,0.5)' }} onClick={(e: { stopPropagation: () => void }) => e.stopPropagation()}>
                 <div style={{ fontSize: 16, fontWeight: 800, color: '#ffb060', marginBottom: 6 }}>⚠ 超過安定值，可能會爆掉，確定要強化嗎？</div>
@@ -7983,6 +8117,7 @@ export default function App() {
                 </div>}
                 {GTAB === 2 && <div>
                   <div style={subS}>覺醒娃娃：3 隻同階魔法娃娃合成 1 隻下一階（白→綠→藍→紅→紫→金）。擁有的最高階娃娃會常駐提供加成。</div>
+                  {(() => { const dp = dollPlan(p0); return (<div style={{ ...rowS, background: 'rgba(232,192,106,0.08)', border: '1px solid rgba(232,192,106,0.35)', borderRadius: 8 }}><button style={{ ...sb, color: dp.n > 0 ? '#ffe08a' : '#8890a0', borderColor: '#a8843a', fontWeight: 700 }} onClick={() => { if (dp.n <= 0) { setMsg({ ok: false, t: (dct0.some((c0: number, t: number) => t < 5 && c0 >= 3)) ? '金幣不足，無法一鍵合成娃娃。' : '沒有可以合成的娃娃（需要 3 隻同階魔法娃娃）。' }); return; } setBsyn({ k: 1, n: dp.n, gold: dp.gold, skip: 0 }); }}>一鍵合成{dp.n > 0 ? `（${dp.n}）` : ''}</button><div style={{ flex: '1 1 150px', fontSize: 12 }}>自動把所有 3 隻同階娃娃逐階合成（白→金），會連鎖升階。</div></div>); })()}
                   <div style={{ ...rowS, color: dtr >= 0 ? QC[dtr] : 'rgba(238,242,248,0.6)' }}>目前守護：{dtr >= 0 ? `【${DTN[dtr]}】魔法娃娃 — ${dtText(dtr)}` : '尚無（白色魔法娃娃可在商店／鑽石商城購買，精英與首領也會掉落）'}</div>
                   {DTN.map((n: string, t: number) => (
                     <div key={n} style={rowS}>
@@ -8395,7 +8530,7 @@ export default function App() {
                 </div>
                 <div style={subS}>音效用瀏覽器即時合成。手機若沒聲音，請先關閉靜音模式並點一下畫面。音樂會依城鎮、野外、地城切換。</div>
                 <div style={sec}>美術</div>
-                <div style={rowS}><div style={{ flex: '1 1 160px' }}>新美術試看（Codex PR #3：騎士／妖精／法師 4 方向動作、6 種初期怪、4 位銀月村 NPC、5 棟建築、橡樹／蘋果樹、草地／泥土／石板路、部分裝備圖示）</div><button style={{ ...sb, borderColor: ART.on ? '#60ff90' : 'rgba(255,255,255,0.28)', color: ART.on ? '#80ffa0' : '#eef2f8' }} onClick={() => { persist(g); artToggle(!ART.on); }}>{ART.on ? (ART.ok ? '開' : ART.fail ? '開（圖檔載入失敗）' : '開（載入中）') : '關'}</button></div>
+                <div style={rowS}><div style={{ flex: '1 1 160px' }}>新美術試看（Codex PR #3～#5：三職業 4 方向動作、57 種怪物／首領與變身、26 位 NPC 與 12 位路人、風木城建築、樹木與道具、副本入口、藥水／卷軸／材料圖示、部分地形）</div><button style={{ ...sb, borderColor: ART.on ? '#60ff90' : 'rgba(255,255,255,0.28)', color: ART.on ? '#80ffa0' : '#eef2f8' }} onClick={() => { persist(g); artToggle(!ART.on); }}>{ART.on ? (ART.ok ? '開' : ART.fail ? '開（圖檔載入失敗）' : '開（載入中）') : '關'}</button></div>
                 <div style={subS}>試看版：只換部分素材，其他仍是舊圖；角色外觀暫不隨裝備改變。切換會重新載入頁面（先自動存檔）。網址加 ?art=new 也能開啟、?art=old 關閉。</div>
                 <div style={sec}>存檔</div>
                 <div style={{ ...subS, color: mode === "local" ? "#a0e0b0" : "#ffb080", margin: "4px 0" }}>{modeText}</div>
