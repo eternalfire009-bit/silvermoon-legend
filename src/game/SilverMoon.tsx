@@ -738,6 +738,7 @@ function ptsLeft(p: Pl): number { return Math.max(0, p.lv - 1 - p.bs.reduce((a: 
 function addStat(g: G, i: number): void { const p = g.p; if (ptsLeft(p) <= 0) return; p.bs[i] = (p.bs[i] ?? 0) + 1; }
 function speed(p: Pl): number { return 0.7 * cl(p.cls).sp * stats(p).spd * (p.hasteT > 0 ? 1.4 : 1); }
 const ASPD = 2.3;
+let QINIT = false; // Round 18: quest tracker starts collapsed on first narrow (mobile) layout
 let BOWT = -99, FASTT = 0, LOGT = 0, BUFR: { x: number; y: number; t: string }[] = [], BTIP: { x: number; y: number } | null = null, LOGOFF = 0, TIPEL: HTMLDivElement | null = null, TIPIT: Item | null = null;
 function placeTip(el: HTMLDivElement, x: number, y: number): void { const vw = window.innerWidth, vh = window.innerHeight; el.style.left = `${Math.max(4, Math.min(x + 16, vw - 276))}px`; el.style.top = `${y + 16 > vh - 200 ? Math.max(4, y - 190) : y + 16}px`; }
 function addLog(g: G, t: string, c: string): void { g.log.push({ t, c, age: 0 }); if (LOGOFF > 0) { if (Date.now() - LOGT > 3000) LOGOFF = 0; else LOGOFF++; } if (g.log.length > 200) g.log.shift(); }
@@ -6180,10 +6181,23 @@ function bp(d: number, suf?: string): string { const r = Math.abs(d) < 0.005 ? 0
 function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: string): void {
   const p = g.p, s = stats(p), c = cl(p.cls), sm = cw < 480, pw = sm ? 118 : 170;
   QRT = []; QD.forEach((q: QDef, i: number) => { const v = p.q[i] ?? 0; if (v > 0 && v - 1 >= q.c && QRT.indexOf(q.t) < 0) QRT.push(q.t); });
+  BUFR = []; const BY = sm ? 76 : 118, BS = sm ? 24 : 30, BI = sm ? 20 : 24, BG = sm ? 29 : 36;
+  if (sm) {
+    // Round 18 mobile: compact card; name row alone, currency on its own bottom row (no overlap)
+    box(ctx, 6, 6, 170, 64, 10, "rgba(30,22,14,0.85)", "#a8843a");
+    ball(ctx, 24, 28, 15, c.c, "#20242e", "rgba(255,255,255,0.4)");
+    label(ctx, `${p.lv}`, 24, 26, "#ffffff", 14, font, "center");
+    label(ctx, "Lv", 24, 38, "#ffe8a0", 8, font, "center");
+    label(ctx, `${rankOf(p.kc ?? 0) > 0 ? `${RKN[rankOf(p.kc ?? 0)] ?? ''} ` : ''}${c.n}`, 44, 15, "#ffffff", 11, font, "left");
+    bar(ctx, 44, 21, 126, 12, p.hp / s.mhp, "#ff6a5a", "#a81818", `${Math.ceil(p.hp)} / ${s.mhp}`, font);
+    bar(ctx, 44, 36, 126, 12, p.mp / s.mmp, "#6a9aff", "#1a3aa8", `${Math.floor(p.mp)} / ${s.mmp}`, font);
+    label(ctx, `攻 ${Math.round(s.atk)}`, 12, 61, "#ffc890", 10, font, "left"); label(ctx, `AC ${Math.round(10 - s.ac)}`, 52, 61, "#a8d8ff", 10, font, "left");
+    label(ctx, `${p.gold}`, 170, 61, "#ffd860", 10, font, "right");
+    { const gw = ctx.measureText(`${p.gold}`).width; ball(ctx, 170 - gw - 7, 61, 3.8, "#fff0a0", "#c89020"); const dx = 170 - gw - 14, ds = `${p.dia ?? 0}`; label(ctx, ds, dx, 61, "#a8ecff", 10, font, "right"); const dw = ctx.measureText(ds).width, cx0 = dx - dw - 6; shape(ctx, [cx0, 56.5, cx0 + 4, 60.5, cx0, 65, cx0 - 4, 60.5], lg(ctx, cx0 - 4, 56.5, cx0 + 4, 65, '#e8fcff', '#3ab0e8'), '#0a3a5a', 0.8); }
+  } else {
   box(ctx, 8, 8, pw + 62, 104, 12, "rgba(30,22,14,0.85)", "#a8843a");
   label(ctx, `攻擊 ${Math.round(s.atk)}`, 62, 98, "#ffc890", 11, font, "left"); label(ctx, `AC ${Math.round(10 - s.ac)}`, 62 + pw / 2 + 6, 98, "#a8d8ff", 11, font, "left");
   { const ne = needExp(p.lv), fr = clamp(p.exp / ne, 0, 1); bar(ctx, 62, 74, pw, 12, fr, "#ffe070", "#b07a10", `EXP ${(fr * 100).toFixed(1)}%`, font); }
-  BUFR = []; const BY = 118;
   ball(ctx, 34, 38, 20, c.c, "#20242e", "rgba(255,255,255,0.4)");
   label(ctx, `${p.lv}`, 34, 36, "#ffffff", 18, font, "center");
   label(ctx, "Lv", 34, 52, "#ffe8a0", 9, font, "center");
@@ -6192,52 +6206,53 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
   { const gw = ctx.measureText(`${p.gold}`).width; ball(ctx, pw + 60 - gw - 9, 20, 4.5, "#fff0a0", "#c89020"); const dx = pw + 60 - gw - 18, ds = `${p.dia ?? 0}`; label(ctx, ds, dx, 20, "#a8ecff", 12, font, "right"); const dw = ctx.measureText(ds).width, cx0 = dx - dw - 7; shape(ctx, [cx0, 15, cx0 + 4.5, 19.5, cx0, 25, cx0 - 4.5, 19.5], lg(ctx, cx0 - 4, 15, cx0 + 4, 25, '#e8fcff', '#3ab0e8'), '#0a3a5a', 0.8); }
   bar(ctx, 62, 32, pw, 14, p.hp / s.mhp, "#ff6a5a", "#a81818", `${Math.ceil(p.hp)} / ${s.mhp}`, font);
   bar(ctx, 62, 54, pw, 14, p.mp / s.mmp, "#6a9aff", "#1a3aa8", `${Math.floor(p.mp)} / ${s.mmp}`, font);
+  }
   let bx = 10;
   if (p.hasteT > 0) {
     const ic = icon("pg");
-    box(ctx, bx, BY, 30, 30, 6, "rgba(12,14,22,0.8)", "#60ff90");
-    if (ic) ctx.drawImage(ic, bx + 3, BY + 3, 24, 24);
-    ctx.fillStyle = "rgba(0,0,0,0.5)"; ctx.beginPath(); ctx.moveTo(bx + 15, BY + 15); ctx.arc(bx + 15, BY + 15, 14, -Math.PI / 2, -Math.PI / 2 + TAU * (1 - p.hasteT / HASTE)); ctx.closePath(); ctx.fill();
-    label(ctx, `${Math.ceil(p.hasteT)}`, bx + 15, BY + 36, "#a0ffb0", 10, font, "center");
+    box(ctx, bx, BY, BS, BS, 6, "rgba(12,14,22,0.8)", "#60ff90");
+    if (ic) ctx.drawImage(ic, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    ctx.fillStyle = "rgba(0,0,0,0.5)"; ctx.beginPath(); ctx.moveTo(bx + BS / 2, BY + BS / 2); ctx.arc(bx + BS / 2, BY + BS / 2, BS / 2 - 1, -Math.PI / 2, -Math.PI / 2 + TAU * (1 - p.hasteT / HASTE)); ctx.closePath(); ctx.fill();
+    label(ctx, `${Math.ceil(p.hasteT)}`, bx + BS / 2, BY + BS + 6, "#a0ffb0", 10, font, "center");
     BUFR.push({ x: bx, y: BY, t: `綠色加速藥水\n攻擊速度 +33%、移動速度 +40%\n剩餘 ${Math.ceil(p.hasteT)} 秒` });
-    bx += 36;
+    bx += BG;
   }
   if (p.blessT > 0) {
-    box(ctx, bx, BY, 30, 30, 6, 'rgba(12,14,22,0.8)', '#ffe08a');
+    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffe08a');
     const ib = icon('sy');
-    if (ib) ctx.drawImage(ib, bx + 3, BY + 3, 24, 24);
-    label(ctx, `${Math.ceil(p.blessT / 60)}分`, bx + 15, BY + 36, '#ffe08a', 10, font, 'center');
+    if (ib) ctx.drawImage(ib, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    label(ctx, `${Math.ceil(p.blessT / 60)}分`, bx + BS / 2, BY + BS + 6, '#ffe08a', 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `神聖祝福\nAC -3（受到傷害 -6%）\n剩餘 ${fmtT(p.blessT)}` });
-    bx += 36;
+    bx += BG;
   }
   if (p.xb && (p.xb[1] ?? 0) > 0) {
     const t = p.xb[1] ?? 0, li = Math.max(0, XSP.indexOf(p.xb[0] ?? 15)), ie = icon(`se${li + 1}`);
-    box(ctx, bx, BY, 30, 30, 6, 'rgba(12,14,22,0.8)', '#ffe08a'); if (ie) ctx.drawImage(ie, bx + 3, BY + 3, 24, 24);
-    label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + 15, BY + 36, '#ffe08a', 10, font, 'center');
-    BUFR.push({ x: bx, y: BY, t: `經驗卷軸\n獲得經驗 +${p.xb[0] ?? 0}%\n剩餘 ${fmtT(t)}` }); bx += 36;
+    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffe08a'); if (ie) ctx.drawImage(ie, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#ffe08a', 10, font, 'center');
+    BUFR.push({ x: bx, y: BY, t: `經驗卷軸\n獲得經驗 +${p.xb[0] ?? 0}%\n剩餘 ${fmtT(t)}` }); bx += BG;
   }
   if ((p.bf['cp'] ?? 0) > 0) {
     const t = p.bf['cp'] ?? 0, ic2 = icon(`pk${p.cls}`);
-    box(ctx, bx, BY, 30, 30, 6, 'rgba(12,14,22,0.8)', '#ffd080'); if (ic2) ctx.drawImage(ic2, bx + 3, BY + 3, 24, 24);
-    label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + 15, BY + 36, '#ffd080', 10, font, 'center');
-    BUFR.push({ x: bx, y: BY, t: `${CPN[p.cls] ?? ''}\n${(CPD[p.cls] ?? '').replace(/，持續.*$/, '')}\n剩餘 ${fmtT(t)}` }); bx += 36;
+    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffd080'); if (ic2) ctx.drawImage(ic2, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#ffd080', 10, font, 'center');
+    BUFR.push({ x: bx, y: BY, t: `${CPN[p.cls] ?? ''}\n${(CPD[p.cls] ?? '').replace(/，持續.*$/, '')}\n剩餘 ${fmtT(t)}` }); bx += BG;
   }
   for (const [bk, si] of [['ac', p.cls === 1 ? 9 : 1], ['at', 2], ['dg', 5], ['sp', 7], ['sh', 16], ['lt', 15], ['cb', 23], ['hb', p.cls === 0 ? 24 : 32], ['ws', 25], ['fw', 26], ['pc', 27], ['mb', 29], ['tw', 34], ['he', 36], ['ma', 38], ['bl', 43]] as [string, number][]) {
     const t = p.bf[bk] ?? 0;
     if (t <= 0) continue;
-    box(ctx, bx, BY, 30, 30, 6, 'rgba(12,14,22,0.8)', '#c8a8ff');
+    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#c8a8ff');
     const ik = icon(`k${si}`);
-    if (ik) ctx.drawImage(ik, bx + 3, BY + 3, 24, 24);
-    label(ctx, t > 99999 ? '開' : t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + 15, BY + 36, '#d8c8ff', 10, font, 'center');
+    if (ik) ctx.drawImage(ik, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    label(ctx, t > 99999 ? '開' : t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#d8c8ff', 10, font, 'center');
     const bs = SK.find((q: SDef) => q.b === bk && q.c === p.cls) ?? SK[si];
     BUFR.push({ x: bx, y: BY, t: `${bs?.n ?? ''}\n${(bs?.d ?? '').replace(/，?持續.*$/, '')}\n${t > 99999 ? '切換中（持續消耗 MP）' : `剩餘 ${fmtT(t)}`}` });
-    bx += 36;
+    bx += BG;
   }
   if ((p.polyT ?? 0) > 0) label(ctx, `變身：${POLY[p.poly ?? 0]?.n ?? ''} 剩 ${Math.ceil((p.polyT ?? 0) / 60)} 分`, bx + 2, BY + 30, '#d8b0ff', 11, font, 'left');
   if (g.auto) label(ctx, g.retreat ? "掛機：回村補給中" : g.autoPause > 0 ? "掛機：暫停中" : `掛機中 · ${ZN[g.huntZ + 1] ?? ""}`, bx + 2, BY + 14, `rgba(120,255,150,${0.75 + Math.sin(g.time * 4) * 0.25})`, 12, font, "left");
   const zi = zoneAt(p.x, p.y);
-  label(ctx, zi === -1 ? townName(p.x, p.y) : WID !== 0 ? dunName() : ZN[zi + 1] ?? "", cw - 12, 18, ZC[zi + 1] ?? "#fff", sm ? 13 : 15, font, "right");
-  label(ctx, WID !== 0 ? "地城 · 危險" : zi === -1 ? "安全區域" : "危險區域", cw - 12, 36, zi === -1 ? "#8fe08f" : "#ff9a80", 11, font, "right");
+  label(ctx, zi === -1 ? townName(p.x, p.y) : WID !== 0 ? dunName() : ZN[zi + 1] ?? "", cw - (sm ? 80 : 12), 18, ZC[zi + 1] ?? "#fff", sm ? 13 : 15, font, "right");
+  label(ctx, WID !== 0 ? "地城 · 危險" : zi === -1 ? "安全區域" : "危險區域", cw - (sm ? 80 : 12), 36, zi === -1 ? "#8fe08f" : "#ff9a80", 11, font, "right");
   const m = p.tgt;
   if (m && m.dead <= 0) {
     const d = md(m), w = sm ? 110 : 150;
@@ -6265,12 +6280,13 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
   if (BTIP) { const bt = BTIP, hit = BUFR.find((b: { x: number; y: number }) => bt.x >= b.x && bt.x <= b.x + 30 && bt.y >= b.y && bt.y <= b.y + 30); if (hit) { const ls = hit.t.split('\n'); ctx.font = `12px ${font}`; const w = Math.max(...ls.map((l: string) => ctx.measureText(l).width)) + 18, tx = Math.min(bt.x + 14, cw - w - 4), ty = bt.y + 16; box(ctx, tx, ty, w, ls.length * 17 + 10, 6, 'rgba(14,12,20,0.95)', '#c8a8ff'); ls.forEach((l: string, i: number) => label(ctx, l, tx + 9, ty + 15 + i * 17, i === 0 ? '#ffe08a' : '#e8e0f0', 12, font, 'left')); } }
   const need = needExp(p.lv);
   bar(ctx, 4, ch - 13, cw - 8, 10, p.exp / need, "#ffe070", "#b07a10", `EXP ${((p.exp / need) * 100).toFixed(1)}%`, font);
-  LOGOFF = clamp(LOGOFF, 0, Math.max(0, g.log.length - 5));
-  const lines = g.log.slice(Math.max(0, g.log.length - 5 - LOGOFF), g.log.length - LOGOFF);
-  if (LOGOFF > 0) label(ctx, `▲ 歷史記錄（往回 ${LOGOFF} 行，停止捲動 3 秒後有新訊息會回到最新）`, 10, ch - 24 - lines.length * 16, '#ffe08a', 10, font, 'left');
+  const NL = sm ? 2 : 5, LB = sm ? ch - 118 : ch - 24;
+  LOGOFF = clamp(LOGOFF, 0, Math.max(0, g.log.length - NL));
+  const lines = g.log.slice(Math.max(0, g.log.length - NL - LOGOFF), g.log.length - LOGOFF);
+  if (LOGOFF > 0) label(ctx, `▲ 歷史記錄（往回 ${LOGOFF} 行，停止捲動 3 秒後有新訊息會回到最新）`, 10, LB - lines.length * 16, '#ffe08a', 10, font, 'left');
   lines.forEach((l: Line, i: number) => {
     ctx.globalAlpha = l.age < 8 || LOGOFF > 0 ? 1 : 0.45;
-    label(ctx, l.t, 10, ch - 24 - (lines.length - 1 - i) * 16, l.c, sm ? 11 : 12, font, "left");
+    label(ctx, l.t, 10, LB - (lines.length - 1 - i) * 16, l.c, sm ? 11 : 12, font, "left");
   });
   ctx.globalAlpha = 1;
   if (g.flash) { ctx.fillStyle = `rgba(${g.flash.c},${clamp(g.flash.l * 0.6, 0, 0.5)})`; ctx.fillRect(0, 0, cw, ch); }
@@ -6353,6 +6369,8 @@ export default function App() {
   const [pause, setPause] = useState<boolean>(false);
   const [askTitle, setAskTitle] = useState<boolean>(false);
   const [qOpen, setQOpen] = useState<boolean>(true);
+  const [menuOpen, setMenuOpen] = useState<boolean>(false);
+  const [hbPage, setHbPage] = useState<number>(0);
   const pauseRef = useRef<boolean>(false);
   const bump = (): void => setTick((t: number) => t + 1);
   const persist = (g: G): void => { try { const m = storeSave(encodeSave(toSave(g))); setMode(m); } catch { /* never let a save error stop the game loop */ } };
@@ -6480,7 +6498,9 @@ export default function App() {
     const inp = inRef.current;
     const resize = (): void => {
       const w = Math.max(280, Math.floor(wrap.clientWidth)), nar = w < 600;
-      const h = Math.round(nar ? Math.min(w * 1.45, 660) : Math.min(w * 0.62, 660));
+      const vh = Math.round(window.visualViewport?.height ?? window.innerHeight ?? 800);
+      const h = Math.round(nar ? clamp(vh, 460, 1100) : Math.min(w * 0.62, 660));
+      if (nar && !QINIT) { QINIT = true; setQOpen(false); }
       const dpr = Math.min(2, window.devicePixelRatio || 1);
       const sz = sizeRef.current;
       if (sz.w === w && sz.h === h && sz.dpr === dpr) return;
@@ -6666,6 +6686,14 @@ export default function App() {
       {lab}<span style={hk}>{key}</span>
     </button>
   );
+  const mbtn = (k: string, lab: string, ic?: string, active?: boolean, color?: string) => (
+    <button key={k} title={HBT[k] ?? lab} style={{ ...hb, width: 'auto', minWidth: 46, height: 38, minHeight: 38, padding: '1px 6px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 3, fontSize: 12, color: color ?? "#fff", borderColor: active ? "#60ff90" : "rgba(255,255,255,0.26)", boxShadow: active ? "0 0 8px rgba(96,255,144,0.6)" : "none" }} onClick={() => act(k)}>
+      {ic && <img src={iconURL(ic)} alt="" style={{ width: 18, height: 18, display: "block" }} />}{lab}
+    </button>
+  );
+  const mitem = (k: string, lab: string, f: () => void, color?: string) => (
+    <button key={k} style={{ ...hb, width: 64, minHeight: 36, fontSize: 12, color: color ?? "#fff" }} onClick={() => { f(); setMenuOpen(false); }}>{lab}</button>
+  );
   const eqv = panel === 'bag' || panel === 'char';
   const fast = (f: () => void) => ({ onPointerDown: (e: { button: number; preventDefault: () => void }) => { if (e.button !== 0) return; e.preventDefault(); FASTT = Date.now(); f(); }, onClick: () => { if (Date.now() - FASTT > 600) f(); } });
   const eqSc = (it: Item): number => { if (!g) return 0; const s0 = idf(it).s; if (s0 === 9 || s0 === 10) { const a = g.p.eq[9], b = g.p.eq[10]; return !a || !b ? 0 : Math.min(itemScore(a), itemScore(b)); } const e = g.p.eq[s0]; return e ? itemScore(e) : 0; };
@@ -6776,18 +6804,44 @@ export default function App() {
   };
   const dsOwn = (x: DS, i: number): string => { if (!g) return ''; const p0 = g.p; if (x.ic === 'sp') return `持有 ${p0.ab ?? 0} 張`; if (x.ic.slice(0, 2) === 'se') return `持有 ${xsArr(p0)[i - 1] ?? 0} 張`; if (x.ic === 'rk') return `持有 ${p0.rs ?? 0} 個`; if (x.ic === 'xb') return `目前 ${invCap(p0)} 格`; if (x.ic === 'xw') return `目前 ${bankCap(p0)} 格`; return ''; };
   return (
-    <div style={{ background: theme.bg.base, color: theme.text.primary, fontFamily: theme.font.family, padding: 12, boxSizing: "border-box" }}>
+    <div style={{ background: theme.bg.base, color: theme.text.primary, fontFamily: theme.font.family, padding: narrow && scr === "play" ? 0 : 12, boxSizing: "border-box" }}>
       {TITLE_STUB && <Page title="銀月傳說" lang="zh-Hant" />}
-      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 10 }}>
+      {!(narrow && scr === "play") && <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 10 }}>
         <div>
           <div style={{ ...theme.font.heading3, fontWeight: theme.weight.semibold, color: theme.text.primary }}>銀月傳說</div>
           <div style={{ ...theme.font.body2, color: theme.text.secondary }}>單機動作 RPG：打怪練功、掛機、衝裝備</div>
         </div>
         {scr === "play" && <button style={chromeBtn} onClick={() => { const gg = gRef.current; if (gg) persist(gg); setAskTitle(true); }}>回到標題畫面</button>}
-      </div>
-      <div ref={wrapRef} tabIndex={0} style={{ position: "relative", width: "100%", borderRadius: 12, overflow: "hidden", border: `1px solid ${theme.border.default}`, outline: "none", background: "#101418", userSelect: "none", WebkitUserSelect: "none", WebkitTapHighlightColor: "transparent" }}>
+      </div>}
+      <div ref={wrapRef} tabIndex={0} style={{ position: "relative", width: "100%", borderRadius: narrow && scr === "play" ? 0 : 12, overflow: "hidden", border: narrow && scr === "play" ? "none" : `1px solid ${theme.border.default}`, outline: "none", background: "#101418", userSelect: "none", WebkitUserSelect: "none", WebkitTapHighlightColor: "transparent" }}>
         <canvas ref={canvasRef} style={{ display: "block", width: "100%", height: 400, touchAction: "none" }} />
-        {scr === "play" && g && !((narrow || eqv) && panel !== "none") && (
+        {scr === "play" && g && narrow && panel === "none" && (
+          <>
+            <div style={{ position: 'absolute', left: 6, bottom: 64, display: 'flex', gap: 4, zIndex: 3 }}>
+              {mbtn("auto", g.auto ? "掛機中" : "掛機", undefined, g.auto, g.auto ? "#80ffa0" : "#fff")}
+              {mbtn("pot", `${g.p.pots}`, "pr")}
+              {mbtn("green", `${g.p.green}`, "pg", g.p.hasteT > 0)}
+              {mbtn("blue", `${g.p.blue}`, "pb")}
+              {mbtn("recall", `${g.p.scrolls}`, "sr")}
+            </div>
+            <button title="攻擊最近的怪物" onClick={() => act("atk")} style={{ ...hb, position: 'absolute', right: 8, bottom: 18, width: 64, height: 64, minHeight: 64, borderRadius: 32, fontSize: 14, zIndex: 3, borderColor: '#e8c070', boxShadow: '0 0 10px rgba(232,192,112,0.45)' }}>⚔<br />攻擊</button>
+            <button onClick={() => setMenuOpen(!menuOpen)} style={{ ...sb, position: 'absolute', right: 6, top: 6, padding: '6px 10px', fontSize: 12, zIndex: 5, background: 'rgba(30,22,14,0.9)', borderColor: '#a8843a', color: '#ffe08a' }}>{menuOpen ? '✕ 關閉' : '☰ 選單'}{!menuOpen && ptsLeft(g.p) > 0 && <span style={{ display: 'inline-block', width: 7, height: 7, borderRadius: 4, background: '#60ff90', marginLeft: 4 }} />}</button>
+            {menuOpen && (
+              <div style={{ position: 'absolute', right: 6, top: 42, zIndex: 5, display: 'grid', gridTemplateColumns: 'repeat(3, 64px)', gap: 5, padding: 6, background: 'rgba(14,10,6,0.92)', border: '1px solid rgba(168,132,58,0.75)', borderRadius: 10 }}>
+                {mitem("bag", "背包", () => act("bag"))}
+                {mitem("char", "角色", () => act("char"), ptsLeft(g.p) > 0 ? '#80ffa0' : undefined)}
+                {mitem("skills", "技能", () => act("skills"), "#c8d8ff")}
+                {mitem("map", MBIG ? "關地圖" : "地圖", () => act("map"), "#ffe8a0")}
+                {mitem("dia", "商城", () => act("dia"), "#80e8ff")}
+                {mitem("set", "設定", () => act("set"))}
+                {inTown(g) && mitem("shop", "商店", () => act("shop"), "#a0ffa0")}
+                {mitem("log", logOpen ? "關閉記錄" : "對話記錄", () => setLogOpen(!logOpen))}
+                {mitem("title", "回到標題", () => { const gg = gRef.current; if (gg) persist(gg); setAskTitle(true); }, "#ffb0a0")}
+              </div>
+            )}
+          </>
+        )}
+        {scr === "play" && g && !narrow && !eqv && (
           <div style={{ position: "absolute", right: panel !== "none" ? 386 : 8, bottom: 20, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 5 }}>
             {hbtn("auto", g.auto ? "掛機中" : "掛機", "F", undefined, g.auto, g.auto ? "#80ffa0" : "#fff")}
             {hbtn("atk", "攻擊", touch ? "最近" : "空白鍵")}
@@ -6805,19 +6859,20 @@ export default function App() {
           </div>
         )}
         {scr === "play" && g && !((narrow || eqv) && panel !== "none") && (g.p.pa ?? -1) >= 0 && (g.p.pets ?? []).length > 0 && (
-          <div style={{ position: 'absolute', left: 8, bottom: narrow ? 102 + 2 * 46 + 4 : 102 + 46 + 4, display: 'flex', flexWrap: 'wrap', gap: 4, alignItems: 'center', fontFamily: theme.font.family }}>
+          <div style={{ position: 'absolute', left: 8, bottom: narrow ? 108 : 102 + 46 + 4, display: 'flex', flexWrap: 'wrap', gap: 4, alignItems: 'center', fontFamily: theme.font.family }}>
             <span style={{ fontSize: 11, color: '#ffe08a', background: 'rgba(10,8,6,0.6)', borderRadius: 6, padding: '2px 6px' }}>寵物 {PSP[g.p.pets?.[g.p.pa ?? 0]?.[0] ?? 0]?.n ?? ''}</span>
             {PMN.map((n: string, k: number) => <button key={n} style={{ ...sb, padding: '2px 8px', fontSize: 11, opacity: PHIDE ? 0.45 : 1, background: !PHIDE && PMODE === k ? '#5a4420' : 'rgba(40,34,26,0.92)', borderColor: !PHIDE && PMODE === k ? '#e8c060' : undefined }} onClick={() => { PMODE = k; if (PHIDE) { PHIDE = false; BPT.x = g.p.x; BPT.y = g.p.y; } addLog(g, `寵物：${n}`, '#ffe08a'); bump(); }}>{n}</button>)}
             <button style={{ ...sb, padding: '2px 8px', fontSize: 11 }} onClick={() => { PHIDE = !PHIDE; BPT.tg = null; if (!PHIDE) { BPT.x = g.p.x; BPT.y = g.p.y; } addLog(g, PHIDE ? '收回了寵物。' : '召喚了寵物！', '#ffe08a'); bump(); }}>{PHIDE ? '召喚' : '收回'}</button>
           </div>
         )}
         {scr === "play" && g && !((narrow || eqv) && panel !== "none") && (
-          <div style={{ position: 'absolute', left: 8, bottom: 102, display: 'grid', gridTemplateColumns: `repeat(${narrow ? 4 : 8}, 42px)`, gap: 4 }}>
+          <div style={narrow ? { position: 'absolute', left: 6, bottom: 18, display: 'flex', gap: 3, zIndex: 3 } : { position: 'absolute', left: 8, bottom: 102, display: 'grid', gridTemplateColumns: 'repeat(8, 42px)', gap: 4 }}>
             <style>{'@keyframes acdash{to{stroke-dashoffset:-36}}'}</style>
             {g.p.hb.map((id: number, i: number) => {
+              if (narrow && (hbPage === 0 ? i > 5 : i < 6)) return null;
               const s = SK[id], base = BSK.indexOf(id) >= 0, cdl = s ? (base ? Math.max(0, g.p.skCd) : Math.max(0, (g.p.scd[id] ?? 0) - g.time)) : 0;
               return (
-                <button key={i} onPointerEnter={th(null, s ? `${s.n}\n${s.d}\n${s.k === 12 ? '被動技能' : `消耗 ${s.k === 11 ? `${s.v} MP/秒` : `${s.mp} MP`} · 冷卻 ${s.cd} 秒`}${cdl > 0 ? `（剩 ${Math.ceil(cdl)} 秒）` : ''}\n${skNext(g.p, id)}\n${skLvText(g.p, id)}\n${AUTO.has(i) ? '自動施放：開啟' : '自動施放：關閉'}（往下拖開啟、往上拖關閉、右鍵切換）` : '空的快捷欄\n到技能視窗（K）把技能放進來').onPointerEnter} onPointerLeave={() => setTip(null)} style={{ ...hb, width: 42, minHeight: 42, padding: 2, touchAction: 'none', opacity: s && g.p.mp < s.mp ? 0.55 : 1 }}
+                <button key={i} onPointerEnter={th(null, s ? `${s.n}\n${s.d}\n${s.k === 12 ? '被動技能' : `消耗 ${s.k === 11 ? `${s.v} MP/秒` : `${s.mp} MP`} · 冷卻 ${s.cd} 秒`}${cdl > 0 ? `（剩 ${Math.ceil(cdl)} 秒）` : ''}\n${skNext(g.p, id)}\n${skLvText(g.p, id)}\n${AUTO.has(i) ? '自動施放：開啟' : '自動施放：關閉'}（往下拖開啟、往上拖關閉、右鍵切換）` : '空的快捷欄\n到技能視窗（K）把技能放進來').onPointerEnter} onPointerLeave={() => setTip(null)} style={{ ...hb, width: narrow ? 40 : 42, minHeight: narrow ? 40 : 42, height: narrow ? 40 : undefined, padding: 2, touchAction: 'none', opacity: s && g.p.mp < s.mp ? 0.55 : 1 }}
                   onDragStart={(e) => e.preventDefault()}
                   onPointerDown={(e) => { if (e.button === 2) return; HBD.i = i; HBD.y = e.clientY; HBD.x = e.clientX; HBD.moved = false; HBD.done = false; try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* ignore */ } }}
                   onPointerMove={(e) => { if (HBD.i !== i || HBD.done || !s || s.k === 12) return; const dy = e.clientY - HBD.y, dx = e.clientX - HBD.x; if (Math.abs(dy) > 7 || Math.abs(dx) > 7) HBD.moved = true; if (Math.abs(dy) < 16 || Math.abs(dy) < Math.abs(dx)) return; HBD.done = true; const on = dy > 0 ? !AUTO.has(i) : false; if (on) AUTO.add(i); else AUTO.delete(i); addLog(g, `${s.n}：自動施放 ${on ? '開啟' : '關閉'}`, on ? '#ffe060' : '#c0c8d0'); saveAuto(); bump(); }}
@@ -6833,6 +6888,7 @@ export default function App() {
                 </button>
               );
             })}
+            {narrow && <button style={{ ...hb, width: 28, height: 40, minHeight: 40, padding: 0, fontSize: 12 }} onClick={() => setHbPage(hbPage ? 0 : 1)}>{hbPage ? '◀' : '▶'}<span style={{ display: 'block', fontSize: 8, opacity: 0.7 }}>{hbPage ? '1-6' : '7-8'}</span></button>}
           </div>
         )}
         {scr === "play" && g && !pause && !askTitle && (() => {
@@ -6853,14 +6909,14 @@ export default function App() {
           const xq = trackX(g.p);
           if ((!aq.length && !xq.length && !wbm) || MBIG) return null;
           return (
-            <div style={{ position: 'absolute', left: 8, top: 166, maxWidth: narrow ? 180 : 240, pointerEvents: 'none', fontFamily: theme.font.family, zIndex: 2 }}>
+            <div style={{ position: 'absolute', left: 8, top: narrow ? 110 : 166, maxWidth: narrow ? 200 : 240, pointerEvents: 'none', fontFamily: theme.font.family, zIndex: 2 }}>
               {wbm && <button style={{ ...sb, pointerEvents: 'auto', display: 'block', marginBottom: 6, padding: '4px 10px', fontSize: 12, background: 'rgba(120,24,10,0.92)', borderColor: '#ff8060', color: '#ffe0c0' }} onClick={() => { g.p.tgt = null; g.qg = -1; if (g.auto) g.autoPause = 20; let spot: Pt | null = null; for (let rr = 46; rr <= 140 && !spot; rr += 14) for (let k = 0; k < 16; k++) { const a = Math.PI / 2 + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * (TAU / 16), sx = wbm.x + Math.cos(a) * rr, sy = wbm.y + Math.sin(a) * rr; if (free(sx, sy, PR, false) && (REACH[Math.floor(sy / TS) * MW + Math.floor(sx / TS)] ?? 0) === 1) { spot = { x: sx, y: sy }; break; } } if (spot) { tpTo(g, spot.x, spot.y); g.p.face = Math.atan2(wbm.y - spot.y, wbm.x - spot.x); g.p.tgt = wbm; g.p.repath = 0; } else goTo(g, wbm.x, wbm.y + 30); addLog(g, `${spot ? '傳送到' : '前往'}世界首領 ${MD[wbm.d]?.n ?? ''} 身邊！`, '#ff9a70'); bump(); }}>⚔ 世界首領：立即前往</button>}
               {wbm && (() => { const tot = Math.max(1, WBS.P + WBS.B), L = Object.entries(WBS.D).map(([n, v]: [string, number]) => ({ n, v, me: false })).concat([{ n: CLN[g.p.cls] ?? '你', v: WBS.P, me: true }]).sort((a, b) => b.v - a.v).slice(0, 3); return (
                 <div style={{ marginBottom: 6, background: 'rgba(40,8,4,0.78)', border: '1px solid rgba(255,128,96,0.7)', borderRadius: 8, padding: '5px 8px', fontSize: 12, color: '#ffe0c0' }}>
                   <div style={{ fontWeight: 800, color: '#ff9070', marginBottom: 2 }}>世界首領傷害排行</div>
                   {L.map((r, i: number) => <div key={r.n} style={{ display: 'flex', gap: 6, color: r.me ? '#80ffa0' : '#ffe0c0' }}><span style={{ color: ['#ffd860', '#d8dce4', '#e0a070'][i] }}>{i + 1}.</span><span style={{ flex: 1 }}>{r.n}{r.me ? '（你）' : ''}</span><b>{Math.round((r.v / tot) * 100)}%</b></div>)}
                 </div>); })()}
-              {aq.length + xq.length > 0 && <button style={{ ...sb, pointerEvents: 'auto', padding: '3px 9px', fontSize: 11, background: 'rgba(30,22,14,0.85)', borderColor: '#a8843a', color: '#ffe08a' }} onClick={() => setQOpen(!qOpen)}>任務 {aq.length + xq.length} {qOpen ? '▲' : '▼'}</button>}
+              {aq.length + xq.length > 0 && <button style={{ ...sb, pointerEvents: 'auto', padding: '3px 9px', fontSize: 11, background: 'rgba(30,22,14,0.85)', borderColor: '#a8843a', color: '#ffe08a' }} onClick={() => setQOpen(!qOpen)}>任務 {aq.length + xq.length} {narrow ? (qOpen ? '▴' : '▾') : qOpen ? '▲' : '▼'}</button>}
               {qOpen && aq.length + xq.length > 0 && (
                 <div style={{ marginTop: 4, background: 'rgba(10,8,6,0.6)', border: '1px solid rgba(168,132,58,0.6)', borderRadius: 8, padding: '5px 8px', display: 'flex', flexDirection: 'column', gap: 5 }}>
                   {aq.map((o: { q: QDef; i: number; v: number }) => {
@@ -7368,11 +7424,11 @@ export default function App() {
             )}
           </div>
         )}
-        {scr === "play" && g && !pause && !askTitle && (
+        {scr === "play" && g && !pause && !askTitle && !narrow && (
           <button style={{ ...sb, position: 'absolute', left: narrow ? 8 : 300, bottom: narrow ? 150 : 20, padding: '2px 8px', fontSize: 11, zIndex: 3 }} onClick={() => setLogOpen(!logOpen)}>{logOpen ? '關閉記錄' : '對話記錄'}</button>
         )}
         {scr === "play" && g && logOpen && (
-          <div ref={(el: HTMLDivElement | null) => { if (el && el.dataset['init'] !== '1') { el.dataset['init'] = '1'; el.scrollTop = el.scrollHeight; } }} onWheel={(e: { stopPropagation: () => void }) => e.stopPropagation()} style={{ position: 'absolute', left: 8, bottom: narrow ? 180 : 48, width: narrow ? 'calc(100% - 16px)' : 440, height: 220, overflowY: 'auto', background: 'rgba(8,8,12,0.9)', border: '1px solid rgba(232,200,112,0.5)', borderRadius: 8, padding: '6px 8px', zIndex: 4, fontFamily: theme.font.family, fontSize: 12, lineHeight: 1.5 }}>
+          <div ref={(el: HTMLDivElement | null) => { if (el && el.dataset['init'] !== '1') { el.dataset['init'] = '1'; el.scrollTop = el.scrollHeight; } }} onWheel={(e: { stopPropagation: () => void }) => e.stopPropagation()} style={{ position: 'absolute', left: 8, bottom: narrow ? 110 : 48, width: narrow ? 'calc(100% - 16px)' : 440, height: 220, overflowY: 'auto', background: 'rgba(8,8,12,0.9)', border: '1px solid rgba(232,200,112,0.5)', borderRadius: 8, padding: '6px 8px', zIndex: 4, fontFamily: theme.font.family, fontSize: 12, lineHeight: 1.5 }}>
             <div style={{ color: '#e8c870', fontWeight: 700, marginBottom: 4 }}>對話與掉落記錄（最近 {g.log.length} 行）</div>
             {g.log.map((l: Line, i: number) => <div key={i} style={{ color: l.c }}>{l.t}</div>)}
           </div>
@@ -7461,9 +7517,9 @@ export default function App() {
           </div>
         )}
       </div>
-      <div style={{ ...theme.font.caption, color: theme.text.tertiary, marginTop: 8 }}>
+      {!narrow && <div style={{ ...theme.font.caption, color: theme.text.tertiary, marginTop: 8 }}>
         {touch ? "點地面移動，點怪物自動攻擊；左下技能列可施放技能（技能視窗可設定），右下角按鈕：掛機、攻擊、技能視窗、紅水、綠水、藍水、回城、背包、角色、設定；在城鎮點 NPC 可買賣、存倉庫、傳送、接任務、到神殿治療。" : "左鍵點地面移動（可按住拖動），點怪物自動攻擊；WASD/方向鍵移動，空白鍵攻擊最近怪物，1 紅水，2 基本技能，3 回城，4 綠水，5 藍水，Q E R T G Z X V 技能快捷欄，K 技能視窗，F 掛機，I 背包，C 角色，O 設定，B 商店（城鎮內），Esc 關閉面板。城鎮裡點 NPC：鐵匠、魔法商人（技能書）、飾品商人、倉庫、神殿、傳送師、任務。地圖上橘色點是地城入口（妖魔洞窟、象牙塔、龍之地監），走上樓梯即可進出。"}
-      </div>
+      </div>}
     </div>
   );
 }
