@@ -1,0 +1,3073 @@
+{
+  "scope": "Technical PNG/atlas/GIF checks; visual and mobile review remain separate",
+  "priority": "P2",
+  "assets": 145,
+  "passed": 145,
+  "errors": [],
+  "canonicalBytes": 144722336.0,
+  "animationBytes": 88262004.0,
+  "results": [
+    {
+      "id": "poly_grey_wolf",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 25,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5261741,
+      "bytes": 4120448,
+      "sha256": "f09277acba39108307d32183b48a66966d3a7eee90c1b0da9a5a9a7937458336"
+    },
+    {
+      "id": "poly_werewolf",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 29,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5407350,
+      "bytes": 4132145,
+      "sha256": "4724af41148ab6737f40b803897c88bd42b1fd1f70cc4de3ddad25d86d462c3f"
+    },
+    {
+      "id": "poly_orc_chief",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 32,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4989354,
+      "bytes": 4970560,
+      "sha256": "5932825a2cf69ff252eef78d26f6a620fe7854094562bee511550a4c9f9a87b6"
+    },
+    {
+      "id": "poly_yeti",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 31,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4743664,
+      "bytes": 6160064,
+      "sha256": "bf126d5ed93a2c56df1ae04e26a4115b66253e7b16d560905d78987ecc3b6252"
+    },
+    {
+      "id": "poly_dragonkin",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5120898,
+      "bytes": 4628367,
+      "sha256": "ad1bf464b403971f7aff567942bdfb647b625632b57a7b65bf5325a30bb546d3"
+    },
+    {
+      "id": "poly_flame_demon",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 30,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4715321,
+      "bytes": 5635577,
+      "sha256": "2482198d13f2a393db5303f4a743cd3fef8f605f9445680aa22268fb8c1971b8"
+    },
+    {
+      "id": "poly_wyrmling",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4974203,
+      "bytes": 5017040,
+      "sha256": "8cf0c932afe63f532b19242d5c69fb34b31358d90849731ef6b8ba9b66108d8f"
+    },
+    {
+      "id": "mon_treant",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 34,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5199700,
+      "bytes": 4905479,
+      "sha256": "643ef35c63a7e408b76c140a72116dc6073859e6a34854201bd2760e603e6508"
+    },
+    {
+      "id": "mon_poison_spider",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4851960,
+      "bytes": 5235467,
+      "sha256": "b1f39fc0e15737324bd2f6e3f6fe1e5cd3d7c25adf4b8d4cf80876fac4ec763b"
+    },
+    {
+      "id": "mon_werewolf",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 29,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5407350,
+      "bytes": 4132145,
+      "sha256": "4724af41148ab6737f40b803897c88bd42b1fd1f70cc4de3ddad25d86d462c3f"
+    },
+    {
+      "id": "mon_swamp_slime",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4626699,
+      "bytes": 6013073,
+      "sha256": "12554462b7a42ec14c39b83bd8d9b81dc82041816549249256a04bd230188b6f"
+    },
+    {
+      "id": "mon_lizardman",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 31,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5558678,
+      "bytes": 3528034,
+      "sha256": "cd94d663bcf153690c4f2729a8a71a0148091cd4c7844f55565210fd8cec99a9"
+    },
+    {
+      "id": "mon_rotwood_treant",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 29,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4946904,
+      "bytes": 4930386,
+      "sha256": "9df5256746fe29e6b6868741a5b23af8547eecea49ff97bb850974f3562acdb1"
+    },
+    {
+      "id": "mon_desert_scorpion",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 29,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5062831,
+      "bytes": 4991722,
+      "sha256": "8b02d3b3c366492fd70c415502dadb3a67576357138c7a3aea3e8f64558028ef"
+    },
+    {
+      "id": "mon_dune_wolf",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 27,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5354936,
+      "bytes": 4042456,
+      "sha256": "25b6264cd39a48c18ccb714fabd98b093ad4de6c1578e7a094ff9a2b2da93ab4"
+    },
+    {
+      "id": "mon_orc_chief",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 32,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4989354,
+      "bytes": 4970560,
+      "sha256": "5932825a2cf69ff252eef78d26f6a620fe7854094562bee511550a4c9f9a87b6"
+    },
+    {
+      "id": "mon_ice_wolf",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5177335,
+      "bytes": 4305369,
+      "sha256": "5a375b8737781e6d17d024c599a577ac07e45c56fa5a4d5331b0ea8d3f0f4b9b"
+    },
+    {
+      "id": "mon_ice_golem",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 31,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4738773,
+      "bytes": 5821556,
+      "sha256": "21d61e6272513f3f9a6665a700172d2b0a5ad0310f514c825ec0ab5231f23d10"
+    },
+    {
+      "id": "mon_flame_slime",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 32,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4627821,
+      "bytes": 5983951,
+      "sha256": "729a3877683d8b69f5b046ae970da810e45981e1a1ee6b920569017b59bac6f3"
+    },
+    {
+      "id": "mon_hellhound",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5685109,
+      "bytes": 3376893,
+      "sha256": "8036119c4f801ff3ac2b4955920770eb0d105f766a4906a7f4ed45dbd2f7c72a"
+    },
+    {
+      "id": "mon_flame_demon",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 30,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4715321,
+      "bytes": 5635577,
+      "sha256": "2482198d13f2a393db5303f4a743cd3fef8f605f9445680aa22268fb8c1971b8"
+    },
+    {
+      "id": "mon_gargoyle",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 25,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4680424,
+      "bytes": 5502478,
+      "sha256": "d6acb579514d05ef665607066bf81e133506b20fa9fc3c176231183fe08fc127"
+    },
+    {
+      "id": "boss_snowfield_king",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4701413,
+      "bytes": 6040009,
+      "sha256": "434cad5825e448d6656986deebc6ad76cc4c8c7b41aa97423eec21d4c7e824dd"
+    },
+    {
+      "id": "boss_abyss_lord",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 33,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 5002908,
+      "bytes": 5122319,
+      "sha256": "a5f1a638df534cc3cc71f4bf7ce388fdbee0895ff6fda314a78896842663109d"
+    },
+    {
+      "id": "boss_flame_lord",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4641644,
+      "bytes": 5857296,
+      "sha256": "3775e944ee4d9708c10166f0d75873aab65e182f301403cc776b51a03428cac7"
+    },
+    {
+      "id": "boss_casta",
+      "pass": true,
+      "size": [
+        2048,
+        3328
+      ],
+      "frames": 104,
+      "minimumMargin": 24,
+      "bottomRange": [
+        216,
+        216
+      ],
+      "transparentPixels": 4674687,
+      "bytes": 5581514,
+      "sha256": "647b95b027524e5cee6ea8fa9d0c2480b57a7ba2cdd9f35b783a6d9a57471dab"
+    },
+    {
+      "id": "npc_windwood_carlo",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 301930,
+      "bytes": 197629,
+      "sha256": "9ad71abbe8c5bdc5c06d8ef19d8e16d178b041b3ac5e1a1c36f7401ebb8f82ab"
+    },
+    {
+      "id": "npc_windwood_glenn",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 296871,
+      "bytes": 208691,
+      "sha256": "768026c729a3386cff4881ac799d6a79fc97888735fe9c9e9454ca3db624a2c6"
+    },
+    {
+      "id": "npc_windwood_sephir",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 291091,
+      "bytes": 223085,
+      "sha256": "fc4a26fca14e818312c9ac85d207e62549f6dedc061569cf6ff67945ca847594"
+    },
+    {
+      "id": "npc_silvermoon_duke",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 303842,
+      "bytes": 183185,
+      "sha256": "6fdcaec3ebde8aa33d026c819f30f847477f31b293674aacee320f9a49f4215b"
+    },
+    {
+      "id": "npc_windwood_porter",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 302034,
+      "bytes": 180799,
+      "sha256": "0fd040b3f674d3c4977e76d856331893686afc801c62f299c99e7c0177d33fbe"
+    },
+    {
+      "id": "npc_silvermoon_marian",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 296466,
+      "bytes": 195707,
+      "sha256": "9b0411459d8f43f78fc8c8a5d7ecf31cd216552b64d96b8d73a18ff189484d7a"
+    },
+    {
+      "id": "npc_windwood_erin",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 281825,
+      "bytes": 211160,
+      "sha256": "c0535337345a6e7fe3ec9d7d822ed416307aa1a5ea8c1987076f0a3ff5cafae7"
+    },
+    {
+      "id": "npc_silvermoon_lucia",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 252233,
+      "bytes": 285187,
+      "sha256": "463e6751f473cc5809c7b2418c09dffbf120533b5860f5ab8b7089c3f69acb83"
+    },
+    {
+      "id": "npc_windwood_nova",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 265687,
+      "bytes": 280009,
+      "sha256": "dac9d18e5782a93e5471c74add3c6ccfd23b94a859fd68b5767088a78c1d9207"
+    },
+    {
+      "id": "npc_windwood_leo",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 289738,
+      "bytes": 232453,
+      "sha256": "62a423768561d3b4efe9b02cee8134a8cb82da05cf3214bdba7ebcce6bdb58b7"
+    },
+    {
+      "id": "npc_silvermoon_lina",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 311135,
+      "bytes": 177196,
+      "sha256": "ef228132ece2bd8049b1ccb74c5b065826d7ef65d5e1d8efac9ae7a5f93225fd"
+    },
+    {
+      "id": "npc_silvermoon_owen",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 307630,
+      "bytes": 174150,
+      "sha256": "69dbd5c5168e3d7e43792afce78cd7eb43e0dd6e40589680ea5e748f8734f5b4"
+    },
+    {
+      "id": "npc_silvermoon_philis",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 302165,
+      "bytes": 179895,
+      "sha256": "775679756a491781c5e7a811f033cde70c95e8285bd3d20dc67b5e86674f7253"
+    },
+    {
+      "id": "npc_silvermoon_jimmy",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 304379,
+      "bytes": 180689,
+      "sha256": "84578a561258d8c6ddd07b244db2e26304d65692322195c53559f3c762b593ee"
+    },
+    {
+      "id": "npc_silvermoon_grey",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 296783,
+      "bytes": 204934,
+      "sha256": "70d7f28f04ae7645ac399fb42262f920297c052c65e9f7f28af81301c1826e71"
+    },
+    {
+      "id": "npc_silvermoon_nata",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 310247,
+      "bytes": 151762,
+      "sha256": "4790a8d3e96e061da286284b494634581c7f6baadec643d9407a7caaff2e72f1"
+    },
+    {
+      "id": "folk_silvermoon_anna",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 310277,
+      "bytes": 174751,
+      "sha256": "3b6dbe67e489c5ae392c292c5e9165b98fbea1ed283ecfd851987531d8663f31"
+    },
+    {
+      "id": "folk_silvermoon_tim",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 23,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 329616,
+      "bytes": 109458,
+      "sha256": "fd67b483cebd3c51a4f5ade1905a1e0f4fec699b8353d3284363e7c3c9ba1e5a"
+    },
+    {
+      "id": "folk_silvermoon_rex",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 312269,
+      "bytes": 159812,
+      "sha256": "4416af6a2a4a4d7dbc9b03b1d8edf4f9c975daa108fb1e9a66bf636322d5ecc3"
+    },
+    {
+      "id": "folk_silvermoon_mori",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 282628,
+      "bytes": 221118,
+      "sha256": "e398f15c535df798b02c6da7be6aea36db4b98c0207deb442ec8797f1d700736"
+    },
+    {
+      "id": "folk_silvermoon_finn",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 294087,
+      "bytes": 179952,
+      "sha256": "cdb837c9f1cef68319d3e4ed1bdbdc7e0dd45612d3221fcfe68568783933816a"
+    },
+    {
+      "id": "folk_silvermoon_bruno",
+      "pass": true,
+      "size": [
+        2112,
+        170
+      ],
+      "frames": 12,
+      "minimumMargin": 21,
+      "bottomRange": [
+        147,
+        147
+      ],
+      "transparentPixels": 300529,
+      "bytes": 201480,
+      "sha256": "8b0604f26fb2869ff94f0e5ebf6ca61a44145b8ff17c24cf2cdf218e2f3e9d07"
+    },
+    {
+      "id": "pet_shiba",
+      "pass": true,
+      "size": [
+        1408,
+        176
+      ],
+      "frames": 8,
+      "minimumMargin": 14,
+      "bottomRange": [
+        148,
+        148
+      ],
+      "transparentPixels": 180387,
+      "bytes": 230640,
+      "sha256": "1fbf682d1cde8ce7fc06b489b6d9268c8e5af15ce0950641614a77164f4a600b"
+    },
+    {
+      "id": "pet_baby_dragon",
+      "pass": true,
+      "size": [
+        1840,
+        230
+      ],
+      "frames": 8,
+      "minimumMargin": 19,
+      "bottomRange": [
+        193,
+        193
+      ],
+      "transparentPixels": 353127,
+      "bytes": 221899,
+      "sha256": "307820d9438273014f21583b4ad51fc8981c368bbfef0ee06bd490962b1ab007"
+    },
+    {
+      "id": "item_red_potion",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6216,
+      "bytes": 10884,
+      "sha256": "b428fd6d13a2ddc9f61a8d449c92b030247e8fccb1176c1ddfe8b8759ed49ebc"
+    },
+    {
+      "id": "item_blue_potion",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6426,
+      "bytes": 10066,
+      "sha256": "0792f531396966d9b44c9df5671c77d21c5227205894fffd7dd96e155fdeaceb"
+    },
+    {
+      "id": "item_green_potion",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6194,
+      "bytes": 11451,
+      "sha256": "b320b2d6420c679311795fbd85d239b42a91c9702f2d667824c13057b5938951"
+    },
+    {
+      "id": "item_brave_potion",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6246,
+      "bytes": 11188,
+      "sha256": "20253151f6d469e8c31ab81cff51bd67cd1c9eed0ab6e7ba66423310cf03253b"
+    },
+    {
+      "id": "item_elf_cookie",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 4592,
+      "bytes": 17085,
+      "sha256": "c4ac2a7764ccb18108f36b45718e7e236f0130031a4d1527afaa6695a17b3475"
+    },
+    {
+      "id": "item_careful_potion",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6989,
+      "bytes": 8468,
+      "sha256": "a5fa03b70f6b03e3a98cc4fdcd538bf2f0137fc68728d30d6d98e851e886f161"
+    },
+    {
+      "id": "item_recall_scroll",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        84,
+        84
+      ],
+      "transparentPixels": 5447,
+      "bytes": 14072,
+      "sha256": "6b32af8c425a94ab574388714733b442bb6a1defe45cae009d11bc40d8e2471f"
+    },
+    {
+      "id": "item_scroll_weapon",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6202,
+      "bytes": 11417,
+      "sha256": "b50fd4bfcf05ac2b41ead28ed5163c1acf49e691f93032edb94518358324b312"
+    },
+    {
+      "id": "item_scroll_armor",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5347,
+      "bytes": 14137,
+      "sha256": "82e8acb6d078ac5a5616800794077c1f2834b01176967bd8a38b4ed3661799c8"
+    },
+    {
+      "id": "item_scroll_weapon_bless",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5772,
+      "bytes": 13168,
+      "sha256": "7f9127efaaaf48e516e3f7eb6e93e98fac5d888c98318265e2e94a6d960604cc"
+    },
+    {
+      "id": "item_scroll_armor_bless",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5254,
+      "bytes": 14846,
+      "sha256": "590c62830818d513b0e0f1b57e0ad79fafaca5b3cacfe6a7e13d7045d1fad588"
+    },
+    {
+      "id": "item_scroll_antibreak",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5378,
+      "bytes": 14328,
+      "sha256": "a624ffcafb20543c5dcfc7f171552bdfdd4db1a8db8113c8e953e23923e179bc"
+    },
+    {
+      "id": "item_exp_scroll_15",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        87,
+        87
+      ],
+      "transparentPixels": 5558,
+      "bytes": 13584,
+      "sha256": "bc68277e473680737c3b9873f4c17b01b61bf012ace6345437a608119a269073"
+    },
+    {
+      "id": "item_exp_scroll_20",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 5826,
+      "bytes": 12643,
+      "sha256": "4b642806a2a38a8d4072645c45ecdfaa932b4bf22ee99d3b233a4f40664ab130"
+    },
+    {
+      "id": "item_exp_scroll_25",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5478,
+      "bytes": 13890,
+      "sha256": "f96a24dedafe1832dc328a5c68d65f30a2462f69cf6866c0e2f1aee71d13dbd1"
+    },
+    {
+      "id": "item_reroll_stone",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6000,
+      "bytes": 12027,
+      "sha256": "2ccf794c18ff7517340608e1bcd0cc5413dcd74424ee121613dd13c68c772c88"
+    },
+    {
+      "id": "item_skillbook",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5338,
+      "bytes": 13612,
+      "sha256": "f4d26b44f0ceee94518c6a5804a595240a62ee14c50a60fdc9af8f067963415b"
+    },
+    {
+      "id": "item_mat_hide",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        80,
+        80
+      ],
+      "transparentPixels": 6057,
+      "bytes": 11657,
+      "sha256": "ee8e0e333d55be3760f52d264af193835880ff095d78afb5803125d38f7d5a1d"
+    },
+    {
+      "id": "item_mat_iron",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        84,
+        84
+      ],
+      "transparentPixels": 5223,
+      "bytes": 14090,
+      "sha256": "8b61f7e719f3cb9f1fb1a8dd3b56c5e1cdb5bc6fa84f0454779fedf6c5fd495d"
+    },
+    {
+      "id": "item_mat_crystal",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5976,
+      "bytes": 12207,
+      "sha256": "82d15b71483470bccfbe1e17dc8a092d3d890fdb9480caf88b30e6600e03a431"
+    },
+    {
+      "id": "item_mat_feather",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6735,
+      "bytes": 9268,
+      "sha256": "c5dfe2a04739904767a697a164783c975899fa233b52a8bc310c4d1ace5e44c0"
+    },
+    {
+      "id": "item_mat_scale",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5613,
+      "bytes": 13197,
+      "sha256": "55cac4fb275390d8034be9d5dde9fa7a40814cb68a2bfbe8203783838499f3e9"
+    },
+    {
+      "id": "item_gold_coin",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        87,
+        87
+      ],
+      "transparentPixels": 4231,
+      "bytes": 18083,
+      "sha256": "e99bad5c3c95bcda8de1f681d3025fd70ec65116e395127d244f5575f1fb0928"
+    },
+    {
+      "id": "item_diamond",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        78,
+        78
+      ],
+      "transparentPixels": 6220,
+      "bytes": 10545,
+      "sha256": "be3a1a49cf107ce44932bf2c7c6185473cb8807775587c108b96739c9c3b9b7a"
+    },
+    {
+      "id": "skill_00_bash",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        87,
+        87
+      ],
+      "transparentPixels": 3139,
+      "bytes": 20993,
+      "sha256": "24521613379ea4ae7b8b9c0ba1ed337fc37b0cf688c0994c29a9339290ed8f7e"
+    },
+    {
+      "id": "skill_01_tough_armor",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 4434,
+      "bytes": 16824,
+      "sha256": "92a3b4021608aead6d5e6cbd817f08af6d39f2076c1d60674f57b52b7c3a0649"
+    },
+    {
+      "id": "skill_02_berserk",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 4765,
+      "bytes": 16798,
+      "sha256": "26ce8274da90b3097c2e8daa9eb4914b20fe35bab04fee76980c5350336c6663"
+    },
+    {
+      "id": "skill_03_stun_smash",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5296,
+      "bytes": 14898,
+      "sha256": "a06981275a692fc1ea7646b570c00c3ee145404ed03e2ab84f889cb9f0c35b7f"
+    },
+    {
+      "id": "skill_04_whirlwind",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 5278,
+      "bytes": 15451,
+      "sha256": "06245bfaee2cde7c1e160a5d64e4e78b3c81bb6576a8aab804a5719ba691deb9"
+    },
+    {
+      "id": "skill_05_stand_fast",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        83,
+        83
+      ],
+      "transparentPixels": 5338,
+      "bytes": 14458,
+      "sha256": "9a9fe6ae8c05f1ac6da85c92c7c45ea833b6f3dbe0bfe812f9bab4f639434da3"
+    },
+    {
+      "id": "skill_06_triple_arrow",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        74,
+        74
+      ],
+      "transparentPixels": 6968,
+      "bytes": 9066,
+      "sha256": "3e94e83fcb88582593164b8fdd57f68314a3c170231cfb4f156820f918b1dfbb"
+    },
+    {
+      "id": "skill_07_wind_dash",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 3026,
+      "bytes": 21844,
+      "sha256": "6da5d5d5ba6104a814f34fa5a135abdeeb2d25f4ad758bef90901e3e60f8dc79"
+    },
+    {
+      "id": "skill_08_fire_arrow",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        87,
+        87
+      ],
+      "transparentPixels": 6995,
+      "bytes": 8871,
+      "sha256": "e7d0708972774101949e574011ce0aa397d8f4fdcaa13a54c694f7caad74d029"
+    },
+    {
+      "id": "skill_09_earth_barrier",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        80,
+        80
+      ],
+      "transparentPixels": 5817,
+      "bytes": 12927,
+      "sha256": "cc2be234300ca28a621449063da6ef9f42adc0b37c69073ea59e64457322e127"
+    },
+    {
+      "id": "skill_10_frost_arrow",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        86,
+        86
+      ],
+      "transparentPixels": 6950,
+      "bytes": 8661,
+      "sha256": "fb0c0b324661abd50abb3e9fa57ff414952dbf42594f3b6d1b11feb8592093af"
+    },
+    {
+      "id": "skill_11_arrow_rain",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 3135,
+      "bytes": 20949,
+      "sha256": "ca887884e99f659734cd977e7df5e78f3cbebe48b107028e1e973318d353bf35"
+    },
+    {
+      "id": "skill_12_life_spring",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5521,
+      "bytes": 14292,
+      "sha256": "44052d964e70d0050e88f104ff028dc2bb71bccf5c47bf4a54a5cfb21557e6a8"
+    },
+    {
+      "id": "skill_13_heal",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 3135,
+      "bytes": 21327,
+      "sha256": "9d467e34168b2fce0f325f51f133f52df74e8d339ac43cc255d8c11cff77656b"
+    },
+    {
+      "id": "buff_haste_green",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 5570,
+      "bytes": 13649,
+      "sha256": "095332ff5c708e7e0cea794113192ad3ebfabfd253b2fe4be3eae9158fcb79e6"
+    },
+    {
+      "id": "buff_bless",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        86,
+        86
+      ],
+      "transparentPixels": 5922,
+      "bytes": 12496,
+      "sha256": "ab196e654214ebd76f8a2833013d5e0c344f33883c2b76e23d5ed5f2c2312c99"
+    },
+    {
+      "id": "buff_exp_15",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 5256,
+      "bytes": 15069,
+      "sha256": "996f8aa3aa4b1601c48687970afb78df85976602524bfefb5f09e0702a8d8e65"
+    },
+    {
+      "id": "buff_exp_20",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5773,
+      "bytes": 12873,
+      "sha256": "5f0a23eca776cfd2f4dad8e42d5ba45c788fc286e767e674807b0355954e356a"
+    },
+    {
+      "id": "buff_exp_25",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 5707,
+      "bytes": 13201,
+      "sha256": "741468d8a17b460896fb034989d2a5f0fdf8aaf01e3de226c6276cc68b06a6cf"
+    },
+    {
+      "id": "buff_class_knight",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6439,
+      "bytes": 10620,
+      "sha256": "9b146e9970da1d2f7fbffb98b0c9235eb452b52c5e30f4ccffcea86775a5b017"
+    },
+    {
+      "id": "buff_class_elf",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        85,
+        85
+      ],
+      "transparentPixels": 4703,
+      "bytes": 16717,
+      "sha256": "5c33bc29cb2ee92f67e86dc985c3993b10c3c7df313d944337e2ab7ce49d1422"
+    },
+    {
+      "id": "buff_class_mage",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6799,
+      "bytes": 9287,
+      "sha256": "6a402cf13f2ae6ac929648220d5ab35ff86ab95cfb058acc33772180382e27a1"
+    },
+    {
+      "id": "ui_frame_white",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 7645,
+      "bytes": 6451,
+      "sha256": "7cae4e4385ff1e017043db6e18bb90e124fe69c636f92fe3136c1ff688f3d378"
+    },
+    {
+      "id": "ui_frame_green",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        86,
+        86
+      ],
+      "transparentPixels": 7375,
+      "bytes": 7365,
+      "sha256": "3129730574ef62fa54d6f8a5dda5e31e88d9dc4aede1accc472637fe9c35e0bb"
+    },
+    {
+      "id": "ui_frame_blue",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        87,
+        87
+      ],
+      "transparentPixels": 7368,
+      "bytes": 7663,
+      "sha256": "73c1b454fb9c27e4abd022c9f23dbf57b06626f80f76f03b6e1e8468ece85b0c"
+    },
+    {
+      "id": "ui_frame_red",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 7362,
+      "bytes": 7452,
+      "sha256": "1a6721d69284b48f1a5627b7dd514adcf98a289676e85a1bd08106b5371bd1ef"
+    },
+    {
+      "id": "ui_frame_purple",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 7425,
+      "bytes": 7306,
+      "sha256": "4dc4de8ddf46372c2a3db669fc88edc259e9f73f08173a2794cfc14d0934cecf"
+    },
+    {
+      "id": "ui_frame_gold",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6451,
+      "bytes": 9019,
+      "sha256": "1e913b585fa40d2cee82ca20ed9a6e501ce61a0b0293cf596c8b3ff3b4d4b210"
+    },
+    {
+      "id": "ui_hotbar_slot",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 3041,
+      "bytes": 15788,
+      "sha256": "520fd3da4f77bef42c45465d66fb53ed1bcc4e903b61536faf7c910c0f84f29d"
+    },
+    {
+      "id": "ui_icon_mall",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 4685,
+      "bytes": 16563,
+      "sha256": "46e5027072c14a3f7bd8c289238ad6003b5be523a037780207524583ae8a4b38"
+    },
+    {
+      "id": "ui_icon_craft",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6058,
+      "bytes": 11819,
+      "sha256": "2df45032d45c5514ec5886bfc841dd438c0334c8cf15f6ac9285b669d8532c5a"
+    },
+    {
+      "id": "ui_counterattack",
+      "pass": true,
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 11,
+      "bottomRange": [
+        117,
+        117
+      ],
+      "transparentPixels": 11840,
+      "bytes": 16802,
+      "sha256": "b62b2ed7bc0e09c69867734426b681f6cf348da5244e8b98a738990eaeb3aed9"
+    },
+    {
+      "id": "ui_quest_bang",
+      "pass": true,
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "minimumMargin": 5,
+      "bottomRange": [
+        59,
+        59
+      ],
+      "transparentPixels": 3475,
+      "bytes": 2607,
+      "sha256": "d0e882b2b3781f83b838d9d82f2dfe4bb003802f1d209bc50276d17cead02b27"
+    },
+    {
+      "id": "ui_diamond_hud",
+      "pass": true,
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "minimumMargin": 2,
+      "bottomRange": [
+        28,
+        28
+      ],
+      "transparentPixels": 604,
+      "bytes": 1785,
+      "sha256": "febc030d0da14e6eca62c0db5e33d738d772a23a92909b163fd68ff9b726626e"
+    },
+    {
+      "id": "ui_gold_hud",
+      "pass": true,
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "minimumMargin": 3,
+      "bottomRange": [
+        29,
+        29
+      ],
+      "transparentPixels": 467,
+      "bytes": 2297,
+      "sha256": "fbf4114a2e96a05d47caa0dbd4744488ffa6b88d9e5a00803f5b7a44a6a8cf97"
+    },
+    {
+      "id": "tile_grass_treebase",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 696570,
+      "sha256": "25049218546de56f50bfbc225031df9fa64711b062d955c15e9e2b0508126de9"
+    },
+    {
+      "id": "tile_water",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 594671,
+      "sha256": "d4108b91deb69107cf88849e95cd2feece92a33923cd7d74bc27961a3488c173"
+    },
+    {
+      "id": "tile_forest_floor",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 631010,
+      "sha256": "e6d254138526870be4d3078edfa70a710d7036ae3601d45a7f36e8abc779a32e"
+    },
+    {
+      "id": "tile_ruin_stone",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 595578,
+      "sha256": "d9e2afd047ebcebbf760b58a01daadf0ed99497e2566e50ffaacc036677493b4"
+    },
+    {
+      "id": "tile_rock_ground",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 541969,
+      "sha256": "b23275ca68d27d476bfe989b6a61c9410ccfa8c5abf923502eaf7d2e3a9bd18e"
+    },
+    {
+      "id": "tile_sand",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 663603,
+      "sha256": "456ca8374dbd13a7b8dc67a89c879d287ebc34dd420e94a50a9fda6936bcaccc"
+    },
+    {
+      "id": "tile_snow",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 424888,
+      "sha256": "f77012a76b6e1b4b2bbff0ed5de44ea57579b56443b17b7385666d8a1cbe25aa"
+    },
+    {
+      "id": "tile_swamp",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 644789,
+      "sha256": "2ca56677fac3332f5c01b1d4c3b1b7942a7854d9b111765aad5cd0ec36465765"
+    },
+    {
+      "id": "tile_volcanic",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 609153,
+      "sha256": "3634aa4d18dd50477a149c538db7b457781bd0e66acec8185f477e0f8020269f"
+    },
+    {
+      "id": "tile_lava",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 768799,
+      "sha256": "a8c4756b7ba174a2f93c6941816c0b82376b1184c9b30f29480c1eca2fdfdd32"
+    },
+    {
+      "id": "tile_dry_grass",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 692909,
+      "sha256": "da5c2db71a4e61ffcd6ed1ef296c0b32ce10b47595d58c8ff0b03f578508d6f9"
+    },
+    {
+      "id": "tile_stairs_down",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 620139,
+      "sha256": "bc03f2322acf9bb350c3607586e4ca847be2dba63b0603bf8f4d75cf5fc42766"
+    },
+    {
+      "id": "tile_stairs_up",
+      "pass": true,
+      "size": [
+        1024,
+        256
+      ],
+      "frames": 4,
+      "minimumMargin": 0,
+      "bottomRange": [
+        256,
+        256
+      ],
+      "transparentPixels": 0,
+      "bytes": 665454,
+      "sha256": "559e7640415522a2a29271c6fd5ba52fa693810af0f0d40334ef823bba274dc4"
+    },
+    {
+      "id": "bld_windwood_shop",
+      "pass": true,
+      "size": [
+        152,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 6,
+      "bottomRange": [
+        122,
+        122
+      ],
+      "transparentPixels": 9498,
+      "bytes": 34872,
+      "sha256": "550ec3ac034f2f23aea2f0548bcb2d55a7dfff971d6c5d58cfcaeef91011d99e"
+    },
+    {
+      "id": "bld_windwood_smith",
+      "pass": true,
+      "size": [
+        152,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 6,
+      "bottomRange": [
+        122,
+        122
+      ],
+      "transparentPixels": 9484,
+      "bytes": 35406,
+      "sha256": "d82aec06dffee050fc97cea28c83dcdd1f2bab8eaa62190bece93aa81be17c3b"
+    },
+    {
+      "id": "bld_windwood_magic",
+      "pass": true,
+      "size": [
+        152,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 6,
+      "bottomRange": [
+        122,
+        122
+      ],
+      "transparentPixels": 11459,
+      "bytes": 28938,
+      "sha256": "d1f61097c836796285c82a581694eed5f5aff302d69f0e5ee1e84d17badff2f9"
+    },
+    {
+      "id": "bld_windwood_warehouse",
+      "pass": true,
+      "size": [
+        152,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 6,
+      "bottomRange": [
+        122,
+        122
+      ],
+      "transparentPixels": 11462,
+      "bytes": 27216,
+      "sha256": "2b33020c9abbc77cae7278e55942ee4477a2f1240b83715c877f575d8c5deccd"
+    },
+    {
+      "id": "bld_windwood_temple",
+      "pass": true,
+      "size": [
+        216,
+        220
+      ],
+      "frames": 1,
+      "minimumMargin": 6,
+      "bottomRange": [
+        214,
+        214
+      ],
+      "transparentPixels": 26784,
+      "bytes": 72822,
+      "sha256": "f479a5872cd1dd550fb1743a284077b9c594bc13501f29ee9f33355f8b2d740b"
+    },
+    {
+      "id": "prop_tree_forest_oak",
+      "pass": true,
+      "size": [
+        96,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        120,
+        120
+      ],
+      "transparentPixels": 8397,
+      "bytes": 13116,
+      "sha256": "82bb0b7d88db8ad97a13d5014c821c90b3f9355b1551bdf3404c923e95bc6d2d"
+    },
+    {
+      "id": "prop_tree_spruce",
+      "pass": true,
+      "size": [
+        96,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        120,
+        120
+      ],
+      "transparentPixels": 8482,
+      "bytes": 14002,
+      "sha256": "22b7a850dd302ec921bec03f10f8046ffef87e45f8e0b88c2088931fedf63360"
+    },
+    {
+      "id": "prop_tree_snow_spruce",
+      "pass": true,
+      "size": [
+        96,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        120,
+        120
+      ],
+      "transparentPixels": 8302,
+      "bytes": 15373,
+      "sha256": "640a7b9165b9a75b801bc92042aee508e6b291b3c7d2526bb49848e413b457a4"
+    },
+    {
+      "id": "prop_tree_willow",
+      "pass": true,
+      "size": [
+        96,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        120,
+        120
+      ],
+      "transparentPixels": 8281,
+      "bytes": 15770,
+      "sha256": "a63e0bc69f4b10565dd081b76518b4a62e66a70e9436d886eee606f8e6a824f9"
+    },
+    {
+      "id": "prop_tree_desert",
+      "pass": true,
+      "size": [
+        96,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        120,
+        120
+      ],
+      "transparentPixels": 8158,
+      "bytes": 16182,
+      "sha256": "ac5e43182b959b0a6bfaa8944a00e5e9993cbb7c6d3390c38e7da526a8619788"
+    },
+    {
+      "id": "prop_tree_charred",
+      "pass": true,
+      "size": [
+        96,
+        128
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        120,
+        120
+      ],
+      "transparentPixels": 9960,
+      "bytes": 9143,
+      "sha256": "32c3a2b3b236c6309cd5b328180e257ce495dcfcb287f49b9e12f4b35fe853f1"
+    },
+    {
+      "id": "prop_rock_grass",
+      "pass": true,
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "minimumMargin": 5,
+      "bottomRange": [
+        52,
+        52
+      ],
+      "transparentPixels": 2521,
+      "bytes": 5951,
+      "sha256": "a14dbb609a3293b41ec61ed4454a94ca0b830185e54481ead37d1e16d92d9c30"
+    },
+    {
+      "id": "prop_rock_desert",
+      "pass": true,
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "minimumMargin": 5,
+      "bottomRange": [
+        54,
+        54
+      ],
+      "transparentPixels": 2356,
+      "bytes": 6611,
+      "sha256": "3f4d9f5a196a295c9b19620559b81661d26603c6e97b0a77fad5f598f0da4f5b"
+    },
+    {
+      "id": "prop_rock_snow",
+      "pass": true,
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "minimumMargin": 5,
+      "bottomRange": [
+        52,
+        52
+      ],
+      "transparentPixels": 2543,
+      "bytes": 5789,
+      "sha256": "7ff72294d3bcd211a22853d4c8d0ca853bb0e138727d517384663c7428a7862a"
+    },
+    {
+      "id": "prop_rock_volcanic",
+      "pass": true,
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "minimumMargin": 5,
+      "bottomRange": [
+        58,
+        58
+      ],
+      "transparentPixels": 2157,
+      "bytes": 6651,
+      "sha256": "fc43d9fbd68e852ee5754229c41a34ad71a458cf46a1a90f5f98687451fe3147"
+    },
+    {
+      "id": "prop_flowerbed",
+      "pass": true,
+      "size": [
+        64,
+        72
+      ],
+      "frames": 1,
+      "minimumMargin": 4,
+      "bottomRange": [
+        68,
+        68
+      ],
+      "transparentPixels": 3232,
+      "bytes": 5388,
+      "sha256": "54884c30ecb47f46cb22e49d4281ab52d8190fac578634ba9ca912bb36c62382"
+    },
+    {
+      "id": "prop_bench",
+      "pass": true,
+      "size": [
+        64,
+        72
+      ],
+      "frames": 1,
+      "minimumMargin": 4,
+      "bottomRange": [
+        68,
+        68
+      ],
+      "transparentPixels": 3228,
+      "bytes": 5579,
+      "sha256": "eba3e1517969836f9edf559aeaf91ae3d7b443accac68587d83e2679b2406c28"
+    },
+    {
+      "id": "prop_flag_blue",
+      "pass": true,
+      "size": [
+        64,
+        72
+      ],
+      "frames": 1,
+      "minimumMargin": 4,
+      "bottomRange": [
+        68,
+        68
+      ],
+      "transparentPixels": 4023,
+      "bytes": 2548,
+      "sha256": "f8c0dd8ce33112b34cda1b315988183f54a8e4c59cb5624d41bf441352fae274"
+    },
+    {
+      "id": "prop_flag_red",
+      "pass": true,
+      "size": [
+        64,
+        72
+      ],
+      "frames": 1,
+      "minimumMargin": 4,
+      "bottomRange": [
+        68,
+        68
+      ],
+      "transparentPixels": 3838,
+      "bytes": 3267,
+      "sha256": "23a533a5acab14f106203ff59fa50293811de74b7e5ccefb3ba3dbd4d953fba5"
+    },
+    {
+      "id": "prop_teleporter",
+      "pass": true,
+      "size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "minimumMargin": 8,
+      "bottomRange": [
+        88,
+        88
+      ],
+      "transparentPixels": 6056,
+      "bytes": 12090,
+      "sha256": "1ee645cfec073a58e46174e0406fe4039b6b19ff4b3f76a6960112cc050e8720"
+    },
+    {
+      "id": "prop_fence_h",
+      "pass": true,
+      "size": [
+        64,
+        72
+      ],
+      "frames": 1,
+      "minimumMargin": 4,
+      "bottomRange": [
+        68,
+        68
+      ],
+      "transparentPixels": 3686,
+      "bytes": 3899,
+      "sha256": "c82d6b658eda6b099ecbce976206e023ada963c605c42e028a774a02e7482af7"
+    },
+    {
+      "id": "prop_fence_post",
+      "pass": true,
+      "size": [
+        64,
+        72
+      ],
+      "frames": 1,
+      "minimumMargin": 4,
+      "bottomRange": [
+        68,
+        68
+      ],
+      "transparentPixels": 3900,
+      "bytes": 2890,
+      "sha256": "201afe41c4706eafe36d35cea28458f30b3963474c0d343631238527d3005099"
+    },
+    {
+      "id": "cave_demon",
+      "pass": true,
+      "size": [
+        300,
+        170
+      ],
+      "frames": 1,
+      "minimumMargin": 9,
+      "bottomRange": [
+        150,
+        150
+      ],
+      "transparentPixels": 25369,
+      "bytes": 83074,
+      "sha256": "fcca93821bae60f5e8f867142b7af93baa421f0d577ac64ed9508c90c335f36e"
+    }
+  ],
+  "animations": [
+    {
+      "id": "mon_treant_idle",
+      "frames": 16,
+      "bytes": 654053
+    },
+    {
+      "id": "mon_treant_walk",
+      "frames": 32,
+      "bytes": 1250806
+    },
+    {
+      "id": "mon_treant_attack",
+      "frames": 24,
+      "bytes": 954106
+    },
+    {
+      "id": "mon_treant_hit",
+      "frames": 8,
+      "bytes": 320149
+    },
+    {
+      "id": "mon_treant_death",
+      "frames": 24,
+      "bytes": 912613
+    },
+    {
+      "id": "mon_poison_spider_idle",
+      "frames": 16,
+      "bytes": 633800
+    },
+    {
+      "id": "mon_poison_spider_walk",
+      "frames": 32,
+      "bytes": 1254679
+    },
+    {
+      "id": "mon_poison_spider_attack",
+      "frames": 24,
+      "bytes": 957198
+    },
+    {
+      "id": "mon_poison_spider_hit",
+      "frames": 8,
+      "bytes": 322328
+    },
+    {
+      "id": "mon_poison_spider_death",
+      "frames": 24,
+      "bytes": 921970
+    },
+    {
+      "id": "mon_werewolf_idle",
+      "frames": 16,
+      "bytes": 607079
+    },
+    {
+      "id": "mon_werewolf_walk",
+      "frames": 32,
+      "bytes": 1207249
+    },
+    {
+      "id": "mon_werewolf_attack",
+      "frames": 24,
+      "bytes": 918446
+    },
+    {
+      "id": "mon_werewolf_hit",
+      "frames": 8,
+      "bytes": 303055
+    },
+    {
+      "id": "mon_werewolf_death",
+      "frames": 24,
+      "bytes": 896057
+    },
+    {
+      "id": "mon_swamp_slime_idle",
+      "frames": 16,
+      "bytes": 656380
+    },
+    {
+      "id": "mon_swamp_slime_walk",
+      "frames": 32,
+      "bytes": 1290743
+    },
+    {
+      "id": "mon_swamp_slime_attack",
+      "frames": 24,
+      "bytes": 956650
+    },
+    {
+      "id": "mon_swamp_slime_hit",
+      "frames": 8,
+      "bytes": 329516
+    },
+    {
+      "id": "mon_swamp_slime_death",
+      "frames": 24,
+      "bytes": 927794
+    },
+    {
+      "id": "mon_lizardman_idle",
+      "frames": 16,
+      "bytes": 614840
+    },
+    {
+      "id": "mon_lizardman_walk",
+      "frames": 32,
+      "bytes": 1232215
+    },
+    {
+      "id": "mon_lizardman_attack",
+      "frames": 24,
+      "bytes": 913579
+    },
+    {
+      "id": "mon_lizardman_hit",
+      "frames": 8,
+      "bytes": 307145
+    },
+    {
+      "id": "mon_lizardman_death",
+      "frames": 24,
+      "bytes": 903710
+    },
+    {
+      "id": "mon_rotwood_treant_idle",
+      "frames": 16,
+      "bytes": 630227
+    },
+    {
+      "id": "mon_rotwood_treant_walk",
+      "frames": 32,
+      "bytes": 1242183
+    },
+    {
+      "id": "mon_rotwood_treant_attack",
+      "frames": 24,
+      "bytes": 947265
+    },
+    {
+      "id": "mon_rotwood_treant_hit",
+      "frames": 8,
+      "bytes": 314011
+    },
+    {
+      "id": "mon_rotwood_treant_death",
+      "frames": 24,
+      "bytes": 918598
+    },
+    {
+      "id": "mon_desert_scorpion_idle",
+      "frames": 16,
+      "bytes": 631326
+    },
+    {
+      "id": "mon_desert_scorpion_walk",
+      "frames": 32,
+      "bytes": 1256617
+    },
+    {
+      "id": "mon_desert_scorpion_attack",
+      "frames": 24,
+      "bytes": 946243
+    },
+    {
+      "id": "mon_desert_scorpion_hit",
+      "frames": 8,
+      "bytes": 320699
+    },
+    {
+      "id": "mon_desert_scorpion_death",
+      "frames": 24,
+      "bytes": 928044
+    },
+    {
+      "id": "mon_dune_wolf_idle",
+      "frames": 16,
+      "bytes": 616608
+    },
+    {
+      "id": "mon_dune_wolf_walk",
+      "frames": 32,
+      "bytes": 1212986
+    },
+    {
+      "id": "mon_dune_wolf_attack",
+      "frames": 24,
+      "bytes": 917863
+    },
+    {
+      "id": "mon_dune_wolf_hit",
+      "frames": 8,
+      "bytes": 307684
+    },
+    {
+      "id": "mon_dune_wolf_death",
+      "frames": 24,
+      "bytes": 904901
+    },
+    {
+      "id": "mon_orc_chief_idle",
+      "frames": 16,
+      "bytes": 634512
+    },
+    {
+      "id": "mon_orc_chief_walk",
+      "frames": 32,
+      "bytes": 1265316
+    },
+    {
+      "id": "mon_orc_chief_attack",
+      "frames": 24,
+      "bytes": 928698
+    },
+    {
+      "id": "mon_orc_chief_hit",
+      "frames": 8,
+      "bytes": 319900
+    },
+    {
+      "id": "mon_orc_chief_death",
+      "frames": 24,
+      "bytes": 938820
+    },
+    {
+      "id": "mon_ice_wolf_idle",
+      "frames": 16,
+      "bytes": 611482
+    },
+    {
+      "id": "mon_ice_wolf_walk",
+      "frames": 32,
+      "bytes": 1218314
+    },
+    {
+      "id": "mon_ice_wolf_attack",
+      "frames": 24,
+      "bytes": 918385
+    },
+    {
+      "id": "mon_ice_wolf_hit",
+      "frames": 8,
+      "bytes": 306237
+    },
+    {
+      "id": "mon_ice_wolf_death",
+      "frames": 24,
+      "bytes": 903182
+    },
+    {
+      "id": "mon_ice_golem_idle",
+      "frames": 16,
+      "bytes": 641185
+    },
+    {
+      "id": "mon_ice_golem_walk",
+      "frames": 32,
+      "bytes": 1282264
+    },
+    {
+      "id": "mon_ice_golem_attack",
+      "frames": 24,
+      "bytes": 977352
+    },
+    {
+      "id": "mon_ice_golem_hit",
+      "frames": 8,
+      "bytes": 332112
+    },
+    {
+      "id": "mon_ice_golem_death",
+      "frames": 24,
+      "bytes": 949892
+    },
+    {
+      "id": "mon_flame_slime_idle",
+      "frames": 16,
+      "bytes": 653858
+    },
+    {
+      "id": "mon_flame_slime_walk",
+      "frames": 32,
+      "bytes": 1304103
+    },
+    {
+      "id": "mon_flame_slime_attack",
+      "frames": 24,
+      "bytes": 975775
+    },
+    {
+      "id": "mon_flame_slime_hit",
+      "frames": 8,
+      "bytes": 327734
+    },
+    {
+      "id": "mon_flame_slime_death",
+      "frames": 24,
+      "bytes": 955995
+    },
+    {
+      "id": "mon_hellhound_idle",
+      "frames": 16,
+      "bytes": 602685
+    },
+    {
+      "id": "mon_hellhound_walk",
+      "frames": 32,
+      "bytes": 1192612
+    },
+    {
+      "id": "mon_hellhound_attack",
+      "frames": 24,
+      "bytes": 903233
+    },
+    {
+      "id": "mon_hellhound_hit",
+      "frames": 8,
+      "bytes": 303042
+    },
+    {
+      "id": "mon_hellhound_death",
+      "frames": 24,
+      "bytes": 896194
+    },
+    {
+      "id": "mon_flame_demon_idle",
+      "frames": 16,
+      "bytes": 643826
+    },
+    {
+      "id": "mon_flame_demon_walk",
+      "frames": 32,
+      "bytes": 1303238
+    },
+    {
+      "id": "mon_flame_demon_attack",
+      "frames": 24,
+      "bytes": 966820
+    },
+    {
+      "id": "mon_flame_demon_hit",
+      "frames": 8,
+      "bytes": 326128
+    },
+    {
+      "id": "mon_flame_demon_death",
+      "frames": 24,
+      "bytes": 934235
+    },
+    {
+      "id": "mon_gargoyle_idle",
+      "frames": 16,
+      "bytes": 636366
+    },
+    {
+      "id": "mon_gargoyle_walk",
+      "frames": 32,
+      "bytes": 1254496
+    },
+    {
+      "id": "mon_gargoyle_attack",
+      "frames": 24,
+      "bytes": 944411
+    },
+    {
+      "id": "mon_gargoyle_hit",
+      "frames": 8,
+      "bytes": 308903
+    },
+    {
+      "id": "mon_gargoyle_death",
+      "frames": 24,
+      "bytes": 931660
+    },
+    {
+      "id": "boss_snowfield_king_idle",
+      "frames": 16,
+      "bytes": 649457
+    },
+    {
+      "id": "boss_snowfield_king_walk",
+      "frames": 32,
+      "bytes": 1286118
+    },
+    {
+      "id": "boss_snowfield_king_attack",
+      "frames": 24,
+      "bytes": 941407
+    },
+    {
+      "id": "boss_snowfield_king_hit",
+      "frames": 8,
+      "bytes": 323645
+    },
+    {
+      "id": "boss_snowfield_king_death",
+      "frames": 24,
+      "bytes": 937852
+    },
+    {
+      "id": "boss_abyss_lord_idle",
+      "frames": 16,
+      "bytes": 642748
+    },
+    {
+      "id": "boss_abyss_lord_walk",
+      "frames": 32,
+      "bytes": 1261502
+    },
+    {
+      "id": "boss_abyss_lord_attack",
+      "frames": 24,
+      "bytes": 950970
+    },
+    {
+      "id": "boss_abyss_lord_hit",
+      "frames": 8,
+      "bytes": 318969
+    },
+    {
+      "id": "boss_abyss_lord_death",
+      "frames": 24,
+      "bytes": 908728
+    },
+    {
+      "id": "boss_flame_lord_idle",
+      "frames": 16,
+      "bytes": 620188
+    },
+    {
+      "id": "boss_flame_lord_walk",
+      "frames": 32,
+      "bytes": 1329394
+    },
+    {
+      "id": "boss_flame_lord_attack",
+      "frames": 24,
+      "bytes": 993475
+    },
+    {
+      "id": "boss_flame_lord_hit",
+      "frames": 8,
+      "bytes": 332473
+    },
+    {
+      "id": "boss_flame_lord_death",
+      "frames": 24,
+      "bytes": 956276
+    },
+    {
+      "id": "boss_casta_idle",
+      "frames": 16,
+      "bytes": 633101
+    },
+    {
+      "id": "boss_casta_walk",
+      "frames": 32,
+      "bytes": 1276735
+    },
+    {
+      "id": "boss_casta_attack",
+      "frames": 24,
+      "bytes": 965743
+    },
+    {
+      "id": "boss_casta_hit",
+      "frames": 8,
+      "bytes": 317932
+    },
+    {
+      "id": "boss_casta_death",
+      "frames": 24,
+      "bytes": 939364
+    },
+    {
+      "id": "npc_windwood_carlo",
+      "frames": 12,
+      "bytes": 464821
+    },
+    {
+      "id": "npc_windwood_glenn",
+      "frames": 12,
+      "bytes": 460281
+    },
+    {
+      "id": "npc_windwood_sephir",
+      "frames": 12,
+      "bytes": 466759
+    },
+    {
+      "id": "npc_silvermoon_duke",
+      "frames": 12,
+      "bytes": 456028
+    },
+    {
+      "id": "npc_windwood_porter",
+      "frames": 12,
+      "bytes": 454353
+    },
+    {
+      "id": "npc_silvermoon_marian",
+      "frames": 12,
+      "bytes": 459788
+    },
+    {
+      "id": "npc_windwood_erin",
+      "frames": 12,
+      "bytes": 458099
+    },
+    {
+      "id": "npc_silvermoon_lucia",
+      "frames": 12,
+      "bytes": 471092
+    },
+    {
+      "id": "npc_windwood_nova",
+      "frames": 12,
+      "bytes": 476732
+    },
+    {
+      "id": "npc_windwood_leo",
+      "frames": 12,
+      "bytes": 468183
+    },
+    {
+      "id": "npc_silvermoon_lina",
+      "frames": 12,
+      "bytes": 462273
+    },
+    {
+      "id": "npc_silvermoon_owen",
+      "frames": 12,
+      "bytes": 453499
+    },
+    {
+      "id": "npc_silvermoon_philis",
+      "frames": 12,
+      "bytes": 457802
+    },
+    {
+      "id": "npc_silvermoon_jimmy",
+      "frames": 12,
+      "bytes": 458027
+    },
+    {
+      "id": "npc_silvermoon_grey",
+      "frames": 12,
+      "bytes": 463850
+    },
+    {
+      "id": "npc_silvermoon_nata",
+      "frames": 12,
+      "bytes": 451111
+    },
+    {
+      "id": "folk_silvermoon_anna",
+      "frames": 12,
+      "bytes": 455494
+    },
+    {
+      "id": "folk_silvermoon_tim",
+      "frames": 12,
+      "bytes": 442510
+    },
+    {
+      "id": "folk_silvermoon_rex",
+      "frames": 12,
+      "bytes": 454628
+    },
+    {
+      "id": "folk_silvermoon_mori",
+      "frames": 12,
+      "bytes": 461602
+    },
+    {
+      "id": "folk_silvermoon_finn",
+      "frames": 12,
+      "bytes": 454406
+    },
+    {
+      "id": "folk_silvermoon_bruno",
+      "frames": 12,
+      "bytes": 460972
+    },
+    {
+      "id": "pet_shiba",
+      "frames": 8,
+      "bytes": 325956
+    },
+    {
+      "id": "pet_baby_dragon",
+      "frames": 8,
+      "bytes": 303281
+    }
+  ]
+}
