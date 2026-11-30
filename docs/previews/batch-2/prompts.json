@@ -147,7 +147,7 @@
     "id": "boss_flame_lord_idle",
     "assetId": "boss_flame_lord",
     "name": "炎魔王",
-    "prompt": "Use case: stylized-concept. Production asset for Silvermoon Legend, classic Lineage-inspired hand-painted realistic 2D RPG. Natural solid anatomy/proportions, soft upper-left daylight, detailed material rendering, dark-brown subtle contours, no pixel art, no chibi, no vector sticker style. Reference is IDENTITY ONLY: the exact creature 炎魔王. Preserve species, anatomy, colors, gear and proportions. Create a NEW IDLE animation sprite sheet, EXACTLY 4columns x4rows,16fullbodyposes. RowsSOUTH/front,EAST/right,NORTH/back,WEST/left; facingfixedwithineachrow. 4 phases of slow breathing / weight shift, natural loop. Samecreaturescaleinallposes; allpartsandweaponswithincentral60%ofeachcell,large20%emptygutters. Nominalcell256x256,footbaseline216. No text, panels or gridlines. Actual alpha-transparent PNG; no backdrop, checkerboard, ground plane, baked ground/contact shadow, fog fringe, border, watermark or text. Preserve full silhouette, generous empty transparent margins on all sides. ",
+    "prompt": "Edit this exact 4-column 4-row 16-frame flame lord idle spritesheet. Preserve creature, colors, 4 directions front/right/back/left by row. Remove ALL background haze and all floating stray pixels around creatures; completely transparent empty space outside each sharply defined silhouette. No glow halo, shadow, ground or matte. Keep chest fire only INSIDE armor. Four subtly different breathing poses per row, consistent body height and stable foot baseline, exact equal grid with large empty gutters. Full body wings and tail intact. Dark classic hand-painted RPG rendering.",
     "cleanupPrompt": null,
     "revisionPrompt": null
   },
@@ -691,7 +691,7 @@
     "id": "mon_gargoyle_hit",
     "assetId": "mon_gargoyle",
     "name": "石像鬼",
-    "prompt": "Use case: stylized-concept. Production asset for Silvermoon Legend, classic Lineage-inspired hand-painted realistic 2D RPG. Natural solid anatomy/proportions, soft upper-left daylight, detailed material rendering, dark-brown subtle contours, no pixel art, no chibi, no vector sticker style. Reference is IDENTITY ONLY: the exact creature 石像鬼. Preserve species, anatomy, colors, gear and proportions. Create a NEW HIT animation sprite sheet, EXACTLY 2columns x4rows,8fullbodyposes. RowsSOUTH/front,EAST/right,NORTH/back,WEST/left; facingfixedwithineachrow. 2 phases: recoil then regain balance, no blood or wounds. Samecreaturescaleinallposes; allpartsandweaponswithincentral60%ofeachcell,large20%emptygutters. Nominalcell256x256,footbaseline216. No text, panels or gridlines. Actual alpha-transparent PNG; no backdrop, checkerboard, ground plane, baked ground/contact shadow, fog fringe, border, watermark or text. Preserve full silhouette, generous empty transparent margins on all sides. ",
+    "prompt": "Remove ALL white-gray cloud background from this exact gargoyle hit-reaction sheet. Preserve exact 2columns x4rows eight fullbody poses: front/right/back/left, flinch then recovery. Same gray stone gargoyle wings horns tail wrist bands. Clean sharp silhouette and transparent empty space OUTSIDE creature. No ground, NO shadows, NO gray glow halo or fog, NO rectangular matte. Preserve detailed stone muscles, identity and full wings. Equal cells wide transparent gutters; same scale per pose.",
     "cleanupPrompt": null,
     "revisionPrompt": null
   },
@@ -1603,7 +1603,7 @@
     "id": "tile_water",
     "assetId": "tile_water",
     "name": "水面",
-    "prompt": "Use case: stylized-concept. Production asset for Silvermoon Legend, classic Lineage-inspired hand-painted realistic 2D RPG. Natural solid anatomy/proportions, soft upper-left daylight, detailed material rendering, dark-brown subtle contours, no pixel art, no chibi, no vector sticker style. Asset: 水面 (tile_water). Specification: 地磚精靈表，4 格橫向變體，無縫拼接、俯視。河流／湖面，藍水波紋。可行走（遊戲未阻擋）。4 個變體，可略作波浪差異。 參考 docs/reference/tiles_current.png。光照左上。. Pure vertical TOP-DOWN flat ground texture atlas, precisely2columns x2rows ofFOURequal square256x256tilevariants,fullcanvas1024x1024workingres. Eachquadrant MUST independently tile seamlessly in all4directions. Exactlymatchingoppositeedge textures, no pasted straight edge strips. Low-contrast evenlighting, naturalfine texturevariation. No vignette, horizon, wall facade, curb, borders,panelframesorgridlines. Four subtly different interiors, consistentmaterials,color,edges. AllpixelsOPAQUE. No letters, labels, watermark, objects or sprites.",
+    "prompt": "Production top-down game terrain atlas. EXACTLY 2x2 equal square variants, no text or labels, fully opaque. Redesign water into very CALM pond water. Uniform deep muted teal-blue base. Each quadrant has many TINY short curved ripple marks, LOW contrast, not long diagonal waves. No whitecaps, no foam. Keep outermost 8% of every quadrant same flat deep teal-blue with extremely faint fine grain, so edges match any tile. Let tiny ripples fade naturally into uniform base near perimeter, no visible rim, outline or vignette. Variation is only in central ripple placement. Flat evenly lit overhead camera, no sky reflection gradient. Four truly independently tileable cells.",
     "cleanupPrompt": null,
     "revisionPrompt": null
   },

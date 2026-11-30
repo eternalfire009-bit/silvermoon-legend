@@ -4,8 +4,8 @@
   "assets": 145,
   "passed": 145,
   "errors": [],
-  "canonicalBytes": 144722336.0,
-  "animationBytes": 88262004.0,
+  "canonicalBytes": 144723498.0,
+  "animationBytes": 88339717.0,
   "results": [
     {
       "id": "poly_grey_wolf",
@@ -377,9 +377,9 @@
         216,
         216
       ],
-      "transparentPixels": 4680424,
-      "bytes": 5502478,
-      "sha256": "d6acb579514d05ef665607066bf81e133506b20fa9fc3c176231183fe08fc127"
+      "transparentPixels": 4750250,
+      "bytes": 5528454,
+      "sha256": "97f6040d7181ae40f4f37b19f479fa5e9d1cae4bd01e38c4b160f685fb5edbab"
     },
     {
       "id": "boss_snowfield_king",
@@ -428,9 +428,9 @@
         216,
         216
       ],
-      "transparentPixels": 4641644,
-      "bytes": 5857296,
-      "sha256": "3775e944ee4d9708c10166f0d75873aab65e182f301403cc776b51a03428cac7"
+      "transparentPixels": 4635860,
+      "bytes": 6176955,
+      "sha256": "c0a8b101ba164b2a4fdc93c09fe44ba0cb09f1c6520e3eed4510a6e2f156f806"
     },
     {
       "id": "boss_casta",
@@ -1891,8 +1891,8 @@
         256
       ],
       "transparentPixels": 0,
-      "bytes": 594671,
-      "sha256": "d4108b91deb69107cf88849e95cd2feece92a33923cd7d74bc27961a3488c173"
+      "bytes": 250198,
+      "sha256": "3ad9edfe3411ed875e49adee780094a6e582052496d38edc11152cb3bf3a53c5"
     },
     {
       "id": "tile_forest_floor",
@@ -2842,7 +2842,7 @@
     {
       "id": "mon_gargoyle_hit",
       "frames": 8,
-      "bytes": 308903
+      "bytes": 321529
     },
     {
       "id": "mon_gargoyle_death",
@@ -2902,7 +2902,7 @@
     {
       "id": "boss_flame_lord_idle",
       "frames": 16,
-      "bytes": 620188
+      "bytes": 685275
     },
     {
       "id": "boss_flame_lord_walk",
