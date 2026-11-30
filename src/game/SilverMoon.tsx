@@ -2,7 +2,7 @@ import { useRef, useEffect, useState, useCallback, useGrokTheme, Page } from "gr
 import type { CSSProperties, ChangeEvent } from "grok/canvas";
 
 type Scr = "select" | "play";
-type Panel = "none" | "board" | "bag" | "shop" | "set" | "char" | "ware" | "temple" | "tele" | "quest" | "skills" | "craft" | "xchg" | "pets" | "rank" | "dun" | "dia";
+type Panel = "none" | "board" | "bag" | "shop" | "set" | "char" | "ware" | "temple" | "tele" | "quest" | "skills" | "craft" | "xchg" | "pets" | "rank" | "dun" | "dia" | "grow";
 const TS = 32, TAU = Math.PI * 2, PR = 10, HASTE = 120, WSEED = 20261125, TW = 36, TH = 28;
 const MW = 192, MH = 160;
 const BLOCK = [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0];
@@ -84,9 +84,9 @@ const CL: CDef[] = [
 
 interface Item { id: number; b: number; en: number; q?: number; af?: number[] }
 const QN = ['白色', '綠色', '藍色', '紅色', '紫色', '金色'], QC = ['#eef2f8', '#60e070', '#5aa8ff', '#ff5a5a', '#c070ff', '#ffc830'];
-const AFN = ['攻擊 +', 'AC -', '生命 +', '魔力 +', '暴擊 +', '閃避 +', '力量 +', '敏捷 +', '智力 +', '傷害 +', '吸血 +', '抗魔 +', '移速 +'], AFU = ['', '', '', '', '%', '%', '', '', '', '%', '%', '%', '%'];
+const AFN = ['攻擊 +', 'AC -', '生命 +', '魔力 +', '暴擊 +', '閃避 +', '力量 +', '敏捷 +', '智力 +', '傷害 +', '吸血 +', '抗魔 +', '移速 +', '暴擊傷害 +', '攻速 +', '對王增傷 +', '掉寶率 +'], AFU = ['', '', '', '', '%', '%', '', '', '', '%', '%', '%', '%', '%', '%', '%', '%'];
 const LGN = ['屠龍', '聖光', '暗影', '風神', '雷神', '冰后', '烈焰', '月影'];
-const MTN = ['獸皮', '鐵礦石', '魔法水晶', '精靈之羽', '龍鱗'];
+const MTN = ['獸皮', '鐵礦石', '魔法水晶', '精靈之羽', '龍鱗', '精靈木', '暗影精華', '龍鱗碎片', '龍之心', '王之精魄'];
 function afText(it: Item): string { return (it.af ?? []).map((c0: number) => { const k = Math.floor(c0 / 100), v = c0 % 100; return `${AFN[k] ?? ''}${k === 2 ? v * 5 : k === 3 ? v * 3 : v}${AFU[k] ?? ''}`; }).join(' · '); }
 interface IDef { s: number; m: number; t: number; n: string; ac: number; atk: number; st: number[]; hp: number; mp: number; sp: string; r: number; p: number }
 interface Drop { x: number; y: number; k: number; it: Item | null; t: number; bn: number; s?: number }
@@ -95,7 +95,7 @@ const STN = ['力量', '敏捷', '體質', '智力', '精神'], STD = ['近戰�
 const CLN = ['騎士', '妖精', '法師'], VT = [0, 1, 2, 3, 4, 4, 4];
 const TIERN = ['低階', '低階', '中階', '中階', '高階', '高階', '傳說'];
 const SPN: Record<string, string> = { v: '吸血：傷害的 6% 轉為生命', f: '烈焰：傷害 +15%', c: '暴擊率 +8%', s: '移動速度 +12%', m: '魔力回復 +60%', h: '生命回復 +60%', r: '抗魔：受到傷害 -12%', d: '閃避 +6%' };
-const IRAW = '0,1,0,短劍,0,3;0,7,0,匕首,0,2;0,1,1,長劍,0,6;0,1,1,武士刀,0,7,D1;0,1,2,雙手劍,0,11;0,1,2,騎士巨劍,0,12,S1;0,1,3,銀長劍,0,16,S1;0,1,3,秘銀長劍,0,18;0,1,4,惡魔之劍,0,24,,0,0,v,1;0,1,5,炎魔之刃,0,32,S2,0,0,f,1;0,1,5,屠龍劍,0,34,S1C1,0,0,c,1;0,2,0,短弓,0,3;0,2,1,長弓,0,6;0,2,1,獵人之弓,0,7,D1;0,2,2,精靈短弓,0,11,D1;0,2,2,精靈長弓,0,12;0,2,3,秘銀弓,0,17;0,2,4,狂風之弓,0,23,D1,0,0,s,1;0,2,5,妖精女王之弓,0,31,D2,0,0,c,1;0,2,5,風暴之弓,0,33,,0,0,f,1;0,4,0,木杖,0,3;0,4,1,橡木魔杖,0,6,I1;0,4,1,水晶杖,0,6,W1,0,10;0,4,2,瑪那魔杖,0,10,,0,20,m;0,4,2,賢者之杖,0,11,I1W1;0,4,3,秘銀法杖,0,16,I2;0,4,4,冰之女王權杖,0,22,I2,0,30,,1;0,4,5,深淵法杖,0,30,I3,0,40,f,1;1,7,0,皮帽,1,0;1,3,1,鐵頭盔,2,0;1,2,1,精靈頭盔,2,0,D1;1,4,1,魔法帽,1,0,,0,15;1,1,2,騎士面甲,3,0;1,3,2,鋼鐵頭盔,3,0;1,1,3,巨人頭盔,4,0,C1,30;1,4,3,智慧之冠,2,0,I1W1;1,7,4,黑暗頭盔,5,0,S1,0,0,,1;2,7,0,皮背心,2,0;2,3,0,皮甲,3,0;2,4,1,法師長袍,2,0,I1,0,20;2,1,1,鏈甲,5,0;2,2,2,精靈鏈甲,5,0,D1;2,1,2,環甲,6,0;2,1,3,鋼板甲,8,0;2,4,3,賢者長袍,4,0,W1,0,40;2,3,3,秘銀鎧甲,7,0;2,1,4,黑暗鎧甲,10,0,,20,0,,1;2,2,4,精靈女王之衣,9,0,D2,0,20,d,1;2,7,5,魔王鎧甲,13,0,,80,0,r,1;3,7,0,布斗篷,1,0;3,2,1,精靈斗篷,2,0;3,7,2,保護者斗篷,3,0;3,4,2,瑪那斗篷,2,0,,0,30,m;3,7,3,抗魔斗篷,3,0,,0,0,r;3,7,4,隱身斗篷,4,0,,0,0,d,1;3,7,4,黑暗斗篷,4,0,S1D1,0,0,,1;4,7,0,皮手套,1,0;4,1,1,鐵手套,2,0;4,2,1,精靈手套,1,0,D1;4,4,1,魔法手套,1,0,I1;4,7,3,力量手套,2,0,S2,0,0,,1;4,7,3,敏捷手套,2,0,D2,0,0,,1;5,7,0,皮靴,1,0;5,3,1,鐵靴,2,0;5,2,2,精靈長靴,2,0,D1;5,7,2,長筒靴,3,0;5,7,3,疾風之靴,2,0,,0,0,s;5,7,4,黑暗長靴,4,0,,0,0,s,1;6,5,0,小圓盾,1,0;6,1,0,木盾,2,0;6,2,1,精靈臂甲,2,0;6,1,1,鋼盾,3,0;6,1,2,騎士盾,4,0;6,2,3,秘銀臂甲,3,0,D1;6,1,3,塔盾,6,0;6,1,4,神聖之盾,7,0,,0,0,r,1;7,7,0,白色T恤,0,0,,10;7,7,1,藍色T恤,1,0,,0,10;7,7,2,紅色T恤,1,0,,30;7,7,3,黑色T恤,2,0,S1D1,0,0,,1;8,7,0,皮帶,1,0;8,7,2,力量腰帶,1,0,S1;8,7,2,瑪那腰帶,1,0,,0,25;8,7,4,泰坦腰帶,2,0,S1,60,0,,1;9,7,0,銅戒指,0,0,,5;9,7,1,銀戒指,1,0;9,7,2,力量戒指,0,0,S1;9,7,2,敏捷戒指,0,0,D1;9,7,2,智力戒指,0,0,I1;9,7,2,體質戒指,0,0,C1;9,7,3,守護戒指,2,0;9,7,3,召喚控制戒指,0,0,W1,0,15;9,7,4,吸血鬼之戒,0,0,,0,0,v,1;9,7,5,王者之戒,1,0,S1D1C1I1W1,0,0,,1;11,7,1,勇氣項鍊,0,0,S1;11,7,1,智慧項鍊,0,0,W1;11,7,2,守護項鍊,2,0;11,7,2,生命項鍊,0,0,,40,0,h;11,7,3,魔力項鍊,0,0,,0,40,m;11,7,4,地龍之項鍊,1,0,C2,50,0,,1;12,7,0,銅耳環,0,0,,0,5;12,7,1,銀耳環,1,0;12,7,2,生命耳環,0,0,,30;12,7,2,瑪那耳環,1,0,,0,25;12,7,3,疾風耳環,0,0,D1,0,0,c;12,7,4,黑暗耳環,2,0,S1I1,0,0,,1;2,7,1,阿克海盔甲,4,0,,10;1,7,1,阿克海頭盔,2,0;5,7,1,阿克海長靴,2,0;4,7,1,阿克海手套,1,0;0,1,1,歐西斯短劍,0,7;0,2,1,歐西斯短弓,0,7;0,4,1,歐西斯魔杖,0,7,I1;2,7,5,死亡騎士盔甲,14,0,S1,60,0,,1;1,7,5,死亡騎士頭盔,6,0,S1,30,0,,1;4,7,5,死亡騎士手套,4,0,S1,0,0,,1;5,7,5,死亡騎士長靴,5,0,,0,0,s,1;0,1,6,死亡騎士烈炎之劍,0,44,S2,0,0,f,1;2,7,5,惡魔鎧甲,13,0,C1,80,0,,1;1,7,5,惡魔頭盔,6,0,C1,30,0,,1;2,7,6,安塔瑞斯之鱗甲,18,0,C2,150,0,r,1;0,2,6,安塔瑞斯之弓,0,44,D3,0,0,c,1;0,4,6,巴拉卡斯之杖,0,42,I3,0,60,f,1;3,7,6,巴拉卡斯斗篷,7,0,,60,40,r,1;11,7,6,安塔瑞斯之心,3,0,S1D1C1I1W1,100,40,h,1;0,1,4,大馬士革刀,0,0;0,1,5,騎士團長之劍,0,0,S1;0,7,1,銀匕首,0,0;0,7,3,秘銀匕首,0,0,D1;0,7,5,暗殺者短刀,0,0,D2;0,2,3,複合弓,0,0;0,2,4,精靈族巨弓,0,0,D1;0,2,5,天空之弓,0,0,D2;0,4,3,精靈魔杖,0,0,I1;0,4,4,大法師之杖,0,0,I2,0,30;0,4,5,星辰法杖,0,0,I3,0,50;1,7,4,黃金頭盔,0,0;1,7,5,龍鱗頭盔,0,0,C1,30;2,7,4,黃金板甲,0,0;2,7,5,龍鱗鎧甲,0,0,C1,60;3,7,0,旅人斗篷,0,0;3,7,1,獵人斗篷,0,0;3,4,3,法師斗篷,0,0,I1,0,20;3,7,4,守護者斗篷,0,0;3,7,5,王者斗篷,0,0,C1,40;4,7,0,布手套,0,0;4,7,2,鋼鐵手套,0,0;4,7,3,秘銀手套,0,0;4,7,4,黃金手套,0,0,S1;4,7,5,龍鱗手套,0,0,S1D1;5,7,0,布鞋,0,0;5,7,3,秘銀長靴,0,0;5,7,4,黃金長靴,0,0;5,7,5,龍鱗長靴,0,0,D1,0,0,s;5,7,6,巴拉卡斯長靴,0,0,D2,40,0,s,1;6,1,2,鳶盾,0,0;6,1,4,黃金盾,0,0;6,5,5,龍鱗盾,0,0,C1,40;6,1,5,死亡騎士之盾,0,0,S1,40,0,,1;6,7,6,安塔瑞斯之盾,0,0,C2,80,0,r,1;7,7,0,灰色T恤,0,0;7,7,1,綠色T恤,0,0,,15;7,7,2,黃色T恤,0,0,,0,15;7,7,3,紫色T恤,0,0,I1;7,7,3,銀色T恤,0,0,,40;7,7,4,金色T恤,0,0,S1,30;7,7,5,白金T恤,0,0,C1,50;7,7,5,龍紋T恤,0,0,S1D1,60,0,,1;7,7,6,安塔瑞斯T恤,0,0,S1D1C1,100,0,h,1;8,7,0,布腰帶,0,0;8,7,1,鐵扣腰帶,1,0;8,7,3,守護腰帶,2,0;8,7,3,敏捷腰帶,1,0,D1;8,7,4,黃金腰帶,2,0,S1,20;8,7,5,龍皮腰帶,3,0,C1,50;8,7,5,死亡騎士腰帶,2,0,S2,40,0,,1;8,7,6,巴拉卡斯腰帶,3,0,S1C1,80,0,,1;9,7,4,黃金戒指,1,0,S1D1;9,7,5,龍之戒指,2,0,S1D1C1;9,7,6,安塔瑞斯之戒,3,0,S2D1C1,60,0,c,1;11,7,0,銅項鍊,0,0,,10;11,7,1,銀項鍊,1,0;11,7,3,敏捷項鍊,0,0,D2;11,7,4,黃金項鍊,1,0,S1I1,30;11,7,5,龍牙項鍊,2,0,S2,50;11,7,5,巴拉卡斯之焰,1,0,S2I1,60,0,f,1;12,7,0,骨耳環,0,0;12,7,1,精靈耳環,0,0,D1;12,7,3,秘銀耳環,1,0;12,7,4,黃金耳環,1,0,,40,20;12,7,5,龍之耳環,2,0,C1,50,20;12,7,5,死亡騎士耳環,2,0,S1,40,0,,1;12,7,6,法利昂之淚,2,0,W2I1,40,60,m,1';
+const IRAW = '0,1,0,短劍,0,3;0,7,0,匕首,0,2;0,1,1,長劍,0,6;0,1,1,武士刀,0,7,D1;0,1,2,雙手劍,0,11;0,1,2,騎士巨劍,0,12,S1;0,1,3,銀長劍,0,16,S1;0,1,3,秘銀長劍,0,18;0,1,4,惡魔之劍,0,24,,0,0,v,1;0,1,5,炎魔之刃,0,32,S2,0,0,f,1;0,1,5,屠龍劍,0,34,S1C1,0,0,c,1;0,2,0,短弓,0,3;0,2,1,長弓,0,6;0,2,1,獵人之弓,0,7,D1;0,2,2,精靈短弓,0,11,D1;0,2,2,精靈長弓,0,12;0,2,3,秘銀弓,0,17;0,2,4,狂風之弓,0,23,D1,0,0,s,1;0,2,5,妖精女王之弓,0,31,D2,0,0,c,1;0,2,5,風暴之弓,0,33,,0,0,f,1;0,4,0,木杖,0,3;0,4,1,橡木魔杖,0,6,I1;0,4,1,水晶杖,0,6,W1,0,10;0,4,2,瑪那魔杖,0,10,,0,20,m;0,4,2,賢者之杖,0,11,I1W1;0,4,3,秘銀法杖,0,16,I2;0,4,4,冰之女王權杖,0,22,I2,0,30,,1;0,4,5,深淵法杖,0,30,I3,0,40,f,1;1,7,0,皮帽,1,0;1,3,1,鐵頭盔,2,0;1,2,1,精靈頭盔,2,0,D1;1,4,1,魔法帽,1,0,,0,15;1,1,2,騎士面甲,3,0;1,3,2,鋼鐵頭盔,3,0;1,1,3,巨人頭盔,4,0,C1,30;1,4,3,智慧之冠,2,0,I1W1;1,7,4,黑暗頭盔,5,0,S1,0,0,,1;2,7,0,皮背心,2,0;2,3,0,皮甲,3,0;2,4,1,法師長袍,2,0,I1,0,20;2,1,1,鏈甲,5,0;2,2,2,精靈鏈甲,5,0,D1;2,1,2,環甲,6,0;2,1,3,鋼板甲,8,0;2,4,3,賢者長袍,4,0,W1,0,40;2,3,3,秘銀鎧甲,7,0;2,1,4,黑暗鎧甲,10,0,,20,0,,1;2,2,4,精靈女王之衣,9,0,D2,0,20,d,1;2,7,5,魔王鎧甲,13,0,,80,0,r,1;3,7,0,布斗篷,1,0;3,2,1,精靈斗篷,2,0;3,7,2,保護者斗篷,3,0;3,4,2,瑪那斗篷,2,0,,0,30,m;3,7,3,抗魔斗篷,3,0,,0,0,r;3,7,4,隱身斗篷,4,0,,0,0,d,1;3,7,4,黑暗斗篷,4,0,S1D1,0,0,,1;4,7,0,皮手套,1,0;4,1,1,鐵手套,2,0;4,2,1,精靈手套,1,0,D1;4,4,1,魔法手套,1,0,I1;4,7,3,力量手套,2,0,S2,0,0,,1;4,7,3,敏捷手套,2,0,D2,0,0,,1;5,7,0,皮靴,1,0;5,3,1,鐵靴,2,0;5,2,2,精靈長靴,2,0,D1;5,7,2,長筒靴,3,0;5,7,3,疾風之靴,2,0,,0,0,s;5,7,4,黑暗長靴,4,0,,0,0,s,1;6,5,0,小圓盾,1,0;6,1,0,木盾,2,0;6,2,1,精靈臂甲,2,0;6,1,1,鋼盾,3,0;6,1,2,騎士盾,4,0;6,2,3,秘銀臂甲,3,0,D1;6,1,3,塔盾,6,0;6,1,4,神聖之盾,7,0,,0,0,r,1;7,7,0,白色T恤,0,0,,10;7,7,1,藍色T恤,1,0,,0,10;7,7,2,紅色T恤,1,0,,30;7,7,3,黑色T恤,2,0,S1D1,0,0,,1;8,7,0,皮帶,1,0;8,7,2,力量腰帶,1,0,S1;8,7,2,瑪那腰帶,1,0,,0,25;8,7,4,泰坦腰帶,2,0,S1,60,0,,1;9,7,0,銅戒指,0,0,,5;9,7,1,銀戒指,1,0;9,7,2,力量戒指,0,0,S1;9,7,2,敏捷戒指,0,0,D1;9,7,2,智力戒指,0,0,I1;9,7,2,體質戒指,0,0,C1;9,7,3,守護戒指,2,0;9,7,3,召喚控制戒指,0,0,W1,0,15;9,7,4,吸血鬼之戒,0,0,,0,0,v,1;9,7,5,王者之戒,1,0,S1D1C1I1W1,0,0,,1;11,7,1,勇氣項鍊,0,0,S1;11,7,1,智慧項鍊,0,0,W1;11,7,2,守護項鍊,2,0;11,7,2,生命項鍊,0,0,,40,0,h;11,7,3,魔力項鍊,0,0,,0,40,m;11,7,4,地龍之項鍊,1,0,C2,50,0,,1;12,7,0,銅耳環,0,0,,0,5;12,7,1,銀耳環,1,0;12,7,2,生命耳環,0,0,,30;12,7,2,瑪那耳環,1,0,,0,25;12,7,3,疾風耳環,0,0,D1,0,0,c;12,7,4,黑暗耳環,2,0,S1I1,0,0,,1;2,7,1,阿克海盔甲,4,0,,10;1,7,1,阿克海頭盔,2,0;5,7,1,阿克海長靴,2,0;4,7,1,阿克海手套,1,0;0,1,1,歐西斯短劍,0,7;0,2,1,歐西斯短弓,0,7;0,4,1,歐西斯魔杖,0,7,I1;2,7,5,死亡騎士盔甲,14,0,S1,60,0,,1;1,7,5,死亡騎士頭盔,6,0,S1,30,0,,1;4,7,5,死亡騎士手套,4,0,S1,0,0,,1;5,7,5,死亡騎士長靴,5,0,,0,0,s,1;0,1,6,死亡騎士烈炎之劍,0,44,S2,0,0,f,1;2,7,5,惡魔鎧甲,13,0,C1,80,0,,1;1,7,5,惡魔頭盔,6,0,C1,30,0,,1;2,7,6,安塔瑞斯之鱗甲,18,0,C2,150,0,r,1;0,2,6,安塔瑞斯之弓,0,44,D3,0,0,c,1;0,4,6,巴拉卡斯之杖,0,42,I3,0,60,f,1;3,7,6,巴拉卡斯斗篷,7,0,,60,40,r,1;11,7,6,安塔瑞斯之心,3,0,S1D1C1I1W1,100,40,h,1;0,1,4,大馬士革刀,0,0;0,1,5,騎士團長之劍,0,0,S1;0,7,1,銀匕首,0,0;0,7,3,秘銀匕首,0,0,D1;0,7,5,暗殺者短刀,0,0,D2;0,2,3,複合弓,0,0;0,2,4,精靈族巨弓,0,0,D1;0,2,5,天空之弓,0,0,D2;0,4,3,精靈魔杖,0,0,I1;0,4,4,大法師之杖,0,0,I2,0,30;0,4,5,星辰法杖,0,0,I3,0,50;1,7,4,黃金頭盔,0,0;1,7,5,龍鱗頭盔,0,0,C1,30;2,7,4,黃金板甲,0,0;2,7,5,龍鱗鎧甲,0,0,C1,60;3,7,0,旅人斗篷,0,0;3,7,1,獵人斗篷,0,0;3,4,3,法師斗篷,0,0,I1,0,20;3,7,4,守護者斗篷,0,0;3,7,5,王者斗篷,0,0,C1,40;4,7,0,布手套,0,0;4,7,2,鋼鐵手套,0,0;4,7,3,秘銀手套,0,0;4,7,4,黃金手套,0,0,S1;4,7,5,龍鱗手套,0,0,S1D1;5,7,0,布鞋,0,0;5,7,3,秘銀長靴,0,0;5,7,4,黃金長靴,0,0;5,7,5,龍鱗長靴,0,0,D1,0,0,s;5,7,6,巴拉卡斯長靴,0,0,D2,40,0,s,1;6,1,2,鳶盾,0,0;6,1,4,黃金盾,0,0;6,5,5,龍鱗盾,0,0,C1,40;6,1,5,死亡騎士之盾,0,0,S1,40,0,,1;6,7,6,安塔瑞斯之盾,0,0,C2,80,0,r,1;7,7,0,灰色T恤,0,0;7,7,1,綠色T恤,0,0,,15;7,7,2,黃色T恤,0,0,,0,15;7,7,3,紫色T恤,0,0,I1;7,7,3,銀色T恤,0,0,,40;7,7,4,金色T恤,0,0,S1,30;7,7,5,白金T恤,0,0,C1,50;7,7,5,龍紋T恤,0,0,S1D1,60,0,,1;7,7,6,安塔瑞斯T恤,0,0,S1D1C1,100,0,h,1;8,7,0,布腰帶,0,0;8,7,1,鐵扣腰帶,1,0;8,7,3,守護腰帶,2,0;8,7,3,敏捷腰帶,1,0,D1;8,7,4,黃金腰帶,2,0,S1,20;8,7,5,龍皮腰帶,3,0,C1,50;8,7,5,死亡騎士腰帶,2,0,S2,40,0,,1;8,7,6,巴拉卡斯腰帶,3,0,S1C1,80,0,,1;9,7,4,黃金戒指,1,0,S1D1;9,7,5,龍之戒指,2,0,S1D1C1;9,7,6,安塔瑞斯之戒,3,0,S2D1C1,60,0,c,1;11,7,0,銅項鍊,0,0,,10;11,7,1,銀項鍊,1,0;11,7,3,敏捷項鍊,0,0,D2;11,7,4,黃金項鍊,1,0,S1I1,30;11,7,5,龍牙項鍊,2,0,S2,50;11,7,5,巴拉卡斯之焰,1,0,S2I1,60,0,f,1;12,7,0,骨耳環,0,0;12,7,1,精靈耳環,0,0,D1;12,7,3,秘銀耳環,1,0;12,7,4,黃金耳環,1,0,,40,20;12,7,5,龍之耳環,2,0,C1,50,20;12,7,5,死亡騎士耳環,2,0,S1,40,0,,1;12,7,6,法利昂之淚,2,0,W2I1,40,60,m,1;1,7,3,銀月頭盔,0,0,C1;2,7,3,銀月鎧甲,0,0,C1,20;3,7,3,銀月斗篷,0,0,D1;4,7,3,銀月手套,0,0,S1;5,7,3,銀月長靴,0,0,D1;8,7,3,銀月腰帶,0,0,,30;9,7,3,銀月之戒,0,0,S1I1;11,7,3,銀月項鍊,0,0,C1W1;3,7,1,阿克海斗篷,0,0,,10;8,7,1,阿克海腰帶,0,0,,15;1,7,6,巴拉卡斯頭盔,0,0,I2,0,30,,1;4,7,6,巴拉卡斯手套,0,0,S2,30,0,,1;4,7,6,安塔瑞斯手套,0,0,C2,60,0,,1;1,7,6,法利昂頭盔,0,0,W2,0,40,,1;2,7,6,法利昂鎧甲,0,0,I2,40,60,m,1;3,7,6,法利昂斗篷,0,0,W2,0,30,,1;4,7,6,法利昂手套,0,0,I1W1,0,30,,1;5,7,6,法利昂長靴,0,0,D1W1,0,30,,1;9,7,6,法利昂之戒,0,0,I2,0,40,,1';
 const IT: IDef[] = IRAW.split(';').map((row: string) => {
   const f = row.split(','), n = (i: number): number => Number(f[i] ?? 0) || 0, s = n(0), t = n(2), r = n(10), st = [0, 0, 0, 0, 0], ss = f[6] ?? '';
   for (let i = 0; i + 1 < ss.length; i += 2) { const k = 'SDCIW'.indexOf(ss.charAt(i)); if (k >= 0) st[k] = Number(ss.charAt(i + 1)) || 0; }
@@ -114,7 +114,7 @@ function idf(it: Item): IDef { return IT[it.b] ?? (IT[0] as IDef); }
 function mkItem(b: number, en?: number): Item { return { id: ITEM_ID++, b: clamp(Math.floor(b), 0, IT.length - 1), en: en ?? 0 }; }
 function byName(n: string): number { return Math.max(0, IT.findIndex((d: IDef) => d.n === n)); }
 function startEq(cls: number): (Item | null)[] { const e = new Array<Item | null>(13).fill(null); e[0] = mkItem(byName(['短劍', '短弓', '木杖'][cls] ?? '短劍')); e[2] = mkItem(byName('皮背心')); return e; }
-function clsOk(d: IDef, cls: number): boolean { return (d.m & (1 << cls)) !== 0; }
+function clsOk(d: IDef, cls: number): boolean { if (d.s === 0 && d.m === 7) return cls === 0; return (d.m & (1 << cls)) !== 0; } // r21: weapons must be the class's own type (daggers = knight only) so elf bow skills / mage staff never break
 function canEnch(_d: IDef): boolean { return true; }
 function isAcc(d: IDef): boolean { return d.s >= 8; }
 const TITLE_STUB = Math.random() > 2;
@@ -143,20 +143,29 @@ function defDesc(d: IDef, en: number): string {
   d.st.forEach((v: number, i: number) => { if (v) a.push(`${STN[i] ?? ''}+${v}`); });
   if (d.hp) a.push(`HP+${d.hp}`);
   if (d.mp) a.push(`MP+${d.mp}`);
-  if (d.m !== 7) a.push(`${[0, 1, 2].filter((c: number) => clsOk(d, c)).map((c: number) => CLN[c] ?? '').join('/')}可用`);
+  if (d.m !== 7 || d.s === 0) a.push(`${[0, 1, 2].filter((c: number) => clsOk(d, c)).map((c: number) => CLN[c] ?? '').join('/')}可用`);
   return a.join(' · ');
 }
-const SETS: [string, string, string][] = [['死亡騎士', '攻擊 +6', '傷害 +10%、生命 +150'], ['阿克海', 'AC -2', '生命 +40'], ['黑暗', '攻擊 +4', '暴擊 +8%、吸血 +3%'], ['精靈', '敏捷 +2、移速 +6%', '閃避 +6%、暴擊 +5%'], ['秘銀', 'AC -3、抗魔 +8%', '生命 +80、魔力 +40']];
-function setOf(it: Item): [string, string, string] | null { const d = idf(it); if (it.q === 5) return ['傳說共鳴', '傷害 +6%', '生命 +120、暴擊 +6%']; return SETS.find((x: [string, string, string]) => d.n.indexOf(x[0]) === 0) ?? null; }
+interface S6 { n: string; t: string[]; e: string[] }
+const SET6: S6[] = [
+  { n: '銀月', t: ['攻擊 +3、生命 +60', '暴擊傷害 +15%、吸血 +2%', '傷害 +12%、攻速 +8%'], e: ['atk:3,hp:60', 'cdm:15,vamp:2', 'dmg:12,as:8'] },
+  { n: '死亡騎士', t: ['攻擊 +6', '傷害 +10%、生命 +150', '暴擊傷害 +30%、受到傷害 -6%'], e: ['atk:6', 'dmg:10,hp:150', 'cdm:30,dr:6'] },
+  { n: '阿克海', t: ['AC -2', '生命 +40', '生命 +120、受到傷害 -4%'], e: ['ac:2', 'hp:40', 'hp:120,dr:4'] },
+  { n: '安塔瑞斯', t: ['生命 +150', 'AC -4、抗魔 +10%', '受到傷害 -10%、吸血 +4%'], e: ['hp:150', 'ac:4,mr:10', 'dr:10,vamp:4'] },
+  { n: '巴拉卡斯', t: ['傷害 +8%', '暴擊 +6%', '攻擊時 12% 機率觸發烈焰爆發（周圍敵人 120% 傷害）'], e: ['dmg:8', 'crit:6', 'aoe:12'] },
+  { n: '法利昂', t: ['魔力 +80、魔力回復 +40%', '對王增傷 +12%', '暴擊傷害 +25%、攻速 +10%'], e: ['mp:80,mpr:40', 'bd:12', 'cdm:25,as:10'] },
+];
+const SETS: string[][] = SET6.map((s: S6) => [s.n, ...s.t]).concat([['黑暗', '攻擊 +4', '暴擊 +8%、吸血 +3%'], ['精靈', '敏捷 +2、移速 +6%', '閃避 +6%、暴擊 +5%'], ['秘銀', 'AC -3、抗魔 +8%', '生命 +80、魔力 +40']]);
+function setOf(it: Item): string[] | null { const d = idf(it), nm = SETS.find((x: string[]) => d.n.indexOf(x[0] ?? '~') === 0) ?? null; if (nm) return nm; if (it.q === 5) return ['傳說共鳴', '傷害 +6%', '生命 +120、暴擊 +6%']; return null; }
 function setCount(eq: (Item | null)[], it: Item): number { const so = setOf(it); if (!so) return 0; return eq.filter((x: Item | null) => x !== null && (setOf(x)?.[0] ?? '') === so[0]).length; }
-function setText(it: Item, eq: (Item | null)[]): string { const so = setOf(it); if (!so) return ''; const n = setCount(eq, it); return `${so[0] === '傳說共鳴' ? '傳說共鳴（金色裝備）' : `${so[0]}套裝`}：目前裝備 ${n} 件 · 2件：${so[1]}${n >= 2 ? '（生效）' : ''} · 4件：${so[2]}${n >= 4 ? '（生效）' : ''}`; }
+function setText(it: Item, eq: (Item | null)[]): string { const so = setOf(it); if (!so) return ''; const n = setCount(eq, it); return `${so[0] === '傳說共鳴' ? '傳說共鳴（金色裝備）' : `${so[0]}套裝`}：目前裝備 ${n} 件 · 2件：${so[1]}${n >= 2 ? '（生效）' : ''} · 4件：${so[2]}${n >= 4 ? '（生效）' : ''}${so[3] ? ` · 6件：${so[3]}${n >= 6 ? '（生效）' : ''}` : ''}`; }
 function itemDesc(it: Item): string { const d = idf(it); return defDesc(d, it.en) + (isAcc(d) ? ' · 安定值：無（飾品任何強化都可能損壞，建議用祝福卷軸）' : ` · 安定值 +${safeOf(d)}（超過後一般卷軸可能損壞）`); }
 function itemCol(it: Item): string { const d = idf(it); if (it.q) return QC[it.q] ?? '#eef2f8'; return it.en >= 7 ? '#ffd860' : d.r ? '#ffa860' : it.en >= 4 ? '#9fdcff' : d.t >= 3 ? '#c8a8ff' : '#eef2f8'; }
 function iconKey(it: Item): string { return `g${it.b}`; }
 
-interface Mon { d: number; x: number; y: number; hx: number; hy: number; hp: number; mhp: number; st: number; cd: number; wx: number; wy: number; wt: number; hit: number; dead: number; face: number; anim: number; dieT: number; atkT: number; ban: number; stun: number; slow: number; el?: boolean; wb?: boolean; sc?: number; th?: Record<string, number>; lk?: string }
+interface Mon { me?: boolean; d: number; x: number; y: number; hx: number; hy: number; hp: number; mhp: number; st: number; cd: number; wx: number; wy: number; wt: number; hit: number; dead: number; face: number; anim: number; dieT: number; atkT: number; ban: number; stun: number; slow: number; el?: boolean; wb?: boolean; sc?: number; th?: Record<string, number>; lk?: string }
 interface Pt { x: number; y: number }
-interface Pl { lr?: number; ab?: number; xs?: number[]; xb?: number[]; cpn?: number; skx?: Record<number, number>; bagX?: number; wareX?: number; pk?: number; mq?: number[]; bt?: BT; bc?: number; rs?: number; kc?: number; pets?: number[][]; pa?: number; dolls?: number[]; doll?: number; poly?: number; polyT?: number; mt?: number[]; dia?: number; dq?: number[]; dqd?: string; cls: number; x: number; y: number; hp: number; mp: number; lv: number; exp: number; gold: number; pots: number; blue: number; green: number; hasteT: number; tgt: Mon | null; path: number[]; dest: Pt | null; cd: number; potCd: number; mpCd: number; skCd: number; face: number; walk: number; moving: boolean; hurt: number; dead: number; swing: number; combatT: number; repath: number; stuck: number; inv: Item[]; eq: (Item | null)[]; scrolls: number; ew: number; ea: number; bw: number; ba: number; bs: number[]; lastHit: Mon | null; hitT: number; progT: number; progD: number; fails: number; lootT: number; idleT: number; lastX: number; lastY: number; loot: Drop | null; scanT: number; home: number; bank: Item[]; q: number[]; blessT: number; sk: number[]; hb: number[]; scd: Record<number, number>; bf: Record<string, number> }
+interface Pl { wbl?: number; cdx?: number[]; dct?: number[]; tfs?: number; tf?: number; tfT?: number; ofr?: number[]; lr?: number; ab?: number; xs?: number[]; xb?: number[]; cpn?: number; skx?: Record<number, number>; bagX?: number; wareX?: number; pk?: number; mq?: number[]; bt?: BT; bc?: number; rs?: number; kc?: number; pets?: number[][]; pa?: number; dolls?: number[]; doll?: number; poly?: number; polyT?: number; mt?: number[]; dia?: number; dq?: number[]; dqd?: string; cls: number; x: number; y: number; hp: number; mp: number; lv: number; exp: number; gold: number; pots: number; blue: number; green: number; hasteT: number; tgt: Mon | null; path: number[]; dest: Pt | null; cd: number; potCd: number; mpCd: number; skCd: number; face: number; walk: number; moving: boolean; hurt: number; dead: number; swing: number; combatT: number; repath: number; stuck: number; inv: Item[]; eq: (Item | null)[]; scrolls: number; ew: number; ea: number; bw: number; ba: number; bs: number[]; lastHit: Mon | null; hitT: number; progT: number; progD: number; fails: number; lootT: number; idleT: number; lastX: number; lastY: number; loot: Drop | null; scanT: number; home: number; bank: Item[]; q: number[]; blessT: number; sk: number[]; hb: number[]; scd: Record<number, number>; bf: Record<string, number> }
 interface Proj { x: number; y: number; t: Mon; k: number; mult: number; sp: number; life: number; a: number; sk?: number; dl?: number }
 function hand(p: Pl): { x: number; y: number; dl: number } { const dir = Math.cos(p.face) < -0.01 ? -1 : 1; const sy = Math.sin(p.face); return p.cls === 1 ? (sy > 0.92 ? { x: p.x + dir, y: p.y - 31, dl: 0.12 } : sy < -0.92 ? { x: p.x + dir, y: p.y - 72, dl: 0.12 } : { x: p.x + dir * 19, y: p.y - 35, dl: 0.12 }) : p.cls === 2 ? { x: p.x + dir * 30, y: p.y - 62, dl: 0.08 } : { x: p.x, y: p.y - 26, dl: 0 }; }
 interface Part { x: number; y: number; vx: number; vy: number; l: number; m: number; c: string; s: number }
@@ -168,7 +177,7 @@ interface G { p: Pl; mons: Mon[]; proj: Proj[]; parts: Part[]; texts: FT[]; ring
 interface Bot { n: string; cls: number; lv: number; exp: number; wt: number; at: number; ck: string; x: number; y: number; face: number; walk: number; mv: boolean; st: number; wx: number; wy: number; tg: Mon | null; cd: number; swing: number; hp: number; say: string; sayT: number; tm: number; z: number; pt: number; scan: number; kc?: number; en?: number; php?: number; ag?: number; dd?: number; acd?: number; vs?: number; dn?: number; agT?: number }
 interface BP { x: number; y: number; m: Mon; d: number; k: number; b: number }
 interface Inp { keys: Record<string, boolean>; down: boolean; id: number; sx: number; sy: number; rt: number }
-interface St { mhp: number; mmp: number; atk: number; def: number; ac: number; a: number[]; hit: number; dodge: number; crit: number; vamp: number; dmgB: number; mr: number; spd: number; hpR: number; mpR: number; sets: string[] }
+interface St { mhp: number; mmp: number; atk: number; def: number; ac: number; a: number[]; hit: number; dodge: number; crit: number; vamp: number; dmgB: number; mr: number; spd: number; hpR: number; mpR: number; sets: string[]; cdm: number; aspd: number; bd: number; drop: number; dr: number; aoe: number; xp: number }
 
 function rnd(a: number, b: number): number { return a + Math.random() * (b - a); }
 function clamp(v: number, a: number, b: number): number { return v < a ? a : v > b ? b : v; }
@@ -520,7 +529,7 @@ function spawnDun(id: number): Mon[] {
     for (let k = 0; k < n; k++) for (let t = 0; t < 300; t++) {
       const x = 1 + Math.floor(Math.random() * 72), y = 1 + Math.floor(Math.random() * 60);
       if (REACH[y * MW + x] !== 1 || blk(x, y) || (info && Math.hypot((x + 0.5) * TS - info.up.x, (y + 0.5) * TS - info.up.y) < 8 * TS)) continue;
-      out.push(mkMon(i, (x + 0.5) * TS, (y + 0.5) * TS)); break;
+      { const nm0 = mkMon(i, (x + 0.5) * TS, (y + 0.5) * TS); rollElite(nm0); out.push(nm0); } break;
     }
   });
   let ei = -1;
@@ -664,7 +673,8 @@ function bgmTick(area: number): void {
 const BASE = [[16, 12, 16, 8, 9], [11, 18, 12, 12, 12], [8, 9, 12, 18, 17]], MAIN = [0, 1, 3];
 function stats(p: Pl): St {
   const c = cl(p.cls), l = p.lv - 1, a = (BASE[p.cls] ?? [10, 10, 10, 10, 10]).map((v: number, i: number) => v + (p.bs[i] ?? 0));
-  let ac = 0, watk = 0, hp = 0, mp = 0, crit = 0.06, dodge = p.cls === 1 ? 0.1 : 0.04, vamp = 0, dmgB = 1, mr = 0, spd = 1, hpR = 1, mpR = 1;
+  let ac = 0, watk = 0, hp = 0, mp = 0, crit = 0.06, dodge = p.cls === 1 ? 0.1 : 0.04, vamp = 0, dmgB = 1, mr = 0, spd = 1, hpR = 1, mpR = 1, cdm = 0, aspd = 0, bd = 0, drop = 0, dr = 0, aoe = 0, xp = 0;
+  const fx = (code: string): void => { for (const kv of code.split(',')) { const [k, v0] = kv.split(':'), v = Number(v0) || 0; if (k === 'atk') watk += v; else if (k === 'ac') ac += v; else if (k === 'hp') hp += v; else if (k === 'mp') mp += v; else if (k === 'crit') crit += v / 100; else if (k === 'cdm') cdm += v / 100; else if (k === 'vamp') vamp += v / 100; else if (k === 'dmg') dmgB += v / 100; else if (k === 'as') aspd += v / 100; else if (k === 'dr') dr += v / 100; else if (k === 'mr') mr += v / 100; else if (k === 'bd') bd += v / 100; else if (k === 'mpr') mpR += v / 100; else if (k === 'aoe') aoe += v / 100; else if (k === 'drop') drop += v / 100; else if (k === 'xp') xp += v / 100; } };
   const sets: string[] = [], cnt: Record<string, number> = {};
   for (const it of p.eq) {
     if (!it) continue;
@@ -676,10 +686,10 @@ function stats(p: Pl): St {
     for (const c0 of it.af ?? []) {
       const k = Math.floor(c0 / 100), v = c0 % 100, si = [0, 1, 3][k - 6] ?? 0;
       if (k === 0) watk += v; else if (k === 1) ac += v; else if (k === 2) hp += v * 5; else if (k === 3) mp += v * 3; else if (k === 4) crit += v / 100; else if (k === 5) dodge += v / 100;
-      else if (k >= 6 && k <= 8) a[si] = (a[si] ?? 0) + v; else if (k === 9) dmgB += v / 100; else if (k === 10) vamp += v / 100; else if (k === 11) mr += v / 100; else if (k === 12) spd += v / 100;
+      else if (k >= 6 && k <= 8) a[si] = (a[si] ?? 0) + v; else if (k === 9) dmgB += v / 100; else if (k === 10) vamp += v / 100; else if (k === 11) mr += v / 100; else if (k === 12) spd += v / 100; else if (k === 13) cdm += v / 100; else if (k === 14) aspd += v / 100; else if (k === 15) bd += v / 100; else if (k === 16) drop += v / 100;
     }
     for (const ch of d.sp.split('')) { if (ch === 'v') vamp += 0.06; else if (ch === 'f') dmgB += 0.15; else if (ch === 'c') crit += 0.08; else if (ch === 's') spd += 0.12; else if (ch === 'm') mpR += 0.6; else if (ch === 'h') hpR += 0.6; else if (ch === 'r') mr += 0.12; else if (ch === 'd') dodge += 0.06; }
-    for (const k of ['黑暗', '精靈', '秘銀', '死亡騎士', '阿克海']) if (d.n.indexOf(k) === 0) cnt[k] = (cnt[k] ?? 0) + 1;
+    for (const k of ['黑暗', '精靈', '秘銀', '死亡騎士', '阿克海', '銀月', '安塔瑞斯', '巴拉卡斯', '法利昂']) if (d.n.indexOf(k) === 0) cnt[k] = (cnt[k] ?? 0) + 1;
   }
   const dkn = cnt['黑暗'] ?? 0, ekn = cnt['精靈'] ?? 0, mkn = cnt['秘銀'] ?? 0, lgn = cnt['傳說'] ?? 0;
   if (dkn >= 2) { sets.push('黑暗套裝（2件）：攻擊 +4'); watk += 4; }
@@ -688,11 +698,7 @@ function stats(p: Pl): St {
   if (ekn >= 4) { sets.push('精靈套裝（4件）：閃避 +6%、暴擊 +5%'); dodge += 0.06; crit += 0.05; }
   if (mkn >= 2) { sets.push('秘銀套裝（2件）：AC -3、抗魔 +8%'); ac += 3; mr += 0.08; }
   if (mkn >= 4) { sets.push('秘銀套裝（4件）：生命 +80、魔力 +40'); hp += 80; mp += 40; }
-  const dkk = cnt['死亡騎士'] ?? 0, akh = cnt['阿克海'] ?? 0;
-  if (akh >= 2) { sets.push('阿克海套裝（2件）：AC -2'); ac += 2; }
-  if (akh >= 4) { sets.push('阿克海套裝（4件）：生命 +40'); hp += 40; }
-  if (dkk >= 2) { sets.push('死亡騎士套裝（2件）：攻擊 +6'); watk += 6; }
-  if (dkk >= 4) { sets.push('死亡騎士套裝（4件）：傷害 +10%、生命 +150'); dmgB += 0.1; hp += 150; }
+  for (const S of SET6) { const n = cnt[S.n] ?? 0; [2, 4, 6].forEach((need: number, i: number) => { if (n >= need) { sets.push(`${S.n}套裝（${need}件）：${S.t[i] ?? ''}`); fx(S.e[i] ?? ''); } }); }
   if (lgn >= 2) { sets.push('傳說共鳴（2件金色）：傷害 +6%'); dmgB += 0.06; }
   if (lgn >= 4) { sets.push('傳說共鳴（4件金色）：生命 +120、暴擊 +6%'); hp += 120; crit += 0.06; }
   const ac0 = ac;
@@ -717,6 +723,9 @@ function stats(p: Pl): St {
   if ((p.pa ?? -1) >= 0 && (p.pets ?? []).length > 0) { hp += 30; ac += 1; }
   { const dw = p.doll ?? -1; if (dw === 0) ac += 3; else if (dw === 1) watk += 3; else if (dw === 2) { mpR += 0.5; hp += 40; } else if (dw === 3) { crit += 0.04; mpR += 0.4; } else if (dw === 4) { dmgB += 0.06; hp += 100; } }
   if ((p.polyT ?? 0) > 0 && (p.poly ?? -1) >= 0) { const f = p.poly ?? 0; dmgB += 0.03 * (f + 1); ac += f; spd += 0.03 * f; }
+  { const dt0 = dollTier(p), b = DTB[dt0]; if (b) { dr += (b[0] ?? 0) / 100; mpR += (b[1] ?? 0) / 100; xp += (b[2] ?? 0) / 100; drop += (b[3] ?? 0) / 100; } }
+  { const tf = TFS[p.tf ?? -1]; if ((p.tfT ?? 0) > 0 && tf) { dmgB += tf.dm / 100; spd += tf.mv / 100; aspd += tf.as / 100; } }
+  { const cb = cdxBonus(p); watk += cb.atk; ac += cb.ac; hp += cb.hp; crit += cb.crit; dmgB += cb.dmg; }
   mr += Math.min(0.3, (ac - ac0) * 0.02);
   { const rb = rkBonus(rankOf(p.kc ?? 0)); hp += rb[0] ?? 0; mp += rb[1] ?? 0; watk += rb[2] ?? 0; ac += rb[3] ?? 0; crit += (rb[4] ?? 0) / 100; dodge += (rb[5] ?? 0) / 100; dmgB += (rb[6] ?? 0) / 100; }
   { const pv = PVR[pvpRank(p.pk ?? 0)]; if (pv) { watk += pv.a; hp += pv.h; crit += pv.c / 100; ac += pv.ac; } }
@@ -732,6 +741,7 @@ function stats(p: Pl): St {
     def: c.def + l * 0.45 + ac * 0.85, ac, a,
     hit: (D - 10) * 0.01 + hitB, dodge: Math.min(0.45, dodge + (D - 10) * 0.004), crit: crit + (p.cls === 1 ? (D - 10) * 0.004 : 0), vamp, dmgB, mr: Math.min(0.6, mr), spd,
     hpR: hpR * (1 + (C - 10) * 0.05), mpR: mpR * (1 + (W - 10) * 0.06), sets,
+    cdm, aspd: Math.min(1.5, aspd), bd, drop: Math.min(2, drop), dr: Math.min(0.4, dr), aoe: Math.min(0.5, aoe), xp,
   };
 }
 function ptsLeft(p: Pl): number { return Math.max(0, p.lv - 1 - p.bs.reduce((a: number, b: number) => a + b, 0)); }
@@ -752,6 +762,8 @@ function emit(g: G, x: number, y: number, n: number, c: string, sp: number, life
 }
 function ring(g: G, x: number, y: number, c: string, v: number, l: number): void { g.rings.push({ x, y, r: 4, v, l, m: l, c }); }
 
+const ELR = 0.11;
+function rollElite(m: Mon): void { const d = md(m); if (d.b || m.wb || (m.el && !m.me)) return; const base = m.me ? Math.round(m.mhp / 2.2) : m.mhp, e = Math.random() < ELR; m.el = e; m.me = e; m.mhp = e ? Math.round(base * 2.2) : base; m.hp = m.mhp; }
 function mkMon(i: number, hx: number, hy: number): Mon { const d = MD[i] ?? (MD[0] as MDef); return { d: i, x: hx, y: hy, hx, hy, hp: d.hp, mhp: d.hp, st: 0, cd: 0, wx: hx, wy: hy, wt: rnd(0, 3), hit: 0, dead: 0, face: 1, anim: rnd(0, 5), dieT: 0, atkT: 0, ban: 0, stun: 0, slow: 0 }; }
 function spawnMons(zs: number[]): Mon[] {
   const mons: Mon[] = [];
@@ -765,7 +777,7 @@ function spawnMons(zs: number[]): Mon[] {
         if (zoneOf(x, y) !== d.z || REACH[y * MW + x] !== 1 || blk(x, y) || TOWNS.some((t: Town) => x > t.x - 5 && x < t.x + TW + 5 && y > t.y - 5 && y < t.y + TH + 5)) continue;
         pt = { x: (x + 0.5) * TS, y: (y + 0.5) * TS };
       }
-      if (pt) mons.push(mkMon(i, pt.x, pt.y));
+      if (pt) { const nm0 = mkMon(i, pt.x, pt.y); rollElite(nm0); mons.push(nm0); }
     }
   });
   return mons;
@@ -907,14 +919,14 @@ function bossTimers(g: G): void {
 }
 function killMon(g: G, m: Mon): void {
   const d = md(m), p = g.p;
-  m.dead = d.b ? 300 : m.el ? 90 : rnd(10, 18); m.hp = 0; m.dieT = 0.7;
+  m.dead = d.b ? 300 : m.el && !m.me ? 90 : rnd(10, 18); m.hp = 0; m.dieT = 0.7;
   const aix = d.b ? arenaOf(WID) : -1;
   if (aix >= 0) { m.dead = 1e9; ARCD[String(aix)] = Date.now() + ACD * 1000; try { localStorage.setItem('sm_arena', JSON.stringify(ARCD)); } catch { /* ignore */ } addLog(g, `挑戰成功！${d.n} 將在 ${ACD / 60} 分鐘後再次出現。走下方的階梯離開挑戰場。`, '#ffd860'); }
   else if (d.b === 1 && WID !== 0 && !m.wb) { m.dead = 1e9; DBCD[String(m.d)] = Date.now() + DBCD_S * 1000; dbSave(); addLog(g, `擊敗副本首領 ${d.n}！它將在 ${DBCD_S / 60} 分鐘後復活（副本管理員可查看倒數）。`, '#ffd860'); }
   if (p.tgt === m) p.tgt = null;
-  let exp = Math.round(d.exp * (m.el ? 5 : 1) * (d.b ? 1 : 0.85) * xbMul(p));
+  let exp = Math.round(d.exp * (m.el ? (m.me ? 2.5 : 5) : 1) * (d.b ? 1 : 0.85) * xbMul(p) * (1 + stats(p).xp));
   for (const sid of p.sk) { const ss = SK[sid]; if (!ss) continue; if (ss.k === 12) skUse(g, sid, 0.3); else if ((ss.k === 11 || ss.k === 1) && (p.bf[ss.b] ?? 0) > 0) skUse(g, sid, ss.k === 11 ? 0.5 : 0.3); }
-  if (m.el) { g.banner = { t: `擊敗了精英 ${d.n}！`, c: '#e0a0ff', l: 2.5 }; p.gold += d.gold * 4; }
+  if (m.el && m.me) { addLog(g, `擊敗了【精英】${d.n}！`, '#e0a0ff'); p.gold += Math.round(d.gold * 1.5); } else if (m.el) { g.banner = { t: `擊敗了精英 ${d.n}！`, c: '#e0a0ff', l: 2.5 }; p.gold += d.gold * 4; }
   const gold = Math.max(1, Math.round(d.gold * rnd(0.8, 1.25) / 4));
   p.gold += gold; sfx('gold'); addText(g, p.x + 14, p.y - 38, `+${gold} 金幣`, '#ffd860', 12);
   emit(g, m.x, m.y - d.r, 26, d.c, 140, 0.7, 3.5); ring(g, m.x, m.y - d.r, d.c, 140, 0.4);
@@ -931,6 +943,100 @@ function killMon(g: G, m: Mon): void {
   petExp(g, Math.max(1, Math.round(exp * 0.6)));
   if (m.wb) wbEnd(g, m);
 }
+
+/* ---------- Round 19 (r21): doll awakening, transformation tiers, codex, reforge, blind box, offline rewards ---------- */
+const DTN = ['白色', '綠色', '藍色', '紅色', '紫色', '金色'];
+const DTB: number[][] = [[1, 10, 2, 2], [2, 20, 4, 4], [3, 30, 6, 7], [5, 45, 9, 10], [7, 60, 13, 14], [10, 80, 18, 20]]; // [受傷減免%, 魔力回復%, 經驗%, 掉寶率%]
+const DSC = [2000, 8000, 30000, 100000, 300000];
+function dcts(p: Pl): number[] { if (!p.dct || p.dct.length < 6) p.dct = [0, 1, 2, 3, 4, 5].map((i: number) => p.dct?.[i] ?? 0); return p.dct; }
+function dollTier(p: Pl): number { const a = p.dct ?? []; for (let t = 5; t >= 0; t--) if ((a[t] ?? 0) > 0) return t; return -1; }
+function dtText(t: number): string { const b = DTB[t]; return b ? `受到傷害 -${b[0]}%、魔力回復 +${b[1]}%、經驗 +${b[2]}%、掉寶率 +${b[3]}%` : ''; }
+function dollSyn(g: G, t: number): { ok: boolean; t: string } {
+  const p = g.p, a = dcts(p);
+  if (t >= 5) return { ok: false, t: '金色娃娃已經是最高階了。' };
+  if ((a[t] ?? 0) < 3) return { ok: false, t: `需要 3 隻${DTN[t] ?? ''}魔法娃娃（目前 ${a[t] ?? 0} 隻）。` };
+  const c = DSC[t] ?? 0; if (p.gold < c) return { ok: false, t: `金幣不足（需要 ${c}）。` };
+  p.gold -= c; a[t] = (a[t] ?? 0) - 3; a[t + 1] = (a[t + 1] ?? 0) + 1;
+  sfx('rare'); ring(g, p.x, p.y - 20, QC[t + 1] ?? '#fff', 160, 0.7); emit(g, p.x, p.y - 30, 30, QC[t + 1] ?? '#fff', 140, 0.8, 3);
+  g.banner = { t: `娃娃覺醒：【${DTN[t + 1] ?? ''}】魔法娃娃！`, c: QC[t + 1] ?? '#fff', l: 2.6 };
+  const s = `3 隻${DTN[t] ?? ''}魔法娃娃合成為 1 隻【${DTN[t + 1] ?? ''}】魔法娃娃！`; addLog(g, s, QC[t + 1] ?? '#fff'); return { ok: true, t: s };
+}
+function giveDoll(g: G, t: number, src: string): void { const a = dcts(g.p); a[t] = (a[t] ?? 0) + 1; addLog(g, `${src}獲得【${DTN[t] ?? ''}】魔法娃娃！（成長 → 娃娃 可合成升階）`, QC[t] ?? '#fff'); }
+interface TF { lv: number; n: string; as: number; dm: number; mv: number; c: string; c2: string }
+const TFS: TF[] = [
+  { lv: 15, n: '妖魔戰士', as: 15, dm: 5, mv: 0, c: '#8ee070', c2: '#2a6a20' },
+  { lv: 30, n: '暗影狼人', as: 25, dm: 10, mv: 0, c: '#9a80ff', c2: '#2a1a6a' },
+  { lv: 45, n: '黑暗騎士', as: 35, dm: 15, mv: 10, c: '#d060ff', c2: '#3a0a5a' },
+  { lv: 60, n: '死亡騎士', as: 50, dm: 25, mv: 15, c: '#ff4a3a', c2: '#5a0a0a' },
+  { lv: 75, n: '銀月傳說騎士', as: 65, dm: 35, mv: 20, c: '#ffe27a', c2: '#7a5a10' },
+];
+const TFDUR = 1200;
+function tfText(i: number): string { const f = TFS[i]; return f ? `攻速 +${f.as}%、傷害 +${f.dm}%${f.mv ? `、移速 +${f.mv}%` : ''}` : ''; }
+function useTf(g: G, i: number): string {
+  const f = TFS[i], p = g.p; if (!f) return '';
+  if (p.lv < f.lv) return `需要 Lv.${f.lv} 才能變身成 ${f.n}。`;
+  if ((p.tfs ?? 0) <= 0) return '沒有變身卷軸（商店、鑽石商城或首領掉落）。';
+  p.tfs = (p.tfs ?? 0) - 1; p.tf = i; p.tfT = TFDUR; clampHM(p);
+  emit(g, p.x, p.y - 20, 40, f.c, 180, 0.9, 4); ring(g, p.x, p.y - 10, f.c, 180, 0.7); ring(g, p.x, p.y - 10, '#ffffff', 120, 0.5); sfx('rare');
+  g.banner = { t: `變身：${f.n}！`, c: f.c, l: 2.6 };
+  addLog(g, `使用變身卷軸，變身成 ${f.n}（20 分鐘）：${tfText(i)}`, f.c);
+  return `變身成 ${f.n}（20 分鐘）！`;
+}
+const CDXP = [0, 0, 1, 2, 4, 8];
+function cdxPts(p: Pl): number { return (p.cdx ?? []).reduce((a: number, c0: number) => a + (CDXP[c0 % 10] ?? 0), 0); }
+const CDXM: [number, string, string][] = [[10, '攻擊 +3', 'atk:3'], [25, '生命 +150', 'hp:150'], [50, '暴擊 +3%', 'crit:3'], [100, '傷害 +5%', 'dmg:5']];
+function cdxBonus(p: Pl): { atk: number; ac: number; hp: number; crit: number; dmg: number } {
+  const n = (p.cdx ?? []).length, pts = cdxPts(p), r = { atk: Math.floor(pts / 3), ac: Math.floor(pts / 6), hp: pts * 6, crit: Math.min(0.08, pts * 0.001), dmg: 0 };
+  for (const m of CDXM) if (n >= m[0]) { const [k, v0] = m[2].split(':'), v = Number(v0) || 0; if (k === 'atk') r.atk += v; else if (k === 'hp') r.hp += v; else if (k === 'crit') r.crit += v / 100; else if (k === 'dmg') r.dmg += v / 100; }
+  return r;
+}
+function cdxCode(it: Item): number { return it.b * 10 + Math.min(5, it.q ?? 0); }
+function cdxHas(p: Pl, it: Item): boolean { return (p.cdx ?? []).indexOf(cdxCode(it)) >= 0; }
+function cdxOk(p: Pl, it: Item): string { if ((it.q ?? 0) < 2) return '只有藍色以上的裝備可以登錄圖鑑。'; if (p.eq.indexOf(it) >= 0) return '身上穿著的裝備不能登錄，請先卸下。'; if (cdxHas(p, it)) return '這件裝備（同名同品質）已經登錄過了。'; return ''; }
+function cdxAdd(g: G, it: Item): { ok: boolean; t: string } {
+  const p = g.p, er = cdxOk(p, it); if (er) return { ok: false, t: er };
+  p.inv = p.inv.filter((x: Item) => x !== it); p.cdx = (p.cdx ?? []).concat([cdxCode(it)]); clampHM(p); sfx('rare');
+  const t = `登錄圖鑑：【${QN[it.q ?? 0] ?? ''}】${idf(it).n}（+${CDXP[it.q ?? 0] ?? 0} 收藏點，裝備已消耗）`; addLog(g, t, QC[it.q ?? 0] ?? '#fff'); return { ok: true, t };
+}
+function cdxSpares(p: Pl): Item[] {
+  const seen: number[] = [], out: Item[] = [];
+  for (const it of p.inv) { if (cdxOk(p, it) || seen.indexOf(cdxCode(it)) >= 0) continue; const d = idf(it), s0 = d.s === 10 ? 9 : d.s, cur = p.eq[s0]; if (clsOk(d, p.cls) && (!cur || itemScore(it) > itemScore(cur))) continue; seen.push(cdxCode(it)); out.push(it); }
+  return out;
+}
+function cdxAuto(g: G): { ok: boolean; t: string } { const l = cdxSpares(g.p); if (!l.length) return { ok: false, t: '沒有可一鍵登錄的備用裝備（藍色以上、未穿著、未登錄、且不比身上的好）。' }; for (const it of l) cdxAdd(g, it); return { ok: true, t: `一鍵登錄 ${l.length} 件備用裝備到圖鑑。` }; }
+const RFK = [4, 13, 10, 14, 15, 16, 0, 1, 2];
+function rfV(k: number, t: number): number { const r = Math.random(); return k === 4 ? 1 + r * 2 + t * 0.5 : k === 13 ? 3 + r * 5 + t * 1.5 : k === 10 ? 1 + r + t * 0.3 : k === 14 ? 1 + r * 2 + t * 0.5 : k === 15 || k === 16 ? 2 + r * 4 + t : k === 0 ? 1 + r * 2 + t : k === 1 ? 1 + r + t * 0.5 : 2 + r * 4 + t * 2; }
+function rfLines(it: Item): number { return clamp(it.q ?? 0, 0, 5); }
+function rfRoll(it: Item): void { const n = rfLines(it), t = idf(it).t, qm = 1 + ((it.q ?? 1) - 1) * 0.15, ks: number[] = []; for (let i = 0; i < 60 && ks.length < n; i++) { const k = RFK[Math.floor(Math.random() * RFK.length)] ?? 0; if (ks.indexOf(k) < 0) ks.push(k); } it.af = ks.map((k: number) => k * 100 + clamp(Math.round(rfV(k, t) * qm), 1, 99)); }
+const BBO = [42, 28, 16, 8, 4.5, 1.5], BBO2 = [0, 40, 30, 18, 9, 3], BBO3 = [0, 0, 0, 55, 33, 12];
+function bbQ(o: number[]): number { let r = Math.random() * o.reduce((a: number, b: number) => a + b, 0); for (let i = 0; i < o.length; i++) { r -= o[i] ?? 0; if (r < 0) return i; } return 0; }
+function blindBox(g: G, kind: number, o: number[], pre: string): string {
+  const p = g.p, tc = clamp(Math.floor(p.lv / 10) + (o === BBO3 ? 1 : 0), 0, 5);
+  const okS = (s: number): boolean => kind < 0 ? true : kind === 0 ? s === 0 : kind === 1 ? s >= 1 && s <= 7 : s >= 8;
+  let ids = IT.map((_d: IDef, i: number) => i).filter((i: number) => { const d = IT[i] as IDef; return clsOk(d, p.cls) && d.r === 0 && okS(d.s) && (pre ? d.n.indexOf(pre) === 0 : Math.abs(d.t - tc) <= 1); });
+  if (!ids.length) ids = IT.map((_d: IDef, i: number) => i).filter((i: number) => { const d = IT[i] as IDef; return clsOk(d, p.cls) && d.r === 0 && okS(d.s); });
+  const it = mkItem(ids[Math.floor(Math.random() * ids.length)] ?? byName('皮背心')), q = bbQ(o);
+  if (q > 0) rollQ(it, true, q);
+  if (!addItem(g, it)) { p.bank.push(it); addLog(g, '背包已滿，成品已送到倉庫。', '#ffc080'); }
+  BBLAST = { q, n: itemName(it), t: Date.now() };
+  if (q >= 3) {
+    const rgb = q === 5 ? '255,210,60' : q === 4 ? '200,120,255' : '255,90,90';
+    g.flash = { c: rgb, l: 0.9 }; g.shake = 0.35; sfx('rare');
+    g.banner = { t: `✦ 盲盒大獎！【${QN[q] ?? ''}】${itemName(it)} ✦`, c: QC[q] ?? '#fff', l: 4 };
+    for (let k = 0; k < 3; k++) ring(g, p.x, p.y - 20, QC[q] ?? '#fff', 140 + k * 70, 0.6 + k * 0.25);
+    emit(g, p.x, p.y - 30, 70, QC[q] ?? '#fff', 240, 1.2, 4);
+  }
+  return `盲盒開出【${QN[q] ?? ''}】${itemName(it)}`;
+}
+let BBLAST: { q: number; n: string; t: number } | null = null;
+const OFFMIN = 300, OFFMAX = 12 * 3600;
+function offCalc(p: Pl, sec: number): number[] {
+  const z = clamp(botZone(p.lv), 0, 7), ms = MD.filter((d: MDef) => d.z === z && !d.b);
+  const ae = ms.length ? ms.reduce((a: number, d: MDef) => a + d.exp, 0) / ms.length : 10, ag = ms.length ? ms.reduce((a: number, d: MDef) => a + d.gold, 0) / ms.length : 10;
+  const kps = 1 / 4.5, s = Math.min(OFFMAX, sec); // ≈ 60% of measured online auto-hunt rate after the 0.6 factor
+  return [Math.round(ae * 0.85 * kps * s * 0.6), Math.round((ag / 4) * kps * s * 0.6), Math.round(s)];
+}
+function claimOff(g: G): string { const p = g.p, o = p.ofr; if (!o || (o[2] ?? 0) <= 0) return ''; p.ofr = [0, 0, 0]; p.gold += o[1] ?? 0; gainExp(g, o[0] ?? 0); sfx('rare'); const t = `領取離線收益：經驗 +${(o[0] ?? 0).toLocaleString()}、金幣 +${(o[1] ?? 0).toLocaleString()}`; addLog(g, t, '#ffe08a'); return t; }
 function petExp(g: G, v: number): void {
   const pd = curPet(g.p); if (!pd) return;
   pd[2] = (pd[2] ?? 0) + v;
@@ -988,7 +1094,7 @@ function usePoly(g: G, i: number): string {
   if (p.gold < 400) return '金幣不足（變身卷軸 400 金幣）。';
   p.gold -= 400; p.poly = i; p.polyT = 900;
   emit(g, p.x, p.y - 20, 30, '#d8b0ff', 160, 0.8, 3.5); ring(g, p.x, p.y - 10, '#d8b0ff', 160, 0.6); sfx('rare');
-  addLog(g, `使用變身卷軸，變身成 ${f.n}（15 分鐘）！`, '#d8b0ff');
+  addLog(g, `花費 400 金幣，變身成 ${f.n}（15 分鐘）！`, '#d8b0ff');
   return `變身成 ${f.n}（15 分鐘）！`;
 }
 function buyDoll(g: G, i: number): string {
@@ -1020,13 +1126,14 @@ function hitMon(g: G, m: Mon, mult: number): void {
   const hy = m.y - d.r * 1.6;
   if (Math.random() < miss) { addText(g, m.x, hy, "未命中", "#c0c0c0", 13); return; }
   const crit = Math.random() < s.crit;
-  const dmg = Math.max(1, Math.round((s.atk * rnd(0.85, 1.25) - d.def * (m.sc ?? 1) * 0.6) * mult * s.dmgB * (crit ? 1.6 : 1)));
+  const dmg = Math.max(1, Math.round((s.atk * rnd(0.85, 1.25) - d.def * (m.sc ?? 1) * 0.6) * mult * s.dmgB * (crit ? 1.6 + s.cdm : 1) * (d.b ? 1 + s.bd : 1)));
   m.hp -= dmg; m.hit = 0.12; sfx(crit ? 'crit' : 'hit'); addThreat(m, 'p', dmg); if (m.wb) WBS.P += dmg;
   if (s.vamp > 0) g.p.hp = Math.min(s.mhp, g.p.hp + dmg * s.vamp);
   if (m.st !== 1) m.st = 1;
   addText(g, m.x + rnd(-6, 6), hy, crit ? `${dmg}!` : String(dmg), crit ? "#ffe830" : "#ffffff", crit ? 30 : 15);
   emit(g, m.x, m.y - d.r, crit ? 12 : 6, crit ? "#ffd040" : "#ffeedd", 120, 0.35, 2.5);
   if (crit) ring(g, m.x, m.y - d.r, "#ffd040", 120, 0.25);
+  if (s.aoe > 0 && Math.random() < s.aoe) { const sd = Math.max(1, Math.round(dmg * 1.2)); ring(g, m.x, m.y - d.r, '#ff7030', 150, 0.5); emit(g, m.x, m.y - d.r, 18, '#ff8040', 160, 0.5, 3); for (const o of g.mons) { if (o === m || o.dead > 0 || Math.hypot(o.x - m.x, o.y - m.y) > 110) continue; o.hp -= sd; o.hit = 0.12; if (o.st !== 1) o.st = 1; addThreat(o, 'p', sd); if (o.wb) WBS.P += sd; addText(g, o.x, o.y - md(o).r * 1.6, `${sd}`, '#ff9050', 14); if (o.hp <= 0) killMon(g, o); } }
   if (m.hp <= 0) killMon(g, m);
 }
 function attack(g: G, m: Mon): void {
@@ -1168,7 +1275,7 @@ function monHitBot(g: G, m: Mon, b: Bot, mult: number): void {
   if ((b.dd ?? 0) > 0 || b.st === 3) return;
   const d = md(m), mx = bMhp(b);
   m.atkT = 0.28;
-  const dmg = Math.max(1, Math.round((d.atk * (m.sc ?? 1) * mult * (m.el ? 1.6 : 1) * rnd(0.8, 1.2) - bDef(b) * 0.7)));
+  const dmg = Math.max(1, Math.round((d.atk * (m.sc ?? 1) * mult * (m.el ? (m.me ? 1.4 : 1.6) : 1) * rnd(0.8, 1.2) - bDef(b) * 0.7)));
   b.php = (b.php ?? mx) - dmg;
   addText(g, b.x + rnd(-6, 6), b.y - 58, `-${dmg}`, '#ffb0a0', 12);
   emit(g, b.x, b.y - 20, 5, '#ff6060', 80, 0.3, 2);
@@ -1189,7 +1296,7 @@ function monHit(g: G, m: Mon, mult: number): void {
   p.combatT = 0; m.atkT = 0.28; p.lastHit = m; p.hitT = g.time;
   if (!p.tgt && !p.dest && p.path.length === 0) p.tgt = m;
   if (Math.random() < s.dodge) { addText(g, p.x, p.y - 44, "閃避", "#a0e0ff", 13); return; }
-  const dmg = Math.max(1, Math.round((d.atk * (m.sc ?? 1) * mult * (m.el ? 1.6 : 1) * rnd(0.8, 1.2) - s.def * 0.7) * (1 - s.mr)));
+  const dmg = Math.max(1, Math.round((d.atk * (m.sc ?? 1) * mult * (m.el ? (m.me ? 1.4 : 1.6) : 1) * rnd(0.8, 1.2) - s.def * 0.7) * (1 - s.mr) * (1 - s.dr)));
   p.hp -= dmg; p.hurt = 0.25; sfx('hurt');
   if ((p.bf['cb'] ?? 0) > 0 && Math.random() < 0.25 + 0.025 * (bfL(p, 'cb') - 1) && m.dead <= 0) { m.hp -= dmg * 2; m.hit = 0.12; addThreat(m, 'p', dmg * 2); addText(g, m.x, m.y - d.r * 1.6, `反擊 ${dmg * 2}`, '#ffb040', 14); ring(g, p.x, p.y - 12, '#ffb040', 90, 0.3); if (m.hp <= 0) killMon(g, m); }
   addText(g, p.x + rnd(-6, 6), p.y - 44, `-${dmg}`, "#ff5050", 15);
@@ -1424,7 +1531,7 @@ function botInit(b: Bot): Bot { if (b.kc === undefined) b.kc = Math.round(b.lv *
 function bMhp(b: Bot): number { return Math.round((60 + b.lv * 24) * ([1.3, 1, 0.85][b.cls] ?? 1)) + b.at * 40; }
 function bDef(b: Bot): number { return b.lv * 0.5 + b.at * 2; }
 function bAtk(b: Bot): number { return (8 + b.lv * 2.6 + b.wt * 4) * 0.8; }
-const AFS = [4, 5, 1.25, 0.6, 3, 3, 6, 6, 6, 3, 4, 3, 2.5];
+const AFS = [4, 5, 1.25, 0.6, 3, 3, 6, 6, 6, 3, 4, 3, 2.5, 1.5, 3, 1.5, 1.2];
 function itemScore(it: Item): number {
   const d = idf(it); let s = d.s === 0 ? (d.atk + it.en) * 4 : (d.ac + it.en) * 5;
   s += d.st.reduce((a: number, v: number) => a + v, 0) * 6 + d.hp * 0.25 + d.mp * 0.2 + (d.sp ? 12 : 0);
@@ -1483,7 +1590,7 @@ function pvpStep(g: G, dt: number): void {
     if (p.cd <= 0) {
       const s = stats(p), crit = Math.random() < s.crit; let mult = 1;
       if (!p.eq[0] && p.cls !== 2) mult *= 0.45; else if (p.cls === 1 && !bowOn(p)) mult *= 0.6;
-      const dmg = Math.max(1, Math.round((s.atk * rnd(0.85, 1.25) - bDef(b) * 0.6) * mult * s.dmgB * (crit ? 1.6 : 1)));
+      const dmg = Math.max(1, Math.round((s.atk * rnd(0.85, 1.25) - bDef(b) * 0.6) * mult * s.dmgB * (crit ? 1.6 + s.cdm : 1)));
       p.cd = atkInt(p, true); p.swing = 0.22; p.combatT = 0; sfx(p.cls === 2 ? 'magic' : p.cls === 1 && bowOn(p) ? 'bow' : 'swing');
       if (p.cls !== 0) for (let k = 0; k < 6; k++) emit(g, p.x + (b.x - p.x) * (k / 6), p.y - 24 + (b.y - p.y) * (k / 6), 2, p.cls === 2 ? '#b07cff' : '#ffe0a0', 40, 0.25, 2);
       pvpHurt(g, b, dmg, crit);
@@ -1581,7 +1688,7 @@ function stepWB(g: G, dt: number): void {
   if (m) {
     WBS.L -= dt;
     if (m.dead > 0) { WBS.m = null; wbSet(300); return; }
-    if (WBS.L <= 0) { m.dead = 1e9; m.hp = 0; m.dieT = 0; if (g.p.tgt === m) g.p.tgt = null; WBS.m = null; wbSet(300); addLog(g, `【世界首領】${md(m).n} 離開了……下次再來吧。`, '#ff9a9a'); }
+    if (WBS.L <= 0) { m.dead = 1e9; m.hp = 0; m.dieT = 0; if (g.p.tgt === m) g.p.tgt = null; WBS.m = null; wbSet(300); addLog(g, `【世界首領】${md(m).n} 離開了……沒有被擊敗，下次仍是 Lv.${wbLv(g.p)}。`, '#ff9a9a'); }
     return;
   }
   WBS.T -= dt;
@@ -1589,20 +1696,22 @@ function stepWB(g: G, dt: number): void {
   if (WBS.T > 0 || WID !== 0 || g.p.lv < 5) return;
   const bi = [23, 24, 25, 40][Math.floor(Math.random() * 4)] ?? 23, d = MD[bi]; if (!d) return;
   const z = clamp(botZone(g.p.lv), 0, 7), c = spotNear(ZPT[z] ?? { x: SPAWN_X, y: SPAWN_Y }, 5);
-  const nm = mkMon(bi, c.x, c.y); nm.sc = clamp((g.p.lv + 3) / d.lv, 0.2, 1.1); nm.mhp = Math.round(d.hp * 3 * nm.sc); nm.hp = nm.mhp; nm.wb = true;
+  const wl = wbLv(g.p), nm = mkMon(bi, c.x, c.y); nm.sc = clamp(wl / d.lv, 0.05, 6); nm.mhp = Math.round(d.hp * 3 * nm.sc); nm.hp = nm.mhp; nm.wb = true;
   g.mons.push(nm); WBS.m = nm; WBS.P = 0; WBS.B = 0; WBS.D = {}; WBS.L = 600;
-  g.banner = { t: `世界首領 ${d.n} 降臨「${ZN[z + 1] ?? ''}」！`, c: '#ff6040', l: 4 }; g.shake = 0.5; sfx('rare');
+  g.banner = { t: `世界首領 ${d.n} Lv.${wl} 降臨「${ZN[z + 1] ?? ''}」！`, c: '#ff6040', l: 4 }; g.shake = 0.5; sfx('rare');
   addLog(g, `【世界首領】${d.n} 出現在「${ZN[z + 1] ?? ''}」！所有冒險者快去討伐，依貢獻度分配獎勵！（10 分鐘內）`, '#ff8060');
   const b = g.bots[Math.floor(Math.random() * g.bots.length)]; if (b) botSay(g, b, `${d.n} 出現了！大家一起上！`, true);
 }
+function wbLv(p: Pl): number { return clamp(Math.floor((p.wbl ?? 5) / 5) * 5, 5, 995); }
 function wbEnd(g: G, m: Mon): void {
-  const p = g.p, d = md(m), tot = Math.max(1, WBS.P + WBS.B), sh = clamp(WBS.P / tot, 0, 1);
+  const p = g.p, d = md(m), tot = Math.max(1, WBS.P + WBS.B), sh = clamp(WBS.P / tot, 0, 1), lvE = monLvE(m);
   m.dead = 1e9; WBS.m = null; wbSet(300);
+  p.wbl = wbLv(p) + 5; addLog(g, `【世界首領】Lv.${lvE} 被擊敗！下一隻世界首領提升為 Lv.${p.wbl}。`, '#ffb070');
   const gold = Math.round(3000 + 30000 * sh * (1 + p.lv / 20)), dia = 200 + Math.round(sh * 300), n = sh >= 0.05 ? 2 + Math.round(sh * 2) : 1;
   p.gold += gold; p.dia = (p.dia ?? 0) + dia;
   const slots = (d.ds || '2').split(',').map((v: string) => Number(v)), got: string[] = [];
   giveXs(g, d.n);
-  for (let i = 0; i < Math.max(1, n); i++) { const it = mkItem(rollItem(d.lv, slots, true, p.cls, true, i === 0 && Math.random() < 0.5)); rollQ(it, true, bossQ()); if (addItem(g, it)) got.push(`【${QN[it.q ?? 0] ?? ''}】${itemName(it)}`); else { p.bank.push(it); got.push(`${itemName(it)}（已送到倉庫）`); } }
+  for (let i = 0; i < Math.max(1, n); i++) { const it = mkItem(rollItem(lvE, slots, true, p.cls, true, i === 0 && Math.random() < 0.5)); rollQ(it, true, bossQ(true)); if (addItem(g, it)) got.push(`【${QN[it.q ?? 0] ?? ''}】${itemName(it)}`); else { p.bank.push(it); got.push(`${itemName(it)}（已送到倉庫）`); } }
   bossExtra(g, true);
   g.banner = { t: `世界首領被討伐！你的貢獻度 ${Math.round(sh * 100)}%`, c: '#ffd860', l: 4 };
   addLog(g, `【世界首領】${d.n} 被討伐了！你的貢獻度 ${Math.round(sh * 100)}%，獲得 ${gold} 金幣、${dia} 鑽石${got.length ? `、${got.join('、')}` : ''}。`, '#ffd860');
@@ -1981,7 +2090,7 @@ function update(g: G, inp: Inp, dt: number): void {
     if (m.dead > 0) {
       m.dieT = Math.max(0, m.dieT - dt);
       m.dead -= dt;
-      if (m.dead <= 0) { m.x = m.hx; m.y = m.hy; m.hp = m.mhp; m.st = 0; m.dieT = 0; m.th = undefined; m.lk = ''; ring(g, m.x, m.y - d.r, "#ffffff", 60, 0.4); }
+      if (m.dead <= 0) { rollElite(m); m.x = m.hx; m.y = m.hy; m.hp = m.mhp; m.st = 0; m.dieT = 0; m.th = undefined; m.lk = ''; ring(g, m.x, m.y - d.r, "#ffffff", 60, 0.4); }
       continue;
     }
     if (m.st === 0 && Math.abs(m.x - p.x) + Math.abs(m.y - p.y) > 1800) continue;
@@ -2035,6 +2144,7 @@ function update(g: G, inp: Inp, dt: number): void {
   const wn = g.wantNpc;
   if (wn && p.dead <= 0 && Math.hypot(p.x - wn.x, p.y - wn.y) < 62) { g.wantNpc = null; g.npc = wn; g.req = 'npc'; }
   if (p.blessT > 0) p.blessT = Math.max(0, p.blessT - dt);
+  if ((p.tfT ?? 0) > 0) { p.tfT = Math.max(0, (p.tfT ?? 0) - dt); if ((p.tfT ?? 0) <= 0) { addLog(g, `${TFS[p.tf ?? 0]?.n ?? ''} 變身效果結束了。`, '#d8b0ff'); clampHM(p); } }
   if ((p.polyT ?? 0) > 0) { p.polyT = Math.max(0, (p.polyT ?? 0) - dt); if ((p.polyT ?? 0) <= 0) { addLog(g, '變身效果結束了。', '#d8b0ff'); emit(g, p.x, p.y - 20, 20, '#d8b0ff', 120, 0.6, 3); } }
   stepFolk(g, dt);
   stepBots(g, dt);
@@ -2084,9 +2194,8 @@ function rollItem(lv: number, slots: number[], boss: boolean, cls: number, wb?: 
   if (!pool.length) pool = ids.filter((i: number) => { const d = IT[i] as IDef; return d.r === 0 && d.t <= t1; });
   return pickC(pool, boss ? 0.75 : 0.65);
 }
-function normQ(_lv: number): number { const r = Math.random(); return r < 0.6 ? 0 : r < 0.88 ? 1 : 2; }
-function fieldQ(): number { return Math.random() < 0.4 ? 1 : 2; }
-function bossQ(): number { const r = Math.random(); return r < 0.1 ? 5 : r < 0.3 ? 4 : r < 0.6 ? 3 : 2; }
+function normQ(_lv: number): number { const r = Math.random(); return r < 0.35 ? 0 : r < 0.75 ? 1 : 2; } // r21: elites only, White/Green/Blue
+function bossQ(big: boolean): number { return Math.random() < (big ? 0.2 : 0.1) ? 5 : 4; } // r21: real bosses drop Purple / Gold only
 const XBMAX = 86400, XSP = [15, 20, 25], XSM = [5, 10, 20], XSC = [30, 55, 100, 45, 80, 150, 60, 110, 200];
 function xsName(i: number): string { return `經驗卷軸 +${XSP[Math.floor(i / 3)] ?? 15}%（${XSM[i % 3] ?? 5} 分鐘）`; }
 function xsArr(p: Pl): number[] { if (!p.xs || p.xs.length < 9) p.xs = [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i: number) => p.xs?.[i] ?? 0); return p.xs; }
@@ -2118,7 +2227,7 @@ function bossExtra(g: G, wb: boolean): void {
   addLog(g, `首領獎勵：洗鍊石 ×${rs}${dia ? `、鑽石 ×${dia}` : ''}${bl ? `、祝福強化卷軸 ×${bl}` : ''}`, '#ffd860');
 }
 function dropLoot(g: G, m: Mon): void {
-  const d = md(m), boss = d.b === 1 || !!m.el;
+  const d = md(m), rb = d.b === 1, el = !rb && !!m.el, mini = el && !!m.me, boss = rb || el, dm = 1 + stats(g.p).drop, lvE = monLvE(m);
   const put = (k: number, it: Item | null, sk?: number): void => {
     const dr: Drop = { x: m.x, y: m.y, k, it, t: 0, bn: 0 };
     if (sk !== undefined) dr.s = sk;
@@ -2132,40 +2241,48 @@ function dropLoot(g: G, m: Mon): void {
   if (Math.random() < 0.08) put(0, null);
   if (boss || Math.random() < 0.14) put(5, null);
   if (boss || Math.random() < 0.07) put(6, null);
-  if (Math.random() < (d.b === 1 ? 0.6 : m.el ? 0.3 : 0.015)) { const n = d.b === 1 ? 2 : 1; g.p.cpn = (g.p.cpn ?? 0) + n; addLog(g, `獲得 ${CPN[g.p.cls] ?? ''} ×${n}`, '#ffd080'); }
+  if (Math.random() < (rb ? 0.6 : el ? (mini ? 0.08 : 0.3) : 0.015)) { const n = rb ? 2 : 1; g.p.cpn = (g.p.cpn ?? 0) + n; addLog(g, `獲得 ${CPN[g.p.cls] ?? ''} ×${n}`, '#ffd080'); }
   if (Math.random() < 0.05) put(1, null);
-  if (boss || Math.random() < 0.02 + d.lv * 0.001) put(2, null);
-  if (boss || Math.random() < 0.03 + d.lv * 0.001) put(3, null);
-  if (boss || Math.random() < 0.004 + d.lv * 0.0002) put(Math.random() < 0.5 ? 7 : 8, null);
-  if (Math.random() < (boss ? 0.5 : 0.006 + d.lv * 0.0003)) {
+  // r21: normal-mob weapon/armor scrolls cut to 28% of the old rate; blessed scrolls are real-boss only
+  const ER = 0.28;
+  if (rb || Math.random() < (el ? (mini ? 0.12 : 0.5) : (0.02 + d.lv * 0.001) * ER)) put(2, null);
+  if (rb || Math.random() < (el ? (mini ? 0.15 : 0.5) : (0.03 + d.lv * 0.001) * ER)) put(3, null);
+  if (rb && Math.random() < 0.5) put(Math.random() < 0.5 ? 7 : 8, null);
+  if (Math.random() < (rb ? 0.5 : el ? (mini ? 0.05 : 0.3) : 0.006 + d.lv * 0.0003)) {
     const cs = SK.map((_s: SDef, i: number) => i).filter((i: number) => { const s = SK[i] as SDef; return s.c === g.p.cls && s.p > 0 && s.lv <= g.p.lv + 3 && g.p.sk.indexOf(i) < 0; });
     const sid = cs[Math.floor(Math.random() * cs.length)];
     if (sid !== undefined) { addLog(g, `掉落了技能書：${SK[sid]?.n ?? ''}！`, '#c8a8ff'); put(9, null, sid); }
   }
   const slots = (d.ds || '2').split(',').map((v: string) => Number(v));
-  const arena = d.b === 1 && arenaOf(WID) >= 0, big = d.b === 1 && (arena || !!m.wb || d.z >= 8);
-  if (boss) bossExtra(g, arena);
+  const arena = rb && arenaOf(WID) >= 0, big = rb && (arena || !!m.wb || d.z >= 8);
+  if (rb) bossExtra(g, arena);
   {
     let dia = 0;
-    if (m.wb) dia = 0; else if (d.b === 1) dia = big ? 200 + Math.floor(Math.random() * 301) : 50 + Math.floor(Math.random() * 51); else if (m.el) dia = 20 + Math.floor(Math.random() * 21); else if (Math.random() < 0.05) dia = 1 + Math.floor(Math.random() * 3);
-    if (dia > 0) { g.p.dia = (g.p.dia ?? 0) + dia; addText(g, m.x, m.y - d.r * 2 - 30, `+${dia} 鑽石`, '#a8ecff', 14); addLog(g, `獲得鑽石 ×${dia}${d.b === 1 ? `（${big ? '大型首領' : '野外首領'}獎勵）` : m.el ? '（精英獎勵）' : ''}`, '#a0e8ff'); }
+    if (m.wb) dia = 0; else if (rb) dia = big ? 200 + Math.floor(Math.random() * 301) : 50 + Math.floor(Math.random() * 51); else if (mini) dia = Math.random() < 0.3 ? 2 + Math.floor(Math.random() * 4) : 0; else if (el) dia = 20 + Math.floor(Math.random() * 21); else if (Math.random() < 0.05) dia = 1 + Math.floor(Math.random() * 3);
+    if (dia > 0) { g.p.dia = (g.p.dia ?? 0) + dia; addText(g, m.x, m.y - d.r * 2 - 30, `+${dia} 鑽石`, '#a8ecff', 14); addLog(g, `獲得鑽石 ×${dia}${rb ? `（${big ? '大型首領' : '野外首領'}獎勵）` : el ? '（精英獎勵）' : ''}`, '#a0e8ff'); }
   }
-  if (d.b === 1 && !m.wb && Math.random() < 0.6) giveXs(g, d.n);
+  if (rb && !m.wb && Math.random() < 0.6) giveXs(g, d.n);
+  // r21 loot overhaul: normal monsters never drop equipment; elites drop White/Green/Blue; real bosses drop Purple/Gold
   const gear: Item[] = [];
-  const mkG = (q: number, uq: boolean): void => { const it = mkItem(rollItem(d.lv, slots, boss, g.p.cls, !!m.wb, uq)); if (!uq && Math.random() < 0.08) it.en = 1 + Math.floor(Math.random() * 2); rollQ(it, boss, q); gear.push(it); };
-  const bq = (): number => (big ? bossQ() : fieldQ());
-  if (d.b === 1) { if (Math.random() < (big ? 0.4 : 0.3)) { mkG(bq(), true); if (Math.random() < 0.4) mkG(bq(), false); } else { const n = (big ? 3 : 2) + (Math.random() < 0.4 ? 1 : 0); for (let i = 0; i < n; i++) mkG(bq(), false); } }
-  else if (m.el) mkG(fieldQ(), false);
-  else if (Math.random() < Math.min(0.095, 0.06 + d.lv * 0.0012) / 2) mkG(normQ(d.lv), false);
+  const mkG = (q: number, uq: boolean): void => { const it = mkItem(rollItem(lvE, slots, rb, g.p.cls, !!m.wb, uq)); if (!uq && Math.random() < 0.08) it.en = 1 + Math.floor(Math.random() * 2); if (q > 0) rollQ(it, rb, q); gear.push(it); };
+  if (rb) { const n = (big ? 2 : 1) + (Math.random() < 0.4 ? 1 : 0); for (let i = 0; i < n; i++) mkG(bossQ(big), i === 0 && Math.random() < (big ? 0.4 : 0.3)); }
+  else if (el && (!mini || Math.random() < Math.min(0.9, 0.45 * dm))) mkG(normQ(d.lv), false);
   for (const it of gear) {
     if ((it.q ?? 0) >= 3) { sfx('rare'); addLog(g, `【${QN[it.q ?? 0] ?? ''}】品質裝備：${itemName(it)}！`, QC[it.q ?? 0] ?? '#ffffff'); g.banner = { t: `${QN[it.q ?? 0] ?? ''}裝備：${itemName(it)}`, c: QC[it.q ?? 0] ?? '#ffffff', l: 2.4 }; ring(g, m.x, m.y, QC[it.q ?? 0] ?? '#ffffff', 160, 0.7); }
     put(4, it);
     if (idf(it).r) { addLog(g, `首領限定裝備：${itemName(it)}！`, '#ffa860'); ring(g, m.x, m.y, '#ffa860', 120, 0.6); }
   }
-  const mm = mats(g.p), mpool = d.lv < 8 ? [0, 0, 1] : d.lv < 18 ? [0, 1, 1, 2] : [1, 2, 2, 3];
-  if (Math.random() < (boss ? 1 : 0.14)) { const mi = mpool[Math.floor(Math.random() * mpool.length)] ?? 0; mm[mi] = (mm[mi] ?? 0) + 1; addLog(g, `獲得材料：${MTN[mi] ?? ''}`, '#c8e0a0'); }
-  if (d.lv >= 12 && Math.random() < (boss ? 0.5 : 0.03)) { mm[3] = (mm[3] ?? 0) + 1; addLog(g, '獲得材料：精靈之羽', '#c8e0a0'); }
-  if (boss && Math.random() < 0.4) { mm[4] = (mm[4] ?? 0) + 1; addLog(g, '獲得稀有材料：龍鱗！', '#ffb070'); }
+  const mm = mats(g.p), band = d.lv < 10 ? [0, 1] : d.lv < 20 ? [1, 2, 0] : d.lv < 30 ? [2, 5, 1] : d.lv < 40 ? [5, 6, 2] : [6, 7, 5];
+  const nmat = rb ? 3 : el ? 2 : Math.random() < Math.min(0.9, 0.24 * dm) ? 1 : 0, got: Record<string, number> = {};
+  for (let i = 0; i < nmat; i++) { const mi = band[Math.floor(Math.random() * band.length)] ?? 0; mm[mi] = (mm[mi] ?? 0) + 1; got[MTN[mi] ?? ''] = (got[MTN[mi] ?? ''] ?? 0) + 1; }
+  if (d.lv >= 12 && Math.random() < (rb ? 0.5 : el ? 0.1 : 0.03)) { mm[3] = (mm[3] ?? 0) + 1; got['精靈之羽'] = (got['精靈之羽'] ?? 0) + 1; }
+  const gk = Object.keys(got); if (gk.length) addLog(g, `獲得材料：${gk.map((k: string) => `${k}${(got[k] ?? 0) > 1 ? ` ×${got[k]}` : ''}`).join('、')}`, '#c8e0a0');
+  if (rb && Math.random() < 0.4) { mm[4] = (mm[4] ?? 0) + 1; addLog(g, '獲得稀有材料：龍鱗！', '#ffb070'); }
+  if (rb && Math.random() < (big ? 0.3 : 0.12)) { mm[8] = (mm[8] ?? 0) + 1; addLog(g, '獲得稀有材料：龍之心！', '#ff9060'); }
+  if (rb && Math.random() < (big ? 0.25 : 0.1)) { mm[9] = (mm[9] ?? 0) + 1; addLog(g, '獲得稀有材料：王之精魄！', '#ffd860'); }
+  if (rb && Math.random() < 0.25) { g.p.tfs = (g.p.tfs ?? 0) + 1; addLog(g, `${d.n} 掉落了變身卷軸！`, '#d8b0ff'); }
+  if (rb && Math.random() < 0.15) giveDoll(g, big && Math.random() < 0.3 ? 2 : 1, `${d.n} 掉落：`);
+  else if (el && Math.random() < (mini ? 0.012 : 0.05)) giveDoll(g, 0, '精英掉落：');
   while (g.drops.length > 50) g.drops.shift();
 }
 function dropName(dr: Drop): string { return dr.it ? itemName(dr.it) : dr.k === 9 ? `技能書：${SK[dr.s ?? 0]?.n ?? ''}` : DN[dr.k] ?? ""; }
@@ -2247,8 +2364,8 @@ function waresAll(cls: number): Ware[] {
     { n: "回城卷軸", d: "回到最後造訪的城鎮（快捷鍵 3）", p: 60, ic: "sr", f: (g: G) => { g.p.scrolls++; return true; } },
     { n: "武器強化卷軸", d: "武器 +1，超過 +6 可能爆掉", p: 500, ic: "sw", f: (g: G) => { g.p.ew++; return true; } },
     { n: "防具強化卷軸", d: "防具／飾品 +1；防具超過 +4、飾品任何強化都可能爆掉", p: 300, ic: "sa", f: (g: G) => { g.p.ea++; return true; } },
-    { n: '祝福的武器強化卷軸', d: '武器一次 +1～3；失敗機率較低，失敗時一半機率保住裝備', p: 2500, ic: 'sx', f: (g: G) => { g.p.bw++; return true; } },
-    { n: '祝福的防具強化卷軸', d: '防具／飾品一次 +1～3；失敗機率較低，失敗時一半機率保住裝備', p: 1600, ic: 'sy', f: (g: G) => { g.p.ba++; return true; } },
+    { n: '變身卷軸', d: '依等級變身（Lv15／30／45／60／75 解鎖），持續 20 分鐘（成長 → 變身）', p: 6000, ic: 'sy', f: (g: G) => { g.p.tfs = (g.p.tfs ?? 0) + 1; return true; } },
+    { n: '白色魔法娃娃', d: '3 隻同階娃娃可合成下一階（成長 → 娃娃）', p: 5000, ic: 'sr', f: (g: G) => { giveDoll(g, 0, '購買：'); return true; } },
   ];
   IT.forEach((d: IDef, i: number) => { if (!d.r && clsOk(d, cls) && (d.s < 7 ? d.t <= 2 : d.t <= 1)) w.push({ n: d.n, d: defDesc(d, 0), p: d.p, ic: `g${i}`, f: (g: G) => addItem(g, mkItem(i)), g: d.s >= 7 ? 7 : 1 }); });
   w.push({ n: '藍色藥水', d: '回復魔力（快捷鍵 5）', p: 60, ic: 'pb', f: (g: G) => { g.p.blue++; return true; }, g: 2 });
@@ -2378,7 +2495,7 @@ function mqKill(g: G, mi: number): void {
 function fakeQ(m: number): QDef { return { t: 0, n: '', m, c: 0, g: 0, e: 0, it: '', lv: 0, d: '' }; }
 interface BT { d: string; n: number; b: number[][] }
 const BT_MAX = 10;
-let QTAB = 0;
+let QTAB = 0, GTAB = 0, CDXC = -1;
 interface TX { k: string; n: string; t: string; ready: boolean; m: number }
 function trackX(p: Pl): TX[] {
   const out: TX[] = [], s = mqs(p), q = MQS[s[0] ?? 0];
@@ -2442,17 +2559,17 @@ function bxBuy(g: G, i: number): { ok: boolean; t: string } {
   const out = x.f(g); sfx('rare'); addLog(g, `懸賞幣兌換：${out}！`, '#ffb070');
   return { ok: true, t: `兌換成功：${out}` };
 }
-function canReroll(it: Item): boolean { const d = idf(it); return (it.q ?? 0) >= 4 && (d.s === 0 || d.s === 11); }
+function canReroll(it: Item): boolean { return (it.q ?? 0) >= 1; }
 function rerollGold(p: Pl): number { return 8000 + p.lv * 600; }
 const RR_DIA = 3;
 function reroll(g: G, it: Item, how: number): { ok: boolean; t: string } {
   const p = g.p;
-  if (!canReroll(it)) return { ok: false, t: '只有紫色、金色的武器與項鍊可以洗鍊。' };
+  if (!canReroll(it)) return { ok: false, t: '白色裝備沒有詞綴欄位，無法洗鍊（綠 1、藍 2、紅 3、紫 4、金 5 條）。' };
   if (how === 0) { const c = rerollGold(p); if (p.gold < c) return { ok: false, t: `金幣不足（需要 ${c}）。` }; p.gold -= c; }
   else if (how === 1) { if ((p.dia ?? 0) < RR_DIA) return { ok: false, t: `鑽石不足（需要 ${RR_DIA}）。` }; p.dia = (p.dia ?? 0) - RR_DIA; }
   else { if ((p.rs ?? 0) < 1) return { ok: false, t: '沒有洗鍊石。首領有機會掉落，也可用懸賞幣兌換。' }; p.rs = (p.rs ?? 0) - 1; }
   const before = afText(it);
-  rollQ(it, true, it.q);
+  rfRoll(it);
   clampHM(p); sfx('rare');
   const t = `洗鍊 ${itemName(it)}：${before || '無'} → ${afText(it)}`;
   addLog(g, t, '#d0a0ff'); return { ok: true, t };
@@ -2557,10 +2674,16 @@ function dsDoll(i: number, c: number): DS { const d = DOLL[i]; return { n: `魔�
 const DSHOP: DS[] = [
   { n: '防爆卷軸', c: 50, d: '強化失敗會爆裝時，自動消耗 1 張保住裝備，強化值不變。放在背包裡就會生效。', ic: 'sp', q: true, f: (g: G, n: number) => { g.p.ab = (g.p.ab ?? 0) + n; return `防爆卷軸 ×${n}`; } },
   ...XSP.flatMap((_pp: number, pi: number) => XSM.map((_mm: number, mi: number) => { const i = pi * 3 + mi; return { n: xsName(i), c: XSC[i] ?? 100, d: '使用後獲得經驗值加成（同時只能有一種，使用新的會覆蓋）。首領也會掉落。', ic: `se${pi + 1}`, q: true, f: (g: G, n: number) => { const a = xsArr(g.p); a[i] = (a[i] ?? 0) + n; return `${xsName(i)} ×${n}`; } } as DS; })),
-  { n: '洗鍊石', c: 30, d: '紫色／金色武器與項鍊重新隨機詞綴（到鍛造屋使用）', ic: 'rk', q: true, f: (g: G, n: number) => { g.p.rs = (g.p.rs ?? 0) + n; return `洗鍊石 ×${n}`; } },
+  { n: '洗鍊石', c: 30, d: '綠色以上裝備重新隨機詞綴（綠 1～金 5 條，到鍛造屋使用）', ic: 'rk', q: true, f: (g: G, n: number) => { g.p.rs = (g.p.rs ?? 0) + n; return `洗鍊石 ×${n}`; } },
   { n: '背包擴充 +10 格', c: 150, d: '永久增加背包 10 格（最多 +150 格）', ic: 'xb', ok: (g: G) => ((g.p.bagX ?? 0) >= 15 ? '背包已經擴充到上限了。' : ''), f: (g: G) => { g.p.bagX = (g.p.bagX ?? 0) + 1; return `背包擴充（現在 ${invCap(g.p)} 格）`; } },
   { n: '倉庫擴充 +20 格', c: 120, d: '永久增加倉庫 20 格（最多 +200 格）', ic: 'xw', ok: (g: G) => ((g.p.wareX ?? 0) >= 10 ? '倉庫已經擴充到上限了。' : ''), f: (g: G) => { g.p.wareX = (g.p.wareX ?? 0) + 1; return `倉庫擴充（現在 ${bankCap(g.p)} 格）`; } },
   dsPet(3, 250), dsPet(4, 400), dsDoll(2, 100), dsDoll(3, 150), dsDoll(4, 300),
+  { n: '變身卷軸', c: 40, d: '依等級變身（妖魔戰士～銀月傳說騎士），持續 20 分鐘', ic: 'sy', q: true, f: (g: G, n: number) => { g.p.tfs = (g.p.tfs ?? 0) + n; return `變身卷軸 ×${n}`; } },
+  { n: '白色魔法娃娃', c: 30, d: '覺醒娃娃：3 隻同階合成下一階（白→綠→藍→紅→紫→金）', ic: 'sr', q: true, f: (g: G, n: number) => { const a = dcts(g.p); a[0] = (a[0] ?? 0) + n; return `白色魔法娃娃 ×${n}`; } },
+  { n: '暗影精華', c: 8, d: '盲盒製作材料（Lv30+ 怪物也會掉）', ic: 'rk', q: true, f: (g: G, n: number) => { const mm = mats(g.p); mm[6] = (mm[6] ?? 0) + n; return `暗影精華 ×${n}`; } },
+  { n: '龍鱗碎片', c: 10, d: '盲盒製作材料（Lv40+ 怪物也會掉）', ic: 'rk', q: true, f: (g: G, n: number) => { const mm = mats(g.p); mm[7] = (mm[7] ?? 0) + n; return `龍鱗碎片 ×${n}`; } },
+  { n: '龍之心', c: 120, d: '稀有材料：傳說武器盲盒（首領也會掉）', ic: 'rk', q: true, f: (g: G, n: number) => { const mm = mats(g.p); mm[8] = (mm[8] ?? 0) + n; return `龍之心 ×${n}`; } },
+  { n: '王之精魄', c: 120, d: '稀有材料：傳說武器盲盒（首領也會掉）', ic: 'rk', q: true, f: (g: G, n: number) => { const mm = mats(g.p); mm[9] = (mm[9] ?? 0) + n; return `王之精魄 ×${n}`; } },
 ];
 function dsCost(x: DS, n: number): number { return n >= 10 ? Math.round(x.c * n * 0.9) : x.c * n; }
 function dsBuy(g: G, i: number, n0: number): { ok: boolean; t: string } {
@@ -2572,8 +2695,9 @@ function dsBuy(g: G, i: number, n0: number): { ok: boolean; t: string } {
   addLog(g, `鑽石商城：購買 ${out}（-${cost} 鑽石）`, '#80e8ff');
   return { ok: true, t: `購買成功：${out}` };
 }
-function mats(p: Pl): number[] { if (!p.mt || p.mt.length < 5) p.mt = [0, 1, 2, 3, 4].map((i: number) => p.mt?.[i] ?? 0); return p.mt; }
-interface Rcp { n: string; m: number[]; g: number; f: (g: G) => string }
+function mats(p: Pl): number[] { if (!p.mt || p.mt.length < MTN.length) p.mt = MTN.map((_n: string, i: number) => p.mt?.[i] ?? 0); return p.mt; }
+interface Rcp { n: string; m: number[]; g: number; gl?: number; bb?: number[]; f: (g: G) => string }
+function rcpGold(r: Rcp, p: Pl): number { return r.g + (r.gl ?? 0) * p.lv; }
 function craftGear(g: G, qmin: number, qmax: number, pre: string, slot: number): string {
   const p = g.p, tier = Math.floor(p.lv / 7);
   const ids = IT.map((_d: IDef, i: number) => i).filter((i: number) => { const d = IT[i] as IDef; return clsOk(d, p.cls) && d.r === 0 && (slot < 0 || d.s === slot) && (pre ? d.n.indexOf(pre) === 0 : Math.abs(d.t - tier) <= 1); });
@@ -2590,16 +2714,21 @@ const RCP: Rcp[] = [
   { n: '防具強化卷軸', m: [0, 3, 1, 0, 0], g: 500, f: (g: G) => { g.p.ea++; return '防具強化卷軸'; } },
   { n: '武器強化卷軸', m: [0, 4, 2, 0, 0], g: 800, f: (g: G) => { g.p.ew++; return '武器強化卷軸'; } },
   { n: '祝福的武器強化卷軸', m: [0, 6, 4, 0, 1], g: 5000, f: (g: G) => { g.p.bw++; return '祝福的武器強化卷軸'; } },
-  { n: '藍～紅色裝備（隨機，適合你的職業與等級）', m: [4, 6, 3, 0, 0], g: 3000, f: (g: G) => craftGear(g, 2, 3, '', -1) },
-  { n: '精靈系列裝備（綠～紅色，可湊精靈套裝）', m: [2, 0, 3, 5, 0], g: 4000, f: (g: G) => craftGear(g, 1, 3, '精靈', -1) },
-  { n: '紫色武器（你的職業）', m: [0, 8, 6, 2, 3], g: 20000, f: (g: G) => craftGear(g, 4, 4, '', 0) },
+  { n: '武器盲盒（依職業與等級）', m: [2, 6, 1], g: 1000, gl: 80, bb: BBO, f: (g: G) => blindBox(g, 0, BBO, '') },
+  { n: '防具盲盒（依職業與等級）', m: [6, 2, 1], g: 800, gl: 60, bb: BBO, f: (g: G) => blindBox(g, 1, BBO, '') },
+  { n: '飾品盲盒', m: [0, 0, 4, 0, 0, 2], g: 2000, gl: 100, bb: BBO, f: (g: G) => blindBox(g, 2, BBO, '') },
+  { n: '精靈系列盲盒（可湊精靈套裝）', m: [2, 0, 3, 5], g: 4000, bb: BBO, f: (g: G) => blindBox(g, -1, BBO, '精靈') },
+  { n: '銀月套裝盲盒', m: [0, 3, 3, 0, 0, 4, 2], g: 12000, bb: BBO, f: (g: G) => blindBox(g, -1, BBO, '銀月') },
+  { n: '高級武器盲盒（綠色以上）', m: [0, 4, 4, 0, 0, 0, 4, 3], g: 10000, gl: 300, bb: BBO2, f: (g: G) => blindBox(g, 0, BBO2, '') },
+  { n: '高級防具盲盒（綠色以上）', m: [0, 2, 4, 0, 0, 0, 4, 3], g: 8000, gl: 250, bb: BBO2, f: (g: G) => blindBox(g, 1, BBO2, '') },
+  { n: '傳說武器盲盒（紅色以上）', m: [0, 0, 0, 0, 2, 0, 0, 0, 1, 1], g: 50000, bb: BBO3, f: (g: G) => blindBox(g, 0, BBO3, '') },
 ];
 function craft(g: G, i: number): { ok: boolean; t: string } {
   const r = RCP[i], p = g.p, mm = mats(p);
   if (!r) return { ok: false, t: '' };
   if (!r.m.every((c0: number, j: number) => (mm[j] ?? 0) >= c0)) return { ok: false, t: '材料不足。' };
-  if (p.gold < r.g) return { ok: false, t: '金幣不足。' };
-  r.m.forEach((c0: number, j: number) => { mm[j] = (mm[j] ?? 0) - c0; }); p.gold -= r.g;
+  const gc = rcpGold(r, p); if (p.gold < gc) return { ok: false, t: `金幣不足（需要 ${gc}）。` };
+  r.m.forEach((c0: number, j: number) => { mm[j] = (mm[j] ?? 0) - c0; }); p.gold -= gc;
   const out = r.f(g); sfx('rare'); emit(g, p.x, p.y - 20, 30, '#ffe08a', 120, 0.8, 3);
   addLog(g, `製作成功：${out}！`, '#ffe08a');
   return { ok: true, t: `製作成功：${out}` };
@@ -2647,7 +2776,7 @@ function unpackItem(a: unknown): Item | null {
   if (!Array.isArray(a) || a.length < 2) return null;
   try {
   const it = mkItem(num(a[0], 0), clamp(Math.floor(num(a[1], 0)), 0, 30)), q = Math.floor(num(a[2], 0));
-  if (q > 0 && q <= 5) { it.q = q; it.af = a.slice(3).map((v: unknown) => Math.floor(num(v, 0))).filter((v: number) => v > 0 && v < 1400).slice(0, 5); }
+  if (q > 0 && q <= 5) { it.q = q; it.af = a.slice(3).map((v: unknown) => Math.floor(num(v, 0))).filter((v: number) => v > 0 && v < 1700).slice(0, 6); }
   return it;
   } catch { return null; }
 }
@@ -2657,9 +2786,14 @@ function legacyItem(a: unknown): Item | null {
   const k = num(a[0], 0), tr = clamp(Math.floor(num(a[1], 0)), 0, 4), c = clamp(Math.floor(num(a[3], 0)), 0, 2);
   return mkItem(byName(k === 0 ? LEGW[c]?.[tr] ?? '短劍' : LEGA[tr] ?? '皮甲'), clamp(Math.floor(num(a[2], 0)), 0, 30));
 }
-function extSave(g: G): Record<string, unknown> { const p = g.p; return { v: 3, w: 2, lr: p.lr ?? 0, kc: p.kc ?? 0, pets: p.pets ?? [], pa: p.pa ?? -1, dl: p.dolls ?? [], dw: p.doll ?? -1, pf: [p.poly ?? -1, Math.round(p.polyT ?? 0)], mt: p.mt ?? [], dia: p.dia ?? 0, dq: p.dq ?? [], dqd: p.dqd ?? '', mq: p.mq ?? [0, 0, 0], mqv: 2, bt: p.bt ?? null, bc: p.bc ?? 0, rs: p.rs ?? 0, s: WSEED, h: p.home, q: p.q, bk: p.bank.map(packItem), bl: Math.round(p.blessT), sk: p.sk, hb: p.hb, t: Date.now(), ab: p.ab ?? 0, xs: p.xs ?? [], xb: p.xb ?? [0, 0], cpn: p.cpn ?? 0, skx: Object.keys(p.skx ?? {}).map((k: string) => [Number(k), Math.round((p.skx?.[Number(k)] ?? 0) * 10) / 10]), bx: p.bagX ?? 0, wx: p.wareX ?? 0, r13: 1, au: [VOL, MUTE ? 1 : 0, BGM_ON ? 1 : 0], ai: g.bots.map((b: Bot) => [b.cls, b.lv, Math.round(b.exp), Math.floor(b.kc ?? 0), b.en ?? 0]), pk: p.pk ?? 0 }; }
+function extSave(g: G): Record<string, unknown> { const p = g.p; return { wbl: wbLv(p), cdx: p.cdx ?? [], dct: p.dct ?? [], tf: [p.tfs ?? 0, p.tf ?? -1, Math.round(p.tfT ?? 0)], ofr: p.ofr ?? [0, 0, 0], la: Date.now(), v: 3, w: 2, lr: p.lr ?? 0, kc: p.kc ?? 0, pets: p.pets ?? [], pa: p.pa ?? -1, dl: p.dolls ?? [], dw: p.doll ?? -1, pf: [p.poly ?? -1, Math.round(p.polyT ?? 0)], mt: p.mt ?? [], dia: p.dia ?? 0, dq: p.dq ?? [], dqd: p.dqd ?? '', mq: p.mq ?? [0, 0, 0], mqv: 2, bt: p.bt ?? null, bc: p.bc ?? 0, rs: p.rs ?? 0, s: WSEED, h: p.home, q: p.q, bk: p.bank.map(packItem), bl: Math.round(p.blessT), sk: p.sk, hb: p.hb, t: Date.now(), ab: p.ab ?? 0, xs: p.xs ?? [], xb: p.xb ?? [0, 0], cpn: p.cpn ?? 0, skx: Object.keys(p.skx ?? {}).map((k: string) => [Number(k), Math.round((p.skx?.[Number(k)] ?? 0) * 10) / 10]), bx: p.bagX ?? 0, wx: p.wareX ?? 0, r13: 1, au: [VOL, MUTE ? 1 : 0, BGM_ON ? 1 : 0], ai: g.bots.map((b: Bot) => [b.cls, b.lv, Math.round(b.exp), Math.floor(b.kc ?? 0), b.en ?? 0]), pk: p.pk ?? 0 }; }
 function extLoad(g: G, e: Record<string, unknown>): void {
   const p = g.p;
+  p.wbl = clamp(Math.floor(num(e.wbl, 5) / 5) * 5, 5, 995);
+  if (Array.isArray(e.cdx)) { const s0: number[] = []; for (const v of e.cdx as unknown[]) { const c0 = Math.floor(num(v, -1)); if (c0 >= 0 && IT[Math.floor(c0 / 10)] && c0 % 10 >= 2 && c0 % 10 <= 5 && s0.indexOf(c0) < 0) s0.push(c0); } p.cdx = s0; }
+  if (Array.isArray(e.dct)) p.dct = [0, 1, 2, 3, 4, 5].map((i: number) => Math.max(0, Math.floor(num((e.dct as unknown[])[i], 0))));
+  if (Array.isArray(e.tf)) { const a = e.tf as unknown[]; p.tfs = Math.max(0, Math.floor(num(a[0], 0))); p.tf = clamp(Math.floor(num(a[1], -1)), -1, TFS.length - 1); p.tfT = clamp(num(a[2], 0), 0, TFDUR); }
+  if (Array.isArray(e.ofr)) { const a = e.ofr as unknown[]; p.ofr = [Math.max(0, Math.floor(num(a[0], 0))), Math.max(0, Math.floor(num(a[1], 0))), clamp(Math.floor(num(a[2], 0)), 0, OFFMAX)]; }
   p.dia = Math.max(0, Math.floor(num(e.dia, 0)));
   p.ab = Math.max(0, Math.floor(num(e.ab, 0))); p.cpn = Math.max(0, Math.floor(num(e.cpn, 0)));
   p.bagX = clamp(Math.floor(num(e.bx, 0)), 0, 15); p.wareX = clamp(Math.floor(num(e.wx, 0)), 0, 10);
@@ -2676,7 +2810,7 @@ function extLoad(g: G, e: Record<string, unknown>): void {
   p.doll = Math.floor(num(e.dw, -1)); if ((p.dolls ?? []).indexOf(p.doll) < 0) p.doll = -1;
   if (Array.isArray(e.pf)) { p.poly = Math.floor(num(e.pf[0], -1)); p.polyT = Math.max(0, num(e.pf[1], 0)); }
   if (typeof e.dqd === 'string' && Array.isArray(e.dq)) { p.dqd = e.dqd; p.dq = [0, 1, 2, 3, 4, 5].map((i: number) => Math.max(0, Math.floor(num((e.dq as unknown[])[i], 0)))); }
-  if (Array.isArray(e.mt)) p.mt = [0, 1, 2, 3, 4].map((i: number) => Math.max(0, Math.floor(num((e.mt as unknown[])[i], 0))));
+  if (Array.isArray(e.mt)) p.mt = MTN.map((_n: string, i: number) => i).map((i: number) => Math.max(0, Math.floor(num((e.mt as unknown[])[i], 0))));
   p.home = clamp(Math.floor(num(e.h, 0)), 0, TOWNS.length - 1);
   const t = TOWNS[p.home];
   if (t) { SPAWN_X = (t.x + 18) * TS; SPAWN_Y = (t.y + 15.5) * TS; }
@@ -2845,6 +2979,7 @@ function applySave(g: G, s: SaveData): void {
   s.eq.forEach((it: Item | null, i: number) => { if (!it) return; if (clsOk(idf(it), p.cls) && i < 13) p.eq[i] = it; else if (p.inv.length < 600) p.inv.push(it); });
   g.set = { ...s.set };
   try { extLoad(g, s.ext); } catch { /* partial ext load: keep core progress */ }
+  { const t0 = num(s.ext.la, num(s.ext.t, 0)), sec = (Date.now() - t0) / 1000; if (t0 > 0 && sec >= OFFMIN) { const r = offCalc(p, sec), o = p.ofr ?? [0, 0, 0], tot = Math.min(OFFMAX, (o[2] ?? 0) + (r[2] ?? 0)), k = (r[2] ?? 0) > 0 ? Math.max(0, tot - (o[2] ?? 0)) / (r[2] ?? 1) : 0; p.ofr = [(o[0] ?? 0) + Math.round((r[0] ?? 0) * k), (o[1] ?? 0) + Math.round((r[1] ?? 0) * k), tot]; } }
   if (s.ext.w === 2 && free(s.x, s.y, PR, false) && REACH[Math.floor(s.y / TS) * MW + Math.floor(s.x / TS)] === 1) { p.x = s.x; p.y = s.y; } else { p.x = SPAWN_X; p.y = SPAWN_Y; }
   const st = stats(p); p.hp = st.mhp; p.mp = st.mmp;
   addLog(g, `讀取存檔成功，歡迎回來！（Lv.${p.lv}）`, "#ffe08a");
@@ -3602,6 +3737,32 @@ function iconURL(key: string): string {
   try { const d = c.toDataURL(); ICON_URL[key] = d; return d; } catch { return ""; }
 }
 
+
+/* r21: transformation visuals (drawn around the hero, so they work with both the classic and ?art=new hero art) */
+function tfBack(ctx: CanvasRenderingContext2D, p: Pl, tf: TF, i: number, t: number): void {
+  const x = p.x, y = p.y, pul = 0.8 + Math.sin(t * 4) * 0.2;
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  const gr = ctx.createRadialGradient(x, y - 30, 4, x, y - 30, 46 + i * 4);
+  gr.addColorStop(0, `${tf.c}88`); gr.addColorStop(0.55, `${tf.c}33`); gr.addColorStop(1, `${tf.c}00`);
+  ctx.fillStyle = gr; ctx.beginPath(); ctx.ellipse(x, y - 30, (30 + i * 3) * pul, 50 + i * 4, 0, 0, TAU); ctx.fill();
+  for (let k = 0; k < 5 + i; k++) { const a = t * 2.2 + k * 1.7, fx = x + Math.sin(a) * (14 + k % 3 * 5), fy = y - ((t * 40 + k * 23) % 70); circ(ctx, fx, fy, 2.2 + (k % 2), `${tf.c}aa`); }
+  ctx.restore();
+  ell(ctx, x, y + 1, 26 + i * 2, 8, `${tf.c}55`);
+  const ox = -Math.cos(p.face) * 5, sw = Math.sin(t * 3 + (p.moving ? p.walk * 6 : 0)) * 3;
+  ctx.save(); ctx.globalAlpha = 0.92;
+  shape(ctx, [x - 9, y - 46, x + 9, y - 46, x + 17 + ox + sw, y - 6, x + ox, y - 2, x - 17 + ox + sw, y - 6], lg(ctx, x, y - 46, x, y - 4, tf.c2, tf.c), '#140808', 1);
+  ctx.restore();
+}
+function tfFront(ctx: CanvasRenderingContext2D, p: Pl, tf: TF, i: number, t: number, font: string): void {
+  const x = p.x, y = p.y, hx = x + Math.cos(p.face) * 15, hy = y - 26 + Math.sin(p.face) * 4;
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  ball(ctx, hx, hy, 9 + Math.sin(t * 7) * 2, `${tf.c}88`, `${tf.c}00`);
+  for (let k = 0; k < 3; k++) { const a = t * 3 + (k * TAU) / 3; circ(ctx, x + Math.cos(a) * 22, y - 30 + Math.sin(a) * 8, 2.6, '#ffffffcc'); }
+  ctx.restore();
+  if (i >= 3) { tri(ctx, x - 10, y - 60, x - 6, y - 72, x - 3, y - 61, tf.c); tri(ctx, x + 10, y - 60, x + 6, y - 72, x + 3, y - 61, tf.c); }
+  if (i >= 4) { tri(ctx, x - 4, y - 63, x, y - 76, x + 4, y - 63, '#fff6c0'); }
+  label(ctx, `【${tf.n}】`, x, y - 90, tf.c, 11, font, 'center');
+}
 /* ---------- drawing ---------- */
 function ell(ctx: CanvasRenderingContext2D, x: number, y: number, rx: number, ry: number, c: string): void {
   ctx.fillStyle = c; ctx.beginPath(); ctx.ellipse(x, y, Math.max(0.1, rx), Math.max(0.1, ry), 0, 0, TAU); ctx.fill();
@@ -5180,8 +5341,8 @@ function drawPet(ctx: CanvasRenderingContext2D, g: G, font: string): void {
   label(ctx, `召喚戰狼 ${Math.ceil(pt.life)}`, pt.x, pt.y - d.r * 2.3, '#c8b0ff', 10, font, 'center');
 }
 function monLabel(ctx: CanvasRenderingContext2D, m: Mon, sel: boolean, font: string): void {
-  const d = md(m), r = d.r * (m.el ? 1.35 : 1);
-  const top = m.y - (MHT[m.d] ?? d.r * 2) * mvk(m.d) * (m.el ? 1.35 : 1) - 8;
+  const d = md(m), r = d.r * (m.el ? (m.me ? 1.2 : 1.35) : 1);
+  const top = m.y - (MHT[m.d] ?? d.r * 2) * mvk(m.d) * (m.el ? (m.me ? 1.2 : 1.35) : 1) - 8;
   if (m.hp < m.mhp || sel) {
     const w = Math.max(30, r * 2);
     box(ctx, m.x - w / 2 - 1.5, top - 1.5, w + 3, 7, 3, "rgba(0,0,0,0.65)");
@@ -6093,10 +6254,13 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
   for (const v of vis) {
     if (v.m) drawMon2(ctx, v.m, v.m === p.tgt, font, g.time);
     else if (v.t === -2) {
+      const tf = (p.tfT ?? 0) > 0 && p.dead <= 0 ? TFS[p.tf ?? -1] : undefined;
+      if (tf) tfBack(ctx, p, tf, p.tf ?? 0, g.time);
       const pf = POLY[p.poly ?? -1];
       if ((p.polyT ?? 0) > 0 && pf && p.dead <= 0) { const pr = MD[pf.m]?.r ?? 14; shadow(ctx, p.x, p.y + 1, pr * 1.2); if (p.hurt > 0) ctx.globalAlpha = 0.7; drawSpr(ctx, pf.m, p.x + (p.swing > 0 ? Math.cos(p.face) * 6 : 0), p.y, 1, Math.cos(p.face) < 0 ? -1 : 1, p.swing > 0 ? 6 : p.moving ? Math.floor(p.walk * 8) % 6 : 0); ctx.globalAlpha = 1; }
       else if (!artHero(ctx, p.cls, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0, 'p')) drawHero(ctx, look, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0);
-      const dl = DOLL[p.doll ?? -1]; if (dl && p.dead <= 0) { const bob = Math.sin(g.time * 2.4) * 4, dx0 = p.x - 28, dy0 = p.y - 34 + bob; ball(ctx, dx0, dy0 - 8, 16, 'rgba(200,180,255,0.25)', 'rgba(0,0,0,0)'); drawSpr(ctx, dl.m, dx0, dy0, 0.42, 1, Math.floor(g.time * 4) % 6); } const rk = rankOf(p.kc ?? 0); if (rk > 0 && p.dead <= 0) label(ctx, `【${RKN[rk] ?? ''}】`, p.x, p.y - 76, '#ffd860', 11, font, 'center'); const pvr = PVR[pvpRank(p.pk ?? 0)]; if (pvr && p.dead <= 0) label(ctx, `⚔${pvr.n}`, p.x, p.y - (rk > 0 ? 91 : 76), pvpRank(p.pk ?? 0) >= 3 ? '#ff3030' : '#ff7a6a', 11, font, 'center'); }
+      if (tf) tfFront(ctx, p, tf, p.tf ?? 0, g.time, font);
+      const dl = DOLL[p.doll ?? -1]; if (dl && p.dead <= 0) { const bob = Math.sin(g.time * 2.4) * 4, dx0 = p.x - 28, dy0 = p.y - 34 + bob, dtr0 = dollTier(p); ball(ctx, dx0, dy0 - 8, 16 + Math.max(0, dtr0) * 1.5, dtr0 >= 0 ? `${QC[dtr0] ?? '#c8b4ff'}66` : 'rgba(200,180,255,0.25)', 'rgba(0,0,0,0)'); drawSpr(ctx, dl.m, dx0, dy0, 0.42, 1, Math.floor(g.time * 4) % 6); } const rk = rankOf(p.kc ?? 0); if (rk > 0 && p.dead <= 0) label(ctx, `【${RKN[rk] ?? ''}】`, p.x, p.y - 76, '#ffd860', 11, font, 'center'); const pvr = PVR[pvpRank(p.pk ?? 0)]; if (pvr && p.dead <= 0) label(ctx, `⚔${pvr.n}`, p.x, p.y - (rk > 0 ? 91 : 76), pvpRank(p.pk ?? 0) >= 3 ? '#ff3030' : '#ff7a6a', 11, font, 'center'); }
     else if (v.t === -3) { const b = BLDS[v.x], fd = b ? hid(b.x * TS - 10, (b.x + b.w) * TS + 10, b.y * TS - 64 - (b.k === 4 ? 60 : 0) + 24, (b.y + b.h) * TS - 2) : false; if (fd) ctx.globalAlpha = 0.45; drawBld(ctx, v.x, font, g.time); ctx.globalAlpha = 1; }
     else if (v.t === -4) drawProp(ctx, v.x, g.time);
     else if (v.t === -10) { const e = DENT[v.x]; if (e) drawCave(ctx, v.x, e, g.time, font); }
@@ -6161,7 +6325,7 @@ const HBT: Record<string, string> = { pot: '紅色藥水\n立即回復生命', g
 const ITIP: Record<string, string> = { pr: '紅色藥水\n立即回復生命', pg: '綠色加速藥水\n攻擊速度 +33%、移動速度 +40%，持續 2 分鐘', pb: '藍色藥水\n回復魔力', sr: '回城卷軸（藍）\n傳送回最後造訪的城鎮', sw: '武器強化卷軸（紅）\n武器 +1；安定值 +6，超過可能爆掉', sa: '防具強化卷軸（綠）\n防具 +1；安定值 +4，超過可能爆掉；飾品沒有安定值', sx: '祝福的武器強化卷軸（金）\n武器一次 +1～3；失敗時一半機率保住裝備', sy: '祝福的防具強化卷軸（金）\n防具／飾品一次 +1～3；失敗時一半機率保住裝備' };
 const HBC: Record<string, (p: Pl) => number> = { pot: (p: Pl) => p.pots, green: (p: Pl) => p.green, blue: (p: Pl) => p.blue, recall: (p: Pl) => p.scrolls };
 function fmtT(t0: number): string { const t = Math.ceil(t0), m = Math.floor(t / 60), x = t % 60; return m > 0 ? `${m} 分 ${x} 秒` : `${Math.ceil(t)} 秒`; }
-function atkInt(p: Pl, buff: boolean): number { const c = cl(p.cls); return c.cd * ASPD * (buff && p.hasteT > 0 ? 0.75 : 1) * (buff && (p.bf['ws'] ?? 0) > 0 ? 0.75 - 0.0125 * (bfL(p, 'ws') - 1) : 1) * (buff && (p.polyT ?? 0) > 0 ? 1 - 0.04 * ((p.poly ?? 0) + 1) : 1) * (buff && (p.bf['cp'] ?? 0) > 0 ? (p.cls === 0 ? 0.75 : p.cls === 1 ? 0.77 : 0.85) : 1) * (buff && (p.bf['at'] ?? 0) > 0 ? 0.87 : 1); }
+function atkInt(p: Pl, buff: boolean): number { const c = cl(p.cls); return c.cd * ASPD / (1 + stats(p).aspd) * (buff && p.hasteT > 0 ? 0.75 : 1) * (buff && (p.bf['ws'] ?? 0) > 0 ? 0.75 - 0.0125 * (bfL(p, 'ws') - 1) : 1) * (buff && (p.polyT ?? 0) > 0 ? 1 - 0.04 * ((p.poly ?? 0) + 1) : 1) * (buff && (p.bf['cp'] ?? 0) > 0 ? (p.cls === 0 ? 0.75 : p.cls === 1 ? 0.77 : 0.85) : 1) * (buff && (p.bf['at'] ?? 0) > 0 ? 0.87 : 1); }
 function buffList(p: Pl): { n: string; t: string; r: string }[] {
   const out: { n: string; t: string; r: string }[] = [];
   if (p.hasteT > 0) out.push({ n: '加速（綠水／加速術）', t: '攻擊速度 +33%、移動速度 +40%', r: fmtT(p.hasteT) });
@@ -6170,13 +6334,16 @@ function buffList(p: Pl): { n: string; t: string; r: string }[] {
   if (p.xb && (p.xb[1] ?? 0) > 0) out.push({ n: '經驗卷軸', t: `獲得經驗 +${p.xb[0] ?? 0}%`, r: fmtT(p.xb[1] ?? 0) });
   SK.forEach((s: SDef, id: number) => { if (s.c !== p.cls || (s.k !== 1 && s.k !== 11) || !s.b || s.b === 'cp') return; const t = p.bf[s.b] ?? 0; if (t <= 0 || p.sk.indexOf(id) < 0) return; out.push({ n: s.n, t: skLvText(p, id).replace(/^目前效果：/, '').replace(/，持續.*$/, ''), r: s.k === 11 ? '開啟中' : fmtT(t) }); });
   { const pf = POLY[p.poly ?? -1]; if ((p.polyT ?? 0) > 0 && pf) out.push({ n: `變身：${pf.n}`, t: polyText(p.poly ?? 0), r: fmtT(p.polyT ?? 0) }); }
+  { const tf = TFS[p.tf ?? -1]; if ((p.tfT ?? 0) > 0 && tf) out.push({ n: `變身：${tf.n}`, t: tfText(p.tf ?? 0), r: fmtT(p.tfT ?? 0) }); }
+  { const dt0 = dollTier(p); if (dt0 >= 0) out.push({ n: `覺醒娃娃：${DTN[dt0] ?? ''}`, t: dtText(dt0), r: '常駐' }); }
+  { const cb = cdxBonus(p); if ((p.cdx ?? []).length) out.push({ n: `裝備圖鑑（${(p.cdx ?? []).length} 件）`, t: `攻擊 +${cb.atk}、AC -${cb.ac}、生命 +${cb.hp}、暴擊 +${(cb.crit * 100).toFixed(1)}%${cb.dmg ? `、傷害 +${Math.round(cb.dmg * 100)}%` : ''}`, r: '常駐' }); }
   { const dl = DOLL[p.doll ?? -1]; if (dl) out.push({ n: `魔法娃娃：${dl.n}`, t: dl.d.replace(/（鑽石兌換）/, ''), r: '常駐' }); }
   if ((p.pa ?? -1) >= 0 && (p.pets ?? []).length > 0) out.push({ n: '寵物同行', t: '生命 +30、AC -1（寵物另外會協助攻擊）', r: '常駐' });
   { const rk = rankOf(p.kc ?? 0); if (rk > 0) out.push({ n: `聲望：${RKN[rk] ?? ''}`, t: rkText(rk), r: '常駐' }); }
   { const pv = pvpRank(p.pk ?? 0); if (pv >= 0) out.push({ n: `擊殺聲望：${PVR[pv]?.n ?? ''}`, t: pvText(pv), r: '常駐' }); }
   return out;
 }
-function noBuff(p: Pl): St { return stats({ ...p, bf: {}, hasteT: 0, polyT: 0, blessT: 0 }); }
+function noBuff(p: Pl): St { return stats({ ...p, bf: {}, hasteT: 0, polyT: 0, blessT: 0, tfT: 0 }); }
 function bp(d: number, suf?: string): string { const r = Math.abs(d) < 0.005 ? 0 : d; return r === 0 ? '' : `（${r > 0 ? '+' : ''}${Number.isInteger(r) ? r : r.toFixed(2)}${suf ?? ''}）`; }
 function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: string): void {
   const p = g.p, s = stats(p), c = cl(p.cls), sm = cw < 480, pw = sm ? 118 : 170;
@@ -6231,6 +6398,11 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
     label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#ffe08a', 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `經驗卷軸\n獲得經驗 +${p.xb[0] ?? 0}%\n剩餘 ${fmtT(t)}` }); bx += BG;
   }
+  { const tf = TFS[p.tf ?? -1], t = p.tfT ?? 0; if (tf && t > 0) {
+    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', tf.c); ball(ctx, bx + BS / 2, BY + BS / 2, BI / 2.4, tf.c, tf.c2); label(ctx, '變', bx + BS / 2, BY + BS / 2 - 1, '#ffffff', sm ? 10 : 12, font, 'center');
+    label(ctx, `${Math.ceil(t / 60)}分`, bx + BS / 2, BY + BS + 6, tf.c, 10, font, 'center');
+    BUFR.push({ x: bx, y: BY, t: `變身：${tf.n}\n${tfText(p.tf ?? 0)}\n剩餘 ${fmtT(t)}` }); bx += BG;
+  } }
   if ((p.bf['cp'] ?? 0) > 0) {
     const t = p.bf['cp'] ?? 0, ic2 = icon(`pk${p.cls}`);
     box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffd080'); if (ic2) ctx.drawImage(ic2, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
@@ -6388,7 +6560,7 @@ export default function App() {
       if (panelRef.current !== "none") { setPanelS("none"); return; }
       pauseRef.current = true; setPause(true); persist(g); return;
     }
-    if (r === "bag" || r === "set" || r === "char" || r === "skills" || r === "dia") { setPanelS(panelRef.current === r ? "none" : r); return; }
+    if (r === "bag" || r === "set" || r === "char" || r === "skills" || r === "dia" || r === "grow") { setPanelS(panelRef.current === r ? "none" : r); return; }
     if (r === "npc" && g.npc && g.npc.k === 6) { const tw = g.npc.t; let n = 0; QD.forEach((q: QDef, i: number) => { const v = g.p.q[i] ?? 0; if (q.t === tw && v > 0 && v - 1 >= q.c) { questAct(g, i); n++; } }); if (n) persist(g); }
     if (r === "npc") { const k = g.npc ? g.npc.k : 0; setPanelS(k === 3 ? 'ware' : k === 4 ? 'temple' : k === 5 ? 'tele' : k === 6 ? 'quest' : k === 8 ? 'craft' : k === 9 ? 'xchg' : k === 10 ? 'pets' : k === 11 ? 'rank' : k === 13 ? 'board' : k === 12 ? 'dun' : 'shop'); return; }
     if (r === "auto") { toggleAuto(g); bump(); return; }
@@ -6563,7 +6735,7 @@ export default function App() {
       if (tg && (tg.tagName === "TEXTAREA" || tg.tagName === "INPUT")) return;
       if (block.indexOf(e.code) >= 0) e.preventDefault();
       if (!e.repeat) {
-        const map: Record<string, string> = { Digit1: "pot", Digit2: "skill", Digit3: "recall", Digit4: "green", Digit5: "blue", Space: "atk", KeyF: "auto", KeyI: "bag", KeyB: "shop", KeyP: "dia", KeyO: "set", KeyM: "map", KeyC: "char", KeyK: "skills", KeyQ: "h0", KeyE: "h1", KeyR: "h2", KeyT: "h3", KeyG: "h4", KeyZ: "h5", KeyX: "h6", KeyV: "h7" };
+        const map: Record<string, string> = { Digit1: "pot", Digit2: "skill", Digit3: "recall", Digit4: "green", Digit5: "blue", Space: "atk", KeyF: "auto", KeyI: "bag", KeyB: "shop", KeyP: "dia", KeyO: "set", KeyM: "map", KeyC: "char", KeyK: "skills", KeyY: "grow", KeyQ: "h0", KeyE: "h1", KeyR: "h2", KeyT: "h3", KeyG: "h4", KeyZ: "h5", KeyX: "h6", KeyV: "h7" };
         const a = map[e.code];
         if (a) {
           if (a === "pot") drinkPot(g, false); else if (a === "skill") useSlot(g, 0); else if (a.charAt(0) === 'h' && a.length === 2) useSlot(g, Number(a.slice(1))); else if (a === "recall") recall(g); else if (a === "green") drinkGreen(g, false); else if (a === "blue") drinkBlue(g, false); else if (a === "atk") attackNearest(g);
@@ -6795,6 +6967,8 @@ export default function App() {
                 {ok && <button style={{ ...sb, background: '#2a6a4a' }} onClick={() => { equip(g, sel); setBagSel(-1); bump(); }}>裝備</button>}
                 {canEnch(d) && <button style={sb} onClick={() => doEnchant(sel, false)}>強化</button>}
                 {hb2 && <button style={{ ...sb, color: '#ffe08a' }} onClick={() => doEnchant(sel, true)}>祝福</button>}
+                {(sel.q ?? 0) >= 2 && g.p.eq.indexOf(sel) < 0 && <button style={{ ...sb, color: '#e0b0ff', borderColor: CDXC === sel.id ? '#ff8080' : undefined }} onClick={() => { if (CDXC !== sel.id) { CDXC = sel.id; setMsg({ ok: false, t: cdxOk(g.p, sel) || `⚠ 登錄圖鑑會「消耗」這件裝備（永久收藏加成 +${CDXP[sel.q ?? 0] ?? 0} 點）。再按一次「確認登錄」。` }); bump(); return; } CDXC = -1; setMsg(cdxAdd(g, sel)); setBagSel(-1); persist(g); bump(); }}>{CDXC === sel.id ? '確認登錄' : cdxHas(g.p, sel) ? '已登錄' : '登錄圖鑑'}</button>}
+                {hb2 && <div style={{ ...subS, width: '100%', color: '#ffe08a' }}>祝福卷軸：成功時 50% +1、35% +2、15% +3；可配合防爆卷軸（首領限定掉落）</div>}
               </div>); })()}
           </div>
         )}
@@ -6833,6 +7007,7 @@ export default function App() {
                 {mitem("skills", "技能", () => act("skills"), "#c8d8ff")}
                 {mitem("map", MBIG ? "關地圖" : "地圖", () => act("map"), "#ffe8a0")}
                 {mitem("dia", "商城", () => act("dia"), "#80e8ff")}
+                {mitem("grow", "成長", () => act("grow"), "#e0b0ff")}
                 {mitem("set", "設定", () => act("set"))}
                 {inTown(g) && mitem("shop", "商店", () => act("shop"), "#a0ffa0")}
                 {mitem("log", logOpen ? "關閉記錄" : "對話記錄", () => setLogOpen(!logOpen))}
@@ -6855,6 +7030,7 @@ export default function App() {
             {hbtn("set", "設定", "O")}
             {hbtn("dia", "商城", "P", undefined, false, "#80e8ff")}
             {hbtn("map", MBIG ? "關地圖" : "地圖", "M", undefined, MBIG, "#ffe8a0")}
+            {hbtn("grow", "成長", "Y", undefined, false, "#e0b0ff")}
             {inTown(g) ? hbtn("shop", "商店", "B", undefined, false, "#a0ffa0") : <span />}
           </div>
         )}
@@ -6978,7 +7154,7 @@ export default function App() {
         {scr === "play" && g && panel !== "none" && (
           <div style={{ position: "absolute", zIndex: 6, left: narrow ? 6 : "auto", right: narrow ? 6 : 8, top: narrow ? (eqv ? 6 : "28%") : 8, bottom: 18, width: narrow ? "auto" : eqv ? Math.min(780, Math.max(370, sizeRef.current.w - 16)) : 370, background: "linear-gradient(180deg, rgba(44,34,24,0.97), rgba(18,14,10,0.97))", border: "2px solid #8a6a2a", boxShadow: "inset 0 0 0 1px #e8c870, inset 0 0 26px rgba(0,0,0,0.65), 0 6px 20px rgba(0,0,0,0.5)", borderRadius: 12, color: "#eef2f8", padding: 12, overflowY: "auto", boxSizing: "border-box", fontSize: 13, fontFamily: theme.font.family, userSelect: "text", WebkitUserSelect: "text" }}>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 8 }}>
-              <b style={{ fontSize: 16 }}>{eqv ? '角色・裝備・背包' : panel === 'dia' ? '鑽石商城' : panel === 'skills' ? '技能' : panel === 'set' ? "設定與存檔" : g.npc ? g.npc.n : '商店'}</b>
+              <b style={{ fontSize: 16 }}>{eqv ? '角色・裝備・背包' : panel === 'dia' ? '鑽石商城' : panel === 'grow' ? '成長：變身・圖鑑・娃娃・套裝' : panel === 'skills' ? '技能' : panel === 'set' ? "設定與存檔" : g.npc ? g.npc.n : '商店'}</b>
               <span style={{ color: "#ffd860" }}>金幣 {g.p.gold}{(panel === 'dia' || eqv) && <span style={{ color: '#80e8ff', marginLeft: 8 }}>鑽石 {g.p.dia ?? 0}</span>}</span>
               <button style={{ ...sb, color: '#ffe08a', borderColor: '#a8843a' }} onClick={() => reqRef.current("close")}>← 返回</button>
             </div>
@@ -7066,6 +7242,56 @@ export default function App() {
                 ))}
               </div>
             )}
+            {panel === 'grow' && (() => { const p0 = g.p, cb = cdxBonus(p0), dct0 = dcts(p0), dtr = dollTier(p0), sp = cdxSpares(p0), regs = p0.inv.filter((it: Item) => (it.q ?? 0) >= 2 && !cdxHas(p0, it)).sort((a: Item, b: Item) => (b.q ?? 0) - (a.q ?? 0)).slice(0, 30); return (
+              <div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 6 }}>
+                  {['變身', '圖鑑', '娃娃', '套裝'].map((n: string, k: number) => <button key={n} style={{ ...sb, background: GTAB === k ? '#5a4420' : 'rgba(40,34,26,0.92)', borderColor: GTAB === k ? '#e8c060' : undefined }} onClick={() => { GTAB = k; bump(); }}>{n}</button>)}
+                </div>
+                {GTAB === 0 && <div>
+                  <div style={subS}>使用變身卷軸化身為強大的形態（持續 20 分鐘）。持有變身卷軸：<b style={{ color: '#e0b0ff' }}>{p0.tfs ?? 0}</b> 張（商店、鑽石商城、首領掉落）</div>
+                  {(p0.tfT ?? 0) > 0 && <div style={{ ...rowS, color: TFS[p0.tf ?? 0]?.c }}>目前變身：<b>{TFS[p0.tf ?? 0]?.n}</b>（剩 {fmtT(p0.tfT ?? 0)}）<button style={sb} onClick={() => { p0.tfT = 0; clampHM(p0); persist(g); bump(); }}>解除變身</button></div>}
+                  {TFS.map((f: TF, i: number) => (
+                    <div key={f.n} style={{ ...rowS, opacity: p0.lv >= f.lv ? 1 : 0.5 }}>
+                      <span style={{ width: 14, height: 14, borderRadius: 7, background: f.c, boxShadow: `0 0 8px ${f.c}` }} />
+                      <div style={{ flex: '1 1 160px' }}><div style={{ color: f.c, fontWeight: 700 }}>{f.n} <span style={subS}>Lv.{f.lv} 解鎖</span></div><div style={subS}>{tfText(i)}</div></div>
+                      <button style={{ ...sb, opacity: p0.lv >= f.lv && (p0.tfs ?? 0) > 0 ? 1 : 0.45 }} onClick={() => { setMsg({ t: useTf(g, i), ok: true }); persist(g); bump(); }}>{p0.lv >= f.lv ? '變身' : '未解鎖'}</button>
+                    </div>))}
+                </div>}
+                {GTAB === 1 && <div>
+                  <div style={{ ...rowS, display: 'block' }}>
+                    <div>已登錄 <b style={{ color: '#e0b0ff' }}>{(p0.cdx ?? []).length}</b> 件 · 收藏點 <b style={{ color: '#ffe08a' }}>{cdxPts(p0)}</b>（藍 1・紅 2・紫 4・金 8）</div>
+                    <div style={{ fontSize: 12, color: '#a0ffb0' }}>永久加成：{[cb.atk ? `攻擊 +${cb.atk}` : '', cb.ac ? `AC -${cb.ac}` : '', cb.hp ? `生命 +${cb.hp}` : '', cb.crit ? `暴擊 +${(cb.crit * 100).toFixed(1)}%` : '', cb.dmg ? `傷害 +${Math.round(cb.dmg * 100)}%` : ''].filter((x: string) => x).join('、') || '尚無（登錄藍色以上裝備即可獲得）'}</div>
+                    <div style={{ fontSize: 11, marginTop: 2 }}>{CDXM.map((m: [number, string, string]) => <span key={m[0]} style={{ marginRight: 8, color: (p0.cdx ?? []).length >= m[0] ? '#80ffa0' : 'rgba(238,242,248,0.5)' }}>{(p0.cdx ?? []).length >= m[0] ? '✔' : '○'} {m[0]} 件：{m[1]}</span>)}</div>
+                  </div>
+                  <div style={{ ...subS, color: '#ffb080', margin: '4px 0' }}>⚠ 登錄會消耗該件裝備（同名同品質只能登錄一次）。藍色以上才能登錄。</div>
+                  <button style={{ ...sb, opacity: sp.length ? 1 : 0.45, borderColor: CDXC === -2 ? '#ff8080' : undefined }} onClick={() => { if (CDXC !== -2) { CDXC = -2; setMsg({ ok: false, t: sp.length ? `⚠ 一鍵登錄會消耗 ${sp.length} 件備用裝備（未穿著、且不比身上同部位的好）。再按一次確認。` : '沒有可一鍵登錄的備用裝備。' }); bump(); return; } CDXC = -1; setMsg(cdxAuto(g)); persist(g); bump(); }}>{CDXC === -2 ? `確認登錄 ${sp.length} 件` : `一鍵登錄備用裝備（${sp.length}）`}</button>
+                  {regs.map((it: Item) => (
+                    <div key={it.id} style={rowS} {...th(it)}>
+                      {ico(iconKey(it), 28, it.en, it.q)}
+                      <div style={{ flex: '1 1 150px', color: QC[it.q ?? 0] }}>【{QN[it.q ?? 0]}】{itemName(it)} <span style={subS}>+{CDXP[it.q ?? 0]} 點</span></div>
+                      <button style={{ ...sb, borderColor: CDXC === it.id ? '#ff8080' : undefined }} onClick={() => { if (CDXC !== it.id) { CDXC = it.id; setMsg({ ok: false, t: `⚠ 確定要消耗「${itemName(it)}」登錄圖鑑嗎？再按一次確認。` }); bump(); return; } CDXC = -1; setMsg(cdxAdd(g, it)); persist(g); bump(); }}>{CDXC === it.id ? '確認登錄' : '登錄'}</button>
+                    </div>))}
+                  {(p0.cdx ?? []).length > 0 && <div style={{ fontSize: 11, marginTop: 6, lineHeight: 1.6 }}>{(p0.cdx ?? []).slice(-60).map((c0: number) => <span key={c0} style={{ color: QC[c0 % 10], marginRight: 8 }}>{IT[Math.floor(c0 / 10)]?.n}</span>)}</div>}
+                </div>}
+                {GTAB === 2 && <div>
+                  <div style={subS}>覺醒娃娃：3 隻同階魔法娃娃合成 1 隻下一階（白→綠→藍→紅→紫→金）。擁有的最高階娃娃會常駐提供加成。</div>
+                  <div style={{ ...rowS, color: dtr >= 0 ? QC[dtr] : 'rgba(238,242,248,0.6)' }}>目前守護：{dtr >= 0 ? `【${DTN[dtr]}】魔法娃娃 — ${dtText(dtr)}` : '尚無（白色魔法娃娃可在商店／鑽石商城購買，精英與首領也會掉落）'}</div>
+                  {DTN.map((n: string, t: number) => (
+                    <div key={n} style={rowS}>
+                      <span style={{ width: 14, height: 14, borderRadius: 7, background: QC[t], boxShadow: `0 0 6px ${QC[t]}` }} />
+                      <div style={{ flex: '1 1 150px' }}><div style={{ color: QC[t] }}>{n}魔法娃娃 ×{dct0[t] ?? 0}</div><div style={subS}>{dtText(t)}</div></div>
+                      {t < 5 && <button style={{ ...sb, opacity: (dct0[t] ?? 0) >= 3 && p0.gold >= (DSC[t] ?? 0) ? 1 : 0.45 }} onClick={() => { setMsg(dollSyn(g, t)); persist(g); bump(); }}>3 合 1（{(DSC[t] ?? 0).toLocaleString()} 金）</button>}
+                    </div>))}
+                </div>}
+                {GTAB === 3 && <div>
+                  {SET6.map((S: S6) => { const n = p0.eq.filter((x: Item | null) => !!x && idf(x).n.indexOf(S.n) === 0).length; return (
+                    <div key={S.n} style={{ ...rowS, display: 'block' }}>
+                      <div style={{ color: '#ffc080', fontWeight: 700 }}>{S.n}套裝 <span style={{ color: n >= 2 ? '#80ffa0' : 'rgba(238,242,248,0.6)' }}>（已穿 {n} 件）</span></div>
+                      {S.t.map((t: string, i: number) => <div key={i} style={{ fontSize: 12, color: n >= [2, 4, 6][i]! ? '#80ffa0' : 'rgba(238,242,248,0.55)' }}>{n >= [2, 4, 6][i]! ? '✔' : '○'} {[2, 4, 6][i]} 件：{t}</div>)}
+                      <div style={{ fontSize: 11, opacity: 0.6 }}>部件：{IT.filter((d: IDef) => d.n.indexOf(S.n) === 0).map((d: IDef) => d.n).join('、')}</div>
+                    </div>); })}
+                </div>}
+              </div>); })()}
             {panel === 'dia' && (
               <div>
                 <div style={{ ...subS, marginBottom: 6 }}>用鑽石購買稀有道具。鑽石來源：打倒首領（野外首領 50～100、副本／挑戰／世界首領 200～500）、一般怪物偶爾掉落、每日任務。一次買 10 個以上打九折。</div>
@@ -7107,7 +7333,7 @@ export default function App() {
                 {PSP.map((s: PSp, i: number) => (
                   <div key={s.n} style={rowS}><div style={{ flex: '1 1 160px' }}>{s.n}<div style={subS}>{s.d}</div></div><span style={{ color: s.dia ? '#80e8ff' : '#ffd860' }}>{s.dia ? `${s.dia} 鑽` : s.c}</span><button style={sb} onClick={() => { setMsg({ t: buyPet(g, i), ok: true }); persist(g); bump(); }}>購買</button></div>
                 ))}
-                <div style={sec}>變身卷軸（每次 400 金幣，15 分鐘）</div>
+                <div style={sec}>怪物變身（每次 400 金幣，15 分鐘；等級變身請到「成長」）</div>
                 {(g.p.polyT ?? 0) > 0 && <button style={{ ...sb, margin: '4px 0' }} onClick={() => { g.p.polyT = 0; persist(g); bump(); }}>解除變身</button>}
                 {POLY.map((f: { lv: number; m: number; n: string }, i: number) => (
                   <div key={f.n} style={{ ...rowS, opacity: g.p.lv >= f.lv ? 1 : 0.5 }}><div style={{ flex: '1 1 160px' }}>{f.n}（Lv.{f.lv} 以上）<div style={subS}>{polyText(i)}</div></div><button style={sb} onClick={() => { setMsg({ t: usePoly(g, i), ok: true }); persist(g); bump(); }}>{g.p.lv >= f.lv ? '變身' : `Lv.${f.lv}`}</button></div>
@@ -7175,21 +7401,23 @@ export default function App() {
                 <div style={{ ...subS, marginBottom: 6 }}>「把打怪得到的材料交給我，我幫你打造好東西！」材料會在打怪時直接放進背包。</div>
                 <div style={sec}>我的材料</div>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, padding: '4px 0' }}>{MTN.map((n: string, i: number) => <span key={n}>{n} <b style={{ color: '#ffe08a' }}>{mats(g.p)[i] ?? 0}</b></span>)}</div>
-                <div style={sec}>配方</div>
+                {BBLAST && Date.now() - BBLAST.t < 15000 && <div style={{ margin: '6px 0', padding: '8px 10px', borderRadius: 10, textAlign: 'center', fontWeight: 800, color: QC[BBLAST.q], border: `2px solid ${QC[BBLAST.q]}`, background: BBLAST.q >= 3 ? `radial-gradient(circle, ${QC[BBLAST.q]}44, rgba(0,0,0,0.3))` : 'rgba(255,255,255,0.05)', boxShadow: BBLAST.q >= 3 ? `0 0 18px ${QC[BBLAST.q]}` : 'none' }}>{BBLAST.q >= 3 ? '✦ 大獎！ ' : '盲盒結果：'}【{QN[BBLAST.q]}】{BBLAST.n}</div>}
+                <div style={sec}>配方（裝備皆為盲盒：白 42%・綠 28%・藍 16%・紅 8%・紫 4.5%・金 1.5%）</div>
                 {RCP.map((r: Rcp, i: number) => {
-                  const mm = mats(g.p), ok = r.m.every((c0: number, j: number) => (mm[j] ?? 0) >= c0) && g.p.gold >= r.g;
+                  const mm = mats(g.p), rg = rcpGold(r, g.p), ok = r.m.every((c0: number, j: number) => (mm[j] ?? 0) >= c0) && g.p.gold >= rg;
                   return (
                     <div key={r.n} style={rowS} {...th(null, `${r.n}\n需要：${r.m.map((c0: number, j: number) => (c0 ? `${MTN[j] ?? ''}×${c0}` : '')).filter((t0: string) => t0 !== '').join('、')}${r.g ? `、${r.g} 金幣` : ''}`)}>
                       <div style={{ flex: '1 1 170px' }}>
                         <div style={{ color: '#ffe08a' }}>{r.n}</div>
-                        <div style={subS}>需要：{r.m.map((c0: number, j: number) => (c0 ? `${MTN[j] ?? ''}×${c0}` : '')).filter((t: string) => t !== '').join('、')}{r.g ? `、${r.g} 金幣` : ''}</div>
+                        <div style={subS}>需要：{r.m.map((c0: number, j: number) => (c0 ? `${MTN[j] ?? ''}×${c0}` : '')).filter((t: string) => t !== '').join('、')}{rg ? `、${rg} 金幣` : ''}</div>
+                        {r.bb && <div style={{ fontSize: 11 }}>{r.bb.map((v: number, q: number) => v > 0 ? <span key={q} style={{ color: QC[q], marginRight: 6 }}>{QN[q]?.charAt(0)} {v}%</span> : null)}</div>}
                       </div>
                       <button style={{ ...sb, opacity: ok ? 1 : 0.45 }} onClick={() => { setMsg(craft(g, i)); persist(g); bump(); }}>製作</button>
                     </div>
                   );
                 })}
                 <div style={sec}>洗鍊（重新隨機詞綴，可重複）</div>
-                <div style={{ ...subS, marginBottom: 4 }}>紫色、金色的武器與項鍊可以洗鍊。每次洗鍊，以下三種費用擇一支付：</div>
+                <div style={{ ...subS, marginBottom: 4 }}>綠色以上裝備可洗鍊，詞綴條數依稀有度：綠 1・藍 2・紅 3・紫 4・金 5（白色無法洗鍊）。詞綴池：暴擊率、暴擊傷害、吸血、攻速、對王增傷、掉寶率、攻擊力、防禦、生命。每次洗鍊會重骰全部詞綴，費用擇一：</div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'auto auto auto', gap: '2px 14px', fontSize: 12, padding: '6px 10px', marginBottom: 6, borderRadius: 8, background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.12)' }}>
                   <b style={{ opacity: 0.7 }}>付款方式</b><b style={{ opacity: 0.7 }}>每次費用</b><b style={{ opacity: 0.7 }}>目前持有</b>
                   <span style={{ color: '#ffd860' }}>● 金幣</span><span>{rerollGold(g.p).toLocaleString()}</span><span style={{ color: g.p.gold >= rerollGold(g.p) ? '#a0ffa0' : '#ff9090' }}>{g.p.gold.toLocaleString()}</span>
@@ -7197,12 +7425,12 @@ export default function App() {
                   <span style={{ color: '#d0a0ff' }}>◈ 洗鍊石</span><span>1</span><span style={{ color: (g.p.rs ?? 0) >= 1 ? '#a0ffa0' : '#ff9090' }}>{g.p.rs ?? 0}</span>
                 </div>
                 {(() => {
-                  const list = (g.p.eq.filter((it: Item | null): it is Item => it !== null) as Item[]).concat(g.p.inv).filter((it: Item) => canReroll(it));
-                  if (!list.length) return <div style={subS}>目前沒有可洗鍊的裝備（紫色／金色武器或項鍊）。</div>;
+                  const list = (g.p.eq.filter((it: Item | null): it is Item => it !== null) as Item[]).concat(g.p.inv.slice().sort((a: Item, b: Item) => (b.q ?? 0) - (a.q ?? 0))).filter((it: Item) => canReroll(it)).slice(0, 40);
+                  if (!list.length) return <div style={subS}>目前沒有可洗鍊的裝備（需要綠色以上）。</div>;
                   return list.map((it: Item) => (
                     <div key={it.id} style={rowS} {...th(it)}>
                       <div style={{ flex: '1 1 170px' }}>
-                        <div style={{ color: QC[it.q ?? 0] ?? '#fff' }}>{itemName(it)}{g.p.eq.indexOf(it) >= 0 ? '（已裝備）' : ''}</div>
+                        <div style={{ color: QC[it.q ?? 0] ?? '#fff' }}>{itemName(it)}{g.p.eq.indexOf(it) >= 0 ? '（已裝備）' : ''} <span style={subS}>{rfLines(it)} 條</span></div>
                         <div style={subS}>{afText(it) || '無詞綴'}</div>
                       </div>
                       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
@@ -7370,6 +7598,8 @@ export default function App() {
                   <div style={sec}>目前增益效果</div>
                   {(() => { const bl = buffList(g.p); return bl.length === 0 ? <div style={subS}>目前沒有任何增益效果。</div> : bl.map((b0: { n: string; t: string; r: string }) => (
                     <div key={b0.n} style={{ display: 'flex', gap: 6, fontSize: 12, padding: '2px 0', borderBottom: '1px dashed rgba(255,255,255,0.08)' }}><b style={{ color: '#c8a8ff', flex: '0 0 auto', minWidth: 96 }}>{b0.n}</b><span style={{ flex: '1 1 auto', color: '#e8f0ff' }}>{b0.t}</span><span style={{ ...subS, flex: '0 0 auto' }}>{b0.r}</span></div>)); })()}
+                  <div style={sec}>套裝共鳴</div>
+                  {(() => { const cs = SET6.map((S: S6) => ({ S, n: g.p.eq.filter((x: Item | null) => !!x && idf(x).n.indexOf(S.n) === 0).length })).filter((o) => o.n > 0); return cs.length ? <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 2 }}>{cs.map((o) => <span key={o.S.n} style={{ fontSize: 12, padding: '1px 7px', borderRadius: 10, border: '1px solid #ffc08088', color: o.n >= 2 ? '#ffc080' : 'rgba(238,242,248,0.6)' }}>{o.S.n} {o.n}/6</span>)}</div> : <div style={subS}>目前沒有穿戴套裝裝備（銀月、死亡騎士、阿克海、安塔瑞斯、巴拉卡斯、法利昂：2／4／6 件共鳴）。</div>; })()}
                   {st.sets.map((t: string) => <div key={t} style={{ fontSize: 12, color: '#ffc080', marginTop: 4 }}>✦ {t}</div>)}
                   <div style={{ ...subS, marginTop: 8 }}>AC 越低越硬（天堂規則）。每升一級得到 1 點能力點數；套裝：黑暗 3 件、精靈 3 件、秘銀 2 件有額外效果。</div>
                 </div>
@@ -7427,6 +7657,16 @@ export default function App() {
         {scr === "play" && g && !pause && !askTitle && !narrow && (
           <button style={{ ...sb, position: 'absolute', left: narrow ? 8 : 300, bottom: narrow ? 150 : 20, padding: '2px 8px', fontSize: 11, zIndex: 3 }} onClick={() => setLogOpen(!logOpen)}>{logOpen ? '關閉記錄' : '對話記錄'}</button>
         )}
+        {scr === "play" && g && (g.p.ofr?.[2] ?? 0) >= OFFMIN && (() => { const o = g.p.ofr ?? [0, 0, 0], h = Math.floor((o[2] ?? 0) / 3600), mi = Math.floor(((o[2] ?? 0) % 3600) / 60); return (
+          <div style={{ position: 'absolute', inset: 0, zIndex: 20, background: 'rgba(0,0,0,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: theme.font.family }}>
+            <div style={{ width: 'min(330px, 88%)', padding: 18, borderRadius: 14, textAlign: 'center', color: '#eef2f8', background: 'linear-gradient(180deg, #3a2c1c, #1c140c)', border: '2px solid #e8c060', boxShadow: '0 0 24px rgba(232,192,96,0.45)' }}>
+              <div style={{ fontSize: 20, fontWeight: 800, color: '#ffe08a', marginBottom: 6 }}>歡迎回來！</div>
+              <div style={{ fontSize: 13, marginBottom: 10 }}>離線 {h} 小時 {mi} 分（最多計算 12 小時，約線上效率 60%）</div>
+              <div style={{ fontSize: 15, marginBottom: 4 }}>獲得經驗 <b style={{ color: '#a0e0ff' }}>+{(o[0] ?? 0).toLocaleString()}</b></div>
+              <div style={{ fontSize: 15, marginBottom: 14 }}>金幣 <b style={{ color: '#ffd860' }}>+{(o[1] ?? 0).toLocaleString()}</b></div>
+              <button style={{ ...sb, fontSize: 16, padding: '8px 28px', background: '#5a4420', borderColor: '#e8c060', color: '#ffe08a' }} onClick={() => { setMsg({ ok: true, t: claimOff(g) }); persist(g); bump(); }}>領取</button>
+            </div>
+          </div>); })()}
         {scr === "play" && g && logOpen && (
           <div ref={(el: HTMLDivElement | null) => { if (el && el.dataset['init'] !== '1') { el.dataset['init'] = '1'; el.scrollTop = el.scrollHeight; } }} onWheel={(e: { stopPropagation: () => void }) => e.stopPropagation()} style={{ position: 'absolute', left: 8, bottom: narrow ? 110 : 48, width: narrow ? 'calc(100% - 16px)' : 440, height: 220, overflowY: 'auto', background: 'rgba(8,8,12,0.9)', border: '1px solid rgba(232,200,112,0.5)', borderRadius: 8, padding: '6px 8px', zIndex: 4, fontFamily: theme.font.family, fontSize: 12, lineHeight: 1.5 }}>
             <div style={{ color: '#e8c870', fontWeight: 700, marginBottom: 4 }}>對話與掉落記錄（最近 {g.log.length} 行）</div>
