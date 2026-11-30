@@ -2556,8 +2556,28 @@ function wantMons(g: G): number[] {
   bts(p).b.forEach((r: number[]) => { if ((r[3] ?? 0) === 0 && (r[2] ?? 0) < (r[1] ?? 0)) out.push(r[0] ?? -1); });
   return out;
 }
+// r23: 優先打任務怪 — quest mobs (主線/支線/懸賞) anywhere in the hunt zone (or within 40 tiles) always win; distance by path when known, else straight line
+let QSC = 0;
+function pickQuest(g: G, want: number[], df0?: Map<number, number>): Mon | null {
+  if (!want.length) return null;
+  const p = g.p, df = df0 ?? distField(p, 7000);
+  let best: Mon | null = null, bd = 1e9;
+  for (const m of g.mons) {
+    if (want.indexOf(m.d) < 0 || m.dead > 0 || m.st === 2 || m.ban > g.time || m.af || m.hl) continue;
+    const d = md(m); if (d.b && p.lv < d.lv - 4) continue;
+    const eu = Math.hypot(m.x - p.x, m.y - p.y);
+    if (zoneAt(m.hx, m.hy) !== g.huntZ && eu > 40 * TS) continue;
+    const tx = Math.floor(m.x / TS), ty = Math.floor(m.y / TS);
+    if (WID === 0 && REACH[ty * MW + tx] !== 1) continue;
+    const t = df.get(ty * MW + tx), sc = t !== undefined ? t : 40 + (eu / TS) * 1.5;
+    if (sc < bd) { bd = sc; best = m; }
+  }
+  return best;
+}
+function qDefend(g: G, m: Mon | null): boolean { const p = g.p; return !!m && m.dead <= 0 && p.lastHit === m && g.time - p.hitT < 2.5 && Math.hypot(m.x - p.x, m.y - p.y) <= md(m).r + PR + 44; }
 function pickTarget(g: G): Mon | null {
   const df = distField(g.p, 7000), want = QPRI ? wantMons(g) : [];
+  const qm = pickQuest(g, want, df); if (qm) return qm;
   let best: Mon | null = null, bd = 1e9;
   for (const m of g.mons) {
     if (!huntOk(g, m)) continue;
@@ -2615,10 +2635,10 @@ function autoHunt(g: G, dt: number): void {
     if (zp && Math.hypot(zp.x - p.x, zp.y - p.y) > 50 * TS && p.gold >= teleCost(g.huntZ) + 200) { p.gold -= teleCost(g.huntZ); tpTo(g, zp.x, zp.y); addLog(g, `自動傳送到 ${ZN[g.huntZ + 1] ?? ''}（${teleCost(g.huntZ)} 金幣）`, '#a0d0ff'); return; }
   } else g.stocked = false;
   if (p.cls === 2 && hpPct < 0.55 && p.mp >= c.skMp && p.skCd <= 0) { castSkill(g); return; }
-  const lh = p.lastHit;
+  const lh = p.lastHit, want = QPRI ? wantMons(g) : [];
   if (lh && lh.dead <= 0 && lh !== p.tgt && g.time - p.hitT < 1.2) {
-    const cur = p.tgt;
-    if (!cur || cur.dead > 0 || Math.hypot(cur.x - p.x, cur.y - p.y) > prng(p) + md(cur).r + 12) { p.tgt = lh; p.repath = 0; p.fails = 0; p.progT = 0; p.progD = 1e9; p.loot = null; }
+    const cur = p.tgt, curQ = !!cur && cur.dead <= 0 && want.indexOf(cur.d) >= 0;
+    if ((!cur || cur.dead > 0 || Math.hypot(cur.x - p.x, cur.y - p.y) > prng(p) + md(cur).r + 12) && (!curQ || qDefend(g, lh))) { p.tgt = lh; p.repath = 0; p.fails = 0; p.progT = 0; p.progD = 1e9; p.loot = null; }
   }
   if (near === 0 && (!p.tgt || p.combatT > 1.5)) {
     let best: Drop | null = null, bd = 230;
@@ -2637,6 +2657,11 @@ function autoHunt(g: G, dt: number): void {
   }
   p.loot = null;
   if (p.tgt && p.tgt.dead > 0) p.tgt = null;
+  if (want.length && p.tgt && want.indexOf(p.tgt.d) < 0 && (QSC <= g.time || QSC > g.time + 1) && !qDefend(g, p.tgt)) {
+    QSC = g.time + 0.4;
+    const qm = pickQuest(g, want);
+    if (qm) { p.tgt = qm; p.repath = 0; p.fails = 0; p.progT = 0; p.progD = 1e9; p.dest = null; p.path = []; }
+  }
   if (!p.tgt && p.scanT <= g.time) {
     p.scanT = g.time + 0.5;
     const t = pickTarget(g);
@@ -6973,7 +6998,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
 }
 
 const HBT: Record<string, string> = { pot: '紅色藥水\n立即回復生命', green: '綠色加速藥水\n攻擊速度 +33%、移動速度 +40%，持續 2 分鐘', blue: '藍色藥水\n回復魔力', recall: '回城卷軸\n傳送回最後造訪的城鎮', map: '大地圖\n開啟／關閉大地圖（可縮放）', auto: '自動掛機\n自動尋找並攻擊附近的怪物', atk: '攻擊\n攻擊最近的目標', skills: '技能視窗\n設定快捷欄與自動施放', bag: '背包', char: '角色資訊', set: '設定', shop: '商店' };
-const ITIP: Record<string, string> = { pr: '紅色藥水\n立即回復生命', pg: '綠色加速藥水\n攻擊速度 +33%、移動速度 +40%，持續 2 分鐘', pb: '藍色藥水\n回復魔力', sr: '回城卷軸（藍）\n傳送回最後造訪的城鎮', sw: '武器強化卷軸（紅）\n武器 +1；安定值 +6，超過可能爆掉', sa: '防具強化卷軸（綠）\n防具 +1；安定值 +4，超過可能爆掉；飾品沒有安定值', sx: '祝福的武器強化卷軸（金）\n武器一次 +1～3；失敗時一半機率保住裝備', sy: '祝福的防具強化卷軸（金）\n防具／飾品一次 +1～3；失敗時一半機率保住裝備' };
+const ITIP: Record<string, string> = { pr: '紅色藥水\n立即回復生命', pg: '綠色加速藥水\n攻擊速度 +33%、移動速度 +40%，持續 2 分鐘', pb: '藍色藥水\n回復魔力', sr: '回城卷軸\n傳送回最後造訪的城鎮', sw: '武器強化卷軸\n武器 +1；安定值 +6，超過可能爆掉', sa: '防具強化卷軸\n防具 +1；安定值 +4，超過可能爆掉；飾品沒有安定值', sx: '祝福的武器強化卷軸\n武器一次 +1～3；失敗時一半機率保住裝備', sy: '祝福的防具強化卷軸\n防具／飾品一次 +1～3；失敗時一半機率保住裝備' };
 const HBC: Record<string, (p: Pl) => number> = { pot: (p: Pl) => p.pots, green: (p: Pl) => p.green, blue: (p: Pl) => p.blue, recall: (p: Pl) => p.scrolls };
 function fmtT(t0: number): string { const t = Math.ceil(t0), m = Math.floor(t / 60), x = t % 60; return m > 0 ? `${m} 分 ${x} 秒` : `${Math.ceil(t)} 秒`; }
 function atkInt(p: Pl, buff: boolean): number { const c = cl(p.cls); return c.cd * ASPD / (1 + stats(p).aspd) * (buff && p.hasteT > 0 ? 0.75 : 1) * (buff && (p.bf['ws'] ?? 0) > 0 ? 0.75 - 0.0125 * (bfL(p, 'ws') - 1) : 1) * (buff && (p.polyT ?? 0) > 0 ? 1 - 0.04 * ((p.poly ?? 0) + 1) : 1) * (buff && (p.bf['cp'] ?? 0) > 0 ? (p.cls === 0 ? 0.75 : p.cls === 1 ? 0.77 : 0.85) : 1) * (buff && (p.bf['at'] ?? 0) > 0 ? 0.87 : 1); }
@@ -8359,7 +8384,7 @@ export default function App() {
                   ))}
                 </div>
                 <div style={rowS}><div style={{ flex: "1 1 160px" }}>回村時自動補給（紅水補到 30、綠水 3、藍水 15、回城卷軸 2）</div><button style={{ ...sb, borderColor: g.set.restock ? "#60ff90" : "rgba(255,255,255,0.28)", color: g.set.restock ? "#80ffa0" : "#eef2f8" }} onClick={() => { g.set.restock = !g.set.restock; bump(); }}>{g.set.restock ? "開" : "關"}</button></div>
-                <div style={{ ...subS, marginTop: 4 }}>紅水用完且生命低於 30% 時會自動用回城卷軸（沒有就走回村），補給後回到掛機地點。手動點地面或用方向鍵會暫停掛機幾秒。</div>
+                <div style={{ ...subS, marginTop: 4 }}>紅水用完且生命低於 30% 時會自動用回城卷軸，沒有卷軸就走回村，補給後回到掛機地點。手動點地面或用方向鍵會暫停掛機幾秒。</div>
                 <div style={sec}>音效與音樂</div>
                 <div style={rowS}><div style={{ flex: '1 1 130px' }}>音量 <b>{Math.round(VOL * 100)}%</b></div><input type="range" min={0} max={100} step={5} value={Math.round(VOL * 100)} onChange={(e: ChangeEvent<HTMLInputElement>) => { VOL = Number(e.currentTarget.value) / 100; audioInit(); setVol(); sfx('click'); bump(); }} style={{ flex: '1 1 120px' }} /></div>
                 <div style={rowS}>
