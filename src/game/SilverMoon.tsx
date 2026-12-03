@@ -760,7 +760,7 @@ function addStat(g: G, i: number): void { const p = g.p; if (ptsLeft(p) <= 0) re
 function speed(p: Pl): number { return 0.7 * cl(p.cls).sp * stats(p).spd * (p.hasteT > 0 ? 1.4 : 1); }
 const ASPD = 2.3;
 let QINIT = false; // Round 18: quest tracker starts collapsed on first narrow (mobile) layout
-let BOWT = -99, FASTT = 0, LOGT = 0, BUFR: { x: number; y: number; t: string }[] = [], BTIP: { x: number; y: number } | null = null, LOGOFF = 0, TIPEL: HTMLDivElement | null = null, TIPIT: Item | null = null;
+let BOWT = -99, LOGT = 0, BUFR: { x: number; y: number; t: string }[] = [], BTIP: { x: number; y: number } | null = null, LOGOFF = 0, TIPEL: HTMLDivElement | null = null, TIPIT: Item | null = null;
 function placeTip(el: HTMLDivElement, x: number, y: number): void { const vw = window.innerWidth, vh = window.innerHeight; el.style.left = `${Math.max(4, Math.min(x + 16, vw - 276))}px`; el.style.top = `${y + 16 > vh - 200 ? Math.max(4, y - 190) : y + 16}px`; }
 function addLog(g: G, t: string, c: string): void { g.log.push({ t, c, age: 0 }); if (LOGOFF > 0) { if (Date.now() - LOGT > 3000) LOGOFF = 0; else LOGOFF++; } if (g.log.length > 200) g.log.shift(); }
 function addText(g: G, x: number, y: number, t: string, c: string, sz: number): void { if (g.texts.length > 60) g.texts.shift(); g.texts.push({ x, y, t, c, l: 1, m: 1, sz }); }
@@ -3072,15 +3072,41 @@ function unequip(g: G, s: number): void {
   if (invUsed(p) >= invCap(p)) { addLog(g, '背包已滿，無法卸下。', '#ff9090'); return; }
   p.eq[s] = null; p.inv.push(it); clampHM(p);
 }
+function sellOk(g: G, it: Item): boolean { return !it.lk && g.p.eq.indexOf(it) < 0 && g.p.inv.indexOf(it) >= 0; }
+function sellItems(g: G, its: Item[]): [number, number] {
+  const l = its.filter((it: Item) => sellOk(g, it));
+  let v = 0; for (const it of l) v += sellPrice(it);
+  if (!l.length) return [0, 0];
+  const keep = new Set(l);
+  g.p.inv = g.p.inv.filter((it: Item) => !keep.has(it)); g.p.gold += v;
+  return [l.length, v];
+}
 function sell(g: G, it: Item): void {
   if (it.lk) { addLog(g, `${itemName(it)} 已鎖定，無法出售（先解鎖）。`, '#ff9090'); return; }
-  const v = sellPrice(it);
-  g.p.inv = g.p.inv.filter((x: Item) => x !== it); g.p.gold += v;
-  addLog(g, `賣出 ${itemName(it)}，獲得 ${v} 金幣。`, "#ffd860");
+  const r = sellItems(g, [it]); if (r[0] > 0) addLog(g, `賣出 ${itemName(it)}，獲得 ${r[1]} 金幣。`, "#ffd860");
 }
 const SELLQ: boolean[] = [true, true, true, true, true, false];
 function sellList(g: G): Item[] { return g.p.inv.filter((it: Item) => SELLQ[it.q ?? 0] === true && !it.lk && g.p.eq.indexOf(it) < 0); }
-function sellByQ(g: G): [number, number] { const l = sellList(g); let v = 0; for (const it of l) v += sellPrice(it); g.p.inv = g.p.inv.filter((it: Item) => l.indexOf(it) < 0); g.p.gold += v; return [l.length, v]; }
+function sellByQ(g: G): [number, number] { return sellItems(g, sellList(g)); }
+function sellGold(its: Item[]): number { let v = 0; for (const it of its) v += sellPrice(it); return v; }
+// 稀有＝紅色以上或 ★ 特殊裝備；強化／套裝另外標出，給出售確認對話用
+function sellWarn(its: Item[]): string {
+  const rare = its.filter((it: Item) => (it.q ?? 0) >= 3 || idf(it).r), en = its.filter((it: Item) => it.en > 0), st = its.filter((it: Item) => !!setOf(it));
+  if (!rare.length && !en.length && !st.length) return '';
+  const bits: string[] = [];
+  if (rare.length) bits.push(`稀有／紅色以上 ${rare.length} 件`);
+  if (en.length) bits.push(`強化過 ${en.length} 件`);
+  if (st.length) bits.push(`套裝 ${st.length} 件`);
+  const shown = [...new Set([...rare, ...en, ...st])].slice(0, 6).map((it: Item) => itemName(it));
+  const n = new Set([...rare, ...en, ...st]).size;
+  return `⚠ 其中含有：${bits.join('、')}（${shown.join('、')}${n > 6 ? '…' : ''}）。`;
+}
+function sellQty(its: Item[]): string {
+  const c: number[] = [0, 0, 0, 0, 0, 0];
+  for (const it of its) c[it.q ?? 0] = (c[it.q ?? 0] ?? 0) + 1;
+  return QN.map((n: string, q: number) => (c[q] ?? 0) > 0 ? `${n} ×${c[q]}` : '').filter((s: string) => s).join('、');
+}
+export { sell, sellByQ, sellList, sellItems, sellOk, sellWarn, sellGold, sellQty };
 function equipBest(g: G): number {
   const p = g.p; let n = 0;
   for (let s = 0; s < 13; s++) {
@@ -7416,6 +7442,7 @@ export default function App() {
   const panelRef = useRef<Panel>("none");
   const [conf, setConf] = useState<{ it: Item; b: boolean } | null>(null);
   const [bsyn, setBsyn] = useState<{ k: number; n: number; gold: number; skip: number } | null>(null);
+  const [bsell, setBsell] = useState<Item[] | null>(null);
   const [selSlot, setSelSlot] = useState<number>(-1);
   const [bagSel, setBagSel] = useState<number>(-1);
   const [bagTab, setBagTab] = useState<number>(0);
@@ -7449,7 +7476,7 @@ export default function App() {
   const persist = (g: G): void => { try { const m = storeSave(encodeSave(toSave(g))); setMode(m); } catch { /* never let a save error stop the game loop */ } };
   const persistRef = useRef<(g: G) => void>(persist);
   persistRef.current = persist;
-  const setPanelS = (v: Panel): void => { panelRef.current = v; setPanel(v); setConf(null); setMsg(null); setNote(""); setCode(""); };
+  const setPanelS = (v: Panel): void => { panelRef.current = v; setPanel(v); setConf(null); setBsell(null); setMsg(null); setNote(""); setCode(""); if (v === 'bag') setBagTab(0); };
   const handleReq = (r: string): void => {
     const g = gRef.current;
     if (!g) return;
@@ -7457,6 +7484,8 @@ export default function App() {
     if (r === "back") {
       if (askTitle) { setAskTitle(false); return; }
       if (conf) { setConf(null); return; }
+      if (bsell) { setBsell(null); return; }
+      if (bsyn) { setBsyn(null); return; }
       if (pauseRef.current) { pauseRef.current = false; setPause(false); return; }
       if (panelRef.current !== "none") { setPanelS("none"); return; }
       pauseRef.current = true; setPause(true); persist(g); return;
@@ -7768,7 +7797,6 @@ export default function App() {
     <button key={k} style={{ ...hb, width: 64, minHeight: 36, fontSize: 12, color: color ?? "#fff" }} onClick={() => { f(); setMenuOpen(false); }}>{lab}</button>
   );
   const eqv = panel === 'bag' || panel === 'char';
-  const fast = (f: () => void) => ({ onPointerDown: (e: { button: number; preventDefault: () => void }) => { if (e.button !== 0) return; e.preventDefault(); FASTT = Date.now(); f(); }, onClick: () => { if (Date.now() - FASTT > 600) f(); } });
   const eqSc = (it: Item): number => { if (!g) return 0; const s0 = idf(it).s; if (s0 === 9 || s0 === 10) { const a = g.p.eq[9], b = g.p.eq[10]; return !a || !b ? 0 : Math.min(itemScore(a), itemScore(b)); } const e = g.p.eq[s0]; return e ? itemScore(e) : 0; };
   const scView = (it: Item) => { if (!g) return null; const sc = itemScore(it), eq = g.p.eq.indexOf(it) >= 0, cur = eqSc(it), ok = clsOk(idf(it), g.p.cls); return <span style={{ fontSize: 11 }}><b style={{ color: '#a8ecff' }}>評分 {sc}</b>{!eq && ok && <span style={{ color: sc > cur ? '#70f090' : sc < cur ? '#ff8a8a' : 'rgba(238,242,248,0.6)', marginLeft: 6 }}>{cur > 0 ? `（目前穿著 ${cur}）` : '（該部位未裝備）'}</span>}</span>; };
   const dropEq = (e: { preventDefault: () => void; dataTransfer: DataTransfer }, slot: number): void => { e.preventDefault(); const gg = gRef.current; if (!gg) return; const id = Number(e.dataTransfer.getData('text')); const it = gg.p.inv.find((x: Item) => x.id === id); if (it) { equip(gg, it, slot); setSelSlot(slot); bump(); } };
@@ -7786,7 +7814,7 @@ export default function App() {
           {setOf(it) && <div style={{ ...subS, color: '#ffc080' }}>{setText(it, g ? g.p.eq : [])}</div>}
           <div>{scView(it)}</div>
         </div>
-        {btns === 'shop' ? (it.lk ? <button style={{ ...sb, opacity: 0.6 }} onClick={() => { if (g) { togLk(g, it); persist(g); bump(); } }}>🔒 已鎖定（點我解鎖）</button> : <button style={sb} {...fast(() => { if (g) { sell(g, it); bump(); } })}>出售 {sellPrice(it)}</button>) : (
+        {btns === 'shop' ? (it.lk ? <button style={{ ...sb, opacity: 0.6 }} onClick={() => { if (g) { togLk(g, it); persist(g); bump(); } }}>🔒 已鎖定（點我解鎖）</button> : <button style={sb} onClick={() => { setBsell([it]); }}>出售 {sellPrice(it)}</button>) : (
           <>
             {ok && <button style={sb} onClick={() => { if (g) { equip(g, it); bump(); } }}>裝備</button>}
             {canEnch(d) && <button style={sb} onClick={() => doEnchant(it, false)}>強化</button>}
@@ -7846,12 +7874,14 @@ export default function App() {
     return (
       <div>
         <div style={rowS}><button style={sb} onClick={() => { recall(g); bump(); }}>使用回城卷軸</button><button style={sb} onClick={() => { drinkGreen(g, false); bump(); }}>喝綠水</button><button style={sb} onClick={() => { g.p.inv.sort((a: Item, b: Item) => idf(a).s - idf(b).s || itemScore(b) - itemScore(a)); bump(); }}>整理</button><button style={{ ...sb, color: '#a0ffa0' }} onClick={() => { const n = equipBest(g); addLog(g, n > 0 ? `一鍵穿最好：換上了 ${n} 件評分更高的裝備。` : '身上已經是評分最高的裝備了。', n > 0 ? '#a0ffa0' : '#c0c8d0'); bump(); }}>一鍵穿最好</button></div>
-        <div style={{ ...rowS, flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
-          <span style={{ fontSize: 12, opacity: 0.8 }}>一鍵販賣：</span>
-          {QN.map((n: string, q: number) => <label key={n} style={{ fontSize: 12, color: QC[q] ?? '#fff', display: 'flex', alignItems: 'center', gap: 2, cursor: 'pointer' }}><input type="checkbox" checked={SELLQ[q] ?? false} onChange={() => { SELLQ[q] = !SELLQ[q]; bump(); }} />{n.slice(0, 1)}</label>)}
-          <button style={{ ...sb, color: '#ffd860' }} {...fast(() => { const r = sellByQ(g); setBagSel(-1); addLog(g, r[0] > 0 ? `一鍵販賣 ${r[0]} 件，獲得 ${r[1]} 金幣。` : '沒有符合勾選品質的物品（已裝備、已鎖定的不會賣）。', '#ffd860'); bump(); })}>賣出（{sellList(g).length} 件）</button>
+        <div style={{ display: 'flex', flexDirection: narrow ? 'column' : 'row', flexWrap: 'wrap', alignItems: narrow ? 'stretch' : 'center', gap: narrow ? 8 : 6, marginTop: narrow ? 4 : 0, marginBottom: narrow ? 12 : 0 }}>
+          <div style={{ ...rowS, flexWrap: 'wrap', alignItems: 'center', gap: 6, margin: 0 }}>
+            <span style={{ fontSize: 12, opacity: 0.8 }}>一鍵販賣：</span>
+            {QN.map((n: string, q: number) => <label key={n} style={{ fontSize: 12, color: QC[q] ?? '#fff', display: 'flex', alignItems: 'center', gap: 2, cursor: 'pointer' }}><input type="checkbox" checked={SELLQ[q] ?? false} onChange={() => { SELLQ[q] = !SELLQ[q]; bump(); }} />{n.slice(0, 1)}</label>)}
+          </div>
+          <button data-sellbtn="1" style={{ ...sb, color: '#ffd860', alignSelf: narrow ? 'stretch' : 'auto', minHeight: narrow ? 46 : undefined, minWidth: narrow ? undefined : 96, padding: narrow ? '10px 14px' : '6px 12px', marginTop: narrow ? 2 : 0, fontWeight: 700 }} onClick={() => { const l = sellList(g); if (!l.length) { setMsg({ ok: false, t: '沒有符合勾選品質的物品（已裝備、已鎖定的不會賣）。' }); bump(); return; } setBsell(l); }}>{`賣出（${sellList(g).length} 件）`}</button>
         </div>
-        <div style={{ display: 'flex', gap: 6, margin: '8px 0 4px' }}>{tabB(0, `背包 ${used}/${cap}`)}{tabB(1, '合成')}</div>
+        <div style={{ display: 'flex', gap: 6, margin: '8px 0 4px' }}>{tabB(0, `全部物品 ${used}/${cap}`)}{tabB(1, '合成')}</div>
         {bagTab === 1 ? synView() : (
           <div>
             <div style={{ ...subS, marginBottom: 4 }}>{touch ? '點物品查看並裝備，再點一次取消選取。' : '點物品查看、點兩下直接裝備，也可以拖到左邊的裝備欄。'}邊框顏色代表品質，比較請看「評分」。</div>
@@ -8098,6 +8128,20 @@ export default function App() {
               <button style={{ ...sb, color: '#ffe08a', borderColor: '#a8843a' }} onClick={() => reqRef.current("close")}>← 返回</button>
             </div>
             {msg && <div style={{ padding: "6px 8px", borderRadius: 8, marginBottom: 8, background: msg.ok ? "rgba(80,180,255,0.18)" : "rgba(255,60,80,0.18)", color: msg.ok ? "#9fdcff" : "#ff8a96" }}>{msg.t}</div>}
+            {bsell && g && (() => { const its = bsell.filter((it: Item) => sellOk(g, it)), gold = sellGold(its), warn = sellWarn(its), one = its.length === 1; return (
+              <div data-sellcfm="1" style={{ position: 'fixed', inset: 0, zIndex: 9100, background: 'rgba(0,0,0,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 12 }} onClick={() => setBsell(null)}><div style={{ padding: 16, maxWidth: 360, width: 'min(360px, 92%)', borderRadius: 10, background: 'linear-gradient(180deg, #2e2616, #16100a)', border: '2px solid #e8c06a', boxShadow: '0 0 24px rgba(232,192,106,0.4)' }} onClick={(e: { stopPropagation: () => void }) => e.stopPropagation()}>
+                <div style={{ fontSize: 16, fontWeight: 800, color: '#ffe08a', marginBottom: 6 }}>{one ? '確定賣出這件裝備？' : '確定賣出這些裝備？'}</div>
+                <div style={{ marginBottom: 8, fontSize: 13, lineHeight: 1.55 }}>
+                  {one ? <>將賣出 <b style={{ color: itemCol(its[0] as Item) }}>{itemName(its[0] as Item)}</b>，獲得 <b style={{ color: '#ffd860' }}>{gold.toLocaleString()}</b> 金幣。</> : <>將賣出 <b style={{ color: '#ffe08a' }}>{its.length}</b> 件（{sellQty(its)}），獲得 <b style={{ color: '#ffd860' }}>{gold.toLocaleString()}</b> 金幣。</>}
+                  {warn ? <div style={{ color: '#ffb060', marginTop: 8, fontWeight: 700 }}>{warn}</div> : null}
+                  <div style={{ ...subS, marginTop: 6 }}>已鎖定與穿著中的裝備不會賣出。賣出後無法復原。</div>
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                  <button style={{ ...sb, background: '#8a6a20', borderColor: '#e8c06a', color: '#fff', minHeight: 40, minWidth: 96 }} onClick={() => { let n = 0, gold = 0; if (one && its[0]) { const t0 = g.p.gold; sell(g, its[0] as Item); n = g.p.gold > t0 ? 1 : 0; gold = g.p.gold - t0; } else { const r = sellItems(g, its); n = r[0]; gold = r[1]; if (n > 0) addLog(g, `賣出 ${n} 件，獲得 ${gold} 金幣。`, '#ffd860'); } setBsell(null); setBagSel(-1); if (n > 0) { setMsg({ ok: true, t: `已賣出 ${n} 件，獲得 ${gold.toLocaleString()} 金幣。` }); persist(g); } bump(); }}>確認賣出</button>
+                  <button style={{ ...sb, minHeight: 40 }} onClick={() => setBsell(null)}>取消</button>
+                </div>
+              </div></div>
+            ); })()}
             {bsyn && g && (
               <div style={{ position: 'fixed', inset: 0, zIndex: 9000, background: 'rgba(0,0,0,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 12 }} onClick={() => setBsyn(null)}><div style={{ padding: 16, maxWidth: 340, borderRadius: 10, background: 'linear-gradient(180deg, #2e2616, #16100a)', border: '2px solid #e8c06a', boxShadow: '0 0 24px rgba(232,192,106,0.4)' }} onClick={(e: { stopPropagation: () => void }) => e.stopPropagation()}>
                 <div style={{ fontSize: 16, fontWeight: 800, color: '#ffe08a', marginBottom: 6 }}>{bsyn.k === 1 ? '一鍵合成娃娃' : '一鍵合成裝備'}</div>
