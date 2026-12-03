@@ -1,0 +1,194 @@
+{
+    "core":  [
+                 "boss_flame_lord",
+                 "boss_valakas",
+                 "boss_graken",
+                 "mon_gargoyle",
+                 "mon_frost_knight",
+                 "mon_cave_spider",
+                 "skill_01_tough_armor",
+                 "skill_02_berserk",
+                 "skill_03_stun_smash",
+                 "skill_04_whirlwind",
+                 "skill_05_stand_fast",
+                 "skill_06_triple_arrow",
+                 "skill_08_fire_arrow",
+                 "skill_09_earth_barrier",
+                 "skill_10_frost_arrow",
+                 "skill_12_life_spring",
+                 "skill_15_daylight",
+                 "skill_16_shield",
+                 "skill_18_haste",
+                 "skill_20_teleport",
+                 "skill_21_lightning",
+                 "skill_23_counter_barrier",
+                 "skill_24_heavy_guard",
+                 "skill_25_wind_shot",
+                 "skill_26_flame_weapon",
+                 "skill_28_summon_spirit",
+                 "skill_29_magic_barrier",
+                 "skill_30_ice_lance",
+                 "skill_32_holy_ward",
+                 "skill_33_meteor",
+                 "skill_34_battle_will",
+                 "skill_37_bow_mastery",
+                 "skill_39_mana_mastery",
+                 "skill_40_judgment_sword",
+                 "tile_grass_treebase",
+                 "tile_water",
+                 "tile_ruin_stone",
+                 "tile_ruin_block",
+                 "tile_building_footprint",
+                 "tile_marble_floor",
+                 "tile_tower_wall",
+                 "fx_arrow_rain",
+                 "pet_shiba",
+                 "pet_baby_dragon",
+                 "pet_black_panther",
+                 "pet_snow_bear",
+                 "pet_fire_fox"
+             ],
+    "minor":  [
+                  "boss_snowfield_king",
+                  "mon_swamp_slime",
+                  "boss_ice_dragon_queen",
+                  "mon_flamescale_dragonkin",
+                  "mon_living_armor",
+                  "mon_void_golem",
+                  "poly_yeti",
+                  "mon_ice_golem",
+                  "boss_fafurion",
+                  "mon_ice_colossus",
+                  "mon_werewolf"
+              ],
+    "p1":  [
+               "char_knight_idle",
+               "char_knight_walk",
+               "char_knight_attack",
+               "char_knight_hit",
+               "char_knight_death",
+               "char_elf_idle",
+               "char_elf_walk",
+               "char_elf_attack",
+               "char_elf_hit",
+               "char_elf_death",
+               "char_mage_idle",
+               "char_mage_walk",
+               "char_mage_attack",
+               "char_mage_hit",
+               "char_mage_death",
+               "tile_cobble",
+               "tile_town_wall"
+           ],
+    "skills":  [
+                   "skill_01_tough_armor",
+                   "skill_02_berserk",
+                   "skill_03_stun_smash",
+                   "skill_04_whirlwind",
+                   "skill_05_stand_fast",
+                   "skill_06_triple_arrow",
+                   "skill_08_fire_arrow",
+                   "skill_09_earth_barrier",
+                   "skill_10_frost_arrow",
+                   "skill_12_life_spring",
+                   "skill_15_daylight",
+                   "skill_16_shield",
+                   "skill_18_haste",
+                   "skill_20_teleport",
+                   "skill_21_lightning",
+                   "skill_23_counter_barrier",
+                   "skill_24_heavy_guard",
+                   "skill_25_wind_shot",
+                   "skill_26_flame_weapon",
+                   "skill_28_summon_spirit",
+                   "skill_29_magic_barrier",
+                   "skill_30_ice_lance",
+                   "skill_32_holy_ward",
+                   "skill_33_meteor",
+                   "skill_34_battle_will",
+                   "skill_37_bow_mastery",
+                   "skill_39_mana_mastery",
+                   "skill_40_judgment_sword"
+               ],
+    "monsters":  {
+                     "boss_flame_lord":  {
+                                             "idle":  "all"
+                                         },
+                     "boss_valakas":  {
+                                          "walk":  "all"
+                                      },
+                     "boss_graken":  {
+                                         "attack":  "all"
+                                     },
+                     "mon_gargoyle":  {
+                                          "hit":  "all"
+                                      },
+                     "mon_frost_knight":  {
+                                              "attack":  "SEN"
+                                          },
+                     "mon_cave_spider":  {
+                                             "attack":  "all"
+                                         }
+                 },
+    "minorActions":  {
+                         "boss_snowfield_king":  {
+                                                     "walk":  "all"
+                                                 },
+                         "mon_swamp_slime":  {
+                                                 "death":  "all"
+                                             },
+                         "boss_ice_dragon_queen":  {
+                                                       "death":  "all"
+                                                   },
+                         "mon_flamescale_dragonkin":  {
+                                                          "walk":  "all"
+                                                      },
+                         "mon_living_armor":  {
+                                                  "death":  "all"
+                                              },
+                         "mon_void_golem":  {
+                                                "attack":  "all"
+                                            },
+                         "poly_yeti":  {
+                                           "attack":  "all"
+                                       },
+                         "mon_ice_golem":  {
+                                               "attack":  "N"
+                                           },
+                         "boss_fafurion":  {
+                                               "walk":  "E"
+                                           },
+                         "mon_ice_colossus":  {
+                                                  "walk":  "S"
+                                              },
+                         "mon_werewolf":  {
+                                              "hit":  "W"
+                                          }
+                     },
+    "terrain":  [
+                    "tile_grass_treebase",
+                    "tile_water",
+                    "tile_ruin_stone",
+                    "tile_ruin_block",
+                    "tile_building_footprint",
+                    "tile_marble_floor",
+                    "tile_tower_wall"
+                ],
+    "pets":  [
+                 "pet_shiba",
+                 "pet_baby_dragon",
+                 "pet_black_panther",
+                 "pet_snow_bear",
+                 "pet_fire_fox"
+             ],
+    "optionalDeferred":  [
+                             "tile_lava",
+                             "tile_sand",
+                             "demon/red-dragon silhouette differentiation"
+                         ],
+    "newAssetsDeferred":  "Tower guardians and summoned healer: separate from this exact listed-material-only revision.",
+    "newNpcs":  [
+                    "npc_town_guard",
+                    "npc_arena_healer"
+                ]
+}
