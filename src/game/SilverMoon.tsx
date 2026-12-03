@@ -864,7 +864,7 @@ function gainExp(g: G, v: number): void {
   const p = g.p;
   p.exp += v;
   while (p.exp >= needExp(p.lv)) {
-    p.exp -= needExp(p.lv); p.lv++; sfx('lvl');
+    p.exp -= needExp(p.lv); p.lv++; sfx('lvl'); fxAdd('levelup', p.x, p.y + 6, 1.1, 1.0, 0.85);
     const s = stats(p); p.hp = s.mhp; p.mp = s.mmp;
     addText(g, p.x, p.y - 50, "等級提升！", "#ffe060", 22);
     ring(g, p.x, p.y - 15, "#ffe060", 180, 0.7); ring(g, p.x, p.y - 15, "#ffffff", 120, 0.5);
@@ -1129,7 +1129,7 @@ function drawSpr(ctx: CanvasRenderingContext2D, mi: number, x: number, y: number
 function drawBPet(ctx: CanvasRenderingContext2D, g: G, font: string): void {
   const pd = curPet(g.p); if (!pd) return; const s = PSP[pd[0] ?? 0], d = s ? MD[s.m] : undefined; if (!s || !d) return;
   shadow(ctx, BPT.x, BPT.y + 1, d.r * 0.8);
-  const h = drawSpr(ctx, 100 + (pd[0] ?? 0), BPT.x, BPT.y, 1, BPT.face, BPT.atk > 0 ? 6 : Math.floor(BPT.walk * 7) % 6);
+  const h = artPet(ctx, pd[0] ?? 0, BPT.x, BPT.y, BPT.face, BPT.atk, g.time) || drawSpr(ctx, 100 + (pd[0] ?? 0), BPT.x, BPT.y, 1, BPT.face, BPT.atk > 0 ? 6 : Math.floor(BPT.walk * 7) % 6);
   label(ctx, `${s.n} Lv.${pd[1] ?? 1}`, BPT.x, BPT.y - h - 4, '#a0ffb0', 10, font, 'center');
   if (BPT.sayT > 0) label(ctx, `${BPT.say}！`, BPT.x, BPT.y - h - 18, '#ffb070', 12, font, 'center');
 }
@@ -1141,7 +1141,7 @@ function hitMon(g: G, m: Mon, mult: number): void {
   if (Math.random() < miss) { addText(g, m.x, hy, "未命中", "#c0c0c0", 13); return; }
   const crit = Math.random() < s.crit;
   const dmg = Math.max(1, Math.round((s.atk * rnd(0.85, 1.25) - d.def * (m.sc ?? 1) * 0.6) * mult * s.dmgB * (crit ? 1.6 + s.cdm : 1) * (d.b ? 1 + s.bd : 1)));
-  m.hp -= dmg; m.hit = 0.12; sfx(crit ? 'crit' : 'hit'); addThreat(m, 'p', dmg); if (m.wb) WBS.P += dmg; if (m.af) { m.af.ht['p'] = g.time; if (m.af.f) ARN.me.fd += Math.min(dmg, Math.max(0, m.hp + dmg)); }
+  m.hp -= dmg; m.hit = 0.12; sfx(crit ? 'crit' : 'hit'); if (ART5.uOk) fxHit(m, crit); addThreat(m, 'p', dmg); if (m.wb) WBS.P += dmg; if (m.af) { m.af.ht['p'] = g.time; if (m.af.f) ARN.me.fd += Math.min(dmg, Math.max(0, m.hp + dmg)); }
   if (s.vamp > 0) g.p.hp = Math.min(s.mhp, g.p.hp + dmg * s.vamp);
   if (m.st !== 1) m.st = 1;
   addText(g, m.x + rnd(-6, 6), hy, crit ? `${dmg}!` : String(dmg), crit ? "#ffe830" : "#ffffff", crit ? 30 : 15);
@@ -1410,7 +1410,8 @@ function learnSk(g: G, id: number): boolean {
   ring(g, p.x, p.y - 12, '#c8a8ff', 150, 0.6); emit(g, p.x, p.y - 15, 30, '#c8a8ff', 110, 0.9, 3);
   return true;
 }
-function castSk(g: G, id: number): boolean {
+function castSk(g: G, id: number): boolean { const ok = castSk0(g, id); if (ok && ART5.uOk) fxSk(g, id); return ok; }
+function castSk0(g: G, id: number): boolean {
   const p = g.p, s = SK[id];
   if (!s || p.dead > 0) return false;
   if (p.sk.indexOf(id) < 0) { addLog(g, `尚未學會 ${s.n}。`, '#c0c8d0'); return false; }
@@ -2521,12 +2522,12 @@ function drawAFU(ctx: CanvasRenderingContext2D, g: G, u: AFU, font: string): voi
   ctx.save(); ctx.globalAlpha = 0.55; ctx.strokeStyle = tc; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.ellipse(x, y + 1, 18, 7, 0, 0, TAU); ctx.stroke(); ctx.restore();
   const wt = clamp(Math.floor(u.lv / 12), 0, 4), look: Look = { cls: u.cls, wt, at: wt, en: u.lv >= 40 ? 7 : 0, ck: u.tm === 0 ? '#2a5ac0' : '#b02a2a', sh: u.cls === 0 ? (u.tm === 0 ? '#2a5ac0' : '#b02a2a') : undefined };
   const hurt = m ? m.hit : u.hurt;
-  if (!artHero(ctx, u.cls, x, y, u.face, u.walk, u.mv, u.swing, hurt, g.time, false, dead ? 1 : 0, `a${u.key}`)) drawHero(ctx, look, x, y, u.face, u.walk, u.mv, u.swing, hurt, g.time, false, dead ? 1 : 0);
+  if (!(u.cls === 2 && ARN.mode !== 3 && artHealer(ctx, u, x, y, hurt, g.time, dead)) && !artHero(ctx, u.cls, x, y, u.face, u.walk, u.mv, u.swing, hurt, g.time, false, dead ? 1 : 0, `a${u.key}`)) drawHero(ctx, look, x, y, u.face, u.walk, u.mv, u.swing, hurt, g.time, false, dead ? 1 : 0);
   if (dead) return;
   const hp = m ? m.hp : u.hp, mhp = m ? m.mhp : u.mhp, fr = clamp(hp / mhp, 0, 1), sel = !!m && g.p.tgt === m;
   box(ctx, x - 22, y - 84, 44, 6, 2, 'rgba(0,0,0,0.7)', sel ? '#ffe08a' : 'rgba(255,255,255,0.3)'); ctx.fillStyle = tc; ctx.fillRect(x - 21, y - 83, 42 * fr, 4);
   label(ctx, u.n, x, y - 92, u.tm === 0 ? '#a8d0ff' : '#ffa8a0', 10, font, 'center');
-  if (sel) { ctx.strokeStyle = `rgba(255,80,80,${0.7 + Math.sin(g.time * 6) * 0.3})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(x, y + 1, 22, 9, 0, 0, TAU); ctx.stroke(); }
+  if (sel && !artUI(ctx, 'target_ring', x - 26, y - 12, 52, 26, 0.75 + Math.sin(g.time * 6) * 0.25)) { ctx.strokeStyle = `rgba(255,80,80,${0.7 + Math.sin(g.time * 6) * 0.3})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(x, y + 1, 22, 9, 0, 0, TAU); ctx.stroke(); }
   if (u.sayT > 0 && u.say) bubble(ctx, u.say, x, y - 108, font);
   if (m && m.stun > 0) for (let i = 0; i < 3; i++) { const a = g.time * 5 + (i * TAU) / 3; circ(ctx, x + Math.cos(a) * 11, y - 70 + Math.sin(a) * 3, 2.4, '#ffe060'); }
 }
@@ -4578,6 +4579,8 @@ function icon(key: string): HTMLCanvasElement | null {
   const r = mk(96, 96);
   if (!r) return null;
   r[1].scale(2, 2);
+  const sk5 = /^k\d+$/.test(key) && ART5.uOk && ART5.ui ? AM5.ui['sk' + key.slice(1)] : undefined;
+  if (sk5 && ART5.ui) { r[1].drawImage(ART5.ui, sk5[0] ?? 0, sk5[1] ?? 0, sk5[2] ?? 1, sk5[3] ?? 1, 0, 0, 48, 48); ICONS[key] = r[0]; return r[0]; }
   const a2 = ART2.tOk && ART2.town ? AM2.town['ic_' + key] : undefined;
   const ar = ART.tOk && ART.town ? AM.town['ic_' + key] : undefined;
   if (a2 && ART2.town) { const [sx = 0, sy = 0, sw = 1, sh = 1] = a2, s0 = 46 / Math.max(sw, sh); r[1].drawImage(ART2.town, sx, sy, sw, sh, 24 - (sw * s0) / 2, 24 - (sh * s0) / 2, sw * s0, sh * s0); }
@@ -4988,7 +4991,7 @@ function heroFrame(L: Look, v: number, pose: number, fr: number): { cv: HTMLCanv
 }
 function warmHero(L: Look): void { for (let v = 0; v <= 4; v++) { for (let f = 0; f < 4; f++) heroFrame(L, v, 0, f); for (let f = 0; f < 8; f++) heroFrame(L, v, 1, f); } }
 // ===== 新美術試看（Codex PR #3 Batch-1 + PR #4/#5 P2/P3 通過審核的子集，選擇性開啟）=====
-interface ASM { y: number; cw: number; ch: number; cols: number; ax: number; ay: number; s: number; n: number; g?: number; d3?: number }
+interface ASM { y: number; cw: number; ch: number; cols: number; ax: number; ay: number; s: number; n: number; g?: number; d3?: number; nd?: number; hS?: number }
 const AM = {"hero":{"knight":{"y":0,"cw":94,"ch":89,"cols":26,"ax":47.0,"ay":88.0,"s":0.5,"n":104},"elf":{"y":358,"cw":96,"ch":89,"cols":26,"ax":47.5,"ay":88.0,"s":0.5,"n":104},"mage":{"y":716,"cw":91,"ch":89,"cols":26,"ax":45.5,"ay":88.0,"s":0.5,"n":104}},"mon":{"0":{"y":0,"cw":85,"ch":68,"cols":26,"ax":42.4,"ay":67.6,"s":0.4,"n":104},"1":{"y":274,"cw":67,"ch":71,"cols":26,"ax":33.6,"ay":70.4,"s":0.4,"n":104},"2":{"y":560,"cw":76,"ch":71,"cols":26,"ax":38.0,"ay":70.4,"s":0.4,"n":104},"3":{"y":846,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":104},"4":{"y":1132,"cw":77,"ch":71,"cols":26,"ax":38.8,"ay":70.4,"s":0.4,"n":104},"5":{"y":1418,"cw":76,"ch":71,"cols":26,"ax":38.0,"ay":70.4,"s":0.4,"n":104}},"town":{"bld_temple":[0,0,184,220,0,0],"bld_shop":[186,0,152,128,0,0],"bld_smith":[340,0,152,128,0,0],"bld_magic_shop":[494,0,152,128,0,0],"bld_warehouse":[648,0,152,128,0,0],"tree_oak":[802,0,96,128,0,0],"tree_apple":[900,0,96,128,0,0],"tile_grass_0":[0,222,128,128,0,0],"tile_grass_1":[130,222,128,128,0,0],"tile_grass_2":[260,222,128,128,0,0],"tile_grass_3":[390,222,128,128,0,0],"tile_dirt_path_0":[520,222,128,128,0,0],"tile_dirt_path_1":[650,222,128,128,0,0],"tile_dirt_path_2":[780,222,128,128,0,0],"tile_dirt_path_3":[0,352,128,128,0,0],"tile_cobble_0":[130,352,128,128,0,0],"tile_cobble_1":[260,352,128,128,0,0],"tile_cobble_2":[390,352,128,128,0,0],"tile_cobble_3":[520,352,128,128,0,0],"npc_bald_0":[650,352,95,119,47.6,102.9],"npc_bald_1":[747,352,95,119,47.6,102.9],"npc_bald_2":[844,352,95,119,47.6,102.9],"npc_bald_3":[0,482,95,119,47.6,102.9],"npc_elisa_0":[97,482,95,119,47.6,102.9],"npc_elisa_1":[194,482,95,119,47.6,102.9],"npc_elisa_2":[291,482,95,119,47.6,102.9],"npc_elisa_3":[388,482,95,119,47.6,102.9],"npc_hardin_0":[485,482,95,119,47.6,102.9],"npc_hardin_1":[582,482,95,119,47.6,102.9],"npc_hardin_2":[679,482,95,119,47.6,102.9],"npc_hardin_3":[776,482,95,119,47.6,102.9],"npc_torey_0":[873,482,95,119,47.6,102.9],"npc_torey_1":[0,603,95,119,47.6,102.9],"npc_torey_2":[97,603,95,119,47.6,102.9],"npc_torey_3":[194,603,95,119,47.6,102.9],"ic_g0":[291,603,96,96,0,0],"ic_g1":[389,603,96,96,0,0],"ic_g2":[487,603,96,96,0,0],"ic_g11":[585,603,96,96,0,0],"ic_g12":[683,603,96,96,0,0],"ic_g13":[781,603,96,96,0,0],"ic_g20":[879,603,96,96,0,0],"ic_g21":[0,724,96,96,0,0],"ic_g22":[98,724,96,96,0,0],"ic_g28":[196,724,96,96,0,0],"ic_g29":[294,724,96,96,0,0],"ic_g31":[392,724,96,96,0,0],"ic_g37":[490,724,96,96,0,0],"ic_g38":[588,724,96,96,0,0],"ic_g39":[686,724,96,96,0,0],"ic_g40":[784,724,96,96,0,0],"ic_g49":[882,724,96,96,0,0],"ic_g50":[0,822,96,96,0,0],"ic_g56":[98,822,96,96,0,0],"ic_g57":[196,822,96,96,0,0],"prop_barrel":[294,822,64,72,0,0],"prop_crate":[360,822,64,72,0,0],"prop_lamp":[426,822,64,72,0,0],"prop_stall":[492,822,64,72,0,0]}} as { hero: Record<string, ASM>; mon: Record<string, ASM>; town: Record<string, number[]> };
 // R21：P2/P3 怪物／首領（4 組，依區域延遲載入；只存 S/E/N，W 由 E 鏡像）、NPC／路人、風木城建築、樹木、道具、副本入口、拱門、道具圖示、地形
 const AM2 = {"mon":{"6":{"y":0,"cw":66,"ch":64,"cols":26,"ax":33.1,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"7":{"y":194,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"8":{"y":388,"cw":73,"ch":64,"cols":26,"ax":36.4,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"9":{"y":582,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.0,"s":0.36,"n":78,"g":0,"d3":1},"10":{"y":776,"cw":68,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"11":{"y":970,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"12":{"y":1164,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"13":{"y":1358,"cw":74,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"14":{"y":1552,"cw":67,"ch":64,"cols":26,"ax":33.5,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"15":{"y":1746,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"16":{"y":1940,"cw":69,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"17":{"y":2134,"cw":71,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1},"23":{"y":2328,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":0,"d3":1},"18":{"y":0,"cw":70,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"19":{"y":194,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"20":{"y":388,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"24":{"y":582,"cw":77,"ch":71,"cols":26,"ax":38.4,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1},"26":{"y":797,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"28":{"y":991,"cw":70,"ch":64,"cols":26,"ax":34.9,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"29":{"y":1185,"cw":67,"ch":64,"cols":26,"ax":33.1,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"30":{"y":1379,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1},"31":{"y":1594,"cw":71,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"32":{"y":1788,"cw":75,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"33":{"y":1982,"cw":75,"ch":64,"cols":26,"ax":37.4,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"34":{"y":2176,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1},"35":{"y":2370,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1},"36":{"y":0,"cw":76,"ch":57,"cols":26,"ax":38.2,"ay":55.8,"s":0.36,"n":78,"g":2,"d3":1},"37":{"y":173,"cw":73,"ch":64,"cols":26,"ax":36.4,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"38":{"y":367,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"39":{"y":561,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"40":{"y":755,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1},"42":{"y":970,"cw":81,"ch":71,"cols":26,"ax":40.4,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1},"44":{"y":1185,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"45":{"y":1379,"cw":63,"ch":64,"cols":26,"ax":31.7,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"46":{"y":1573,"cw":72,"ch":64,"cols":26,"ax":35.6,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"47":{"y":1767,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.4,"s":0.36,"n":78,"g":2,"d3":1},"48":{"y":1961,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1},"49":{"y":0,"cw":74,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"50":{"y":194,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"51":{"y":388,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"52":{"y":582,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"53":{"y":776,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1},"55":{"y":991,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"56":{"y":1185,"cw":68,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"57":{"y":1379,"cw":73,"ch":64,"cols":26,"ax":34.9,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"58":{"y":1573,"cw":85,"ch":71,"cols":26,"ax":42.4,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1},"59":{"y":1788,"cw":71,"ch":64,"cols":26,"ax":35.6,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"60":{"y":1982,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"61":{"y":2176,"cw":71,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"62":{"y":2370,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1},"63":{"y":2564,"cw":81,"ch":71,"cols":26,"ax":40.4,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1}},"town":{"bldw_temple":[0,0,216,220,0,0],"cave_yaomo":[218,0,300,170,0,0],"cave_ivory_tower":[520,0,300,170,0,0],"cave_dragon_prison":[822,0,300,170,0,0],"cave_pride_tower":[1124,0,300,170,0,0],"cave_fire_dragon":[1426,0,300,170,0,0],"cave_ice_queen":[1728,0,300,170,0,0],"cave_chaos_temple":[0,222,300,170,0,0],"bldw_shop":[302,222,152,128,0,0],"bldw_smith":[456,222,152,128,0,0],"bldw_magic_shop":[610,222,152,128,0,0],"bldw_warehouse":[764,222,152,128,0,0],"tree_forest_oak":[918,222,96,128,0,0],"tree_spruce":[1016,222,96,128,0,0],"tree_snow_spruce":[1114,222,96,128,0,0],"tree_willow":[1212,222,96,128,0,0],"tree_desert":[1310,222,96,128,0,0],"tree_charred":[1408,222,96,128,0,0],"gate_yaomo":[1506,222,96,128,0,0],"gate_ivory":[1604,222,96,128,0,0],"gate_dragon_prison":[1702,222,96,128,0,0],"gate_pride":[1800,222,96,128,0,0],"gate_fire_dragon":[1898,222,96,128,0,0],"gate_ice_queen":[0,394,96,128,0,0],"gate_chaos":[98,394,96,128,0,0],"npc_duke_0":[196,394,95,119,47.6,102.9],"npc_duke_1":[293,394,95,119,47.6,102.9],"npc_duke_2":[390,394,95,119,47.6,102.9],"npc_duke_3":[487,394,95,119,47.6,102.9],"npc_marian_0":[584,394,95,119,47.6,102.9],"npc_marian_1":[681,394,95,119,47.6,102.9],"npc_marian_2":[778,394,95,119,47.6,102.9],"npc_marian_3":[875,394,95,119,47.6,102.9],"npc_lucia_0":[972,394,95,119,47.6,102.9],"npc_lucia_1":[1069,394,95,119,47.6,102.9],"npc_lucia_2":[1166,394,95,119,47.6,102.9],"npc_lucia_3":[1263,394,95,119,47.6,102.9],"npc_lina_0":[1360,394,95,119,47.6,102.9],"npc_lina_1":[1457,394,95,119,47.6,102.9],"npc_lina_2":[1554,394,95,119,47.6,102.9],"npc_lina_3":[1651,394,95,119,47.6,102.9],"npc_owen_0":[1748,394,95,119,47.6,102.9],"npc_owen_1":[1845,394,95,119,47.6,102.9],"npc_owen_2":[1942,394,95,119,47.6,102.9],"npc_owen_3":[0,524,95,119,47.6,102.9],"npc_philis_0":[97,524,95,119,47.6,102.9],"npc_philis_1":[194,524,95,119,47.6,102.9],"npc_philis_2":[291,524,95,119,47.6,102.9],"npc_philis_3":[388,524,95,119,47.6,102.9],"npc_jimmy_0":[485,524,95,119,47.6,102.9],"npc_jimmy_1":[582,524,95,119,47.6,102.9],"npc_jimmy_2":[679,524,95,119,47.6,102.9],"npc_jimmy_3":[776,524,95,119,47.6,102.9],"npc_grey_0":[873,524,95,119,47.6,102.9],"npc_grey_1":[970,524,95,119,47.6,102.9],"npc_grey_2":[1067,524,95,119,47.6,102.9],"npc_grey_3":[1164,524,95,119,47.6,102.9],"npc_nata_0":[1261,524,95,119,47.6,102.9],"npc_nata_1":[1358,524,95,119,47.6,102.9],"npc_nata_2":[1455,524,95,119,47.6,102.9],"npc_nata_3":[1552,524,95,119,47.6,102.9],"npc_carlo_0":[1649,524,95,119,47.6,102.9],"npc_carlo_1":[1746,524,95,119,47.6,102.9],"npc_carlo_2":[1843,524,95,119,47.6,102.9],"npc_carlo_3":[1940,524,95,119,47.6,102.9],"npc_glenn_0":[0,645,95,119,47.6,102.9],"npc_glenn_1":[97,645,95,119,47.6,102.9],"npc_glenn_2":[194,645,95,119,47.6,102.9],"npc_glenn_3":[291,645,95,119,47.6,102.9],"npc_sephir_0":[388,645,95,119,47.6,102.9],"npc_sephir_1":[485,645,95,119,47.6,102.9],"npc_sephir_2":[582,645,95,119,47.6,102.9],"npc_sephir_3":[679,645,95,119,47.6,102.9],"npc_porter_0":[776,645,95,119,47.6,102.9],"npc_porter_1":[873,645,95,119,47.6,102.9],"npc_porter_2":[970,645,95,119,47.6,102.9],"npc_porter_3":[1067,645,95,119,47.6,102.9],"npc_erin_0":[1164,645,95,119,47.6,102.9],"npc_erin_1":[1261,645,95,119,47.6,102.9],"npc_erin_2":[1358,645,95,119,47.6,102.9],"npc_erin_3":[1455,645,95,119,47.6,102.9],"npc_nova_0":[1552,645,95,119,47.6,102.9],"npc_nova_1":[1649,645,95,119,47.6,102.9],"npc_nova_2":[1746,645,95,119,47.6,102.9],"npc_nova_3":[1843,645,95,119,47.6,102.9],"npc_leo_0":[1940,645,95,119,47.6,102.9],"npc_leo_1":[0,766,95,119,47.6,102.9],"npc_leo_2":[97,766,95,119,47.6,102.9],"npc_leo_3":[194,766,95,119,47.6,102.9],"npc_mia_0":[291,766,95,119,47.6,102.9],"npc_mia_1":[388,766,95,119,47.6,102.9],"npc_mia_2":[485,766,95,119,47.6,102.9],"npc_mia_3":[582,766,95,119,47.6,102.9],"npc_haro_0":[679,766,95,119,47.6,102.9],"npc_haro_1":[776,766,95,119,47.6,102.9],"npc_haro_2":[873,766,95,119,47.6,102.9],"npc_haro_3":[970,766,95,119,47.6,102.9],"npc_lena_0":[1067,766,95,119,47.6,102.9],"npc_lena_1":[1164,766,95,119,47.6,102.9],"npc_lena_2":[1261,766,95,119,47.6,102.9],"npc_lena_3":[1358,766,95,119,47.6,102.9],"npc_bobo_0":[1455,766,95,119,47.6,102.9],"npc_bobo_1":[1552,766,95,119,47.6,102.9],"npc_bobo_2":[1649,766,95,119,47.6,102.9],"npc_bobo_3":[1746,766,95,119,47.6,102.9],"npc_will_0":[1843,766,95,119,47.6,102.9],"npc_will_1":[1940,766,95,119,47.6,102.9],"npc_will_2":[0,887,95,119,47.6,102.9],"npc_will_3":[97,887,95,119,47.6,102.9],"npc_oscar_0":[194,887,95,119,47.6,102.9],"npc_oscar_1":[291,887,95,119,47.6,102.9],"npc_oscar_2":[388,887,95,119,47.6,102.9],"npc_oscar_3":[485,887,95,119,47.6,102.9],"folk_anna_0":[582,887,45,119,22.4,102.9],"folk_anna_1":[629,887,45,119,22.4,102.9],"folk_anna_2":[676,887,45,119,22.4,102.9],"folk_anna_3":[723,887,45,119,22.4,102.9],"folk_anna_4":[770,887,45,119,22.4,102.9],"folk_anna_5":[817,887,45,119,22.4,102.9],"folk_anna_6":[864,887,45,119,22.4,102.9],"folk_anna_7":[911,887,45,119,22.4,102.9],"folk_anna_8":[958,887,45,119,22.4,102.9],"folk_anna_9":[1005,887,45,119,22.4,102.9],"folk_anna_10":[1052,887,45,119,22.4,102.9],"folk_anna_11":[1099,887,45,119,22.4,102.9],"folk_tim_0":[1146,887,34,119,16.8,102.9],"folk_tim_1":[1182,887,34,119,16.8,102.9],"folk_tim_2":[1218,887,34,119,16.8,102.9],"folk_tim_3":[1254,887,34,119,16.8,102.9],"folk_tim_4":[1290,887,34,119,16.8,102.9],"folk_tim_5":[1326,887,34,119,16.8,102.9],"folk_tim_6":[1362,887,34,119,16.8,102.9],"folk_tim_7":[1398,887,34,119,16.8,102.9],"folk_tim_8":[1434,887,34,119,16.8,102.9],"folk_tim_9":[1470,887,34,119,16.8,102.9],"folk_tim_10":[1506,887,34,119,16.8,102.9],"folk_tim_11":[1542,887,34,119,16.8,102.9],"folk_rex_0":[1578,887,36,119,18.2,102.9],"folk_rex_1":[1616,887,36,119,18.2,102.9],"folk_rex_2":[1654,887,36,119,18.2,102.9],"folk_rex_3":[1692,887,36,119,18.2,102.9],"folk_rex_4":[1730,887,36,119,18.2,102.9],"folk_rex_5":[1768,887,36,119,18.2,102.9],"folk_rex_6":[1806,887,36,119,18.2,102.9],"folk_rex_7":[1844,887,36,119,18.2,102.9],"folk_rex_8":[1882,887,36,119,18.2,102.9],"folk_rex_9":[1920,887,36,119,18.2,102.9],"folk_rex_10":[1958,887,36,119,18.2,102.9],"folk_rex_11":[1996,887,36,119,18.2,102.9],"folk_mori_0":[0,1008,52,119,25.9,102.9],"folk_mori_1":[54,1008,52,119,25.9,102.9],"folk_mori_2":[108,1008,52,119,25.9,102.9],"folk_mori_3":[162,1008,52,119,25.9,102.9],"folk_mori_4":[216,1008,52,119,25.9,102.9],"folk_mori_5":[270,1008,52,119,25.9,102.9],"folk_mori_6":[324,1008,52,119,25.9,102.9],"folk_mori_7":[378,1008,52,119,25.9,102.9],"folk_mori_8":[432,1008,52,119,25.9,102.9],"folk_mori_9":[486,1008,52,119,25.9,102.9],"folk_mori_10":[540,1008,52,119,25.9,102.9],"folk_mori_11":[594,1008,52,119,25.9,102.9],"folk_finn_0":[648,1008,47,119,23.8,102.9],"folk_finn_1":[697,1008,47,119,23.8,102.9],"folk_finn_2":[746,1008,47,119,23.8,102.9],"folk_finn_3":[795,1008,47,119,23.8,102.9],"folk_finn_4":[844,1008,47,119,23.8,102.9],"folk_finn_5":[893,1008,47,119,23.8,102.9],"folk_finn_6":[942,1008,47,119,23.8,102.9],"folk_finn_7":[991,1008,47,119,23.8,102.9],"folk_finn_8":[1040,1008,47,119,23.8,102.9],"folk_finn_9":[1089,1008,47,119,23.8,102.9],"folk_finn_10":[1138,1008,47,119,23.8,102.9],"folk_finn_11":[1187,1008,47,119,23.8,102.9],"folk_bruno_0":[1236,1008,48,119,23.8,102.9],"folk_bruno_1":[1286,1008,48,119,23.8,102.9],"folk_bruno_2":[1336,1008,48,119,23.8,102.9],"folk_bruno_3":[1386,1008,48,119,23.8,102.9],"folk_bruno_4":[1436,1008,48,119,23.8,102.9],"folk_bruno_5":[1486,1008,48,119,23.8,102.9],"folk_bruno_6":[1536,1008,48,119,23.8,102.9],"folk_bruno_7":[1586,1008,48,119,23.8,102.9],"folk_bruno_8":[1636,1008,48,119,23.8,102.9],"folk_bruno_9":[1686,1008,48,119,23.8,102.9],"folk_bruno_10":[1736,1008,48,119,23.8,102.9],"folk_bruno_11":[1786,1008,48,119,23.8,102.9],"folk_carter_0":[1836,1008,52,119,25.9,102.9],"folk_carter_1":[1890,1008,52,119,25.9,102.9],"folk_carter_2":[1944,1008,52,119,25.9,102.9],"folk_carter_3":[0,1129,52,119,25.9,102.9],"folk_carter_4":[54,1129,52,119,25.9,102.9],"folk_carter_5":[108,1129,52,119,25.9,102.9],"folk_carter_6":[162,1129,52,119,25.9,102.9],"folk_carter_7":[216,1129,52,119,25.9,102.9],"folk_carter_8":[270,1129,52,119,25.9,102.9],"folk_carter_9":[324,1129,52,119,25.9,102.9],"folk_carter_10":[378,1129,52,119,25.9,102.9],"folk_carter_11":[432,1129,52,119,25.9,102.9],"folk_amy_0":[486,1129,41,119,20.3,102.9],"folk_amy_1":[529,1129,41,119,20.3,102.9],"folk_amy_2":[572,1129,41,119,20.3,102.9],"folk_amy_3":[615,1129,41,119,20.3,102.9],"folk_amy_4":[658,1129,41,119,20.3,102.9],"folk_amy_5":[701,1129,41,119,20.3,102.9],"folk_amy_6":[744,1129,41,119,20.3,102.9],"folk_amy_7":[787,1129,41,119,20.3,102.9],"folk_amy_8":[830,1129,41,119,20.3,102.9],"folk_amy_9":[873,1129,41,119,20.3,102.9],"folk_amy_10":[916,1129,41,119,20.3,102.9],"folk_amy_11":[959,1129,41,119,20.3,102.9],"folk_brown_0":[1002,1129,43,119,21.7,102.9],"folk_brown_1":[1047,1129,43,119,21.7,102.9],"folk_brown_2":[1092,1129,43,119,21.7,102.9],"folk_brown_3":[1137,1129,43,119,21.7,102.9],"folk_brown_4":[1182,1129,43,119,21.7,102.9],"folk_brown_5":[1227,1129,43,119,21.7,102.9],"folk_brown_6":[1272,1129,43,119,21.7,102.9],"folk_brown_7":[1317,1129,43,119,21.7,102.9],"folk_brown_8":[1362,1129,43,119,21.7,102.9],"folk_brown_9":[1407,1129,43,119,21.7,102.9],"folk_brown_10":[1452,1129,43,119,21.7,102.9],"folk_brown_11":[1497,1129,43,119,21.7,102.9],"folk_shion_0":[1542,1129,42,119,21.0,102.9],"folk_shion_1":[1586,1129,42,119,21.0,102.9],"folk_shion_2":[1630,1129,42,119,21.0,102.9],"folk_shion_3":[1674,1129,42,119,21.0,102.9],"folk_shion_4":[1718,1129,42,119,21.0,102.9],"folk_shion_5":[1762,1129,42,119,21.0,102.9],"folk_shion_6":[1806,1129,42,119,21.0,102.9],"folk_shion_7":[1850,1129,42,119,21.0,102.9],"folk_shion_8":[1894,1129,42,119,21.0,102.9],"folk_shion_9":[1938,1129,42,119,21.0,102.9],"folk_shion_10":[1982,1129,42,119,21.0,102.9],"folk_shion_11":[0,1250,42,119,21.0,102.9],"folk_orphe_0":[44,1250,42,119,21.0,102.9],"folk_orphe_1":[88,1250,42,119,21.0,102.9],"folk_orphe_2":[132,1250,42,119,21.0,102.9],"folk_orphe_3":[176,1250,42,119,21.0,102.9],"folk_orphe_4":[220,1250,42,119,21.0,102.9],"folk_orphe_5":[264,1250,42,119,21.0,102.9],"folk_orphe_6":[308,1250,42,119,21.0,102.9],"folk_orphe_7":[352,1250,42,119,21.0,102.9],"folk_orphe_8":[396,1250,42,119,21.0,102.9],"folk_orphe_9":[440,1250,42,119,21.0,102.9],"folk_orphe_10":[484,1250,42,119,21.0,102.9],"folk_orphe_11":[528,1250,42,119,21.0,102.9],"folk_hawk_0":[572,1250,48,119,23.8,102.9],"folk_hawk_1":[622,1250,48,119,23.8,102.9],"folk_hawk_2":[672,1250,48,119,23.8,102.9],"folk_hawk_3":[722,1250,48,119,23.8,102.9],"folk_hawk_4":[772,1250,48,119,23.8,102.9],"folk_hawk_5":[822,1250,48,119,23.8,102.9],"folk_hawk_6":[872,1250,48,119,23.8,102.9],"folk_hawk_7":[922,1250,48,119,23.8,102.9],"folk_hawk_8":[972,1250,48,119,23.8,102.9],"folk_hawk_9":[1022,1250,48,119,23.8,102.9],"folk_hawk_10":[1072,1250,48,119,23.8,102.9],"folk_hawk_11":[1122,1250,48,119,23.8,102.9],"ic_pr":[1172,1250,96,96,0,0],"ic_pb":[1270,1250,96,96,0,0],"ic_pg":[1368,1250,96,96,0,0],"ic_sr":[1466,1250,96,96,0,0],"ic_sw":[1564,1250,96,96,0,0],"ic_sa":[1662,1250,96,96,0,0],"ic_sx":[1760,1250,96,96,0,0],"ic_sy":[1858,1250,96,96,0,0],"ic_bk":[0,1371,96,96,0,0],"ic_pk0":[98,1371,96,96,0,0],"ic_pk1":[196,1371,96,96,0,0],"ic_pk2":[294,1371,96,96,0,0],"ic_sp":[392,1371,96,96,0,0],"ic_se1":[490,1371,96,96,0,0],"ic_se2":[588,1371,96,96,0,0],"ic_se3":[686,1371,96,96,0,0],"ic_xb":[784,1371,96,96,0,0],"ic_xw":[882,1371,96,96,0,0],"ic_rk":[980,1371,96,96,0,0],"ic_mt0":[1078,1371,96,96,0,0],"ic_mt1":[1176,1371,96,96,0,0],"ic_mt2":[1274,1371,96,96,0,0],"ic_mt3":[1372,1371,96,96,0,0],"ic_mt4":[1470,1371,96,96,0,0],"prop_bench":[1568,1371,64,72,0,0],"prop_fence_h":[1634,1371,64,72,0,0],"prop_fence_post":[1700,1371,64,72,0,0],"prop_flag_blue":[1766,1371,64,72,0,0],"prop_flag_red":[1832,1371,64,72,0,0],"prop_flowerbed":[1898,1371,64,72,0,0]},"tile":{"5":0,"9":128,"10":256,"11":384,"12":512,"13":640,"14":768,"19":896,"23":1024}} as { mon: Record<string, ASM>; town: Record<string, number[]>; tile: Record<string, number> };
@@ -4999,6 +5002,108 @@ const AACT: Record<string, [number, number]> = { idle: [0, 4], walk: [16, 8], at
 const ARTMV = new Map<Mon, [number, number, number, number]>(); // anim, x, y, dir
 const ADEAD = new Map<string, number>();
 const AICON = [0, 1, 2, 11, 12, 13, 20, 21, 22, 28, 29, 31, 37, 38, 39, 40, 49, 50, 56, 57];
+// R24：Codex PR #7 + #8 美術（只在 ?art=new 預覽；載入失敗一律退回舊美術）
+const AM5 = {"hero":{"knight":{"y":0,"cw":93,"ch":90,"cols":26,"ax":46.5,"ay":89.0,"s":0.5,"n":104,"hS":169},"elf":{"y":362,"cw":88,"ch":92,"cols":26,"ax":44.0,"ay":90.5,"s":0.5,"n":104,"hS":170},"mage":{"y":732,"cw":92,"ch":92,"cols":26,"ax":46.0,"ay":90.5,"s":0.5,"n":104,"hS":164}},"mon":{"8":{"y":0,"cw":72,"ch":64,"cols":26,"ax":36.0,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1,"hS":155},"9":{"y":194,"cw":76,"ch":64,"cols":26,"ax":38.2,"ay":63.0,"s":0.36,"n":78,"g":0,"d3":1,"hS":169},"16":{"y":388,"cw":69,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1,"hS":164},"17":{"y":582,"cw":71,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":0,"d3":1,"hS":150},"23":{"y":776,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.0,"s":0.4,"n":78,"g":0,"d3":1,"hS":155},"22":{"y":0,"cw":75,"ch":64,"cols":26,"ax":37.4,"ay":63.0,"s":0.36,"n":78,"g":1,"d3":1,"hS":167},"25":{"y":194,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":78,"g":1,"d3":1,"hS":163},"27":{"y":409,"cw":87,"ch":63,"cols":26,"ax":43.6,"ay":61.9,"s":0.36,"n":78,"g":1,"d3":1,"hS":161},"31":{"y":600,"cw":71,"ch":64,"cols":26,"ax":35.3,"ay":63.4,"s":0.36,"n":78,"g":1,"d3":1,"hS":164},"41":{"y":0,"cw":83,"ch":71,"cols":26,"ax":41.6,"ay":70.4,"s":0.4,"n":78,"g":2,"d3":1,"hS":169},"42":{"y":215,"cw":80,"ch":71,"cols":26,"ax":40.0,"ay":70.0,"s":0.4,"n":78,"g":2,"d3":1,"hS":171},"43":{"y":430,"cw":96,"ch":71,"cols":26,"ax":48.0,"ay":70.0,"s":0.4,"n":78,"g":2,"d3":1,"hS":164},"49":{"y":0,"cw":74,"ch":64,"cols":26,"ax":37.1,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1,"hS":168},"54":{"y":194,"cw":76,"ch":64,"cols":26,"ax":37.8,"ay":63.0,"s":0.36,"n":78,"g":3,"d3":1,"hS":168},"57":{"y":388,"cw":70,"ch":64,"cols":26,"ax":34.9,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1,"hS":158},"58":{"y":582,"cw":84,"ch":71,"cols":26,"ax":42.0,"ay":70.4,"s":0.4,"n":78,"g":3,"d3":1,"hS":150},"61":{"y":797,"cw":68,"ch":64,"cols":26,"ax":34.2,"ay":63.4,"s":0.36,"n":78,"g":3,"d3":1,"hS":168}},"npc":{"guard":{"y":0,"cw":75,"ch":96,"cols":24,"ax":37.5,"ay":94.5,"s":0.5,"n":60,"d3":1,"nd":1,"hS":173},"healer":{"y":290,"cw":53,"ch":88,"cols":24,"ax":26.5,"ay":87.5,"s":0.5,"n":60,"d3":1,"nd":1,"hS":168},"pet_shiba":{"y":556,"cw":68,"ch":71,"cols":24,"ax":33.6,"ay":70.4,"s":0.4,"n":36,"d3":1,"hS":160},"pet_black_panther":{"y":700,"cw":85,"ch":66,"cols":24,"ax":42.4,"ay":65.2,"s":0.4,"n":36,"d3":1,"hS":142},"pet_snow_bear":{"y":834,"cw":84,"ch":64,"cols":24,"ax":42.0,"ay":62.8,"s":0.4,"n":36,"d3":1,"hS":137},"pet_fire_fox":{"y":964,"cw":86,"ch":71,"cols":24,"ax":42.8,"ay":70.4,"s":0.4,"n":36,"d3":1,"hS":167},"pet_baby_dragon":{"y":1108,"cw":83,"ch":71,"cols":24,"ax":41.2,"ay":70.4,"s":0.4,"n":36,"d3":1,"hS":143}},"ui":{"fx_meteor_0":[0,0,144,144],"fx_meteor_1":[146,0,144,144],"fx_meteor_2":[292,0,144,144],"fx_meteor_3":[438,0,144,144],"fx_lightning_0":[584,0,48,144],"fx_lightning_1":[634,0,48,144],"fx_lightning_2":[684,0,48,144],"fx_lightning_3":[734,0,48,144],"counterattack":[784,0,128,128],"fx_arrow_rain_0":[914,0,128,128],"fx_arrow_rain_1":[1044,0,128,128],"fx_arrow_rain_2":[1174,0,128,128],"fx_arrow_rain_3":[1304,0,128,128],"fx_magic_barrier_0":[1434,0,128,128],"fx_magic_barrier_1":[1564,0,128,128],"fx_magic_barrier_2":[1694,0,128,128],"fx_magic_barrier_3":[1824,0,128,128],"fx_holy_ward_0":[0,146,96,120],"fx_holy_ward_1":[98,146,96,120],"fx_holy_ward_2":[196,146,96,120],"fx_holy_ward_3":[294,146,96,120],"fx_judgment_0":[392,146,120,120],"fx_judgment_1":[514,146,120,120],"fx_judgment_2":[636,146,120,120],"fx_judgment_3":[758,146,120,120],"fx_levelup_0":[880,146,120,120],"fx_levelup_1":[1002,146,120,120],"fx_levelup_2":[1124,146,120,120],"fx_levelup_3":[1246,146,120,120],"sk0":[1368,146,96,96],"sk1":[1466,146,96,96],"sk2":[1564,146,96,96],"sk3":[1662,146,96,96],"sk4":[1760,146,96,96],"sk5":[1858,146,96,96],"sk6":[0,268,96,96],"sk7":[98,268,96,96],"sk8":[196,268,96,96],"sk9":[294,268,96,96],"sk10":[392,268,96,96],"sk11":[490,268,96,96],"sk12":[588,268,96,96],"sk13":[686,268,96,96],"sk14":[784,268,96,96],"sk15":[882,268,96,96],"sk16":[980,268,96,96],"sk17":[1078,268,96,96],"sk18":[1176,268,96,96],"sk19":[1274,268,96,96],"sk20":[1372,268,96,96],"sk21":[1470,268,96,96],"sk22":[1568,268,96,96],"sk23":[1666,268,96,96],"sk24":[1764,268,96,96],"sk25":[1862,268,96,96],"sk26":[0,366,96,96],"sk27":[98,366,96,96],"sk28":[196,366,96,96],"sk29":[294,366,96,96],"sk30":[392,366,96,96],"sk31":[490,366,96,96],"sk32":[588,366,96,96],"sk33":[686,366,96,96],"sk34":[784,366,96,96],"sk35":[882,366,96,96],"sk36":[980,366,96,96],"sk37":[1078,366,96,96],"sk38":[1176,366,96,96],"sk39":[1274,366,96,96],"sk40":[1372,366,96,96],"sk41":[1470,366,96,96],"sk42":[1568,366,96,96],"frame_white":[1666,366,96,96],"frame_green":[1764,366,96,96],"frame_blue":[1862,366,96,96],"frame_red":[0,464,96,96],"frame_purple":[98,464,96,96],"frame_gold":[196,464,96,96],"hotbar_slot":[294,464,96,96],"hotbar_slot_active":[392,464,96,96],"icon_mall":[490,464,96,96],"icon_craft":[588,464,96,96],"tele":[686,464,96,96],"fx_counter_barrier_0":[784,464,128,96],"fx_counter_barrier_1":[914,464,128,96],"fx_counter_barrier_2":[1044,464,128,96],"fx_counter_barrier_3":[1174,464,128,96],"fx_wind_shot_0":[1304,464,96,96],"fx_wind_shot_1":[1402,464,96,96],"fx_wind_shot_2":[1500,464,96,96],"fx_wind_shot_3":[1598,464,96,96],"fx_flame_weapon_0":[1696,464,96,96],"fx_flame_weapon_1":[1794,464,96,96],"fx_flame_weapon_2":[1892,464,96,96],"fx_flame_weapon_3":[0,562,96,96],"fx_precision_0":[98,562,96,96],"fx_precision_1":[196,562,96,96],"fx_precision_2":[294,562,96,96],"fx_precision_3":[392,562,96,96],"fx_heal_0":[490,562,96,96],"fx_heal_1":[588,562,96,96],"fx_heal_2":[686,562,96,96],"fx_heal_3":[784,562,96,96],"fx_loot_glow_0":[882,562,32,96],"fx_loot_glow_1":[916,562,32,96],"fx_loot_glow_2":[950,562,32,96],"fx_loot_glow_3":[984,562,32,96],"fx_portal_spin_0":[1018,562,96,96],"fx_portal_spin_1":[1116,562,96,96],"fx_portal_spin_2":[1214,562,96,96],"fx_portal_spin_3":[1312,562,96,96],"dl0":[1410,562,72,72],"dl1":[1484,562,72,72],"dl2":[1558,562,72,72],"dl3":[1632,562,72,72],"dl4":[1706,562,72,72],"sign":[1780,562,64,72],"bf_haste":[1846,562,64,64],"bf_bless":[1912,562,64,64],"bf_xb1":[1978,562,64,64],"bf_xb2":[0,660,64,64],"bf_xb3":[66,660,64,64],"bf_cp0":[132,660,64,64],"bf_cp1":[198,660,64,64],"bf_cp2":[264,660,64,64],"bf_ac":[330,660,64,64],"bf_at":[396,660,64,64],"bf_dg":[462,660,64,64],"bf_sp":[528,660,64,64],"bf_sh":[594,660,64,64],"bf_lt":[660,660,64,64],"bf_cb":[726,660,64,64],"bf_hb":[792,660,64,64],"bf_ws":[858,660,64,64],"bf_fw":[924,660,64,64],"bf_pc":[990,660,64,64],"bf_mb":[1056,660,64,64],"bf_tw":[1122,660,64,64],"bf_he":[1188,660,64,64],"bf_ma":[1254,660,64,64],"bf_tf":[1320,660,64,64],"bf_frame":[1386,660,64,64],"quest_bang":[1452,660,64,64],"quest_query":[1518,660,64,64],"target_ring":[1584,660,128,64],"panel_corner":[1714,660,64,64],"auto_hunt":[1780,660,64,64],"rock_grass":[1846,660,64,64],"rock_desert":[1912,660,64,64],"rock_snow":[1978,660,64,64],"rock_volcanic":[0,726,64,64],"fx_crit_flash_0":[66,726,64,64],"fx_crit_flash_1":[132,726,64,64],"fx_crit_flash_2":[198,726,64,64],"pvp_title_bg":[264,726,256,48],"fx_projectile_fireball_0":[522,726,48,48],"fx_projectile_fireball_1":[572,726,48,48],"fx_projectile_fireball_2":[622,726,48,48],"fx_projectile_fireball_3":[672,726,48,48],"fx_hit_spark_0":[722,726,48,48],"fx_hit_spark_1":[772,726,48,48],"fx_hit_spark_2":[822,726,48,48],"fx_smith_smoke_0":[872,726,48,48],"fx_smith_smoke_1":[922,726,48,48],"fx_smith_smoke_2":[972,726,48,48],"fx_smith_smoke_3":[1022,726,48,48],"ground_marker":[1072,726,64,32],"diamond_hud":[1138,726,32,32],"gold_hud":[1172,726,32,32],"fx_projectile_magic_0":[1206,726,32,32],"fx_projectile_magic_1":[1240,726,32,32],"fx_projectile_magic_2":[1274,726,32,32],"fx_projectile_magic_3":[1308,726,32,32],"fx_water_splash_0":[1342,726,32,32],"fx_water_splash_1":[1376,726,32,32],"fx_water_splash_2":[1410,726,32,32],"fx_water_splash_3":[1444,726,32,32],"fx_aura_haste_0":[1478,726,64,24],"fx_aura_haste_1":[1544,726,64,24],"fx_aura_haste_2":[1610,726,64,24],"fx_aura_haste_3":[1676,726,64,24],"fx_projectile_arrow_0":[1742,726,48,16]},"fx":{"arrow_rain":[4,1.0],"holy_ward":[4,0.75],"counter_barrier":[4,1.0],"magic_barrier":[4,1.0],"wind_shot":[4,1.0],"flame_weapon":[4,1.0],"precision":[4,1.0],"judgment":[4,0.75],"meteor":[4,0.75],"levelup":[4,0.75],"heal":[4,1.0],"lightning":[4,0.75],"projectile_arrow":[1,1.0],"projectile_magic":[4,1.0],"projectile_fireball":[4,1.0],"hit_spark":[3,1.0],"crit_flash":[3,1.0],"loot_glow":[4,1.0],"portal_spin":[4,1.0],"water_splash":[4,1.0],"smith_smoke":[4,1.0],"aura_haste":[4,1.0]},"tile":{"1":0,"2":128,"3":256,"4":384,"6":512,"15":640,"17":768,"18":896,"20":1024,"21":1152,"22":1280,"24":1408,"25":1536}} as { hero: Record<string, ASM>; mon: Record<string, ASM>; npc: Record<string, ASM>; ui: Record<string, number[]>; fx: Record<string, number[]>; tile: Record<string, number> };
+const ART5 = { hero: null as HTMLImageElement | null, npc: null as HTMLImageElement | null, ui: null as HTMLImageElement | null, tile: null as HTMLImageElement | null, hOk: false, nOk: false, uOk: false, lOk: false };
+const ARTG5: { im: HTMLImageElement | null; st: number }[] = [0, 1, 2, 3].map(() => ({ im: null, st: 0 }));
+const UIURL: Record<string, string> = {};
+function artUI(ctx: CanvasRenderingContext2D, k: string, x: number, y: number, w: number, h: number, al = 1): boolean {
+  const r = AM5.ui[k], im = ART5.ui; if (!r || !im || !ART5.uOk) return false;
+  if (al < 1) ctx.globalAlpha = clamp(al, 0, 1);
+  ctx.drawImage(im, r[0] ?? 0, r[1] ?? 0, r[2] ?? 1, r[3] ?? 1, x, y, w, h);
+  if (al < 1) ctx.globalAlpha = 1;
+  return true;
+}
+function uiURL(k: string): string {
+  if (!ART5.uOk || !ART5.ui || typeof document === 'undefined') return '';
+  const u = UIURL[k]; if (u) return u;
+  const r = AM5.ui[k]; if (!r) return '';
+  const c = document.createElement('canvas'); c.width = r[2] ?? 1; c.height = r[3] ?? 1;
+  const x = c.getContext('2d'); if (!x) return '';
+  x.drawImage(ART5.ui, r[0] ?? 0, r[1] ?? 0, r[2] ?? 1, r[3] ?? 1, 0, 0, r[2] ?? 1, r[3] ?? 1);
+  try { const d = c.toDataURL(); UIURL[k] = d; return d; } catch { return ''; }
+}
+function hbArt(on: boolean): Record<string, string> { const u = uiURL(on ? 'hotbar_slot_active' : 'hotbar_slot'); return u ? { backgroundImage: `url(${u})`, backgroundSize: '100% 100%', backgroundRepeat: 'no-repeat' } : {}; }
+const HBA: Record<string, string> = { auto: 'auto_hunt', dia: 'icon_mall' };
+// 特效：影格序列（施法、升級、暴擊、掉寶光、傳送陣）
+const FXL: { n: string; x: number; y: number; t: number; d: number; s: number; a: number }[] = [];
+let FXN = 0;
+function fxAdd(n: string, x: number, y: number, d = 0.6, sc = 1, a = 0.75, dl = 0): void {
+  if (!ART5.uOk || !AM5.fx[n]) return;
+  if (FXL.length > 40) FXL.shift();
+  FXL.push({ n, x, y, t: FXN + dl, d, s: sc, a });
+}
+function fxFrame(ctx: CanvasRenderingContext2D, n: string, f: number, x: number, y: number, sc: number, a: number, al = 1): boolean {
+  const r = AM5.ui[`fx_${n}_${f}`]; if (!r) return false;
+  const w = (r[2] ?? 1) * sc, h = (r[3] ?? 1) * sc;
+  return artUI(ctx, `fx_${n}_${f}`, x - w / 2, y - h * a, w, h, al);
+}
+function fxLoop(ctx: CanvasRenderingContext2D, n: string, x: number, y: number, sc: number, a: number, time: number, al = 1, fps = 10): boolean {
+  const nf = AM5.fx[n]?.[0] ?? 0; if (!nf || !ART5.uOk) return false;
+  return fxFrame(ctx, n, Math.floor(time * fps) % nf, x, y, sc, a, al);
+}
+function fxDrawAll(ctx: CanvasRenderingContext2D, now: number): void {
+  FXN = now;
+  if (!FXL.length) return;
+  for (let i = FXL.length - 1; i >= 0; i--) {
+    const e = FXL[i]; if (!e) continue;
+    const k = (now - e.t) / e.d;
+    if (k >= 1 || k < -2) { FXL.splice(i, 1); continue; }
+    if (k < 0) continue;
+    const nf = AM5.fx[e.n]?.[0] ?? 1;
+    fxFrame(ctx, e.n, Math.min(nf - 1, Math.floor(k * nf)), e.x, e.y, e.s, e.a, k > 0.8 ? (1 - k) / 0.2 : 1);
+  }
+}
+const FXS: Record<number, [string, number, number, number, number]> = { 11: ['arrow_rain', 1, 0.9, 0.8, 0.7], 33: ['meteor', 1, 0.95, 0.7, 0.8], 21: ['lightning', 1, 0.9, 0.95, 0.5], 40: ['judgment', 1, 0.9, 0.8, 0.6], 12: ['heal', 0, 0.8, 0.75, 0.7], 13: ['heal', 0, 0.8, 0.75, 0.7], 32: ['holy_ward', 0, 0.75, 0.9, 0.9], 29: ['magic_barrier', 0, 0.6, 0.85, 0.9], 23: ['counter_barrier', 0, 0.6, 0.7, 0.9], 25: ['wind_shot', 0, 0.6, 0.8, 0.7], 26: ['flame_weapon', 0, 0.6, 0.9, 0.7], 27: ['precision', 1, 0.5, 0.9, 0.7], 18: ['aura_haste', 0, 1, 0.5, 0.8] };
+function fxSk(g: G, id: number): void {
+  const e = FXS[id]; if (!e) return;
+  const p = g.p, tg = e[1] && p.tgt && p.tgt.dead <= 0 ? p.tgt : null;
+  fxAdd(e[0], tg ? tg.x : p.x, (tg ? tg.y : p.y) + 4, e[4], e[2], e[3], id === 33 ? 0.45 : 0);
+}
+function fxHit(m: Mon, crit: boolean): void {
+  const y = m.y - (MD[m.d]?.r ?? 14) * 1.2;
+  if (crit) fxAdd('crit_flash', m.x, y, 0.35, 0.8, 0.5); else if (Math.random() < 0.5) fxAdd('hit_spark', m.x + rnd(-6, 6), y, 0.25, 0.6, 0.5);
+}
+function artProj(ctx: CanvasRenderingContext2D, k: number, time: number): boolean {
+  const n = k === 0 ? 'projectile_arrow' : k === 1 ? 'projectile_magic' : k === 2 ? 'projectile_fireball' : '';
+  if (!n || !ART5.uOk) return false;
+  return fxLoop(ctx, n, k === 2 ? -6 : 0, 0, k === 0 ? 0.75 : k === 2 ? 0.7 : 0.8, 0.5, time, 1, 14);
+}
+// 新 NPC（城鎮守衛／競技場治療師）與寵物：4 方向（S/E/N，W 鏡像）
+function artChar(ctx: CanvasRenderingContext2D, key: string, x: number, y: number, dir: number, act: string, f: number, h: number, al = 1): number {
+  const sm = AM5.npc[key], im = ART5.npc; if (!sm || !im || !ART5.nOk) return 0;
+  const k = h / ((sm.hS ?? 170) * sm.s);
+  if (al < 1) ctx.globalAlpha = al;
+  artFr(ctx, im, sm, act, dir, f, x, y, k);
+  ctx.globalAlpha = 1;
+  return h;
+}
+const PETK = ['pet_shiba', 'pet_black_panther', 'pet_snow_bear', 'pet_fire_fox', 'pet_baby_dragon'];
+const PETMV = { x: 0, y: 0, dir: 0, mv: 0 };
+function artPet(ctx: CanvasRenderingContext2D, pi: number, x: number, y: number, face: number, atk: number, time: number): number {
+  const key = PETK[pi]; if (!key || !ART5.nOk) return 0;
+  const dx = x - PETMV.x, dy = y - PETMV.y, dd = Math.hypot(dx, dy);
+  if (dd > 0.3 && dd < 60) { PETMV.dir = dir4(dx, dy); PETMV.mv = 0.15; } else PETMV.mv = Math.max(0, PETMV.mv - 1 / 60);
+  if (atk > 0) PETMV.dir = face < 0 ? 3 : 1;
+  PETMV.x = x; PETMV.y = y;
+  const mi = 100 + pi, oh = Math.ceil((mdef(mi)?.r ?? 12) * 5 * mvk(mi)) * 0.84, H = clamp(oh * 0.72, 26, 60);
+  const mv = PETMV.mv > 0 || atk > 0;
+  return artChar(ctx, key, x, y, PETMV.dir, mv ? 'walk' : 'idle', mv ? Math.floor(time * (atk > 0 ? 16 : 11)) % 8 : Math.floor(time * 4) % 4, H);
+}
+// 城鎮守衛：每座城鎮東西城門各兩名站崗＋一名在主街巡邏（純裝飾，只在新美術顯示）
+function guardPos(i: number, time: number): [number, number, number, boolean] {
+  const t = TOWNS[Math.floor(i / 5)]; if (!t) return [0, 0, 0, false];
+  const j = i % 5;
+  if (j < 4) { const gx = j < 2 ? 2.1 : TW - 2.1, gy = j % 2 ? 16.3 : 11.7; return [(t.x + gx) * TS, (t.y + gy) * TS, j < 2 ? 3 : 1, false]; }
+  const L = 7 * TS, ph = (time * 34 + i * 97) % (2 * L), up = ph >= L, d = up ? 2 * L - ph : ph;
+  return [(t.x + 16.4) * TS, (t.y + 2.6) * TS + d, up ? 2 : 0, true];
+}
+function drawGuard(ctx: CanvasRenderingContext2D, i: number, time: number, font: string): void {
+  const [x, y, dir, mv] = guardPos(i, time);
+  shadow(ctx, x, y, 14);
+  const h = artChar(ctx, 'guard', x, y, dir, mv ? 'walk' : 'idle', mv ? Math.floor(time * 9) % 8 : Math.floor(time * 3 + i) % 4, 80);
+  if (h) label(ctx, '城鎮守衛', x, y - h - 6, '#c8d8ff', 10, font, 'center');
+}
 function artInit(): void {
   if (ART.init) return; ART.init = true;
   if (typeof window === 'undefined' || typeof Image === 'undefined') return;
@@ -5011,6 +5116,10 @@ function artInit(): void {
   ART.town = ld('pr3-town.webp', () => { ART.tOk = true; for (const i of AICON) { delete ICONS[`g${i}`]; delete ICON_URL[`g${i}`]; } CHUNKS.clear(); });
   ART2.town = artLoad('pv-town.webp?v=21', () => { ART2.tOk = true; for (const k of Object.keys(AM2.town)) if (k.startsWith('ic_')) { delete ICONS[k.slice(3)]; delete ICON_URL[k.slice(3)]; } });
   ART2.tile = artLoad('pv-tiles.webp?v=21', () => { ART2.lOk = true; CHUNKS.clear(); });
+  ART5.hero = artLoad('b5-heroes.webp?v=24', () => { ART5.hOk = true; });
+  ART5.npc = artLoad('b5-npc.webp?v=24', () => { ART5.nOk = true; });
+  ART5.ui = artLoad('b5-ui.webp?v=24', () => { ART5.uOk = true; for (const k of Object.keys(ICONS)) if (/^k\d+$/.test(k)) { delete ICONS[k]; delete ICON_URL[k]; } CHUNKS.clear(); });
+  ART5.tile = artLoad('b5-tiles.webp?v=24', () => { ART5.lOk = true; CHUNKS.clear(); });
 }
 function artLoad(f: string, done: (im: HTMLImageElement) => void, fail?: () => void): HTMLImageElement {
   const im = new Image();
@@ -5023,6 +5132,9 @@ function artLoad(f: string, done: (im: HTMLImageElement) => void, fail?: () => v
 // 怪物圖組延遲載入：第一次遇到該組怪物才下載；載入前／失敗時用舊美術
 function artSrc(d: number): [HTMLImageElement, ASM] | null {
   if (!ART.on) return null;
+  if (d === HEALI && ART5.nOk && ART5.npc && AM5.npc['healer']) return [ART5.npc, AM5.npc['healer'] as ASM];
+  const s5 = AM5.mon[String(d)];
+  if (s5) { const G5 = ARTG5[s5.g ?? 0]; if (G5) { if (G5.st === 0 && typeof Image !== 'undefined') { G5.st = 1; G5.im = artLoad(`b5-m${(s5.g ?? 0) + 1}.webp?v=24`, () => { G5.st = 2; }, () => { G5.st = 3; }); } if (G5.st === 2 && G5.im) return [G5.im, s5]; } }
   const s2 = AM2.mon[String(d)];
   if (s2) {
     const gi = s2.g ?? 0, G0 = ARTG[gi];
@@ -5038,6 +5150,7 @@ function artToggle(on: boolean): void {
 }
 function dir4(dx: number, dy: number): number { return Math.abs(dx) >= Math.abs(dy) * 0.85 ? (dx >= 0 ? 1 : 3) : (dy > 0 ? 0 : 2); }
 function artFr(ctx: CanvasRenderingContext2D, im: HTMLImageElement, sm: ASM, act: string, dir: number, f: number, x: number, y: number, k: number): void {
+  if (sm.nd && act === 'death') { act = 'hit'; f = 1; }
   const [st, n] = AACT[act] ?? [0, 4], mir = !!sm.d3 && dir === 3, dd = mir ? 1 : dir, i = (sm.d3 ? (st * 3) / 4 : st) + dd * n + clamp(f, 0, n - 1);
   const sx = (i % sm.cols) * sm.cw, sy = sm.y + Math.floor(i / sm.cols) * sm.ch;
   if (mir) { ctx.save(); ctx.translate(x, y); ctx.scale(-1, 1); ctx.drawImage(im, sx, sy, sm.cw, sm.ch, -sm.ax * k, -sm.ay * k, sm.cw * k, sm.ch * k); ctx.restore(); return; }
@@ -5051,8 +5164,9 @@ function artTP(ctx: CanvasRenderingContext2D, key: string, x: number, y: number,
 }
 // 玩家／其他冒險者：PR #3 三職業 4 方向真實影格（待機4、走路8、攻擊6、受擊2、死亡6）
 function artHero(ctx: CanvasRenderingContext2D, cls: number, x: number, y: number, face: number, walk: number, moving: boolean, swing: number, hurt: number, time: number, haste: boolean, dead: number, key: string): boolean {
-  const im = ART.hero, sm = AM.hero[['knight', 'elf', 'mage'][cls] ?? 'knight'];
-  if (!ART.hOk || !im || !sm) return false;
+  const cn = ['knight', 'elf', 'mage'][cls] ?? 'knight', b5 = ART5.hOk && !!ART5.hero && !!AM5.hero[cn];
+  const im = b5 ? ART5.hero : ART.hero, sm = b5 ? AM5.hero[cn] : AM.hero[cn];
+  if (!(b5 || ART.hOk) || !im || !sm) return false;
   const dir = dir4(Math.cos(face), Math.sin(face));
   let act = 'idle', f = Math.floor(time * 4) % 4;
   if (dead > 0) { let t0 = ADEAD.get(key); if (t0 === undefined) { t0 = time; ADEAD.set(key, t0); } act = 'death'; f = Math.min(5, Math.floor((time - t0) * 9)); }
@@ -5061,11 +5175,18 @@ function artHero(ctx: CanvasRenderingContext2D, cls: number, x: number, y: numbe
     else if (hurt > 0.12) { act = 'hit'; f = hurt > 0.2 ? 0 : 1; }
     else if (moving) { act = 'walk'; f = ((Math.floor(((walk * 12) / TAU) * 8) % 8) + 8) % 8; } }
   shadow(ctx, x, y, dead > 0 ? 22 : 15);
-  if (haste) { ctx.globalAlpha = 0.25 + Math.sin(time * 8) * 0.1; ell(ctx, x, y, 17, 6, '#60ff90'); ctx.globalAlpha = 1; }
+  if (haste && !fxLoop(ctx, 'aura_haste', x, y, 0.8, 0.5, time, 0.85)) { ctx.globalAlpha = 0.25 + Math.sin(time * 8) * 0.1; ell(ctx, x, y, 17, 6, '#60ff90'); ctx.globalAlpha = 1; }
   if (hurt > 0 && Math.floor(time * 30) % 2 === 0) ctx.globalAlpha = 0.6;
   artFr(ctx, im, sm, act, dir, f, x, y, 0.92);
   ctx.globalAlpha = 1;
   return true;
+}
+function artHealer(ctx: CanvasRenderingContext2D, u: AFU, x: number, y: number, hurt: number, time: number, dead: boolean): boolean {
+  if (!ART5.nOk || dead) return false;
+  const dir = dir4(Math.cos(u.face), Math.sin(u.face));
+  const act = u.swing > 0 ? 'attack' : hurt > 0.12 ? 'hit' : u.mv ? 'walk' : 'idle', f = act === 'attack' ? Math.floor((1 - Math.min(u.swing, 0.22) / 0.22) * 6) : act === 'hit' ? (hurt > 0.2 ? 0 : 1) : act === 'walk' ? ((Math.floor(((u.walk * 12) / TAU) * 8) % 8) + 8) % 8 : Math.floor(time * 4) % 4;
+  shadow(ctx, x, y, 15);
+  return artChar(ctx, 'healer', x, y, dir, act, f, 76, hurt > 0 && Math.floor(time * 30) % 2 === 0 ? 0.6 : 1) > 0;
 }
 function artHas(d: number): boolean { return !!artSrc(d); }
 // 怪物：4 方向（依移動向量）；待機／走路／攻擊／受擊／死亡
@@ -5131,6 +5252,7 @@ function artTree(ctx: CanvasRenderingContext2D, t: number, x: number, y: number)
   return artTP(ctx, t === 0 ? 'tree_oak' : 'tree_apple', x - 48, y - 120);
 }
 function artProp(ctx: CanvasRenderingContext2D, k: number, x: number, y: number, c = 0): boolean {
+  if (k === 9 && ART5.uOk) { shadow(ctx, x, y - 3, 8); return artUI(ctx, 'sign', x - 32, y - 68, 64, 72); }
   const k2 = k === 3 ? 'prop_flowerbed' : k === 4 ? 'prop_bench' : k === 7 ? (c === 1 ? 'prop_flag_red' : 'prop_flag_blue') : k === 20 ? 'prop_fence_h' : k === 21 ? 'prop_fence_post' : '';
   if (k2 && ART2.tOk) { if (k === 3 || k === 4) shadow(ctx, x, y - 3, 14); return artTP(ctx, k2, x - 32, y - 68); }
   const key = k === 0 ? 'prop_lamp' : k === 1 ? 'prop_barrel' : k === 2 ? 'prop_crate' : k === 6 ? 'prop_stall' : '';
@@ -5140,6 +5262,10 @@ function artProp(ctx: CanvasRenderingContext2D, k: number, x: number, y: number,
   return artTP(ctx, key, x - 32 * s, y - 68 * s, s);
 }
 function artTile(x: CanvasRenderingContext2D, gt: number, gx: number, gy: number, px: number, py: number): void {
+  const t5 = AM5.tile[String(gt)];
+  if (t5 !== undefined && ART5.lOk && ART5.tile) { const bx = Math.floor(gx / 2), by = Math.floor(gy / 2), v = ((bx * 73856093) ^ (by * 19349663)) >>> 0;
+    if (gt === 2) { const v1 = ((gx * 73856093) ^ (gy * 19349663)) >>> 0; x.drawImage(ART5.tile, (v1 % 4) * 128, t5, 128, 128, px, py, TS + 0.35, TS + 0.35); return; }
+    x.drawImage(ART5.tile, (v % 4) * 128 + (gx % 2) * 64, t5 + (gy % 2) * 64, 64, 64, px, py, TS + 0.35, TS + 0.35); return; }
   const ty = AM2.tile[String(gt)];
   if (ty !== undefined && ART2.lOk && ART2.tile) { const bx = Math.floor(gx / 2), by = Math.floor(gy / 2), v = ((bx * 73856093) ^ (by * 19349663)) >>> 0; x.drawImage(ART2.tile, (v % 4) * 128 + (gx % 2) * 64, ty + (gy % 2) * 64, 64, 64, px, py, TS + 0.35, TS + 0.35); return; }
   if (!ART.tOk || !ART.town || WID !== 0) return;
@@ -6177,7 +6303,7 @@ function drawMon2(ctx: CanvasRenderingContext2D, m: Mon, sel: boolean, font: str
     ball(ctx, m.x, m.y - r, r * (2 + Math.sin(time * 3) * 0.15), "rgba(255,90,30,0.35)", "rgba(0,0,0,0)");
     for (let i = 0; i < 6; i++) { const t = (time * 0.45 + i / 6) % 1; circ(ctx, m.x + Math.sin(i * 2.1 + time * 1.3) * r * 1.1, m.y - t * r * 3.2, 2.4 * (1 - t) + 0.4, `rgba(255,${120 + i * 15},40,${(1 - t) * 0.9})`); }
   }
-  if (sel && !dying) { ctx.strokeStyle = `rgba(255,80,80,${0.7 + Math.sin(time * 6) * 0.3})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(m.x, m.y + 1, r * 1.4, r * 0.55, 0, 0, TAU); ctx.stroke(); }
+  if (sel && !dying && !artUI(ctx, 'target_ring', m.x - r * 1.7, m.y + 1 - r * 0.85, r * 3.4, r * 1.7, 0.75 + Math.sin(time * 6) * 0.25)) { ctx.strokeStyle = `rgba(255,80,80,${0.7 + Math.sin(time * 6) * 0.3})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(m.x, m.y + 1, r * 1.4, r * 0.55, 0, 0, TAU); ctx.stroke(); }
   const fi = m.atkT > 0 ? (m.atkT > 0.17 ? 6 : 7) : Math.floor(Math.max(0, m.anim) * (3 + d.sp / 25)) % 6;
   const img = fr[fi] ?? fr[0];
   ctx.save(); ctx.translate(m.x + lunge * face, m.y);
@@ -6265,6 +6391,7 @@ function drawDrop(ctx: CanvasRenderingContext2D, dr: Drop, font: string, time: n
   const rare = dr.it ? idf(dr.it).t >= 3 || idf(dr.it).r === 1 || dr.it.en > 0 : dr.k === 2 || dr.k === 3 || dr.k >= 7;
   if (dr.it && (dr.it.q ?? 0) >= 2) ball(ctx, x, y, 24 + Math.sin(time * 4) * 3, (QC[dr.it.q ?? 0] ?? '#ffffff') + '99', 'rgba(0,0,0,0)');
   if (dr.it && idf(dr.it).r) { const bg = ctx.createLinearGradient(0, dr.y - 80, 0, dr.y); bg.addColorStop(0, 'rgba(255,170,80,0)'); bg.addColorStop(1, `rgba(255,170,80,${0.35 + Math.sin(time * 4) * 0.15})`); ctx.fillStyle = bg; ctx.fillRect(dr.x - 7, dr.y - 80, 14, 80); }
+  if (dr.it && (dr.it.q ?? 0) >= 3) fxLoop(ctx, 'loot_glow', dr.x, dr.y + 2, 0.6, 0.95, time + dr.x * 0.01, 0.9, 8);
   ball(ctx, x, y, 14, rare ? "rgba(255,210,90,0.45)" : "rgba(255,255,255,0.25)", "rgba(0,0,0,0)");
   const ic = icon(dr.it ? `G${dr.it.b}` : DK[dr.k] ?? "pr");
   if (ic) ctx.drawImage(ic, x - 12, y - 12, 24, 24);
@@ -6320,7 +6447,7 @@ function chunk(cx: number, cy: number): HTMLCanvasElement | null {
     const im0 = T[gt]?.[0]; if (im0 && im0 !== im) { x.drawImage(im0, px, py, TS + 0.35, TS + 0.35); x.globalAlpha = 0.5; }
     if (im) x.drawImage(im, px, py, TS + 0.35, TS + 0.35);
     x.globalAlpha = 1;
-    artTile(x, gt, gx, gy, px, py);
+    artTile(x, ART5.lOk && (t === 15 || (t === 2 && gt === 0)) ? t : gt, gx, gy, px, py);
     if (pr < 9) for (const [dx, dy, sd] of NB) {
       const nx = gx + dx, ny = gy + dy;
       if (nx < 0 || ny < 0 || nx >= MW || ny >= MH) continue;
@@ -6710,6 +6837,8 @@ function drawFountain2(ctx: CanvasRenderingContext2D, x: number, y: number, time
   for (let i = 0; i < 6; i++) { const t = (time * 1.6 + i / 6) % 1, a = (i / 6) * TAU; circ(ctx, x + Math.cos(a) * (16 + t * 6), y - 42 + t * 30 + Math.sin(a) * 5, 1.6, 'rgba(220,245,255,0.75)'); }
 }
 function paintRock(x: CanvasRenderingContext2D, px: number, py: number, zz: number, sd: number): void {
+  if (ART5.uOk) { const rk = zz === 4 ? 'rock_desert' : zz === 5 ? 'rock_snow' : zz === 6 ? 'rock_volcanic' : 'rock_grass', fl = sd % 2 === 1, sz = 44 + (sd % 3) * 3;
+    if (fl) { x.save(); x.translate(px + 16, 0); x.scale(-1, 1); const ok = artUI(x, rk, -sz / 2, py + 31 - sz * 0.86, sz, sz); x.restore(); if (ok) return; } else if (artUI(x, rk, px + 16 - sz / 2, py + 31 - sz * 0.86, sz, sz)) return; }
   const R = mulberry(sd + 991), c0 = zz === 6 ? '#7a6a64' : zz === 4 ? '#d0a878' : zz === 5 ? '#c8d0dc' : '#b0aa9c', c1 = zz === 6 ? '#221818' : zz === 4 ? '#6a4a28' : zz === 5 ? '#5a6474' : '#4a463e';
   shadowBlob(x, px + 16, py + 28, 15);
   const big = (cx: number, cy: number, w: number, h: number): void => { const pts: number[] = []; for (let q = 0; q < 8; q++) { const a = Math.PI + (q / 7) * Math.PI, rr = 0.82 + R() * 0.25; pts.push(cx + Math.cos(a) * w * rr, cy + Math.sin(a) * h * rr); } pts.push(cx + w * 0.95, cy + 2, cx - w * 0.95, cy + 2);
@@ -6815,6 +6944,7 @@ function drawCave(ctx: CanvasRenderingContext2D, i: number, e: Pt, time: number,
   }
 }
 function drawTele(ctx: CanvasRenderingContext2D, x: number, y: number, time: number): void {
+  if (artUI(ctx, 'tele', x - 40, y - 46, 80, 80)) { fxLoop(ctx, 'portal_spin', x, y - 4, 0.62, 0.62, time, 0.9, 8); return; }
   ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.5);
   ctx.strokeStyle = `rgba(120,190,255,${0.55 + Math.sin(time * 3) * 0.2})`; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, 30, 0, TAU); ctx.stroke();
   ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(0, 0, 23, 0, TAU); ctx.stroke();
@@ -6826,7 +6956,7 @@ function drawTele(ctx: CanvasRenderingContext2D, x: number, y: number, time: num
 function drawProp(ctx: CanvasRenderingContext2D, i: number, time: number): void {
   const pp = PROPS[i];
   if (!pp) return;
-  if (pp.k === 5) { drawFountain(ctx, pp.x, pp.y, time); return; }
+  if (pp.k === 5) { drawFountain(ctx, pp.x, pp.y, time); if (ART5.uOk) { fxLoop(ctx, 'water_splash', pp.x - 16, pp.y - 8, 0.9, 0.8, time, 0.85, 7); fxLoop(ctx, 'water_splash', pp.x + 16, pp.y - 6, 0.9, 0.8, time + 0.3, 0.85, 7); } return; }
   if (pp.k >= 10 && pp.k < 20) { drawGate(ctx, pp.x, pp.y, pp.k - 10, time, 'sans-serif'); return; }
   const im = propImg(pp.k, pp.c);
   if (im && !artProp(ctx, pp.k, pp.x, pp.y, pp.c)) ctx.drawImage(im, pp.x - 32, pp.y - 68);
@@ -7072,10 +7202,10 @@ function drawNpcI(ctx: CanvasRenderingContext2D, i: number, font: string, time: 
   label(ctx, n.n, n.x, n.y - (na ? 82 : 66), '#a0ffa0', 11, font, 'center');
   if (n.k === 6 && QRT.indexOf(n.t) >= 0) {
     const by = n.y - 90 + Math.sin(time * 4) * 3;
-    ball(ctx, n.x, by, 15, 'rgba(255,230,90,0.55)', 'rgba(255,200,40,0)');
-    label(ctx, '？', n.x, by, '#ffe040', 20, font, 'center');
+    if (!artUI(ctx, 'quest_query', n.x - 18, by - 18, 36, 36)) { ball(ctx, n.x, by, 15, 'rgba(255,230,90,0.55)', 'rgba(255,200,40,0)');
+    label(ctx, '？', n.x, by, '#ffe040', 20, font, 'center'); }
     label(ctx, '回報任務', n.x, n.y - 110 + Math.sin(time * 4) * 3, '#80ffa0', 10, font, 'center');
-  } else label(ctx, '▼', n.x, n.y - 78 + Math.sin(time * 3 + i) * 2, '#ffe060', 9, font, 'center');
+  } else if (!(n.k === 6 && artUI(ctx, 'quest_bang', n.x - 14, n.y - 112 + Math.sin(time * 3 + i) * 2, 28, 28))) label(ctx, '▼', n.x, n.y - 78 + Math.sin(time * 3 + i) * 2, '#ffe060', 9, font, 'center');
 }
 function drawFolkI(ctx: CanvasRenderingContext2D, g: G, i: number, font: string): void {
   const f = g.folk[i];
@@ -7147,13 +7277,14 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
   BLDS.forEach((b: Bld, i: number) => { if (inV((b.x + b.w / 2) * TS, (b.y + b.h) * TS, 260)) vis.push({ y: (b.y + b.h) * TS, m: null, t: -3, x: i }); });
   PROPS.forEach((pp: Prop, i: number) => { if (!inV(pp.x, pp.y, 80)) return; if (pp.k === 8) drawTele(ctx, pp.x, pp.y, g.time); else vis.push({ y: pp.y, m: null, t: -4, x: i }); });
   NPCS.forEach((n: Npc, i: number) => { if (inV(n.x, n.y, 60)) vis.push({ y: n.y, m: null, t: -5, x: i }); });
+  if (ART5.nOk) for (let i = 0; i < TOWNS.length * 5; i++) { const q = guardPos(i, g.time); if (inV(q[0], q[1], 60)) vis.push({ y: q[1], m: null, t: -13, x: i }); }
   g.folk.forEach((f: Folk, i: number) => { if (inV(f.x, f.y, 60)) vis.push({ y: f.y, m: null, t: -6, x: i }); });
   g.bots.forEach((b: Bot, i: number) => { if (b.st !== 3 && inV(b.x, b.y, 60)) vis.push({ y: b.y, m: null, t: -8, x: i }); });
   DENT.forEach((e: Pt, i: number) => { if (inV(e.x, e.y, 200)) vis.push({ y: e.y - 6, m: null, t: -10, x: i }); });
   }
   if (curPet(p) && inV(BPT.x, BPT.y, 60)) vis.push({ y: BPT.y, m: null, t: -9, x: 0 });
   if (g.pet && inV(g.pet.x, g.pet.y, 60)) vis.push({ y: g.pet.y, m: null, t: -7, x: 0 });
-  if (g.mark) { ctx.strokeStyle = `rgba(255,240,150,${g.mark.l * 2})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(g.mark.x, g.mark.y, 14 * (1 - g.mark.l), 6 * (1 - g.mark.l), 0, 0, TAU); ctx.stroke(); }
+  if (g.mark && !artUI(ctx, 'ground_marker', g.mark.x - 22 * (1.5 - g.mark.l), g.mark.y - 11 * (1.5 - g.mark.l), 44 * (1.5 - g.mark.l), 22 * (1.5 - g.mark.l), g.mark.l * 2)) { ctx.strokeStyle = `rgba(255,240,150,${g.mark.l * 2})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(g.mark.x, g.mark.y, 14 * (1 - g.mark.l), 6 * (1 - g.mark.l), 0, 0, TAU); ctx.stroke(); }
   for (const dr of g.drops) drawDrop(ctx, dr, font, g.time);
   mhtFix(); drawArGround(ctx, g, font); drawMechGround(ctx, g, font);
   if (ARN.on && SPS.k >= 3) { ARN.us.forEach((u: AFU, i: number) => { if (!u.m && inV(u.x, u.y, 80)) vis.push({ y: u.y, m: null, t: -11, x: i }); }); if (ARN.mode === 2) { const q = arBase(0); vis.push({ y: q.y, m: null, t: -12, x: 0 }); } }
@@ -7169,6 +7300,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
     if (v.m) { if (v.m.af) drawAFU(ctx, g, v.m.af, font); else drawMon2(ctx, v.m, v.m === p.tgt, font, g.time); }
     else if (v.t === -11) { const u = ARN.us[v.x]; if (u) drawAFU(ctx, g, u, font); }
     else if (v.t === -12) drawAllyFort(ctx, g, font);
+    else if (v.t === -13) drawGuard(ctx, v.x, g.time, font);
     else if (v.t === -2) {
       const tf = (p.tfT ?? 0) > 0 && p.dead <= 0 ? TFS[p.tf ?? -1] : undefined;
       if (tf) tfBack(ctx, p, tf, p.tf ?? 0, g.time);
@@ -7177,7 +7309,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
       else if ((p.polyT ?? 0) > 0 && pf && p.dead <= 0) { const pr = MD[pf.m]?.r ?? 14; shadow(ctx, p.x, p.y + 1, pr * 1.2); if (p.hurt > 0) ctx.globalAlpha = 0.7; drawSpr(ctx, pf.m, p.x + (p.swing > 0 ? Math.cos(p.face) * 6 : 0), p.y, 1, Math.cos(p.face) < 0 ? -1 : 1, p.swing > 0 ? 6 : p.moving ? Math.floor(p.walk * 8) % 6 : 0); ctx.globalAlpha = 1; }
       else if (!artHero(ctx, p.cls, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0, 'p')) drawHero(ctx, look, p.x, p.y, p.face, p.walk, p.moving, p.swing, p.hurt, g.time, p.hasteT > 0 && p.dead <= 0, p.dead > 0 ? 1 : 0);
       if (tf) tfFront(ctx, p, tf, p.tf ?? 0, g.time, font);
-      const dl = DOLL[p.doll ?? -1]; if (dl && p.dead <= 0) { const bob = Math.sin(g.time * 2.4) * 4, dx0 = p.x - 28, dy0 = p.y - 34 + bob, dtr0 = dollTier(p); ball(ctx, dx0, dy0 - 8, 16 + Math.max(0, dtr0) * 1.5, dtr0 >= 0 ? `${QC[dtr0] ?? '#c8b4ff'}66` : 'rgba(200,180,255,0.25)', 'rgba(0,0,0,0)'); drawSpr(ctx, dl.m, dx0, dy0, 0.42, 1, Math.floor(g.time * 4) % 6); } const rk = rankOf(p.kc ?? 0); if (rk > 0 && p.dead <= 0) label(ctx, `【${RKN[rk] ?? ''}】`, p.x, p.y - 76, '#ffd860', 11, font, 'center'); const pvr = PVR[pvpRank(p.pk ?? 0)]; if (pvr && p.dead <= 0) label(ctx, `⚔${pvr.n}`, p.x, p.y - (rk > 0 ? 91 : 76), pvpRank(p.pk ?? 0) >= 3 ? '#ff3030' : '#ff7a6a', 11, font, 'center'); }
+      const dl = DOLL[p.doll ?? -1]; if (dl && p.dead <= 0) { const bob = Math.sin(g.time * 2.4) * 4, dx0 = p.x - 28, dy0 = p.y - 34 + bob, dtr0 = dollTier(p); ball(ctx, dx0, dy0 - 8, 16 + Math.max(0, dtr0) * 1.5, dtr0 >= 0 ? `${QC[dtr0] ?? '#c8b4ff'}66` : 'rgba(200,180,255,0.25)', 'rgba(0,0,0,0)'); if (!artUI(ctx, `dl${p.doll ?? 0}`, dx0 - 15, dy0 - 27, 30, 30)) drawSpr(ctx, dl.m, dx0, dy0, 0.42, 1, Math.floor(g.time * 4) % 6); } const rk = rankOf(p.kc ?? 0); if (rk > 0 && p.dead <= 0) label(ctx, `【${RKN[rk] ?? ''}】`, p.x, p.y - 76, '#ffd860', 11, font, 'center'); const pvr = PVR[pvpRank(p.pk ?? 0)]; if (pvr && p.dead <= 0) label(ctx, `⚔${pvr.n}`, p.x, p.y - (rk > 0 ? 91 : 76), pvpRank(p.pk ?? 0) >= 3 ? '#ff3030' : '#ff7a6a', 11, font, 'center'); }
     else if (v.t === -3) { const b = BLDS[v.x], fd = b ? hid(b.x * TS - 10, (b.x + b.w) * TS + 10, b.y * TS - 64 - (b.k === 4 ? 60 : 0) + 24, (b.y + b.h) * TS - 2) : false; if (fd) ctx.globalAlpha = 0.45; drawBld(ctx, v.x, font, g.time); ctx.globalAlpha = 1; }
     else if (v.t === -4) drawProp(ctx, v.x, g.time);
     else if (v.t === -10) { const e = DENT[v.x]; if (e) drawCave(ctx, v.x, e, g.time, font); }
@@ -7192,6 +7324,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
     if ((pr.dl ?? 0) > 0) continue;
     ctx.save(); ctx.translate(pr.x, pr.y); ctx.rotate(pr.a);
     if (pr.k < 0) { ctx.restore(); continue; }
+    if (artProj(ctx, pr.k, g.time)) { ctx.restore(); continue; }
     if (pr.k === 5) { ball(ctx, 0, 0, 16, '#a0e8ff88', 'rgba(0,0,0,0)'); shape(ctx, [22, 0, 4, -4.5, -18, -2, -24, 0, -18, 2, 4, 4.5], lg(ctx, -20, 0, 22, 0, '#3a9ad8', '#ffffff'), OL, 1); ctx.restore(); continue; }
     if (pr.k === 6) { ball(ctx, -12, 0, 26, '#ff602088', 'rgba(0,0,0,0)'); ball(ctx, 0, 0, 12, '#ffd080', '#6a1a04', OL); for (const [cx, cy] of [[-4, -3], [3, 3], [2, -5]] as [number, number][]) circ(ctx, cx, cy, 2, '#2a0a02'); ctx.restore(); continue; }
     if (pr.k === 0) { seg(ctx, -14, 0, 6, 0, OL, 3); seg(ctx, -14, 0, 6, 0, "#e0c898", 1.6); tri(ctx, 10, 0, 4, -3, 4, 3, "#f0f0f0"); tri(ctx, -14, 0, -18, -3.5, -17, 0, "#ffffff"); tri(ctx, -14, 0, -18, 3.5, -17, 0, "#ffffff"); }
@@ -7202,6 +7335,7 @@ function render(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, dpr
   drawMechTop(ctx, g, font);
   if (play) drawAura(ctx, g);
   drawFx(ctx, g);
+  fxDrawAll(ctx, g.time);
   ctx.globalCompositeOperation = "lighter";
   for (const q of g.parts) { ctx.globalAlpha = clamp(q.l / q.m, 0, 1); ctx.fillStyle = q.c; ctx.fillRect(q.x - q.s / 2, q.y - q.s / 2, q.s, q.s); }
   for (const r of g.rings) { ctx.globalAlpha = clamp(r.l / r.m, 0, 1); ctx.strokeStyle = r.c; ctx.lineWidth = 3; ctx.beginPath(); ctx.ellipse(r.x, r.y, r.r, r.r * 0.6, 0, 0, TAU); ctx.stroke(); }
@@ -7278,7 +7412,7 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
     bar(ctx, 44, 36, 126, 12, p.mp / s.mmp, "#6a9aff", "#1a3aa8", `${Math.floor(p.mp)} / ${s.mmp}`, font);
     label(ctx, `攻 ${Math.round(s.atk)}`, 12, 61, "#ffc890", 10, font, "left"); label(ctx, `AC ${Math.round(10 - s.ac)}`, 52, 61, "#a8d8ff", 10, font, "left");
     label(ctx, `${p.gold}`, 170, 61, "#ffd860", 10, font, "right");
-    { const gw = ctx.measureText(`${p.gold}`).width; ball(ctx, 170 - gw - 7, 61, 3.8, "#fff0a0", "#c89020"); const dx = 170 - gw - 14, ds = `${p.dia ?? 0}`; label(ctx, ds, dx, 61, "#a8ecff", 10, font, "right"); const dw = ctx.measureText(ds).width, cx0 = dx - dw - 6; shape(ctx, [cx0, 56.5, cx0 + 4, 60.5, cx0, 65, cx0 - 4, 60.5], lg(ctx, cx0 - 4, 56.5, cx0 + 4, 65, '#e8fcff', '#3ab0e8'), '#0a3a5a', 0.8); }
+    { const gw = ctx.measureText(`${p.gold}`).width; if (!artUI(ctx, 'gold_hud', 170 - gw - 13, 55, 12, 12)) ball(ctx, 170 - gw - 7, 61, 3.8, "#fff0a0", "#c89020"); const dx = 170 - gw - 14, ds = `${p.dia ?? 0}`; label(ctx, ds, dx, 61, "#a8ecff", 10, font, "right"); const dw = ctx.measureText(ds).width, cx0 = dx - dw - 6; if (!artUI(ctx, 'diamond_hud', cx0 - 6, 54.8, 12, 12)) shape(ctx, [cx0, 56.5, cx0 + 4, 60.5, cx0, 65, cx0 - 4, 60.5], lg(ctx, cx0 - 4, 56.5, cx0 + 4, 65, '#e8fcff', '#3ab0e8'), '#0a3a5a', 0.8); }
   } else {
   box(ctx, 8, 8, pw + 62, 104, 12, "rgba(30,22,14,0.85)", "#a8843a");
   label(ctx, `攻擊 ${Math.round(s.atk)}`, 62, 98, "#ffc890", 11, font, "left"); label(ctx, `AC ${Math.round(10 - s.ac)}`, 62 + pw / 2 + 6, 98, "#a8d8ff", 11, font, "left");
@@ -7288,51 +7422,51 @@ function hud(ctx: CanvasRenderingContext2D, g: G, cw: number, ch: number, font: 
   label(ctx, "Lv", 34, 52, "#ffe8a0", 9, font, "center");
   label(ctx, `${rankOf(p.kc ?? 0) > 0 ? `${RKN[rankOf(p.kc ?? 0)] ?? ''} ` : ''}${c.n}`, 62, 20, "#ffffff", 12, font, "left");
   label(ctx, `${p.gold}`, pw + 60, 20, "#ffd860", 12, font, "right");
-  { const gw = ctx.measureText(`${p.gold}`).width; ball(ctx, pw + 60 - gw - 9, 20, 4.5, "#fff0a0", "#c89020"); const dx = pw + 60 - gw - 18, ds = `${p.dia ?? 0}`; label(ctx, ds, dx, 20, "#a8ecff", 12, font, "right"); const dw = ctx.measureText(ds).width, cx0 = dx - dw - 7; shape(ctx, [cx0, 15, cx0 + 4.5, 19.5, cx0, 25, cx0 - 4.5, 19.5], lg(ctx, cx0 - 4, 15, cx0 + 4, 25, '#e8fcff', '#3ab0e8'), '#0a3a5a', 0.8); }
+  { const gw = ctx.measureText(`${p.gold}`).width; if (!artUI(ctx, 'gold_hud', pw + 60 - gw - 16, 13, 14, 14)) ball(ctx, pw + 60 - gw - 9, 20, 4.5, "#fff0a0", "#c89020"); const dx = pw + 60 - gw - 18, ds = `${p.dia ?? 0}`; label(ctx, ds, dx, 20, "#a8ecff", 12, font, "right"); const dw = ctx.measureText(ds).width, cx0 = dx - dw - 7; if (!artUI(ctx, 'diamond_hud', cx0 - 7, 13, 14, 14)) shape(ctx, [cx0, 15, cx0 + 4.5, 19.5, cx0, 25, cx0 - 4.5, 19.5], lg(ctx, cx0 - 4, 15, cx0 + 4, 25, '#e8fcff', '#3ab0e8'), '#0a3a5a', 0.8); }
   bar(ctx, 62, 32, pw, 14, p.hp / s.mhp, "#ff6a5a", "#a81818", `${Math.ceil(p.hp)} / ${s.mhp}`, font);
   bar(ctx, 62, 54, pw, 14, p.mp / s.mmp, "#6a9aff", "#1a3aa8", `${Math.floor(p.mp)} / ${s.mmp}`, font);
   }
   let bx = 10;
   if (p.hasteT > 0) {
     const ic = icon("pg");
-    box(ctx, bx, BY, BS, BS, 6, "rgba(12,14,22,0.8)", "#60ff90");
-    if (ic) ctx.drawImage(ic, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    if (!artUI(ctx, 'bf_haste', bx, BY, BS, BS)) { box(ctx, bx, BY, BS, BS, 6, "rgba(12,14,22,0.8)", "#60ff90");
+    if (ic) ctx.drawImage(ic, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI); }
     ctx.fillStyle = "rgba(0,0,0,0.5)"; ctx.beginPath(); ctx.moveTo(bx + BS / 2, BY + BS / 2); ctx.arc(bx + BS / 2, BY + BS / 2, BS / 2 - 1, -Math.PI / 2, -Math.PI / 2 + TAU * (1 - p.hasteT / HASTE)); ctx.closePath(); ctx.fill();
     label(ctx, `${Math.ceil(p.hasteT)}`, bx + BS / 2, BY + BS + 6, "#a0ffb0", 10, font, "center");
     BUFR.push({ x: bx, y: BY, t: `綠色加速藥水\n攻擊速度 +33%、移動速度 +40%\n剩餘 ${Math.ceil(p.hasteT)} 秒` });
     bx += BG;
   }
   if (p.blessT > 0) {
-    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffe08a');
+    if (!artUI(ctx, 'bf_bless', bx, BY, BS, BS)) { box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffe08a');
     const ib = icon('sy');
-    if (ib) ctx.drawImage(ib, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    if (ib) ctx.drawImage(ib, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI); }
     label(ctx, `${Math.ceil(p.blessT / 60)}分`, bx + BS / 2, BY + BS + 6, '#ffe08a', 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `神聖祝福\nAC -3（受到傷害 -6%）\n剩餘 ${fmtT(p.blessT)}` });
     bx += BG;
   }
   if (p.xb && (p.xb[1] ?? 0) > 0) {
     const t = p.xb[1] ?? 0, li = Math.max(0, XSP.indexOf(p.xb[0] ?? 15)), ie = icon(`se${li + 1}`);
-    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffe08a'); if (ie) ctx.drawImage(ie, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    if (!artUI(ctx, `bf_xb${li + 1}`, bx, BY, BS, BS)) { box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffe08a'); if (ie) ctx.drawImage(ie, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI); }
     label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#ffe08a', 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `經驗卷軸\n獲得經驗 +${p.xb[0] ?? 0}%\n剩餘 ${fmtT(t)}` }); bx += BG;
   }
   { const tf = TFS[p.tf ?? -1], t = p.tfT ?? 0; if (tf && t > 0) {
-    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', tf.c); ball(ctx, bx + BS / 2, BY + BS / 2, BI / 2.4, tf.c, tf.c2); label(ctx, '變', bx + BS / 2, BY + BS / 2 - 1, '#ffffff', sm ? 10 : 12, font, 'center');
+    if (!artUI(ctx, 'bf_tf', bx, BY, BS, BS)) { box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', tf.c); ball(ctx, bx + BS / 2, BY + BS / 2, BI / 2.4, tf.c, tf.c2); label(ctx, '變', bx + BS / 2, BY + BS / 2 - 1, '#ffffff', sm ? 10 : 12, font, 'center'); }
     label(ctx, `${Math.ceil(t / 60)}分`, bx + BS / 2, BY + BS + 6, tf.c, 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `變身：${tf.n}\n${tfText(p.tf ?? 0)}\n剩餘 ${fmtT(t)}` }); bx += BG;
   } }
   if ((p.bf['cp'] ?? 0) > 0) {
     const t = p.bf['cp'] ?? 0, ic2 = icon(`pk${p.cls}`);
-    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffd080'); if (ic2) ctx.drawImage(ic2, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    if (!artUI(ctx, `bf_cp${p.cls}`, bx, BY, BS, BS)) { box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#ffd080'); if (ic2) ctx.drawImage(ic2, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI); }
     label(ctx, t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#ffd080', 10, font, 'center');
     BUFR.push({ x: bx, y: BY, t: `${CPN[p.cls] ?? ''}\n${(CPD[p.cls] ?? '').replace(/，持續.*$/, '')}\n剩餘 ${fmtT(t)}` }); bx += BG;
   }
   for (const [bk, si] of [['ac', p.cls === 1 ? 9 : 1], ['at', 2], ['dg', 5], ['sp', 7], ['sh', 16], ['lt', 15], ['cb', 23], ['hb', p.cls === 0 ? 24 : 32], ['ws', 25], ['fw', 26], ['pc', 27], ['mb', 29], ['tw', 34], ['he', 36], ['ma', 38], ['bl', 43]] as [string, number][]) {
     const t = p.bf[bk] ?? 0;
     if (t <= 0) continue;
-    box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#c8a8ff');
+    if (!artUI(ctx, `bf_${bk}`, bx, BY, BS, BS)) { box(ctx, bx, BY, BS, BS, 6, 'rgba(12,14,22,0.8)', '#c8a8ff');
     const ik = icon(`k${si}`);
-    if (ik) ctx.drawImage(ik, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI);
+    if (ik) ctx.drawImage(ik, bx + (BS - BI) / 2, BY + (BS - BI) / 2, BI, BI); }
     label(ctx, t > 99999 ? '開' : t >= 60 ? `${Math.ceil(t / 60)}分` : `${Math.ceil(t)}`, bx + BS / 2, BY + BS + 6, '#d8c8ff', 10, font, 'center');
     const bs = SK.find((q: SDef) => q.b === bk && q.c === p.cls) ?? SK[si];
     BUFR.push({ x: bx, y: BY, t: `${bs?.n ?? ''}\n${(bs?.d ?? '').replace(/，?持續.*$/, '')}\n${t > 99999 ? '切換中（持續消耗 MP）' : `剩餘 ${fmtT(t)}`}` });
@@ -7784,13 +7918,13 @@ export default function App() {
   );
   const hbtn = (k: string, lab: string, key: string, ic?: string, active?: boolean, color?: string) => (
     <button key={k} {...th(null, HBT[k] ? `${HBT[k]}${g && HBC[k] ? `\n持有數量：${HBC[k]?.(g.p) ?? 0}` : ''}\n快捷鍵 ${key}` : `${lab}（${key}）`)} style={{ ...hb, color: color ?? "#fff", borderColor: active ? "#60ff90" : "rgba(255,255,255,0.26)", boxShadow: active ? "0 0 10px rgba(96,255,144,0.6)" : "none" }} onClick={() => act(k)}>
-      {ic && <img src={iconURL(ic)} alt="" style={{ width: 20, height: 20, display: "block", margin: "0 auto" }} />}
+      {(() => { const au = HBA[k] ? uiURL(HBA[k] ?? '') : ''; return au ? <img src={au} alt="" style={{ width: 20, height: 20, display: "block", margin: "0 auto" }} /> : ic ? <img src={iconURL(ic)} alt="" style={{ width: 20, height: 20, display: "block", margin: "0 auto" }} /> : null; })()}
       {lab}<span style={hk}>{key}</span>
     </button>
   );
   const mbtn = (k: string, lab: string, ic?: string, active?: boolean, color?: string) => (
     <button key={k} title={HBT[k] ?? lab} style={{ ...hb, width: 'auto', minWidth: 46, height: 38, minHeight: 38, padding: '1px 6px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 3, fontSize: 12, color: color ?? "#fff", borderColor: active ? "#60ff90" : "rgba(255,255,255,0.26)", boxShadow: active ? "0 0 8px rgba(96,255,144,0.6)" : "none" }} onClick={() => act(k)}>
-      {ic && <img src={iconURL(ic)} alt="" style={{ width: 18, height: 18, display: "block" }} />}{lab}
+      {(() => { const au = HBA[k] ? uiURL(HBA[k] ?? '') : ''; return au ? <img src={au} alt="" style={{ width: 18, height: 18, display: "block" }} /> : ic ? <img src={iconURL(ic)} alt="" style={{ width: 18, height: 18, display: "block" }} /> : null; })()}{lab}
     </button>
   );
   const mitem = (k: string, lab: string, f: () => void, color?: string) => (
@@ -7988,7 +8122,7 @@ export default function App() {
               if (narrow && (hbPage === 0 ? i > 5 : i < 6)) return null;
               const s = SK[id], base = BSK.indexOf(id) >= 0, cdl = s ? (base ? Math.max(0, g.p.skCd) : Math.max(0, (g.p.scd[id] ?? 0) - g.time)) : 0;
               return (
-                <button key={i} onPointerEnter={th(null, s ? `${s.n}\n${s.d}\n${s.k === 12 ? '被動技能' : `消耗 ${s.k === 11 ? `${s.v} MP/秒` : `${s.mp} MP`} · 冷卻 ${s.cd} 秒`}${cdl > 0 ? `（剩 ${Math.ceil(cdl)} 秒）` : ''}\n${skNext(g.p, id)}\n${skLvText(g.p, id)}\n${AUTO.has(i) ? '自動施放：開啟' : '自動施放：關閉'}（往下拖開啟、往上拖關閉、右鍵切換）` : '空的快捷欄\n到技能視窗（K）把技能放進來').onPointerEnter} onPointerLeave={() => setTip(null)} style={{ ...hb, width: narrow ? 40 : 42, minHeight: narrow ? 40 : 42, height: narrow ? 40 : undefined, padding: 2, touchAction: 'none', opacity: s && g.p.mp < s.mp ? 0.55 : 1 }}
+                <button key={i} onPointerEnter={th(null, s ? `${s.n}\n${s.d}\n${s.k === 12 ? '被動技能' : `消耗 ${s.k === 11 ? `${s.v} MP/秒` : `${s.mp} MP`} · 冷卻 ${s.cd} 秒`}${cdl > 0 ? `（剩 ${Math.ceil(cdl)} 秒）` : ''}\n${skNext(g.p, id)}\n${skLvText(g.p, id)}\n${AUTO.has(i) ? '自動施放：開啟' : '自動施放：關閉'}（往下拖開啟、往上拖關閉、右鍵切換）` : '空的快捷欄\n到技能視窗（K）把技能放進來').onPointerEnter} onPointerLeave={() => setTip(null)} style={{ ...hb, ...hbArt(AUTO.has(i)), width: narrow ? 40 : 42, minHeight: narrow ? 40 : 42, height: narrow ? 40 : undefined, padding: 2, touchAction: 'none', opacity: s && g.p.mp < s.mp ? 0.55 : 1 }}
                   onDragStart={(e) => e.preventDefault()}
                   onPointerDown={(e) => { if (e.button === 2) return; HBD.i = i; HBD.y = e.clientY; HBD.x = e.clientX; HBD.moved = false; HBD.done = false; try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* ignore */ } }}
                   onPointerMove={(e) => { if (HBD.i !== i || HBD.done || !s || s.k === 12) return; const dy = e.clientY - HBD.y, dx = e.clientX - HBD.x; if (Math.abs(dy) > 7 || Math.abs(dx) > 7) HBD.moved = true; if (Math.abs(dy) < 16 || Math.abs(dy) < Math.abs(dx)) return; HBD.done = true; const on = dy > 0 ? !AUTO.has(i) : false; if (on) AUTO.add(i); else AUTO.delete(i); addLog(g, `${s.n}：自動施放 ${on ? '開啟' : '關閉'}`, on ? '#ffe060' : '#c0c8d0'); saveAuto(); bump(); }}
@@ -8014,7 +8148,7 @@ export default function App() {
             <button type="button" onPointerDown={(e: { stopPropagation: () => void; preventDefault: () => void }) => { e.stopPropagation(); e.preventDefault(); }} onClick={(e: { stopPropagation: () => void }) => { e.stopPropagation(); pkRetaliate(g); bump(); }}
               style={{ position: 'absolute', left: '50%', top: '40%', transform: 'translate(-50%, -50%)', zIndex: 9, pointerEvents: 'auto', display: 'flex', alignItems: 'center', gap: 10, padding: '10px 18px', borderRadius: 14, border: '2px solid #ff6060', background: 'rgba(70,10,12,0.94)', color: '#ffe8e0', cursor: 'pointer', fontFamily: theme.font.family, boxShadow: '0 0 22px rgba(255,50,40,0.55)', animation: 'pkpulse 1.1s ease-in-out infinite' }}>
               <style>{'@keyframes pkpulse{0%,100%{box-shadow:0 0 14px rgba(255,50,40,0.4)}50%{box-shadow:0 0 26px rgba(255,80,50,0.85)}}'}</style>
-              <span style={{ fontSize: 28, lineHeight: 1, filter: 'drop-shadow(0 0 4px #ff4040)' }}>⚔</span>
+              {uiURL('counterattack') ? <img src={uiURL('counterattack')} alt="" style={{ width: 40, height: 40, display: 'block' }} /> : <span style={{ fontSize: 28, lineHeight: 1, filter: 'drop-shadow(0 0 4px #ff4040)' }}>⚔</span>}
               <span style={{ textAlign: 'left' }}><b style={{ display: 'block', fontSize: 16 }}>正在被 {atk.n} 攻擊</b><span style={{ fontSize: 11, opacity: 0.8 }}>點我反擊（掛機中也可）</span></span>
             </button>
           );
