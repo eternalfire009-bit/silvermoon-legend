@@ -1,0 +1,104 @@
+﻿[
+    {
+        "id":  "boss_flame_lord",
+        "action":  "idle",
+        "scaleToIdle":  true,
+        "log":  "direction=S, baselineHeightRatio=1.0000, appliedScale=1.0000, safetyLimit=1.2262\r\ndirection=E, baselineHeightRatio=1.0000, appliedScale=1.0000, safetyLimit=1.2875\r\ndirection=N, baselineHeightRatio=1.0000, appliedScale=1.0000, safetyLimit=1.1839\r\ndirection=W, baselineHeightRatio=1.0000, appliedScale=1.0000, safetyLimit=1.2875\r\n"
+    },
+    {
+        "id":  "boss_valakas",
+        "action":  "walk",
+        "scaleToIdle":  true,
+        "log":  "direction=S, baselineHeightRatio=1.0366, appliedScale=0.9647, safetyLimit=1.1908\r\ndirection=E, baselineHeightRatio=0.9028, appliedScale=1.1077, safetyLimit=1.2000\r\ndirection=N, baselineHeightRatio=1.0060, appliedScale=0.9940, safetyLimit=1.2262\r\ndirection=W, baselineHeightRatio=1.0000, appliedScale=1.0000, safetyLimit=1.2060\r\n"
+    },
+    {
+        "id":  "boss_graken",
+        "action":  "attack",
+        "scaleToIdle":  true,
+        "log":  "direction=S, baselineHeightRatio=1.0237, appliedScale=0.9769, safetyLimit=1.1908\r\ndirection=E, baselineHeightRatio=0.9345, appliedScale=1.0701, safetyLimit=1.2565\r\ndirection=N, baselineHeightRatio=1.0552, appliedScale=0.9477, safetyLimit=1.1977\r\ndirection=W, baselineHeightRatio=0.9752, appliedScale=1.0255, safetyLimit=1.2766\r\n"
+    },
+    {
+        "id":  "mon_gargoyle",
+        "action":  "hit",
+        "scaleToIdle":  true,
+        "log":  "direction=S, baselineHeightRatio=1.0419, appliedScale=0.9598, safetyLimit=1.1839\r\ndirection=E, baselineHeightRatio=1.0617, appliedScale=0.9419, safetyLimit=1.1977\r\ndirection=N, baselineHeightRatio=1.0305, appliedScale=0.9704, safetyLimit=1.2189\r\ndirection=W, baselineHeightRatio=1.0120, appliedScale=0.9882, safetyLimit=1.2189\r\n"
+    },
+    {
+        "id":  "mon_frost_knight",
+        "action":  "attack",
+        "scaleToIdle":  true,
+        "log":  "direction=S, baselineHeightRatio=0.9940, appliedScale=1.0060, safetyLimit=1.2335\r\ndirection=E, baselineHeightRatio=0.9939, appliedScale=1.0061, safetyLimit=1.1707\r\ndirection=N, baselineHeightRatio=0.9883, appliedScale=1.0118, safetyLimit=1.2189\r\n"
+    },
+    {
+        "id":  "mon_cave_spider",
+        "action":  "attack",
+        "scaleToIdle":  true,
+        "log":  "direction=S, baselineHeightRatio=0.8137, appliedScale=1.2290, safetyLimit=1.3408\r\ndirection=E, baselineHeightRatio=0.8295, appliedScale=1.1538, safetyLimit=1.1538\r\ndirection=N, baselineHeightRatio=0.8182, appliedScale=1.2222, safetyLimit=1.4286\r\ndirection=W, baselineHeightRatio=0.8240, appliedScale=1.1823, safetyLimit=1.1823\r\n"
+    },
+    {
+        "id":  "boss_snowfield_king",
+        "action":  "walk",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_swamp_slime",
+        "action":  "death",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "boss_ice_dragon_queen",
+        "action":  "death",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_flamescale_dragonkin",
+        "action":  "walk",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_living_armor",
+        "action":  "death",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_void_golem",
+        "action":  "attack",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "poly_yeti",
+        "action":  "attack",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_ice_golem",
+        "action":  "attack",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "boss_fafurion",
+        "action":  "walk",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_ice_colossus",
+        "action":  "walk",
+        "scaleToIdle":  false,
+        "log":  ""
+    },
+    {
+        "id":  "mon_werewolf",
+        "action":  "hit",
+        "scaleToIdle":  true,
+        "log":  "direction=W, baselineHeightRatio=1.4579, appliedScale=0.8000, safetyLimit=1.3187\r\n"
+    }
+]
