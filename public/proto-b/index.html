@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0d0b0a">
+<title>今日地城（原型 B）</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+:root{--gold:#e6c27a;--gold2:#b8924a;--ink:#efe6d4;--dim:#a99c84;--panel:rgba(18,14,11,.95);--line:#6b5532}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;background:#0d0b0a;color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;touch-action:none;overscroll-behavior:none}
+#cv{position:fixed;inset:0;width:100%;height:100%;display:block}
+.serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+.scr{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:max(10px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom));z-index:20;background:rgba(6,4,10,.55)}
+.scr.on{display:flex}
+.scr.solid{background:radial-gradient(ellipse at 50% 30%,#1d1624 0%,#0a070d 75%)}
+.panel{background:var(--panel);border:1px solid var(--line);box-shadow:0 0 0 1px #000,0 0 40px rgba(0,0,0,.8),inset 0 0 30px rgba(120,90,40,.12);border-radius:10px;padding:16px;max-width:600px;width:100%;max-height:100%;overflow:auto;touch-action:pan-y}
+h1,h2,h3{margin:0;font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;color:var(--gold);font-weight:700;letter-spacing:.06em}
+h1{font-size:38px;text-shadow:0 2px 0 #000,0 0 18px rgba(230,194,122,.35)}
+h2{font-size:22px}
+.sub{color:var(--dim);font-size:13px;letter-spacing:.08em}
+.btn{appearance:none;border:1px solid var(--gold2);background:linear-gradient(#3a2c1a,#1f170e);color:var(--gold);font:inherit;font-weight:700;padding:10px 14px;border-radius:8px;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,220,150,.15),0 2px 0 #000;letter-spacing:.06em;font-size:15px}
+.btn:active{transform:translateY(1px)}
+.btn.big{font-size:20px;padding:13px 18px;width:100%;background:linear-gradient(#7a4f1d,#3d2610);color:#ffe3a8;border-color:#e6c27a}
+.btn.prac{background:linear-gradient(#26323a,#141c22);border-color:#5b7f94;color:#a9d4ea}
+.btn.dim{color:var(--dim);border-color:#4a3c28}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.row{display:flex;gap:8px;align-items:center}
+.col{display:flex;flex-direction:column;gap:8px}
+.ic{display:inline-block;flex:none;border-radius:6px;background-color:#1a140e}
+.box{border:1px solid #4a3c28;border-radius:8px;background:#140f0a;padding:8px 10px;font-size:13px;line-height:1.5}
+.box b{color:var(--gold)}
+.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.hc{border:2px solid #4a3c28;border-radius:10px;background:linear-gradient(#221810,#100b07);padding:6px 4px;text-align:center;cursor:pointer;position:relative}
+.hc.sel{border-color:var(--gold);box-shadow:0 0 14px rgba(230,194,122,.4)}
+.hc .nm{font-weight:800;font-size:15px;font-family:"Noto Serif TC",serif}
+.hc .ds{font-size:11px;color:#cbbfa6;line-height:1.35;min-height:44px;padding:0 2px}
+.hc .sk{font-size:11px;color:#9fd8ff;margin-top:2px}
+.stamp{display:inline-block;border:2px solid;border-radius:6px;padding:2px 8px;font-weight:900;letter-spacing:.12em;font-size:13px;transform:rotate(-4deg)}
+.stamp.off{color:#ff9a6a;border-color:#ff9a6a}.stamp.pr{color:#7fc8ea;border-color:#7fc8ea}
+.cards{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.card{width:176px;background:linear-gradient(#241a10,#120d08);border:2px solid #7a6a48;border-radius:10px;padding:12px 10px;text-align:center;cursor:pointer;transition:transform .12s;position:relative}
+.card:hover{transform:translateY(-3px)}
+.card .nm{font-weight:800;font-size:18px;margin:8px 0 4px;font-family:"Noto Serif TC",serif;color:var(--gold)}
+.card .ds{font-size:13px;color:#ddd1b8;line-height:1.45;min-height:54px}
+.card .own{font-size:12px;color:#8fd0ff;margin-top:4px;min-height:16px}
+.card .syn{margin-top:6px;font-size:12px;color:#8a7d66;line-height:1.4}
+.card .syn.hot{color:#ffd36b;text-shadow:0 0 8px rgba(255,200,80,.6)}
+.card .key{position:absolute;top:6px;left:8px;font-size:11px;color:#6d6150}
+.grid{display:grid;grid-template-columns:repeat(6,26px);gap:4px;justify-content:center}
+.grid i{display:block;width:26px;height:26px;border-radius:5px;border:1px solid rgba(0,0,0,.6)}
+.g{background:#3ea85a}.y{background:#d8b83a}.o{background:#d9822b}.x{background:#c0392b}.n{background:#2b2630}
+.big-n{font-size:40px;font-weight:900;color:#ffe3a8;font-family:"Noto Serif TC",serif;line-height:1.1;text-shadow:0 2px 0 #000}
+.stats{display:flex;justify-content:space-around;text-align:center;gap:6px}
+.stats b{display:block;font-size:20px;color:var(--ink)}.stats span{font-size:12px;color:var(--dim)}
+.lb{font-size:13px;width:100%;border-collapse:collapse}
+.lb td{padding:2px 6px;border-bottom:1px solid #2a2118}
+.lb tr.me td{background:#3a2c1a;color:#ffe3a8;font-weight:800}
+.chip{display:inline-block;font-size:10px;border:1px solid #6b5532;border-radius:999px;padding:0 6px;color:#c9b88e;margin-left:4px}
+.up-row{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
+.toast{position:fixed;left:50%;bottom:calc(120px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#000c;border:1px solid var(--gold2);color:var(--gold);padding:8px 16px;border-radius:999px;z-index:60;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+textarea.cp{width:100%;height:110px;background:#0a0706;color:var(--ink);border:1px solid var(--line);border-radius:6px;font:13px/1.4 monospace;user-select:text;-webkit-user-select:text}
+/* HUD */
+#hud{position:fixed;inset:0;z-index:10;pointer-events:none;display:none}
+#hud.on{display:block}
+#hudL{position:absolute;left:max(10px,env(safe-area-inset-left));top:max(22px,env(safe-area-inset-top));width:min(52vw,250px)}
+#hpWrap{position:relative;height:20px;background:#1a0d0d;border:2px solid #000;outline:1px solid #6b5532;border-radius:4px;overflow:hidden}
+#hpBar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(#6fe08a,#2e9a48);width:100%;transition:width .08s}
+#hpBar i.low{background:linear-gradient(#ff7a6a,#c0392b)}
+#hpTxt{position:absolute;inset:0;text-align:center;font-size:12px;line-height:18px;font-weight:800;text-shadow:0 1px 2px #000}
+#info{margin-top:4px;font-size:13px;font-weight:800;text-shadow:0 1px 3px #000,0 0 6px #000;white-space:nowrap}
+#info span{color:var(--gold)}
+#upIcons{display:flex;flex-wrap:wrap;gap:3px;margin-top:5px}
+#upIcons .u{position:relative}
+#upIcons .u b{position:absolute;right:-2px;bottom:-3px;font-size:11px;background:#000c;border-radius:6px;padding:0 3px;color:#ffd36b}
+#hudR{position:absolute;right:max(10px,env(safe-area-inset-right));top:max(22px,env(safe-area-inset-top));display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+#mini{width:136px;height:104px;border:1px solid #6b5532;border-radius:4px;opacity:.9}
+#bPause{pointer-events:auto;appearance:none;border:1px solid var(--gold2);background:#000a;color:var(--gold);border-radius:6px;padding:3px 10px;font:inherit;font-size:13px;font-weight:700}
+#ribbon{position:absolute;top:max(2px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);font-size:12px;font-weight:900;letter-spacing:.14em;padding:1px 14px;border-radius:0 0 8px 8px;white-space:nowrap}
+#ribbon.pr{background:#2b5b78;color:#dff3ff}#ribbon.off{background:#7a4f1d;color:#ffe3a8}#ribbon.dbg{background:#6a2a6a;color:#ffd8ff}
+#bossBar{position:absolute;left:12px;width:calc(100vw - 168px);top:122px;display:none;text-align:center}
+#bossBar b{font-size:14px;text-shadow:0 1px 3px #000,0 0 6px #000;color:#ffb8a8}
+#bossBar div{height:12px;background:#1a0d0d;border:2px solid #000;outline:1px solid #8a3a2a;border-radius:4px;overflow:hidden;margin-top:2px}
+#bossBar i{display:block;height:100%;width:100%;background:linear-gradient(#ff7a5a,#b02a1a)}
+@media(min-width:700px){#bossBar{left:50%;transform:translateX(-50%);width:420px;top:26px}}
+#banner{position:absolute;left:0;right:0;top:30%;text-align:center;opacity:0;pointer-events:none}
+#banner .a{font-size:46px;font-weight:900;color:#ffe3a8;font-family:"Noto Serif TC",serif;text-shadow:0 3px 0 #000,0 0 24px rgba(230,194,122,.5);letter-spacing:.1em}
+#banner .b{font-size:16px;color:#d8ccb4;letter-spacing:.2em;text-shadow:0 2px 3px #000}
+#joy{position:absolute;width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;border:2px solid rgba(255,235,190,.35);background:rgba(255,235,190,.07);display:none}
+#joy i{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(255,235,190,.4);border:2px solid rgba(255,235,190,.7)}
+.act{pointer-events:auto;position:absolute;appearance:none;border-radius:50%;border:3px solid #e6c27a;background:radial-gradient(#4a3418,#1b120a);color:#ffe3a8;font:inherit;font-weight:900;overflow:hidden;touch-action:none;box-shadow:0 0 0 2px #000,0 4px 14px #000a}
+#bSkill{right:max(18px,env(safe-area-inset-right));bottom:max(26px,env(safe-area-inset-bottom));width:92px;height:92px}
+#bDash{right:max(118px,calc(env(safe-area-inset-right) + 100px));bottom:max(24px,env(safe-area-inset-bottom));width:68px;height:68px;font-size:15px;border-color:#9fb8d8}
+.act .cd{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.72);height:0}
+.act .kt{position:absolute;top:2px;left:0;right:0;text-align:center;font-size:11px;color:#fff;text-shadow:0 1px 2px #000;z-index:2}
+.act .nm2{position:absolute;bottom:3px;left:0;right:0;text-align:center;font-size:12px;z-index:2;text-shadow:0 1px 3px #000,0 0 5px #000}
+.act .ic{position:absolute;left:50%;top:48%;transform:translate(-50%,-55%)}
+.act .cdt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:20px;z-index:3;text-shadow:0 1px 3px #000}
+.act.rdy{box-shadow:0 0 0 2px #000,0 0 18px #ffd36b}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="hud">
+  <div id="hudL"><div id="hpWrap"><div id="hpBar"><i></i></div><div id="hpTxt"></div></div><div id="info"></div><div id="upIcons"></div></div>
+  <div id="ribbon"></div>
+  <div id="hudR"><button id="bPause">暫停</button><canvas id="mini" width="136" height="104"></canvas></div>
+  <div id="bossBar"><b id="bossName"></b><div><i></i></div></div>
+  <div id="banner"><div class="a"></div><div class="b"></div></div>
+  <div id="joy"><i></i></div>
+  <button id="bDash" class="act"><span class="kt">Space</span><span class="nm2" style="bottom:auto;top:50%;transform:translateY(-50%)">閃避</span><span class="cd"></span><span class="cdt"></span></button>
+  <button id="bSkill" class="act"><span class="kt">E</span><span class="nm2"></span><span class="cd"></span><span class="cdt"></span></button>
+</div>
+
+<div id="sLoad" class="scr solid on"><div class="panel" style="text-align:center;max-width:360px"><h2>今日地城</h2><div class="sub" style="margin:8px 0 14px">載入美術中…</div><div style="height:8px;background:#2a2118;border-radius:4px;overflow:hidden"><i id="loadBar" style="display:block;height:100%;width:0;background:linear-gradient(90deg,#b8924a,#ffe3a8)"></i></div></div></div>
+
+<div id="sHome" class="scr solid"><div class="panel col" id="homeP"></div></div>
+<div id="sPick" class="scr"><div class="panel col" style="max-width:640px;text-align:center"><h2>寶箱開啟！選一個強化</h2><div class="sub" id="pickSub"></div><div class="cards" id="pickCards"></div></div></div>
+<div id="sResult" class="scr solid"><div class="panel col" id="resP" style="text-align:center;gap:6px"></div></div>
+<div id="sPause" class="scr"><div class="panel col" style="max-width:340px;text-align:center"><h2>暫停</h2><div class="sub" id="pauseSub"></div><button class="btn big" id="bResume">繼續</button><button class="btn" id="bMute"></button><button class="btn dim" id="bQuit">放棄本局</button></div></div>
+<div id="sHow" class="scr solid"><div class="panel col" id="howP"></div></div>
+<div id="sHist" class="scr solid"><div class="panel col" id="histP"></div></div>
+<div id="toast" class="toast"></div>
+<script src="game.js"></script>
+</body>
+</html>
