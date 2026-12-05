@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0d0b0a">
+<title>銀月軍團 · 吞併戰場（原型）</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+:root{--gold:#e6c27a;--gold2:#b8924a;--ink:#efe6d4;--dim:#a99c84;--panel:rgba(18,14,11,.94);--line:#6b5532}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;background:#0d0b0a;color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;touch-action:none;overscroll-behavior:none}
+#cv{position:fixed;inset:0;width:100%;height:100%;display:block}
+.serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+.scr{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));z-index:10}
+.scr.on{display:flex}
+.panel{background:var(--panel);border:1px solid var(--line);box-shadow:0 0 0 1px #000,0 0 40px rgba(0,0,0,.8),inset 0 0 30px rgba(120,90,40,.12);border-radius:10px;padding:18px;max-width:560px;width:100%;max-height:100%;overflow:auto;touch-action:pan-y}
+h1,h2,h3{margin:0;font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;color:var(--gold);font-weight:700;letter-spacing:.06em}
+h1{font-size:40px;text-shadow:0 2px 0 #000,0 0 18px rgba(230,194,122,.35)}
+h2{font-size:24px}
+.sub{color:var(--dim);font-size:13px;letter-spacing:.1em}
+.btn{appearance:none;border:1px solid var(--gold2);background:linear-gradient(#3a2c1a,#1f170e);color:var(--gold);font:inherit;font-weight:700;padding:10px 16px;border-radius:8px;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,220,150,.15),0 2px 0 #000;letter-spacing:.08em}
+.btn:active{transform:translateY(1px)}
+.btn.big{font-size:22px;padding:14px 22px;width:100%;background:linear-gradient(#7a4f1d,#3d2610);color:#ffe3a8;border-color:#e6c27a}
+.btn.dim{color:var(--dim);border-color:#4a3c28}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.row{display:flex;gap:8px;align-items:center}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{border:1px solid #4a3c28;padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--dim);font-size:14px;background:#17110b}
+.chip.on{border-color:var(--gold);color:var(--gold);background:#2a1f12}
+.bar{height:8px;background:#2a2118;border-radius:4px;overflow:hidden;border:1px solid #3a2e20}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#b8924a,#ffe3a8)}
+.ic{display:inline-block;flex:none;border-radius:6px;background-color:#1a140e}
+.badge{position:absolute;top:-6px;right:-6px;background:#c0392b;color:#fff;border-radius:999px;font-size:12px;padding:1px 6px;font-weight:700}
+.cards{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.card{width:168px;background:linear-gradient(#241a10,#120d08);border:2px solid #555;border-radius:10px;padding:12px 10px;text-align:center;cursor:pointer;transition:transform .12s;position:relative}
+.card:hover{transform:translateY(-3px)}
+.card .nm{font-weight:700;font-size:17px;margin:8px 0 4px;font-family:"Noto Serif TC",serif}
+.card .ds{font-size:13px;color:#d8ccb4;line-height:1.45;min-height:56px}
+.card .rt{font-size:11px;letter-spacing:.2em}
+.card .syn{margin-top:6px;font-size:12px;color:#8a7d66}
+.card .syn.hot{color:#ffd36b;text-shadow:0 0 8px rgba(255,200,80,.6)}
+.card .key{position:absolute;top:6px;left:8px;font-size:11px;color:#6d6150}
+.r0{border-color:#9aa6b2}.r1{border-color:#4f9dff;box-shadow:0 0 14px rgba(79,157,255,.35)}.r2{border-color:#c77dff;box-shadow:0 0 18px rgba(199,125,255,.45)}
+.c0{color:#c9d2dc}.c1{color:#6fb1ff}.c2{color:#d39bff}
+.g0{color:#d8d8d8}.g1{color:#6fd06f}.g2{color:#5aa9ff}.g3{color:#c77dff}.g4{color:#ffc24a}
+.gb0{border-color:#8a8a8a}.gb1{border-color:#4fae4f}.gb2{border-color:#3f8de0}.gb3{border-color:#a45be0}.gb4{border-color:#e6a420;box-shadow:0 0 14px rgba(255,190,60,.45)}
+#hud{position:fixed;inset:0;pointer-events:none;z-index:5;display:none}
+#hud.on{display:block}
+.skb{position:absolute;width:68px;height:68px;border-radius:50%;border:2px solid #b8924a;background:#120d08 center/cover no-repeat;pointer-events:auto;cursor:pointer;box-shadow:0 0 0 2px #000,0 4px 12px rgba(0,0,0,.6);overflow:hidden;touch-action:none}
+.skb .cdv{position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(0,0,0,.72) calc(var(--p,0)*1turn),transparent 0)}
+.skb .cdt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#fff;text-shadow:0 1px 3px #000}
+.skb .kl{position:absolute;bottom:3px;width:100%;text-align:center;font-size:10px;color:#ffe3a8;text-shadow:0 1px 2px #000}
+#sk1{right:max(18px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom))}
+#sk0{right:calc(max(18px,env(safe-area-inset-right)) + 82px);bottom:max(22px,env(safe-area-inset-bottom))}
+#menuBtn{position:absolute;left:max(10px,env(safe-area-inset-left));bottom:max(10px,env(safe-area-inset-bottom));pointer-events:auto;padding:6px 10px;font-size:13px}
+#toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%);background:rgba(10,8,6,.85);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px;line-height:1.6;z-index:6;max-width:min(92vw,560px);display:none;pointer-events:none;text-align:center}
+.place{font-size:64px;font-weight:900;color:var(--gold);text-shadow:0 0 24px rgba(255,200,90,.5),0 3px 0 #000;font-family:"Noto Serif TC",serif}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:15px;margin:10px 0}
+.kv b{color:var(--gold)}
+.inv{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
+.slot{position:relative;border:2px solid #3a2e20;border-radius:8px;padding:4px;display:flex;flex-direction:column;align-items:center;cursor:pointer;background:#140f0a;min-height:76px}
+.slot small{font-size:11px;text-align:center;line-height:1.2;margin-top:2px}
+.bld{display:flex;gap:12px;align-items:center;border:1px solid #3a2e20;border-radius:8px;padding:10px;margin:8px 0;background:#140f0a}
+.lob-top{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin:10px 0 14px}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-6deg)}40%{transform:rotate(6deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(4deg)}}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.1);opacity:1}100%{transform:scale(1)}}
+.shk{animation:shake .5s infinite}
+.pop{animation:pop .45s ease-out}
+.hint{font-size:12px;color:var(--dim);line-height:1.6}
+a{color:var(--gold)}
+@media (max-width:640px),(max-height:520px){#toast{font-size:12px;line-height:1.5;padding:7px 10px;bottom:auto;top:118px}}
+@media (max-height:520px){#toast{top:auto;bottom:8px;max-width:58vw}h1{font-size:30px}.panel{padding:12px}.card{width:150px;padding:8px}.card .ds{min-height:40px}.skb{width:58px;height:58px}#sk0{right:calc(max(18px,env(safe-area-inset-right)) + 70px)}}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud">
+  <div class="skb" id="sk0"><div class="cdv"></div><div class="cdt"></div><div class="kl">戰吼 Q</div></div>
+  <div class="skb" id="sk1"><div class="cdv"></div><div class="cdt"></div><div class="kl">流星 E</div></div>
+  <button class="btn dim" id="menuBtn">選單</button>
+</div>
+<div id="toast"></div>
+
+<div class="scr" id="sLoad"><div class="panel serif" style="text-align:center;max-width:360px"><h2>銀月軍團</h2><p class="sub">載入戰場中…</p><div class="bar"><i id="loadBar" style="width:0"></div></div></div></div>
+<div class="scr" id="sLobby"><div class="panel" id="lobbyP"></div></div>
+<div class="scr" id="sPick"><div class="panel" style="max-width:600px;text-align:center"><h2 id="pickT">寶箱開啟</h2><p class="sub" id="pickS">選一個符文（本局有效，同符文可疊到 3 級）</p><div class="cards" id="pickC"></div></div></div>
+<div class="scr" id="sEnd"><div class="panel" style="text-align:center;max-width:420px" id="endP"></div></div>
+<div class="scr" id="sRes"><div class="panel" style="max-width:440px" id="resP"></div></div>
+<div class="scr" id="sGear"><div class="panel" id="gearP"></div></div>
+<div class="scr" id="sBase"><div class="panel" id="baseP"></div></div>
+<div class="scr" id="sChest"><div class="panel" style="text-align:center;max-width:460px" id="chestP"></div></div>
+<div class="scr" id="sMenu"><div class="panel" style="text-align:center;max-width:320px"><h2>暫停</h2><div style="display:grid;gap:10px;margin-top:14px"><button class="btn" id="mResume">繼續戰鬥</button><button class="btn dim" id="mQuit">放棄本局（以目前名次結算）</button></div></div></div>
+<script src="legion.js?v=1"></script>
+</body>
+</html>
