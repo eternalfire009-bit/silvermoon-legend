@@ -7,7 +7,7 @@ const ART_BASE = '../assets/art-preview/';
 const Q = new URLSearchParams(location.search);
 const AUTO = Q.get('auto') === '1', DEBUG = Q.get('debug') === '1';
 let SPEED = +(Q.get('speed') || 1) || 1;
-const SAVE_KEY = 'proto-d-save-v1';
+const SAVE_KEY = 'proto-d-save-v2', OLD_KEY = 'proto-d-save-v1';
 let seed = ((+Q.get('seed')) || (Date.now() ^ (Math.random() * 1e9))) >>> 0;
 function rand() { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }
 const rr = (a, b) => a + (b - a) * rand(), ri = (a, b) => Math.floor(rr(a, b + 1)), pick = a => a[Math.floor(rand() * a.length)];
@@ -17,7 +17,9 @@ const fmt = n => Math.round(n).toLocaleString('en-US');
 const mmss = t => { t = Math.max(0, Math.floor(t)); return String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0'); };
 
 // ================= 場地（邏輯座標，直式）=================
-const FW = 540, FH = 960, WL = 18, WR = 522, TOP = 92, LINE = 830, HERO_Y = 884, BOTTOM = 938;
+// 寬螢幕（桌機）用 10 欄、較寬的場地；手機用 8 欄。進入頁面時決定一次。
+const WIDE = Q.get('wide') ? Q.get('wide') === '1' : (innerWidth / Math.max(1, innerHeight) > 0.8);
+const COLS = WIDE ? 10 : 8, WL = 18, FW = WL * 2 + COLS * 63, FH = 960, WR = FW - WL, TOP = 110, LINE = 830, HERO_Y = 884, BOTTOM = 938;
 
 // ================= 美術 =================
 const IMG = {}, IMG_OK = {};
@@ -169,8 +171,8 @@ const ET = {
   wyvern: { n: '霜翼龍', spr: 'm23', hp: 56, r: 30, h: 70 },
   bluedrake: { n: '蒼龍', spr: 'm58', hp: 64, r: 30, h: 70 },
   serpent: { n: '深淵海蛇', spr: 'm42', hp: 1800, r: 64, h: 150, boss: 1 },
-  colossus: { n: '寒冰巨像', spr: 'm57', hp: 2500, r: 62, h: 168, boss: 2 },
-  dragon: { n: '炎魔龍王', spr: 'm43', hp: 4800, r: 74, h: 196, boss: 3 },
+  colossus: { n: '寒冰巨像', spr: 'm57', hp: 2200, r: 62, h: 168, boss: 2 },
+  dragon: { n: '炎魔龍王', spr: 'm43', hp: 4400, r: 74, h: 196, boss: 3 },
 };
 const ELITE_AB = { shield: '護盾', split: '分裂', spawn: '召喚' };
 const STAGES = [
@@ -179,9 +181,9 @@ const STAGES = [
   { pool: ['demon', 'garg', 'ghoul', 'drake', 'wolf'], elite: 'bluedrake', eab: 'spawn', boss: 'dragon', speed: 26 },
 ];
 const WAVES = [{ rows: 3, dens: 0.6 }, { rows: 4, dens: 0.7 }, { rows: 4, dens: 0.76, elites: 1 }, { rows: 5, dens: 0.82, elites: 1 }, { rows: 2, dens: 0.5, boss: 1 }];
-const COLS = 8, CELL = (WR - WL) / COLS, ROWGAP = 62;
+const CELL = (WR - WL) / COLS, ROWGAP = 62;
 const colX = c => WL + CELL / 2 + c * CELL;
-const hpMul = gw => 1 + 0.4 * gw + 0.04 * gw * gw;
+const hpMul = gw => 1 + 0.38 * gw + 0.034 * gw * gw;
 
 // ================= 局內升級 =================
 const GEN = [
@@ -196,70 +198,112 @@ const GEN = [
 const GEN_BY = {}; GEN.forEach(g => GEN_BY[g.id] = g);
 const xpNeed = l => 6 + 5 * l;
 
-// ================= 裝備（跨局保留，可用金幣強化）=================
+// ================= 強化符文（跨局保留，可用金幣強化）=================
 const RAR = [{ n: '普通', c: '#d8d8d8', f: 'frame_white', m: 1 }, { n: '優良', c: '#5fe08a', f: 'frame_green', m: 1.6 }, { n: '稀有', c: '#5aa8ff', f: 'frame_blue', m: 2.4 }, { n: '史詩', c: '#c07aff', f: 'frame_purple', m: 3.5 }, { n: '傳說', c: '#ffc23a', f: 'frame_gold', m: 5 }];
-const SLOTS = { weapon: '武器', armor: '護甲', acc: '飾品' };
-const WEAPON_N = { fire: '烈焰權杖', ice: '寒霜法杖', bolt: '雷鳴戰弓', pierce: '穿星長弓', split: '翡翠彈弓', bomb: '爆裂手套', poison: '毒牙匕首', vamp: '血月鐮刀', heavy: '巨岩戰錘' };
-const ARMOR_N = ['皮革護甲', '鎖子甲', '秘銀胸甲', '龍鱗鎧', '聖光戰甲'], ARMOR_IC = ['sk1', 'sk24', 'sk35', 'sk3', 'sk5'];
-const ACC = { balls: { n: '彈珠護符', ic: 'sk29' }, crit: { n: '鷹眼戒指', ic: 'sk23' }, gold: { n: '貪婪金幣', ic: 'sk36' }, rate: { n: '疾風羽飾', ic: 'sk18' } };
+// 四大類，每類 3 種符文：顏色與圖示一眼可辨
+const CATS = [
+  { id: 'atk', n: '攻擊', c: '#ff6a5a', d: '讓彈珠打得更痛、更快' },
+  { id: 'ball', n: '彈珠', c: '#4fb8ff', d: '增加彈珠數量、速度或開局特殊彈' },
+  { id: 'def', n: '防禦', c: '#5fe08a', d: '增加生命、減傷、回血' },
+  { id: 'spec', n: '特殊', c: '#d08aff', d: '金幣、經驗、寶箱運氣' },
+];
+const CAT_BY = {}; CATS.forEach(c => CAT_BY[c.id] = c);
+const M2 = (m, L, a, b) => m * (1 + b * L) * a;
+const RUNES = {
+  dmg: { cat: 'atk', n: '力量', ic: 'sk15', v: (m, L) => Math.round(M2(m, L, 8, 0.22)), t: v => `彈珠傷害 +${v}%` },
+  crit: { cat: 'atk', n: '會心', ic: 'sk23', v: (m, L) => Math.round(M2(m, L, 4, 0.15)), t: v => `暴擊率 +${v}%` },
+  rate: { cat: 'atk', n: '連發', ic: 'sk10', v: (m, L) => Math.round(M2(m, L, 8, 0.15)), t: v => `發射速度 +${v}%` },
+  balls: { cat: 'ball', n: '彈匣', ic: 'sk29', v: (m, L) => clamp(Math.round(M2(m, L, 0.6, 0.15)), 1, 6), t: v => `開局普通彈珠 +${v}` },
+  spd: { cat: 'ball', n: '疾風', ic: 'sk18', v: (m, L) => Math.round(M2(m, L, 3, 0.15)), t: v => `彈珠速度 +${v}%` },
+  start: { cat: 'ball', n: '', ic: null, v: (m, L, it) => it.r >= 3 ? 2 : 1, t: (v, it) => `開局自帶「${BALLS[it.ball].n}」${v > 1 ? ' Lv2' : ''}` },
+  hp: { cat: 'def', n: '堅韌', ic: 'sk24', v: (m, L) => Math.round(M2(m, L, 14, 0.2)), t: v => `最大生命 +${v}` },
+  red: { cat: 'def', n: '護體', ic: 'sk35', v: (m, L) => Math.min(40, Math.round(M2(m, L, 4, 0.1))), t: v => `受到的傷害 −${v}%` },
+  regen: { cat: 'def', n: '回春', ic: 'sk13', v: (m, L) => Math.round(M2(m, L, 3, 0.15)), t: v => `每清完一波回復 ${v} 生命` },
+  gold: { cat: 'spec', n: '貪婪', ic: 'sk36', v: (m, L) => Math.round(M2(m, L, 10, 0.25)), t: v => `金幣獲得 +${v}%` },
+  xp: { cat: 'spec', n: '智慧', ic: 'sk40', v: (m, L) => Math.round(M2(m, L, 8, 0.2)), t: v => `經驗獲得 +${v}%（更快升級）` },
+  luck: { cat: 'spec', n: '幸運', ic: 'sk31', v: (m, L) => Math.round(M2(m, L, 4, 0.15)), t: v => `寶箱品質提升機率 +${v}%` },
+};
+const RUNE_KEYS = Object.keys(RUNES);
+const CAPS = { balls: 8, spd: 40, red: 50, rate: 80, crit: 40, luck: 60 };
 const MAXLV = 10;
-function gearStats(it) {
-  const m = RAR[it.r].m, L = it.lv;
-  if (it.s === 'weapon') return { dmg: Math.round(6 * m * (1 + 0.2 * L)), ball: it.ball, ballLv: it.r >= 3 ? 2 : 1 };
-  if (it.s === 'armor') return { hp: Math.round(10 * m * (1 + 0.2 * L)), red: Math.min(40, Math.round(3 * m * (1 + 0.1 * L))) };
-  const k = it.k; if (k === 'balls') return { balls: Math.min(6, Math.max(1, Math.round(m * 0.6 * (1 + 0.15 * L)))) }; if (k === 'crit') return { crit: Math.round(3 * m * (1 + 0.15 * L)) };
-  if (k === 'gold') return { gold: Math.round(10 * m * (1 + 0.25 * L)) }; return { rate: Math.round(6 * m * (1 + 0.15 * L)) };
-}
-function gearLines(it) {
-  const s = gearStats(it), o = [];
-  if (s.dmg) o.push(`彈珠傷害 +${s.dmg}%`); if (s.ball) o.push(`開局帶 ${BALLS[s.ball].n}${s.ballLv > 1 ? ' Lv2' : ''}`);
-  if (s.hp) o.push(`最大生命 +${s.hp}`); if (s.red) o.push(`受到傷害 -${s.red}%`);
-  if (s.balls) o.push(`開局普通彈珠 +${s.balls}`); if (s.crit) o.push(`暴擊率 +${s.crit}%`); if (s.gold) o.push(`金幣獲得 +${s.gold}%`); if (s.rate) o.push(`發射速度 +${s.rate}%`);
-  return o;
-}
-const gearName = it => it.s === 'weapon' ? WEAPON_N[it.ball] : it.s === 'armor' ? ARMOR_N[it.r] : ACC[it.k].n;
-const gearIcon = it => it.s === 'weapon' ? BALLS[it.ball].ic : it.s === 'armor' ? ARMOR_IC[it.r] : ACC[it.k].ic;
-const upCost = it => Math.round(25 * (it.lv + 1) * (1 + 0.5 * it.r));
+const runeVal = it => RUNES[it.k].v(RAR[it.r].m, it.lv, it);
+const runeLine = it => RUNES[it.k].t(runeVal(it), it);
+const runeName = it => it.k === 'start' ? BALLS[it.ball].n.replace(/彈$/, '') + '符文' : RUNES[it.k].n + '符文';
+const runeIconKey = it => it.k === 'start' ? BALLS[it.ball].ic : RUNES[it.k].ic;
+const runeCat = it => CAT_BY[RUNES[it.k].cat];
+const upCost = it => Math.round(20 * (it.lv + 1) * (1 + 0.5 * it.r));
 const salvage = it => Math.round(15 * (1 + it.r) * (1 + 0.5 * it.lv));
-const gearPower = it => { const s = gearStats(it); return (s.dmg || 0) * 1.2 + (s.hp || 0) * 0.6 + (s.red || 0) * 1.5 + (s.balls || 0) * 14 + (s.crit || 0) * 1.6 + (s.gold || 0) * 0.5 + (s.rate || 0) * 0.9 + (it.r >= 3 ? 10 : 0); };
+const RW = { dmg: 1.2, crit: 1.6, rate: 0.9, balls: 14, spd: 1, start: 0, hp: 0.6, red: 1.5, regen: 1.5, gold: 0.12, xp: 0.25, luck: 0.15 };
+const runePower = it => runeVal(it) * RW[it.k] + (it.k === 'start' ? 12 + it.r * 6 + it.lv * 2 : 0);
+// 開放的符文槽：起始 3 格，用金幣解鎖到 6 格
+const SLOT_MIN = 3, SLOT_MAX = 6, SLOT_COST = { 3: 250, 4: 600, 5: 1400 };
+// 從第 N 關出征：給「出征補給」＝免費的升級選擇次數（約等於正常打到該關的進度）
+const PACK = [0, 5, 10];
 const CHEST = [{ n: '木製寶箱', odds: [60, 30, 9, 1, 0], fl: 'sepia(.6) saturate(.7) brightness(.95)' }, { n: '白銀寶箱', odds: [10, 45, 35, 9, 1], fl: 'grayscale(1) brightness(1.35) contrast(1.05)' }, { n: '黃金寶箱', odds: [0, 15, 45, 30, 10], fl: 'saturate(1.4) brightness(1.15) drop-shadow(0 0 10px rgba(255,200,60,.9))' }];
-function rollGear(tier) {
+function rollRune(tier) {
   const odds = CHEST[tier].odds; let t = 0; for (const o of odds) t += o; let x = Math.random() * t, r = 0; for (; r < 4; r++) { x -= odds[r]; if (x < 0) break; }
-  const sl = ['weapon', 'armor', 'acc'][Math.floor(Math.random() * 3)];
-  const it = { id: SAVE.nid++, s: sl, r, lv: 0 };
-  if (sl === 'weapon') it.ball = SPECIALS[Math.floor(Math.random() * SPECIALS.length)];
-  if (sl === 'acc') it.k = ['balls', 'crit', 'gold', 'rate'][Math.floor(Math.random() * 4)];
+  const k = RUNE_KEYS[Math.floor(Math.random() * RUNE_KEYS.length)];
+  const it = { id: SAVE.nid++, k, r, lv: 0 };
+  if (k === 'start') it.ball = SPECIALS[Math.floor(Math.random() * SPECIALS.length)];
   return it;
 }
 
-// ================= 存檔 =================
-const defSave = () => ({ v: 1, gold: 0, inv: [], eq: { weapon: null, armor: null, acc: null }, nid: 1, best: { stage: 0, wave: 0 }, runs: 0, wins: 0, mute: false, auto: false });
+// ================= 存檔（v2；自動沿用 v1 的金幣與紀錄，舊裝備轉成符文）=================
+const defSave = () => ({ v: 2, gold: 0, runes: [], eq: [], slots: SLOT_MIN, nid: 1, unlocked: 1, next: 0, lastFail: -1, best: { stage: 0, wave: 0 }, runs: 0, wins: 0, mute: false, auto: false, migrated: false });
 let SAVE = defSave();
-function loadSave() { try { const s = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null'); if (s && s.v === 1) { const d = defSave(); SAVE = Object.assign(d, s); SAVE.eq = Object.assign(d.eq, s.eq || {}); SAVE.best = Object.assign(d.best, s.best || {}); if (!Array.isArray(SAVE.inv)) SAVE.inv = []; } } catch (e) { SAVE = defSave(); } }
+function migrateV1(o) {
+  const s = defSave(); s.gold = o.gold | 0; s.runs = o.runs | 0; s.wins = o.wins | 0; s.mute = !!o.mute; s.auto = !!o.auto; s.nid = o.nid | 0 || 1; s.best = Object.assign(s.best, o.best || {}); s.migrated = true;
+  for (const it of (o.inv || [])) { const r = clamp(it.r | 0, 0, 4), lv = clamp(it.lv | 0, 0, 10); let k = null, ball;
+    if (it.s === 'weapon') { k = 'start'; ball = SPECIALS.includes(it.ball) ? it.ball : 'fire'; } else if (it.s === 'armor') k = 'hp'; else k = { balls: 'balls', crit: 'crit', gold: 'gold', rate: 'rate' }[it.k] || 'dmg';
+    const n = { id: it.id, k, r, lv }; if (ball) n.ball = ball; s.runes.push(n); }
+  const eqIds = Object.values(o.eq || {}).filter(id => s.runes.some(x => x.id === id)); s.eq = eqIds.slice(0, SLOT_MIN);
+  for (const r of s.runes) s.nid = Math.max(s.nid, r.id + 1);
+  s.unlocked = o.best && o.best.won ? 3 : clamp((o.best ? o.best.stage : 0) + 1, 1, 3); s.next = s.unlocked - 1; return s;
+}
+function loadSave() {
+  try {
+    const raw = localStorage.getItem(SAVE_KEY);
+    if (raw) { const s = JSON.parse(raw); if (s && s.v === 2) { const d = defSave(); SAVE = Object.assign(d, s); SAVE.best = Object.assign(d.best, s.best || {}); if (!Array.isArray(SAVE.runes)) SAVE.runes = []; if (!Array.isArray(SAVE.eq)) SAVE.eq = []; SAVE.slots = clamp(SAVE.slots | 0 || SLOT_MIN, SLOT_MIN, SLOT_MAX); SAVE.unlocked = clamp(SAVE.unlocked | 0 || 1, 1, 3); SAVE.next = clamp(SAVE.next | 0, 0, SAVE.unlocked - 1); SAVE.eq = SAVE.eq.filter(id => SAVE.runes.some(r => r.id === id)).slice(0, SAVE.slots); return; } }
+    const old = localStorage.getItem(OLD_KEY); if (old) { const o = JSON.parse(old); if (o && o.v === 1) { SAVE = migrateV1(o); writeSave(); return; } }
+  } catch (e) { }
+  SAVE = defSave();
+}
 function writeSave() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(SAVE)); } catch (e) { } }
-const itemById = id => SAVE.inv.find(i => i.id === id) || null;
-function equipStats() { const o = { dmg: 0, hp: 0, red: 0, balls: 0, crit: 0, gold: 0, rate: 0, ball: null, ballLv: 1 }; for (const sl in SAVE.eq) { const it = itemById(SAVE.eq[sl]); if (!it) continue; const s = gearStats(it); for (const k in s) if (typeof s[k] === 'number' && k !== 'ballLv') o[k] += s[k]; if (s.ball) { o.ball = s.ball; o.ballLv = s.ballLv; } } return o; }
+const runeById = id => SAVE.runes.find(i => i.id === id) || null;
+const isEq = it => SAVE.eq.includes(it.id);
+function equipStats() {
+  const o = { dmg: 0, hp: 0, red: 0, balls: 0, crit: 0, gold: 0, rate: 0, spd: 0, regen: 0, xp: 0, luck: 0, balls0: [], };
+  const sb = {};
+  for (const id of SAVE.eq) { const it = runeById(id); if (!it) continue; if (it.k === 'start') { const lv = runeVal(it); sb[it.ball] = Math.max(sb[it.ball] || 0, lv); } else o[it.k] += runeVal(it); }
+  for (const k in CAPS) o[k] = Math.min(CAPS[k], o[k]);
+  o.start = sb; return o;
+}
 
 // ================= 戰鬥狀態 =================
 let G = null;
 const HX = FW / 2;
-function newRun() {
-  const eq = equipStats();
+const liveBalls = () => G.B.some(b => !b.dead && !b.mini);
+const waveHeal = () => G.gen.regen * 8 + G.eq.regen;
+function newRun(stage0) {
+  const eq = equipStats(); stage0 = clamp(stage0 | 0, 0, 2);
   G = { mode: 'run', t: 0, stage: 0, wave: -1, rowsLeft: 0, rowT: 0, waveT: 0, waveSpawned: 0, E: [], B: [], P: [], T: [], FB: [], FX: [], hand: [], lv: {}, fused: {}, gen: {}, eq,
     nBasic: 4 + eq.balls, hp: 100 + eq.hp, mhp: 100 + eq.hp, xp: 0, lvl: 1, need: xpNeed(1), pend: 0, aim: -Math.PI / 2, aiming: false, volley: false, fireT: 0, auto: !!SAVE.auto,
     combo: 0, comboT: 0, maxCombo: 0, kills: 0, gold: 0, chests: [], shake: 0, flash: 0, flashCol: '#fff', slow: 0, banner: null, clearT: 0, over: false, won: false, overT: 0, ended: false,
-    paused: false, eid: 1, heroAnim: 0, heroCast: 0, heroHurt: 0, botAimT: 0, dmgDealt: 0, bossTimer: 0, stageReached: 1, fusions: [], shots: 0, sim: false };
+    paused: false, eid: 1, heroAnim: 0, heroCast: 0, heroHurt: 0, botAimT: 0, dmgDealt: 0, bossTimer: 0, stageReached: 1, fusions: [], shots: 0, sim: false, startStage: stage0, cleared: -1, pack: PACK[stage0], packDone: 0 };
   for (const t of SPECIALS) G.lv[t] = 0; for (const g of GEN) G.gen[g.id] = 0;
   for (let i = 0; i < G.nBasic; i++) G.hand.push('basic');
-  if (eq.ball) { G.lv[eq.ball] = eq.ballLv; G.hand.unshift(eq.ball); }
-  recalc(); startStage(0); return G;
+  for (const t in eq.start) { G.lv[t] = eq.start[t]; G.hand.unshift(t); }
+  G.pend = G.pack; G.lvl += G.pack; G.need = xpNeed(G.lvl);
+  recalc(); startStage(stage0); return G;
 }
+const SGOLD = [1, 1.5, 2.2];
 function recalc() {
   const g = G.gen, eq = G.eq;
-  G.s = { dmg: 1 + 0.15 * g.dmg + eq.dmg / 100, crit: 0.05 + 0.08 * g.crit + eq.crit / 100, interval: 0.085 / (1 + 0.2 * g.rate) / (1 + eq.rate / 100), speed: 700 * (1 + 0.12 * g.spd), red: eq.red / 100, goldMul: 1 + eq.gold / 100 };
+  G.s = { dmg: 1 + 0.15 * g.dmg + eq.dmg / 100, crit: 0.05 + 0.08 * g.crit + eq.crit / 100, interval: 0.085 / (1 + 0.2 * g.rate) / (1 + eq.rate / 100), speed: 700 * (FW / 540) * (1 + 0.12 * g.spd) * (1 + eq.spd / 100), red: eq.red / 100, goldMul: (1 + eq.gold / 100) * SGOLD[G.stage], xpMul: 1 + eq.xp / 100 };
 }
-function startStage(n) { G.stage = n; G.wave = -1; G.stageReached = n + 1; banner(`第 ${n + 1} 關　${STAGE_ART[n].name}`, n === 2 ? '最終關卡：擊敗炎魔龍王' : '擊破五波敵人與關卡首領', STAGE_ART[n].glow); startWave(); }
+function startStage(n) { G.stage = n; recalc(); G.wave = -1; G.stageReached = n + 1; banner(`第 ${n + 1} 關　${STAGE_ART[n].name}`, n === 2 ? '最終關卡：擊敗炎魔龍王' : '擊破五波敵人與關卡首領', STAGE_ART[n].glow); startWave(); }
 function startWave() {
+  if (G.wave >= 0 && G.wave < 4) { const wb = Math.round((8 + 5 * G.stage) * G.s.goldMul); G.gold += wb; text(FW / 2, TOP + 66, `清波獎勵 +${wb}`, '#ffd24a', 15, 1.2, true); }
   G.wave++; (G.marks || (G.marks = [])).push(Math.round(G.t)); const W = WAVES[G.wave]; G.rowsLeft = W.rows; G.rowT = 0.5; G.waveT = 0; G.waveSpawned = 0; G.eliteLeft = W.elites ? (W.elites + (G.wave === 3 && G.stage > 0 ? 1 : 0)) : 0;
   if (W.boss) { spawnBoss(); } else if (G.wave > 0) text(FW / 2, TOP + 40, `第 ${G.wave + 1} 波`, '#e8f6ff', 26, 1.2, true);
 }
@@ -277,10 +321,10 @@ function spawnEnemy(type, x, y, o) {
 }
 function spawnRow() {
   const st = STAGES[G.stage], W = WAVES[G.wave]; const y = TOP - 46; let n = 0;
-  const eliteCols = []; if (G.eliteLeft > 0 && G.rowsLeft === W.rows - 1) { for (let i = 0; i < G.eliteLeft; i++) eliteCols.push(i === 0 ? 3 + (rand() < 0.5 ? 0 : 1) : (rand() < 0.5 ? 1 : 6)); G.eliteLeft = 0; }
+  const eliteCols = []; if (G.eliteLeft > 0 && G.rowsLeft === W.rows - 1) { for (let i = 0; i < G.eliteLeft; i++) eliteCols.push(i === 0 ? (COLS >> 1) - 1 + (rand() < 0.5 ? 0 : 1) : (rand() < 0.5 ? 1 : COLS - 2)); G.eliteLeft = 0; }
   for (let c = 0; c < COLS; c++) {
     if (eliteCols.includes(c)) { const ab = G.stage === 2 && rand() < 0.5 ? pick(['shield', 'split', 'spawn']) : st.eab; spawnEnemy(st.elite, colX(c), y, { elite: 1, ab }); n++; continue; }
-    if (rand() < W.dens + G.stage * 0.04) { spawnEnemy(pick(st.pool), colX(c) + rr(-4, 4), y + rr(-4, 4)); n++; }
+    if (rand() < (W.dens + G.stage * 0.04) * 8 / COLS) { spawnEnemy(pick(st.pool), colX(c) + rr(-4, 4), y + rr(-4, 4)); n++; }
   }
   if (n === 0) spawnEnemy(pick(st.pool), colX(ri(0, 7)), y);
   G.waveSpawned += n;
@@ -311,7 +355,7 @@ function updBalls(dt) {
   const s = G.s;
   for (const b of G.B) {
     if (b.dead) continue;
-    if (b.ret) { const dx = HX - b.x, dy = HERO_Y - 20 - b.y, d = hyp(dx, dy); if (d < 30) { b.dead = true; if (!b.gone) G.hand.push(b.t); } else { const v = 1500 * dt; b.x += dx / d * Math.min(d, v); b.y += dy / d * Math.min(d, v); } continue; }
+    if (b.ret) { const dx = HX - b.x, dy = HERO_Y - 20 - b.y, d = hyp(dx, dy); if (d < 30) { b.dead = true; if (!b.gone) G.hand.push(b.t); G.combo = 0; G.comboT = 0; } else { const v = 1500 * dt; b.x += dx / d * Math.min(d, v); b.y += dy / d * Math.min(d, v); } continue; }
     b.life += dt; if (b.cd > 0) b.cd -= dt; if (b.ttl !== undefined) { b.ttl -= dt; if (b.ttl <= 0) { b.dead = true; continue; } }
     const ghost = b.life > 22; if (ghost && b.vy < 0) b.vy = Math.abs(b.vy);
     // 球速跟著升級即時變化
@@ -344,7 +388,7 @@ function updBalls(dt) {
 }
 
 // ================= 傷害 =================
-function ballDmg(mul) { const c = rand() < G.s.crit; return [10 * G.s.dmg * mul * (1 + Math.min(0.25, G.combo * 0.0025)) * (c ? 2 : 1), c]; }
+function ballDmg(mul) { const c = rand() < G.s.crit; return [10 * G.s.dmg * mul * (1 + Math.min(0.25, G.combo * 0.015)) * (c ? 2 : 1), c]; }
 function dealDmg(e, d, crit, col, quiet) {
   if (e.dead) return; d *= 1 - e.armor;
   if (e.sh > 0) { const a = Math.min(e.sh, d); e.sh -= a; d -= a; e.shT = 0; if (e.sh <= 0) { part(e.x, e.y, 14, '#9fd8ff', 200, 0.5, 3); text(e.x, e.y - e.r - 10, '護盾破碎', '#9fd8ff', 16, 0.8); sfx('boom'); } else sfx('shield'); if (d <= 0) { e.flash = 0.06; return; } }
@@ -395,8 +439,8 @@ function hitEnemy(b, e) {
 function heal(n) { if (G.over) return; G.hp = Math.min(G.mhp, G.hp + n); }
 function killEnemy(e) {
   if (e.dead) return; e.dead = true; G.kills++;
-  const gold = Math.round((e.boss ? 40 : e.elite ? 8 : 1) * G.s.goldMul * (e.mini ? 0.5 : 1)) || (rand() < 0.5 ? 1 : 0); G.gold += gold;
-  G.xp += e.boss ? 25 : e.elite ? 6 : e.mini ? 0.5 : 1;
+  const gold = Math.round((e.boss ? 70 : e.elite ? 14 : 1) * G.s.goldMul * (e.mini ? 0.5 : 1)) || (rand() < 0.5 ? 1 : 0); G.gold += gold;
+  G.xp += (e.boss ? 25 : e.elite ? 6 : e.mini ? 0.5 : 1) * G.s.xpMul;
   part(e.x, e.y, e.boss ? 40 : e.elite ? 18 : 8, e.boss ? '#ffd27a' : '#ffcf8a', e.boss ? 320 : 180, 0.6, e.boss ? 6 : 3.5);
   fx({ k: 'pop', x: e.x, y: e.y, r: e.r * 1.6, t: 0, dur: 0.3 });
   if (gold > 0 && G.FX.length < 100) fx({ k: 'coin', x: e.x, y: e.y, t: 0, dur: 0.7, n: gold });
@@ -404,15 +448,15 @@ function killEnemy(e) {
   if (e.split) for (const dx of [-14, 14]) { const m = spawnEnemy(e.t, e.x + dx, e.y, { mini: 1 }); m.split = 0; }
   if (e.ab === 'split') for (const dx of [-22, 22]) { const m = spawnEnemy(e.t, clamp(e.x + dx, WL + 20, WR - 20), e.y, {}); m.mhp = m.hp = e.mhp * 0.4; m.r = e.r * 0.85; m.h = e.h * 0.85; }
   if (e.plague && e.pois > 0) for (const o of G.E) if (!o.dead && o !== e && hyp(o.x - e.x, o.y - e.y) < 95) { o.pois = Math.min(20, o.pois + Math.ceil(e.pois / 2)); o.pst = 4; o.pdmg = Math.max(o.pdmg, e.pdmg); o.plague = 1; }
-  if (e.elite) { G.chests.push(0); text(e.x, e.y - 30, '獲得寶箱！', '#ffd27a', 22, 1.2, true); fx({ k: 'chest', x: e.x, y: e.y, t: 0, dur: 1.2 }); sfx('chest'); }
+  if (e.elite) { G.chests.push(G.stage === 2 ? 1 : 0); text(e.x, e.y - 30, '獲得寶箱！', '#ffd27a', 22, 1.2, true); fx({ k: 'chest', x: e.x, y: e.y, t: 0, dur: 1.2 }); sfx('chest'); }
   if (e.boss) bossDown(e);
 }
 function bossDown(e) {
   G.boss = null; G.slow = 1.2; G.flash = 0.5; G.flashCol = '#fff2c0'; G.shake = 16; sfx('clear');
   for (const o of G.E) if (!o.dead && o !== e) { o.dead = true; part(o.x, o.y, 6, '#ffd27a', 160, 0.5, 3); }
-  G.FB.length = 0; G.chests.push(G.stage === 2 ? 2 : 1);
-  const bonus = Math.round([30, 60, 100][G.stage] * G.s.goldMul); G.gold += bonus;
-  if (G.stage === 2) { G.won = true; G.overT = 0; banner('勝利！', '炎魔龍王倒下了', '#ffe9a0'); G.gold += Math.round(150 * G.s.goldMul); return; }
+  G.FB.length = 0; G.chests.push(G.stage === 2 ? 2 : 1); G.cleared = Math.max(G.cleared, G.stage);
+  const bonus = Math.round([50, 100, 160][G.stage] * G.s.goldMul); G.gold += bonus;
+  if (G.stage === 2) { G.won = true; G.overT = 0; banner('勝利！', '炎魔龍王倒下了', '#ffe9a0'); G.gold += Math.round(250 * G.s.goldMul); return; }
   banner(`第 ${G.stage + 1} 關 突破！`, `獲得 ${CHEST[1].n}、金幣 +${bonus}，生命回復 30%`, '#ffe9a0'); heal(G.mhp * 0.3); G.clearT = 3.6;
 }
 function hurt(d, x) {
@@ -433,7 +477,7 @@ function bossAI(e, dt) {
   }
   if (e.boss === 3) {
     if (e.bt <= 0) { e.bt = enr ? 2.6 : 3.6; const n = enr ? 5 : 3; for (let i = 0; i < n; i++) { const tx = HX + (i - (n - 1) / 2) * 90 + rr(-20, 20), ang = Math.atan2(LINE - e.y, tx - e.x); G.FB.push({ x: e.x, y: e.y + 30, vx: Math.cos(ang) * 105, vy: Math.sin(ang) * 105, r: 15, t: 0 }); } e.cast = 0.5; }
-    if (e.bt2 <= 0) { e.bt2 = enr ? 7 : 9.5; for (const c of [1, 3, 4, 6]) spawnEnemy(pick(['demon', 'drake', 'garg']), colX(c), TOP - 40); text(e.x, e.y - e.r, '召喚部下！', '#ff9a6a', 20, 0.9, true); }
+    if (e.bt2 <= 0) { e.bt2 = enr ? 7 : 9.5; for (const c of [1, 3, COLS - 4, COLS - 2]) spawnEnemy(pick(['demon', 'drake', 'garg']), colX(c), TOP - 40); text(e.x, e.y - e.r, '召喚部下！', '#ff9a6a', 20, 0.9, true); }
   }
 }
 function updEnemies(dt) {
@@ -465,12 +509,12 @@ function updEnemies(dt) {
 }
 function updWaves(dt) {
   if (G.won || G.over) return;
-  if (G.clearT > 0) { G.clearT -= dt; if (G.clearT <= 0) { if (G.gen.regen) heal(G.gen.regen * 8); startStage(G.stage + 1); } return; }
+  if (G.clearT > 0) { G.clearT -= dt; if (G.clearT <= 0) { if (waveHeal() > 0) heal(waveHeal()); startStage(G.stage + 1); } return; }
   const W = WAVES[G.wave]; G.waveT += dt;
   if (G.rowsLeft > 0) { G.rowT -= dt; if (G.rowT <= 0) { spawnRow(); G.rowsLeft--; G.rowT = ROWGAP / STAGES[G.stage].speed; } return; }
   if (W.boss) return;
   const alive = G.E.reduce((n, e) => n + (e.dead ? 0 : 1), 0);
-  if (alive <= Math.max(2, G.waveSpawned * 0.25) || G.waveT > 34 + W.rows * 4) { if (G.gen.regen) heal(G.gen.regen * 8); startWave(); }
+  if (alive <= Math.max(2, G.waveSpawned * 0.25) || G.waveT > 34 + W.rows * 4) { if (waveHeal() > 0) heal(waveHeal()); startWave(); }
 }
 
 // ================= 發射與瞄準 =================
@@ -563,7 +607,8 @@ function render() {
   // 瞄準線
   const showAim = !g.over && !g.won && g.hand.length > 0 && (g.aiming || (!g.auto && !g.bot && !g.volley));
   if (showAim) { tracePath(g.aim, g.aiming ? 1100 : 300, g.aiming ? 2 : 0, false, PATH); ctx.strokeStyle = g.aiming ? 'rgba(255,240,190,0.85)' : 'rgba(255,240,190,0.35)'; ctx.lineWidth = 3; ctx.setLineDash([2, 10]); ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(PATH[0], PATH[1]); for (let i = 2; i < PATH.length; i += 2) ctx.lineTo(PATH[i], PATH[i + 1]); ctx.stroke(); ctx.setLineDash([]); ctx.lineCap = 'butt'; }
-  // 敵人
+  // 敵人（從上方 HUD 後面走進場地，不會疊在 HUD 上）
+  ctx.save(); ctx.beginPath(); ctx.rect(0, TOP - 4, FW, FH); ctx.clip();
   for (const e of g.E) {
     if (e.dead) continue; const top = e.y - e.r;
     ctx.globalAlpha = 0.6; ctx.drawImage(SHADOW, e.x - e.r * 1.2, e.y + e.r * 0.55, e.r * 2.4, e.r * 0.8); ctx.globalAlpha = 1;
@@ -575,13 +620,14 @@ function render() {
     if (e.burn > 0) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.35 + 0.15 * Math.sin(g.t * 20 + e.id); ctx.drawImage(GLOWS.fire, e.x - e.r, e.y - e.r, e.r * 2, e.r * 2); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; }
     if (e.pois > 0) { ctx.fillStyle = '#b6ff3a'; for (let i = 0; i < Math.min(4, e.pois); i++) { const a = g.t * 2 + i * 1.6 + e.id; ctx.beginPath(); ctx.arc(e.x + Math.cos(a) * e.r * 0.7, e.y - e.r * 0.2 + Math.sin(a * 1.3) * e.r * 0.4, 2.5, 0, PI2); ctx.fill(); } }
     if (e.sh > 0) { if (!drawUI(ctx, 'fx_magic_barrier_0', e.x, e.y, e.r * 2.7, e.r * 2.7, 0.55 + 0.15 * Math.sin(g.t * 5))) { ctx.strokeStyle = '#9fd8ff'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(e.x, e.y, e.r * 1.25, 0, PI2); ctx.stroke(); } }
-    if (!e.boss) { // 血條＋數字
+    if (!e.boss && e.y - e.r * 0.3 > TOP) { // 血條＋數字（身體進場後才顯示）
       const bw = Math.max(34, e.r * 1.9), by = e.y + e.r + 6; ctx.fillStyle = 'rgba(0,0,0,0.75)'; ctx.fillRect(e.x - bw / 2 - 1, by - 1, bw + 2, 7); ctx.fillStyle = e.elite ? '#ffb040' : '#e8473a'; ctx.fillRect(e.x - bw / 2, by, bw * clamp(e.hp / e.mhp, 0, 1), 5);
       if (e.sh > 0) { ctx.fillStyle = '#9fd8ff'; ctx.fillRect(e.x - bw / 2, by - 3, bw * clamp(e.sh / e.shMax, 0, 1), 2); }
       outText(fmt(Math.max(1, e.hp)), e.x, by + 18, '#ffffff', e.elite ? 14 : 12, 800);
       if (e.elite) outText(`精英・${ELITE_AB[e.ab] || ''}`, e.x, top - 8, '#ffd27a', 12, 700);
     }
   }
+  ctx.restore();
   // 火球
   for (const f of g.FB) { ctx.globalCompositeOperation = 'lighter'; ctx.drawImage(GLOWS.fire, f.x - 34, f.y - 34, 68, 68); ctx.globalCompositeOperation = 'source-over'; ctx.strokeStyle = `rgba(255,80,40,${0.5 + 0.4 * Math.sin(f.t * 12)})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(f.x, f.y, 24, 0, PI2); ctx.stroke(); if (!drawUI(ctx, 'fx_projectile_fireball_' + (Math.floor(f.t * 10) % 4), f.x, f.y, 54, 54)) { ctx.fillStyle = '#ff7a2a'; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, PI2); ctx.fill(); } }
   // 英雄
@@ -620,19 +666,19 @@ function render() {
 }
 function drawHUD(g) {
   // 上方橫條
-  const tg = ctx.createLinearGradient(0, 0, 0, TOP - 8); tg.addColorStop(0, 'rgba(8,20,26,0.95)'); tg.addColorStop(1, 'rgba(14,30,36,0.9)'); ctx.fillStyle = tg; ctx.fillRect(0, 0, FW, TOP - 8);
+  const tg = ctx.createLinearGradient(0, 0, 0, TOP - 8); tg.addColorStop(0, '#08141a'); tg.addColorStop(1, '#0e1e24'); ctx.fillStyle = tg; ctx.fillRect(0, 0, FW, TOP - 8);
   ctx.fillStyle = '#c9a25a'; ctx.fillRect(0, TOP - 10, FW, 2);
   ctx.fillStyle = 'rgba(0,0,0,0.6)'; ctx.fillRect(0, TOP - 8, FW, 8); ctx.fillStyle = '#7fe6c8'; ctx.fillRect(0, TOP - 8, FW * clamp(g.xp / g.need, 0, 1), 8);
   outText(`第 ${g.stage + 1} 關`, 18, 32, '#ffe9a0', 20, 800, 'left', SERIF); outText(g.wave >= 4 ? '首領戰' : `第 ${Math.max(1, g.wave + 1)} / 4 波`, 18, 58, '#cfe8e8', 14, 700, 'left');
   outText(`Lv ${g.lvl}`, 150, 32, '#7fe6c8', 18, 800, 'left'); outText(`擊殺 ${g.kills}`, 150, 58, '#cfe8e8', 14, 700, 'left');
   if (!drawUI(ctx, 'gold_hud', FW - 120, 30, 24, 24)) { ctx.fillStyle = '#ffd24a'; ctx.beginPath(); ctx.arc(FW - 120, 30, 10, 0, PI2); ctx.fill(); }
   outText(fmt(g.gold), FW - 104, 38, '#ffd24a', 20, 800, 'left');
-  if (g.chests.length) { drawUI(ctx, 'icon_mall', FW - 120, 60, 22, 22); outText('×' + g.chests.length, FW - 104, 66, '#ffe9a0', 14, 800, 'left'); }
+  if (g.chests.length) { drawUI(ctx, 'icon_mall', FW - 120, 54, 20, 20); outText('×' + g.chests.length, FW - 104, 60, '#ffe9a0', 14, 800, 'left'); }
   { const b = BTN.pause; ctx.fillStyle = 'rgba(255,255,255,0.08)'; rrect(b.x - b.w / 2, b.y - b.h / 2, b.w, b.h, 8); ctx.fill(); ctx.fillStyle = '#e6c27a'; ctx.fillRect(b.x - 7, b.y - 9, 5, 18); ctx.fillRect(b.x + 2, b.y - 9, 5, 18); }
-  // 首領血條
-  const bo = g.boss; if (bo && !bo.dead) { const w = FW - 80, y = TOP + 8; ctx.fillStyle = 'rgba(0,0,0,0.7)'; ctx.fillRect(40 - 2, y - 2, w + 4, 16); const bg = ctx.createLinearGradient(0, y, 0, y + 12); bg.addColorStop(0, '#ff8a5a'); bg.addColorStop(1, '#a0281a'); ctx.fillStyle = bg; ctx.fillRect(40, y, w * clamp(bo.hp / bo.mhp, 0, 1), 12); if (bo.sh > 0) { ctx.fillStyle = 'rgba(160,220,255,0.9)'; ctx.fillRect(40, y, w * clamp(bo.sh / bo.mhp, 0, 1), 5); } outText(`${bo.n}　${fmt(Math.max(0, bo.hp))}`, FW / 2, y + 30, '#ffe9c0', 15, 800); }
-  // 連擊
-  if (g.combo >= 5) { const c = g.combo, col = c >= 100 ? '#ff6ad0' : c >= 60 ? '#ff8a3a' : c >= 30 ? '#ffd24a' : '#ffffff', pop = 1 + Math.max(0, g.comboT - 1.45) * 2.5; ctx.save(); ctx.translate(FW / 2, TOP + (bo ? 70 : 44)); ctx.scale(pop, pop); outText(`${c} 連擊`, 0, 0, col, c >= 30 ? 30 : 24, 900, 'center', SERIF); ctx.restore(); }
+  // 首領血條（放在上方 HUD 內，不遮住場地）
+  const bo = g.boss; if (bo && !bo.dead) { const w = FW - 80, y = 68, h = 18; ctx.fillStyle = 'rgba(0,0,0,0.75)'; ctx.fillRect(40 - 2, y - 2, w + 4, h + 4); const bg = ctx.createLinearGradient(0, y, 0, y + h); bg.addColorStop(0, '#ff8a5a'); bg.addColorStop(1, '#a0281a'); ctx.fillStyle = bg; ctx.fillRect(40, y, w * clamp(bo.hp / bo.mhp, 0, 1), h); if (bo.sh > 0) { ctx.fillStyle = 'rgba(160,220,255,0.9)'; ctx.fillRect(40, y, w * clamp(bo.sh / bo.mhp, 0, 1), 6); } outText(`${bo.n}　${fmt(Math.max(0, bo.hp))}`, FW / 2, y + 14, '#fff', 13, 800); }
+  // 連擊（彈珠飛回手上就歸零，所以是「這一圈」的連擊）
+  if (g.combo >= 4) { const c = g.combo, col = c >= 40 ? '#ff6ad0' : c >= 25 ? '#ff8a3a' : c >= 12 ? '#ffd24a' : '#ffffff', pop = 1 + Math.max(0, g.comboT - 1.45) * 2.5; ctx.save(); ctx.globalAlpha = 0.85; ctx.translate(FW / 2, LINE - 110); ctx.scale(pop, pop); outText(`${c} 連擊`, 0, 0, col, c >= 12 ? 30 : 24, 900, 'center', SERIF); ctx.restore(); }
   // 下方：生命、自動、手上彈珠
   const hw = 220, hy = BOTTOM + 6; ctx.fillStyle = 'rgba(0,0,0,0.7)'; rrect(HX - hw / 2 - 2, hy - 2, hw + 4, 16, 5); ctx.fill(); const hf = clamp(g.hp / g.mhp, 0, 1); ctx.fillStyle = hf < 0.3 ? '#ff4a4a' : '#4fd88a'; rrect(HX - hw / 2, hy, hw * hf, 12, 4); ctx.fill(); outText(`${Math.ceil(g.hp)} / ${Math.round(g.mhp)}`, HX, hy + 11, '#fff', 12, 800);
   { const b = BTN.auto, on = g.auto; ctx.fillStyle = on ? 'rgba(80,220,180,0.25)' : 'rgba(255,255,255,0.08)'; rrect(b.x - b.w / 2, b.y - b.h / 2, b.w, b.h, 10); ctx.fill(); ctx.strokeStyle = on ? '#7fe6c8' : '#6a5a40'; ctx.lineWidth = 2; ctx.stroke(); outText(on ? '自動 開' : '自動 關', b.x, b.y + 6, on ? '#bff8e8' : '#cfc0a0', 16, 800); }
@@ -664,6 +710,16 @@ function icon(key, size, filter, frame) { // 圖示畫成 dataURL（快取）
   return (icon.c[ck] = c.toDataURL());
 }
 icon.c = {};
+function runeIcon(it, size) {
+  const ck = 'R' + it.k + (it.ball || '') + it.r + '|' + size; if (icon.c[ck]) return icon.c[ck];
+  const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'), cat = runeCat(it);
+  const gr = g.createRadialGradient(size / 2, size * 0.4, 2, size / 2, size / 2, size * 0.6); gr.addColorStop(0, cat.c); gr.addColorStop(1, '#0a1214'); g.fillStyle = gr; g.globalAlpha = 0.85; rrectOn(g, size * 0.1, size * 0.1, size * 0.8, size * 0.8, size * 0.2); g.fill(); g.globalAlpha = 1;
+  if (!drawUI(g, runeIconKey(it), size / 2, size / 2, size * 0.56, size * 0.56)) { g.fillStyle = '#fff'; g.beginPath(); g.arc(size / 2, size / 2, size * 0.2, 0, PI2); g.fill(); }
+  drawUI(g, RAR[it.r].f, size / 2, size / 2, size, size);
+  return (icon.c[ck] = c.toDataURL());
+}
+function rrectOn(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+
 function show(html, cls) { OV.className = 'ov show ' + (cls || ''); OV.innerHTML = html; OV.scrollTop = 0; }
 function hide() { OV.className = 'ov'; OV.innerHTML = ''; }
 
@@ -703,7 +759,7 @@ function openPick() {
   if (g.sim || g.bot && SPEED > 3) return; // 由 bot 處理
   sfx('lvl');
   const cards = PICKS.map((op, i) => { const f = optInfo(op); return `<button class="card ${f.cls}" data-i="${i}"><span class="tag">${f.tag}</span><img src="${icon(f.ic, 72)}" alt=""><b class="ct">${f.t}</b><span class="cd">${f.d}</span><span class="key">${i + 1}</span></button>`; }).join('');
-  show(`<div class="pick"><h2>升級！ <small>Lv ${g.lvl - g.pend + 1}</small></h2><div class="cards">${cards}</div>${handLine()}</div>`, 'dim');
+  show(`<div class="pick"><h2>${g.packDone < g.pack ? `出征補給 <small>${g.packDone + 1} / ${g.pack}</small>` : `升級！ <small>Lv ${g.lvl - g.pend + 1}</small>`}</h2>${g.packDone < g.pack && g.packDone === 0 ? `<p class="packnote">從第 ${g.stage + 1} 關出征：先免費選 ${g.pack} 個強化</p>` : ''}<div class="cards">${cards}</div>${handLine()}</div>`, 'dim');
   OV.querySelectorAll('.card').forEach(b => b.onclick = () => choose(+b.dataset.i));
   if (g.bot) setTimeout(() => { if (G === g && g.pickOpen) choose(botPick(PICKS)); }, 700);
 }
@@ -722,7 +778,7 @@ function choose(i) {
   else if (op.k === 'gen') { g.gen[op.id]++; if (op.id === 'more') { g.nBasic += 2; g.hand.push('basic', 'basic'); } if (op.id === 'hp') { g.mhp += 25; g.hp += 25; } recalc(); }
   else if (op.k === 'heal') heal(30);
   else if (op.k === 'fus') fuse(op.id);
-  g.pend--; g.pickOpen = false; if (!g.sim) hide();
+  g.pend--; if (g.packDone < g.pack) g.packDone++; g.pickOpen = false; if (!g.sim) hide();
 }
 function fuse(id) {
   const g = G, F = FUS_BY[id]; let ca = 0, cb = 0;
@@ -737,72 +793,111 @@ function fuse(id) {
 let REVEAL = null;
 function showResult() {
   const g = G; if (g.ended) return; g.ended = true; g.aiming = false;
-  const loot = g.chests.map(t => ({ tier: t, it: rollGear(t) }));
+  const lk = g.eq.luck / 100;
+  const loot = g.chests.map(t0 => { const t = (t0 < 2 && Math.random() < lk) ? t0 + 1 : t0; return { tier: t, up: t !== t0, it: rollRune(t) }; });
   SAVE.gold += g.gold; SAVE.runs++; if (g.won) SAVE.wins++;
+  const before = SAVE.unlocked; if (g.cleared >= 0) SAVE.unlocked = Math.max(SAVE.unlocked, Math.min(3, g.cleared + 2)); if (g.won) SAVE.unlocked = 3; g.newUnlock = SAVE.unlocked > before ? SAVE.unlocked - 1 : -1;
+  SAVE.next = clamp(g.won ? 2 : g.stage, 0, SAVE.unlocked - 1); SAVE.lastFail = g.won ? -1 : g.stage;
   const reach = g.stage * 5 + Math.max(0, g.wave); if (reach > SAVE.best.stage * 5 + SAVE.best.wave || g.won) SAVE.best = { stage: g.stage, wave: Math.max(0, g.wave), won: g.won || SAVE.best.won };
-  for (const L of loot) { SAVE.inv.push(L.it); const cur = itemById(SAVE.eq[L.it.s]); if (!cur || gearPower(L.it) > gearPower(cur)) { SAVE.eq[L.it.s] = L.it.id; L.eq = true; } }
+  for (const L of loot) { SAVE.runes.push(L.it); if (SAVE.eq.length < SAVE.slots) { SAVE.eq.push(L.it.id); L.eq = true; } }
   writeSave(); g.loot = loot;
   if (g.sim) return;
   const st = [['到達', g.won ? '全破！' : `第 ${g.stage + 1} 關・${g.wave >= 4 ? '首領' : '第 ' + (g.wave + 1) + ' 波'}`], ['時間', mmss(g.t)], ['擊殺', fmt(g.kills)], ['最高連擊', fmt(g.maxCombo)], ['總傷害', fmt(g.dmgDealt)], ['等級', 'Lv ' + g.lvl]];
-  show(`<div class="res ${g.won ? 'win' : 'lose'}"><h1>${g.won ? '勝利' : '戰敗'}</h1><p class="sub">${g.won ? '炎魔龍王倒下了！' : '帶著戰利品回營地強化，再來一次'}</p>
+  show(`<div class="res ${g.won ? 'win' : 'lose'}"><h1>${g.won ? '勝利' : '戰敗'}</h1><p class="sub">${g.won ? '炎魔龍王倒下了！' : '帶著符文回營地強化，再來一次'}</p>
   <div class="stats">${st.map(s => `<div><small>${s[0]}</small><b>${s[1]}</b></div>`).join('')}</div>
   <div class="goldline"><img src="${icon('gold_hud', 28)}"> +${fmt(g.gold)} 金幣</div>
-  <h3>${loot.length ? `戰利品寶箱 ×${loot.length}` : '沒有寶箱（擊敗精英和首領會掉寶箱）'}</h3>
-  <div class="chests">${loot.map((L, i) => `<div class="chest t${L.tier}" data-i="${i}"><img class="box" style="filter:${CHEST[L.tier].fl}" src="${icon('icon_mall', 96)}"><small>${CHEST[L.tier].n}</small></div>`).join('')}</div>
-  <div class="btns"><button class="b2" id="toCamp">前往營地</button><button class="b1" id="again">再來一局</button></div></div>`, 'dim');
+  ${g.newUnlock >= 0 ? `<div class="unlock">解鎖新關卡：第 ${g.newUnlock + 1} 關「${STAGE_ART[g.newUnlock].name}」</div>` : ''}
+  <h3>${loot.length ? `符文寶箱 ×${loot.length}` : '沒有寶箱（擊敗精英和首領會掉寶箱）'}</h3>
+  <div class="chests">${loot.map((L, i) => `<div class="chest t${L.tier}" data-i="${i}"><img class="box" style="filter:${CHEST[L.tier].fl}" src="${icon('icon_mall', 96)}"><small>${CHEST[L.tier].n}${L.up ? '（運氣升級！）' : ''}</small></div>`).join('')}</div>
+  <div class="btns"><button class="b2" id="toCamp">前往營地</button><button class="b1" id="again">再來一局（第 ${SAVE.next + 1} 關）</button></div></div>`, 'dim');
   $('toCamp').onclick = () => { audioInit(); showCamp(); }; $('again').onclick = () => { audioInit(); startRun(); };
   REVEAL = { i: 0, loot }; revealNext(900);
   OV.querySelectorAll('.chest').forEach(el => el.onclick = () => openChest(+el.dataset.i));
   if (g.bot && AUTO) setTimeout(() => { if (G === g) startRun(); }, 2500 + loot.length * 1200);
 }
 function revealNext(delay) { const R = REVEAL; if (!R || R.i >= R.loot.length) return; setTimeout(() => { if (REVEAL !== R) return; openChest(R.i); }, delay); }
+function chips(it) { const cat = runeCat(it), rc = RAR[it.r]; return `<span class="chips"><em class="cat" style="--cc:${cat.c}">${cat.n}</em><em class="rar" style="color:${rc.c};border-color:${rc.c}">${rc.n}</em></span>`; }
 function openChest(i) {
   const R = REVEAL; if (!R) return; const el = OV.querySelector(`.chest[data-i="${i}"]`); if (!el || el.classList.contains('open') || el.classList.contains('shake')) return;
   el.classList.add('shake'); sfx('chest');
   setTimeout(() => {
-    if (REVEAL !== R) return; const L = R.loot[i], it = L.it, rc = RAR[it.r];
-    el.classList.remove('shake'); el.classList.add('open', 'r' + it.r); el.style.setProperty('--rc', rc.c);
-    el.innerHTML = `<div class="burst"></div><img src="${icon(gearIcon(it), 64, null, rc.f)}"><b style="color:${rc.c}">${gearName(it)}</b><small style="color:${rc.c}">${rc.n}・${SLOTS[it.s]}</small><span class="ln">${gearLines(it).join('<br>')}</span>${L.eq ? '<em>已自動裝備</em>' : ''}`;
+    if (REVEAL !== R) return; const L = R.loot[i], it = L.it, rc = RAR[it.r], cat = runeCat(it);
+    el.classList.remove('shake'); el.classList.add('open', 'r' + it.r); el.style.setProperty('--rc', rc.c); el.style.setProperty('--cc', cat.c);
+    el.innerHTML = `<div class="burst"></div><img src="${runeIcon(it, 72)}"><b style="color:${rc.c}">${runeName(it)}</b>${chips(it)}<span class="ln">${runeLine(it)}</span><em>${L.eq ? '已裝入符文槽' : '放入背包'}</em>`;
     if (it.r >= 3) { sfx('clear'); } else sfx('coin');
     if (i === R.i) { R.i++; while (R.i < R.loot.length && OV.querySelector(`.chest[data-i="${R.i}"].open`)) R.i++; revealNext(450); }
   }, 650);
 }
 
 // ---------- 營地 ----------
-let SEL = null;
-function campStats() { const e = equipStats(); return [['開局普通彈珠', 4 + e.balls], ['最大生命', 100 + e.hp], ['彈珠傷害', '+' + e.dmg + '%'], ['暴擊率', 5 + e.crit + '%'], ['受傷減免', e.red + '%'], ['發射速度', '+' + e.rate + '%'], ['金幣加成', '+' + e.gold + '%'], ['開局彈珠', e.ball ? BALLS[e.ball].n + (e.ballLv > 1 ? ' Lv2' : '') : '—']]; }
-function itemCard(it, act) {
-  const rc = RAR[it.r]; return `<div class="item r${it.r}${act ? ' sel' : ''}" data-id="${it.id}" style="--rc:${rc.c}"><img src="${icon(gearIcon(it), 56, null, rc.f)}"><span class="lv">+${it.lv}</span></div>`;
+let SEL = null; const CAMP = { tab: 'all', sort: 'rar' };
+const SORTS = { rar: ['稀有度', (a, b) => b.r - a.r || b.lv - a.lv || b.id - a.id], lv: ['等級', (a, b) => b.lv - a.lv || b.r - a.r || b.id - a.id], new: ['最新', (a, b) => b.id - a.id] };
+function campStats() {
+  const e = equipStats(), z = (v, t) => [t, v]; const sb = Object.keys(e.start).map(t => BALLS[t].n + (e.start[t] > 1 ? ' Lv2' : ''));
+  return [['開局普通彈珠', 4 + e.balls, e.balls], ['最大生命', 100 + e.hp, e.hp], ['彈珠傷害', '+' + e.dmg + '%', e.dmg], ['暴擊率', 5 + e.crit + '%', e.crit], ['受傷減免', e.red + '%', e.red], ['發射速度', '+' + e.rate + '%', e.rate], ['彈珠速度', '+' + e.spd + '%', e.spd], ['每波回血', e.regen, e.regen], ['金幣加成', '+' + e.gold + '%', e.gold], ['經驗加成', '+' + e.xp + '%', e.xp], ['寶箱運氣', '+' + e.luck + '%', e.luck], ['開局特殊彈', sb.join('、') || '—', sb.length]];
+}
+function upBtn(it) { if (it.lv >= MAXLV) return `<button class="b3 sm" disabled>已滿級</button>`; const c = upCost(it); return `<button class="b2 sm" data-act="up" data-id="${it.id}" ${SAVE.gold < c ? 'disabled' : ''}>強化 <img class="gi" src="${icon('gold_hud', 16)}">${fmt(c)}</button>`; }
+function runeRow(it) {
+  const rc = RAR[it.r], cat = runeCat(it), eq = isEq(it), sel = SEL === it.id, full = SAVE.eq.length >= SAVE.slots;
+  const acts = eq ? `${upBtn(it)}<button class="b3 sm" data-act="un" data-id="${it.id}">卸下</button>` : `<button class="b1 sm" data-act="eq" data-id="${it.id}" ${full ? 'disabled' : ''}>${full ? '槽已滿' : '裝入'}</button>${upBtn(it)}`;
+  return `<div class="rune r${it.r}${sel ? ' sel' : ''}" data-id="${it.id}" style="--rc:${rc.c};--cc:${cat.c}"><img src="${runeIcon(it, 64)}"><div class="ri"><div class="rn"><b style="color:${rc.c}">${runeName(it)}</b><i>+${it.lv}</i>${chips(it)}</div><span class="eff">${runeLine(it)}</span>${sel && !eq ? `<div class="more"><button class="b3 sm" data-act="sal" data-id="${it.id}">分解成金幣 +${salvage(it)}</button></div>` : ''}</div><div class="ra">${acts}</div></div>`;
+}
+function autoEquip() {
+  const used = new Set(), pick = []; for (const it of [...SAVE.runes].sort((a, b) => runePower(b) - runePower(a))) { if (pick.length >= SAVE.slots) break; if (it.k === 'start') { if (used.has(it.ball)) continue; used.add(it.ball); } pick.push(it.id); }
+  SAVE.eq = pick; writeSave();
+}
+function stageCard(i) {
+  const lock = i >= SAVE.unlocked, cleared = i < SAVE.unlocked - 1 || (i === 2 && SAVE.wins > 0), on = SAVE.next === i;
+  return `<button class="stg${lock ? ' lock' : ''}${on ? ' on' : ''}" data-stg="${i}" ${lock ? 'disabled' : ''} style="--gl:${STAGE_ART[i].glow}"><small>第 ${i + 1} 關</small><b>${STAGE_ART[i].name}</b><span>${lock ? '通關上一關解鎖' : PACK[i] ? `補給 +${PACK[i]} 次升級` : '從頭開始'}</span>${cleared ? '<em>已通關</em>' : ''}${!lock && SAVE.lastFail === i ? '<em class="fail">上次止步</em>' : ''}</button>`;
 }
 function showCamp() {
-  G = null; REVEAL = null; if (SEL && !itemById(SEL)) SEL = null; BG = null;
-  const slots = Object.keys(SLOTS).map(sl => { const it = itemById(SAVE.eq[sl]); if (!it) return `<div class="slot empty" data-sl="${sl}"><div class="sic">${SLOTS[sl]}</div><div class="sinfo"><b>未裝備</b><small>擊敗精英、首領取得寶箱</small></div></div>`;
-    const rc = RAR[it.r]; return `<div class="slot r${it.r}" data-id="${it.id}" style="--rc:${rc.c}"><img src="${icon(gearIcon(it), 60, null, rc.f)}"><div class="sinfo"><b style="color:${rc.c}">${gearName(it)} <i>+${it.lv}</i></b><small>${SLOTS[sl]}・${rc.n}</small><span>${gearLines(it).join('　')}</span></div>${upBtn(it)}</div>`; }).join('');
-  const inv = SAVE.inv.filter(it => !Object.values(SAVE.eq).includes(it.id)).sort((a, b) => b.r - a.r || b.lv - a.lv || a.s.localeCompare(b.s));
-  const sel = SEL ? itemById(SEL) : null;
-  let det = '';
-  if (sel) { const rc = RAR[sel.r], cur = itemById(SAVE.eq[sel.s]), isEq = SAVE.eq[sel.s] === sel.id;
-    det = `<div class="det" style="--rc:${rc.c}"><img src="${icon(gearIcon(sel), 64, null, rc.f)}"><div><b style="color:${rc.c}">${gearName(sel)} +${sel.lv}</b><small>${SLOTS[sel.s]}・${rc.n}</small><span>${gearLines(sel).join('<br>')}</span>${cur && !isEq ? `<small class="cmp">目前：${gearName(cur)} +${cur.lv}（${gearLines(cur).join('、')}）</small>` : ''}</div>
-    <div class="dbtn">${isEq ? '' : '<button class="b1" id="dEq">裝備</button>'}${upBtn(sel, 'dUp')}${isEq ? '' : `<button class="b3" id="dSal">分解 +${salvage(sel)}</button>`}</div></div>`; }
+  const sy0 = OV.classList.contains('camp-bg') ? OV.scrollTop : 0;
+  G = null; REVEAL = null; BG = null; if (SEL && !runeById(SEL)) SEL = null;
+  SAVE.next = clamp(SAVE.next, 0, SAVE.unlocked - 1);
+  const eqd = SAVE.eq.map(runeById).filter(Boolean), bag = SAVE.runes.filter(it => !isEq(it));
+  const cnt = { all: bag.length }; for (const c of CATS) cnt[c.id] = bag.filter(it => runeCat(it).id === c.id).length;
+  const list = bag.filter(it => CAMP.tab === 'all' || runeCat(it).id === CAMP.tab).sort(SORTS[CAMP.sort][1]);
+  const emp = SAVE.slots - eqd.length;
+  const catsOn = CATS.map(c => { const n = eqd.filter(it => runeCat(it).id === c.id).length; return n ? `<em class="cat" style="--cc:${c.c}">${c.n} ×${n}</em>` : ''; }).join('');
+  const slotHtml = eqd.map(runeRow).join('') + Array.from({ length: emp }, () => `<div class="rune empty"><div class="sic">空</div><div class="ri"><b>空的符文槽</b><span class="eff">從下方背包點「裝入」，下次出征生效</span></div></div>`).join('');
+  const unl = SAVE.slots < SLOT_MAX ? `<button class="b2 unl" data-act="slot" ${SAVE.gold < SLOT_COST[SAVE.slots] ? 'disabled' : ''}>解鎖第 ${SAVE.slots + 1} 格符文槽 <img class="gi" src="${icon('gold_hud', 16)}">${fmt(SLOT_COST[SAVE.slots])}</button>` : '';
   const best = SAVE.best.won ? '已全破' : SAVE.runs ? `第 ${SAVE.best.stage + 1} 關・${SAVE.best.wave >= 4 ? '首領' : '第 ' + (SAVE.best.wave + 1) + ' 波'}` : '—';
+  const tabs = [{ id: 'all', n: '全部', c: '#cfe0dc' }, ...CATS].map(c => `<button class="tab${CAMP.tab === c.id ? ' on' : ''}" data-tab="${c.id}" style="--cc:${c.c}">${c.n}<small>${cnt[c.id]}</small></button>`).join('');
+  const tabDesc = CAMP.tab === 'all' ? CATS.map(c => `<em class="cat" style="--cc:${c.c}">${c.n}</em> ${c.d}`).join('　') : (c => `<em class="cat" style="--cc:${c.c}">${c.n}</em> ${c.d}`)(CAT_BY[CAMP.tab]);
   show(`<div class="camp"><div class="ch"><h1>彈珠破陣</h1><div class="gold"><img src="${icon('gold_hud', 26)}">${fmt(SAVE.gold)}</div></div>
-  <p class="rec">最佳紀錄：${best}　出征 ${SAVE.runs} 次・勝利 ${SAVE.wins} 次</p>
-  ${SAVE.runs ? '' : `<div class="howto"><b>玩法</b>：按住畫面拖曳瞄準，放開就把手上的彈珠全部射出。彈珠會在牆壁和敵人之間反彈，掉到底部會飛回手上。<br>別讓敵人碰到底部的防線！升級時三選一，湊齊兩種指定彈珠可以<b>融合</b>。擊敗精英與首領掉落裝備寶箱，裝備永久保留、可用金幣強化。</div>`}
-  <h3>裝備</h3><div class="slots">${slots}</div>
-  <div class="cs">${campStats().map(s => `<div><small>${s[0]}</small><b>${s[1]}</b></div>`).join('')}</div>
-  <h3>背包 <small>${inv.length} 件・點選查看</small></h3><div class="inv">${inv.map(it => itemCard(it, it.id === SEL)).join('') || '<p class="emp">還沒有裝備</p>'}</div>
-  ${det}
-  <div class="go"><button class="b1 big" id="go">出征</button><label class="mute"><input type="checkbox" id="mute" ${SAVE.mute ? '' : 'checked'}> 音效</label></div></div>`, 'camp-bg');
+  <p class="rec">最佳紀錄：${best}　出征 ${SAVE.runs} 次・勝利 ${SAVE.wins} 次${SAVE.migrated ? '　（已沿用舊存檔：裝備轉為符文）' : ''}</p>
+  ${SAVE.runs ? '' : `<div class="howto"><b>玩法</b>：按住畫面拖曳瞄準，放開就把手上的彈珠全部射出。彈珠會在牆壁和敵人之間反彈，掉到底部會飛回手上。<br>別讓敵人碰到底部的防線！升級時三選一，湊齊兩種指定彈珠可以<b>融合</b>。擊敗精英與首領掉落<b>符文</b>寶箱，符文永久保留，出征前裝進符文槽、可用金幣強化。</div>`}
+  <h3>選擇關卡 <small>預設從上次止步的關卡繼續</small></h3><div class="stages">${[0, 1, 2].map(stageCard).join('')}</div>
+  ${SAVE.next > 0 ? `<p class="pk">從第 ${SAVE.next + 1} 關出發：開局直接獲得 <b>${PACK[SAVE.next]} 次升級選擇</b>（約等於正常打到這一關的進度，沒有金幣與寶箱），生命全滿。</p>` : ''}
+  <h3>符文槽 <small>${eqd.length} / ${SAVE.slots} 格已裝備</small><span class="catsOn">${catsOn}</span></h3>
+  <div class="slots">${slotHtml}</div>
+  ${emp === 0 && bag.length ? '<p class="pk">符文槽已滿：想換別的符文，請先在上面按「卸下」。</p>' : ''}<div class="slotbar">${unl}<button class="b3 sm" data-act="auto">自動配戴最強</button></div>
+  <div class="cs">${campStats().map(s => `<div class="${s[2] ? '' : 'z'}"><small>${s[0]}</small><b>${s[1]}</b></div>`).join('')}</div>
+  <h3>符文背包 <small>${bag.length} 個未裝備</small></h3>
+  <div class="tabs">${tabs}</div><p class="td">${tabDesc}</p>
+  <div class="sorts">排序：${Object.keys(SORTS).map(k => `<button class="srt${CAMP.sort === k ? ' on' : ''}" data-sort="${k}">${SORTS[k][0]}</button>`).join('')}</div>
+  <div class="inv">${list.map(runeRow).join('') || `<p class="emp">${bag.length ? '這個分類沒有符文' : '背包是空的。擊敗精英與首領會掉落寶箱。'}</p>`}</div>
+  <label class="mute"><input type="checkbox" id="mute" ${SAVE.mute ? '' : 'checked'}> 音效</label></div>
+  <div class="gobar"><button class="b1 big" id="go">出征　第 ${SAVE.next + 1} 關</button></div>`, 'camp-bg');
   $('go').onclick = () => { audioInit(); startRun(); };
   $('mute').onchange = e => { SAVE.mute = !e.target.checked; writeSave(); if (MASTER) MASTER.gain.value = SAVE.mute ? 0 : 0.5; };
-  OV.querySelectorAll('.item, .slot[data-id]').forEach(el => el.onclick = ev => { if (ev.target.closest('button')) return; SEL = +el.dataset.id; showCamp(); });
-  OV.querySelectorAll('[data-up]').forEach(b => b.onclick = ev => { ev.stopPropagation(); upgrade(+b.dataset.up); });
-  if ($('dEq')) $('dEq').onclick = () => { SAVE.eq[sel.s] = sel.id; writeSave(); sfx('coin'); showCamp(); };
-  if ($('dSal')) $('dSal').onclick = () => { SAVE.gold += salvage(sel); SAVE.inv = SAVE.inv.filter(i => i !== sel); SEL = null; writeSave(); sfx('coin'); showCamp(); };
-  const y = OV.dataset.sy; if (y) OV.scrollTop = +y;
+  OV.querySelectorAll('[data-stg]').forEach(b => b.onclick = () => { SAVE.next = +b.dataset.stg; writeSave(); showCamp(); });
+  OV.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { CAMP.tab = b.dataset.tab; showCamp(); });
+  OV.querySelectorAll('[data-sort]').forEach(b => b.onclick = () => { CAMP.sort = b.dataset.sort; showCamp(); });
+  OV.querySelectorAll('.rune[data-id]').forEach(el => el.onclick = ev => { if (ev.target.closest('button')) return; SEL = SEL === +el.dataset.id ? null : +el.dataset.id; showCamp(); });
+  OV.querySelectorAll('[data-act]').forEach(b => b.onclick = ev => { ev.stopPropagation(); campAct(b.dataset.act, +b.dataset.id); });
+  OV.scrollTop = sy0;
 }
-function upBtn(it, id) { if (it.lv >= MAXLV) return `<button class="b3" disabled>已滿級</button>`; const c = upCost(it); return `<button class="b2 up" ${id ? `id="${id}"` : ''} data-up="${it.id}" ${SAVE.gold < c ? 'disabled' : ''}>強化 <img class="gi" src="${icon('gold_hud', 16)}">${fmt(c)}</button>`; }
-function upgrade(id) { const it = itemById(id); if (!it || it.lv >= MAXLV) return; const c = upCost(it); if (SAVE.gold < c) return; SAVE.gold -= c; it.lv++; writeSave(); audioInit(); sfx('lvl'); OV.dataset.sy = OV.scrollTop; showCamp(); OV.dataset.sy = ''; const el = OV.querySelector(`[data-id="${id}"]`); if (el) el.classList.add('pop'); }
+function campAct(a, id) {
+  audioInit(); const it = id ? runeById(id) : null;
+  if (a === 'up' && it) { if (it.lv >= MAXLV) return; const c = upCost(it); if (SAVE.gold < c) return; SAVE.gold -= c; it.lv++; sfx('lvl'); }
+  else if (a === 'eq' && it) { if (SAVE.eq.length >= SAVE.slots || isEq(it)) return; SAVE.eq.push(it.id); sfx('coin'); }
+  else if (a === 'un' && it) { SAVE.eq = SAVE.eq.filter(x => x !== it.id); sfx('coin'); }
+  else if (a === 'sal' && it) { if (isEq(it)) return; SAVE.gold += salvage(it); SAVE.runes = SAVE.runes.filter(r => r !== it); SEL = null; sfx('coin'); }
+  else if (a === 'slot') { const c = SLOT_COST[SAVE.slots]; if (SAVE.slots >= SLOT_MAX || SAVE.gold < c) return; SAVE.gold -= c; SAVE.slots++; sfx('chest'); }
+  else if (a === 'auto') { autoEquip(); sfx('coin'); }
+  writeSave(); showCamp(); const el = it && OV.querySelector(`.rune[data-id="${id}"]`); if (el && a === 'up') el.classList.add('pop');
+}
 
 // ---------- 暫停 ----------
 function pause(on) {
@@ -816,7 +911,7 @@ function pause(on) {
 
 // ---------- 開局 ----------
 function startRun(opt) {
-  opt = opt || {}; hide(); newRun(); G.bot = !!(opt.bot || AUTO); G.sim = !!opt.sim; G.botSimple = Q.get('smart') !== '1'; if (G.bot) G.auto = false; BG = null; return G;
+  opt = opt || {}; hide(); newRun(opt.stage !== undefined ? opt.stage : SAVE.next); G.bot = !!(opt.bot || AUTO); G.sim = !!opt.sim; G.botSimple = Q.get('smart') !== '1'; if (G.bot) G.auto = false; BG = null; return G;
 }
 
 // ---------- 輸入 ----------
@@ -862,14 +957,14 @@ function simStep(sec, dt) {
   for (let i = 0; i < n && G && !G.ended; i++) { if (G.pickOpen) { if (PICKS) choose(botPick(PICKS)); else G.pickOpen = false; } G.fusing = null; if (G.paused) break; step(dt); }
 }
 window.__pd = {
-  get G() { return G; }, get SAVE() { return SAVE; }, step: simStep, startRun, showCamp, render, choose, get PICKS() { return PICKS; },
+  get G() { return G; }, get SAVE() { return SAVE; }, step: simStep, startRun, showCamp, render, choose, get PICKS() { return PICKS; }, get WIDE() { return WIDE; },
   setStage(n) { if (!G) return; for (const e of G.E) e.dead = true; G.FB.length = 0; G.boss = null; G.clearT = 0; startStage(n); },
-  giveGold(n) { SAVE.gold += n; writeSave(); }, giveGear(it) { it.id = SAVE.nid++; it.lv = it.lv || 0; SAVE.inv.push(it); SAVE.eq[it.s] = it.id; writeSave(); return it; },
-  resetSave() { SAVE = defSave(); writeSave(); }, rollGear, gearStats, gearPower, upgrade, speed(s) { SPEED = s; },
-  sim(maxSec, simple) { // 跑一整局（無畫面），回傳結果
-    startRun({ bot: true, sim: true }); const g = G; g.botSimple = simple !== false; simStep(maxSec || 1200, 1 / 60);
+  giveGold(n) { SAVE.gold += n; writeSave(); }, giveRune(it, eq) { it.id = SAVE.nid++; it.lv = it.lv || 0; SAVE.runes.push(it); if (eq !== false && SAVE.eq.length < SAVE.slots) SAVE.eq.push(it.id); writeSave(); return it; },
+  resetSave() { SAVE = defSave(); writeSave(); }, rollRune, runeVal, runePower, autoEquip, campAct, speed(s) { SPEED = s; }, equipStats,
+  sim(maxSec, simple, stage) { // 跑一整局（無畫面），回傳結果
+    startRun({ bot: true, sim: true, stage }); const g = G; g.botSimple = simple !== false; simStep(maxSec || 1200, 1 / 60);
     if (!g.ended) { g.over = true; showResult(); }
-    return { won: g.won, stage: g.stage + 1, wave: g.wave + 1, t: Math.round(g.t), lvl: g.lvl, kills: g.kills, hp: Math.round(g.hp), gold: g.gold, chests: g.chests.slice(), fus: g.fusions.slice(), balls: g.hand.length + g.B.length, maxCombo: g.maxCombo, marks: (g.marks || []).join(',') };
+    return { won: g.won, stage: g.stage + 1, wave: g.wave + 1, t: Math.round(g.t), lvl: g.lvl, kills: g.kills, hp: Math.round(g.hp), gold: g.gold, chests: g.chests.slice(), fus: g.fusions.slice(), balls: g.hand.length + g.B.length, maxCombo: g.maxCombo, marks: (g.marks || []).join(','), cleared: g.cleared };
   },
 };
 
