@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>闖門大軍 — 原型 E</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#4fb3ff;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:#0f2a4a;user-select:none;-webkit-user-select:none}
+#cv{position:fixed;inset:0;touch-action:none;display:block}
+.screen{position:fixed;inset:0;display:none;z-index:5}
+.screen.on{display:flex}
+button{font-family:inherit;cursor:pointer;border:0;border-radius:14px;font-weight:800;font-size:16px;padding:10px 16px;background:#fff;color:#1e3a5f;box-shadow:0 4px 0 #b6c8dd}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b6c8dd}
+button.primary{background:linear-gradient(#ffd54a,#ffb020);color:#5a3200;box-shadow:0 4px 0 #c27a00}
+button:disabled{opacity:.45;cursor:default}
+.coin{display:inline-block;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3a0,#ffc400 55%,#c88a00);vertical-align:-2px;margin-right:4px;box-shadow:inset 0 0 0 1.5px #b07800}
+/* 載入 */
+#loading{align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(#4fb3ff,#bde9ff);gap:14px}
+#loading h1{margin:0;font-size:40px;color:#fff;text-shadow:0 4px 0 #1e6fbf,0 6px 12px rgba(0,0,0,.25)}
+.bar{width:220px;height:10px;border-radius:6px;background:rgba(255,255,255,.5);overflow:hidden}#loadBar{height:100%;width:0;background:#ffd54a}
+/* 地圖 */
+#map{flex-direction:column;background:linear-gradient(#4fb3ff 0%,#9be3ff 40%,#3ec1f2 41%,#1f9be0 100%)}
+.mtop{display:flex;align-items:center;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top)) 14px 6px}
+.logo{font-size:30px;font-weight:900;color:#fff;text-shadow:0 3px 0 #1e6fbf,0 5px 10px rgba(0,0,0,.2);letter-spacing:2px}
+.logo small{display:block;font-size:11px;letter-spacing:1px;color:#e0f4ff;text-shadow:none;font-weight:700}
+.gold{background:rgba(15,40,80,.45);color:#ffe27a;font-weight:900;padding:6px 12px;border-radius:16px;font-size:16px}
+#pathScroll{flex:1;overflow-y:auto;position:relative;margin:0 auto;width:100%;max-width:520px}
+#path{position:relative;width:100%}
+.route{position:absolute;left:0;top:0;width:100%;height:100%}
+.route path{fill:none;stroke:#f7ead0;stroke-width:5;stroke-dasharray:2 3;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.node{position:absolute;transform:translateX(-50%);width:84px;display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.node .nic{width:58px;height:58px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 #b6c8dd,0 8px 14px rgba(0,0,0,.18);border:4px solid #22c55e;overflow:hidden}
+.node.boss .nic{border-color:#e5484d;width:66px;height:66px}
+.node.sel .nic{outline:4px solid #ffd54a;outline-offset:3px;animation:bob 1.2s ease-in-out infinite}
+.node.lock{cursor:default;filter:grayscale(1);opacity:.7}
+.node .num{margin-top:-14px;background:#2563eb;color:#fff;font-weight:900;border-radius:12px;padding:1px 9px;font-size:14px;border:2px solid #fff;display:flex;align-items:center}
+.node.lock .num{background:#475569}
+.node .stars{color:#ffd54a;font-size:13px;letter-spacing:1px;text-shadow:0 1px 0 #7a5200;height:16px}
+.node .nm{font-size:12px;font-weight:800;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5);white-space:nowrap}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.mbot{padding:8px 14px calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;max-width:520px;width:100%;margin:0 auto}
+#mapStats{font-size:12px;color:#fff;text-align:center;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+#goBtn{font-size:24px;padding:12px;border-radius:18px}#goBtn small{display:block;font-size:13px;font-weight:700}
+.nav{display:flex;gap:8px}.nav button{flex:1;position:relative}
+.nav button.dot::after{content:'';position:absolute;top:4px;right:8px;width:10px;height:10px;border-radius:50%;background:#ef4444;border:2px solid #fff}
+/* 面板 */
+#sheet{align-items:flex-end;justify-content:center;background:rgba(10,30,60,.45);z-index:8}
+.sheetIn{background:#f4f9ff;width:100%;max-width:520px;max-height:86%;border-radius:22px 22px 0 0;padding:14px 14px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.shead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.shead h2{margin:0;font-size:22px}
+#sheetBody{overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+.goldline{font-size:14px}.goldline b{color:#c27a00}
+.uprow,.item,.hero{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 10px;box-shadow:0 2px 0 #d5e2f0}
+.uptxt,.itxt{flex:1;font-size:13px;line-height:1.35}.uptxt b,.itxt b{font-size:15px}.uptxt small,.itxt small{color:#64748b}
+.lv{background:#e0edff;color:#1d4ed8;border-radius:8px;padding:0 6px;font-size:12px;font-weight:800}
+.buy{min-width:86px}
+.flash{animation:fl .5s}@keyframes fl{0%{background:#fff3b0}}
+.item{border-left:5px solid var(--rc,#cbd5e1)}.item.empty{opacity:.6}
+.iic{position:relative;line-height:0}.iic .frame{position:absolute;left:0;top:0}
+.item.big{flex-direction:column;text-align:center;padding:14px;border:3px solid var(--rc);box-shadow:0 0 30px var(--rc)}
+.hero.sel{outline:3px solid #ffd54a}.hero.lock{opacity:.55;filter:grayscale(.8)}
+.hero canvas{background:linear-gradient(#bfe6ff,#fff);border-radius:12px}
+.tip{font-size:12px;color:#475569;background:#e8f2ff;border-radius:10px;padding:6px 10px}
+/* 結算 */
+#result{align-items:center;justify-content:center;background:rgba(10,30,60,.55);z-index:7;padding:12px}
+.card{background:#f4f9ff;border-radius:22px;padding:16px;width:100%;max-width:400px;max-height:100%;overflow-y:auto;text-align:center;display:flex;flex-direction:column;gap:10px}
+.rtitle{font-size:38px;font-weight:900;color:#fff}.win .rtitle{text-shadow:0 4px 0 #c27a00;color:#ffd54a}.lose .rtitle{color:#ef4444;text-shadow:0 3px 0 #7f1d1d}
+.rstars i{font-style:normal;font-size:40px;color:#cbd5e1;margin:0 2px}.rstars i.on{color:#ffd54a;text-shadow:0 3px 0 #c27a00;display:inline-block;animation:pop .4s backwards}
+.rstars i.on:nth-child(2){animation-delay:.2s}.rstars i.on:nth-child(3){animation-delay:.4s}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.3)}}
+.rstats{display:flex;gap:6px}.rstats div{flex:1;background:#fff;border-radius:12px;padding:6px;font-size:12px;color:#64748b}.rstats b{display:block;font-size:22px;color:#1e3a5f}
+.rgold{font-weight:900;font-size:18px;color:#c27a00}.rgold small{display:block;font-size:11px;color:#64748b;font-weight:600}
+.rbtns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.rbtns button{flex:1;min-width:96px}
+.chestBox{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px;overflow:hidden;border-radius:16px;background:radial-gradient(circle,rgba(255,255,255,.9),rgba(224,237,255,.6))}
+.chestBox>*{position:relative}.clab{font-weight:800;color:#7e22ce}
+.chest.shake{animation:shk .8s}@keyframes shk{10%,30%,50%,70%{transform:rotate(-9deg) scale(1.05)}20%,40%,60%,80%{transform:rotate(9deg) scale(1.1)}100%{transform:scale(1.4);opacity:.2}}
+.rays{position:absolute!important;inset:-60%;background:repeating-conic-gradient(from 0deg,var(--rc) 0 10deg,transparent 10deg 24deg);opacity:.35;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.reveal{animation:rv .5s cubic-bezier(.2,1.6,.4,1) backwards}@keyframes rv{0%{transform:scale(.2) rotateY(90deg);opacity:0}}
+.cnote{font-size:13px;font-weight:800;color:#1e3a5f}
+/* 遊戲中 */
+#pauseBtn{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:4;display:none;width:40px;height:40px;padding:0;border-radius:12px;font-size:16px;background:rgba(255,255,255,.85)}
+#pause{align-items:center;justify-content:center;background:rgba(10,30,60,.55);z-index:9}
+#pause .card{max-width:280px}
+#pause h2{margin:0;color:#1e3a5f}
+#hud{display:none}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud"></div>
+<button id="pauseBtn" aria-label="暫停">❚❚</button>
+<div id="loading" class="screen on"><h1>闖門大軍</h1><div class="bar"><div id="loadBar"></div></div><div style="color:#fff;font-weight:700">載入中…</div></div>
+<div id="map" class="screen">
+  <div class="mtop"><div class="logo">闖門大軍<small>選對的門，讓你的軍隊越滾越大</small></div><div class="gold"><span class="coin"></span><span id="mapGold">0</span></div></div>
+  <div id="pathScroll"><div id="path"></div></div>
+  <div class="mbot"><div id="mapStats"></div><button id="goBtn" class="primary">出征！</button>
+    <div class="nav"><button id="btnUp">升級</button><button id="btnGear">裝備</button><button id="btnHero">隊長</button></div></div>
+</div>
+<div id="sheet" class="screen"><div class="sheetIn"><div class="shead"><h2 id="sheetTitle"></h2><button id="sheetClose">關閉</button></div><div id="sheetBody"></div></div></div>
+<div id="result" class="screen"><div id="resCard" class="card"></div></div>
+<div id="pause" class="screen"><div class="card"><h2>暫停</h2><button id="resumeBtn" class="primary">繼續</button><button id="restartBtn">重新開始</button><button id="muteBtn">音效：開</button><button id="quitBtn">回地圖</button></div></div>
+<script src="game.js?v=1"></script>
+</body>
+</html>
