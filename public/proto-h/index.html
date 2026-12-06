@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:,">
+<title>原型 H：狂沙亂斬</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#1a1410;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:#fff;touch-action:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+#hud{position:fixed;inset:0;pointer-events:none}
+#hud button{pointer-events:auto}
+.bar{position:relative;height:14px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.35);border-radius:8px;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:100%;transition:width .12s}
+.bar span{position:absolute;inset:0;font-size:10px;line-height:12px;text-align:center;font-weight:700;text-shadow:0 1px 2px #000}
+#topL{position:absolute;left:calc(10px + env(safe-area-inset-left));top:calc(8px + env(safe-area-inset-top));width:min(42vw,260px)}
+#lvRow{display:flex;align-items:center;gap:6px;margin-bottom:4px}
+#lv{font-weight:900;font-size:16px;color:#ffe27a;text-shadow:0 2px 3px #000}
+#wpnT{font-size:12px;font-weight:700;text-shadow:0 1px 2px #000}
+.hp i{background:linear-gradient(#ff6b6b,#c81e1e)}
+.xp{height:7px;margin-top:3px}.xp i{background:linear-gradient(#ffe98a,#e0a400)}
+#topC{position:absolute;left:50%;top:calc(8px + env(safe-area-inset-top));transform:translateX(-50%);text-align:center;text-shadow:0 2px 3px #000}
+#waveT{font-size:18px;font-weight:900;color:#fff2c4}
+#mobT{font-size:12px;opacity:.9}
+#topR{position:absolute;right:calc(8px + env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top));display:flex;gap:6px;align-items:center}
+#goldT{font-weight:900;color:#ffd84a;text-shadow:0 2px 3px #000;font-size:15px;margin-right:4px}
+#goldT.pulse{animation:pulse .25s}
+@keyframes pulse{50%{transform:scale(1.3)}}
+.tb{background:rgba(30,20,10,.7);color:#fff;border:1px solid rgba(255,220,150,.6);border-radius:8px;padding:5px 8px;font-size:13px;font-weight:700;font-family:inherit}
+#bossBar{position:absolute;left:50%;top:calc(54px + env(safe-area-inset-top));transform:translateX(-50%);width:min(70vw,420px);display:none;text-align:center}
+#bossName{font-size:13px;font-weight:900;color:#ff9a7a;text-shadow:0 2px 3px #000;margin-bottom:2px}
+#bossBar .bar{height:12px}#bossF{background:linear-gradient(#ff8a3a,#b31313)}
+#combo{position:absolute;right:calc(14px + env(safe-area-inset-right));top:30%;text-align:right;opacity:0;transition:opacity .3s;text-shadow:0 3px 4px #000}
+#combo.on{opacity:1}
+#comboN{display:block;font-size:46px;font-weight:900;font-style:italic;color:#ffcf3a;line-height:1}
+#combo span{font-size:16px;font-weight:900;color:#fff}
+#banner{position:absolute;left:0;right:0;top:17%;text-align:center;font-size:34px;font-weight:900;color:#fff;text-shadow:0 0 12px #ff7a00,0 3px 4px #000;opacity:0;transform:scale(.6);transition:opacity .2s,transform .2s}
+#banner.on{opacity:1;transform:scale(1)}
+#banner small{display:block;font-size:16px;color:#ffe9b0}
+#toast{position:absolute;left:50%;top:38%;transform:translateX(-50%);background:rgba(0,0,0,.65);padding:6px 14px;border-radius:16px;font-size:14px;font-weight:700;opacity:0;transition:opacity .3s;white-space:nowrap}
+#toast.on{opacity:1}
+#dmgLayer{position:absolute;inset:0;overflow:hidden}
+.dn{position:absolute;left:0;top:0;font-weight:900;font-size:18px;color:#fff;-webkit-text-stroke:1px #000;text-shadow:0 2px 2px rgba(0,0,0,.7);white-space:nowrap;will-change:transform;display:none}
+.dn.cr{color:#ffd43a;font-size:26px}
+.dn.pl{color:#ff5050}
+.dn.gd{color:#ffe066;font-size:14px}
+.dn.hl{color:#6dff7a}
+#vig{position:absolute;inset:0;box-shadow:inset 0 0 120px 40px rgba(255,0,0,.75);opacity:0;transition:opacity .25s}
+#skills{position:absolute;pointer-events:none}
+.sk{position:absolute;width:56px;height:56px;border-radius:50%;border:2px solid rgba(255,225,160,.8);background:radial-gradient(circle at 35% 30%,#6a4a2a,#2a1a0c);color:#fff;font-family:inherit;padding:0;overflow:hidden;box-shadow:0 3px 8px rgba(0,0,0,.5)}
+.sk .ic{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;text-shadow:0 2px 3px #000}
+.sk .kl{position:absolute;left:0;right:0;bottom:3px;font-size:9px;text-align:center;opacity:.85;font-weight:700}
+.sk .cdw{position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(0,0,0,.72) var(--p,0%),transparent 0)}
+.sk .cdt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;text-shadow:0 0 4px #000}
+.sk .cnt{position:absolute;right:6px;top:4px;font-size:11px;font-weight:900;color:#ffd}
+.sk.ready{border-color:#ffd86a;box-shadow:0 0 10px rgba(255,200,80,.8)}
+.sk.press{transform:scale(.9)}
+.s0 .ic{color:#c9f2ff}.s1 .ic{color:#fff27a}.s2 .ic{color:#ff8a3a}.s3 .ic{color:#7ae8ff}
+.atk{width:76px;height:76px;background:radial-gradient(circle at 35% 30%,#8a3a2a,#3a120c)}
+.atk .ic{font-size:28px}
+.pot{width:46px;height:46px;background:radial-gradient(circle at 35% 30%,#a02a3a,#3a0c12)}
+.pot .ic{font-size:18px}
+/* desktop layout */
+body:not(.touch) #skills{left:50%;bottom:14px;transform:translateX(-50%);width:430px;height:76px}
+body:not(.touch) .sk{position:absolute;bottom:0}
+body:not(.touch) #bAtk{left:0;width:64px;height:64px}
+body:not(.touch) .s0{left:76px}body:not(.touch) .s1{left:140px}body:not(.touch) .s2{left:204px}body:not(.touch) .s3{left:268px}
+body:not(.touch) #bPot{left:340px;bottom:5px}
+@media (max-height:500px){
+ #banner{top:28%;font-size:24px}#banner small{font-size:13px}
+ #bossBar{top:calc(50px + env(safe-area-inset-top))}
+ #combo{top:22%}#comboN{font-size:36px}
+}
+/* touch layout */
+body.touch .sk .kl{display:none}
+body.touch .dn{font-size:14px}body.touch .dn.cr{font-size:20px}
+@media (max-width:560px){
+ #topL{width:46vw}
+ #topR{gap:4px}#topR .tb{padding:4px 6px;font-size:12px}
+ #goldT{position:absolute;right:0;top:34px;font-size:14px}
+ #topC{top:calc(58px + env(safe-area-inset-top))}
+ #bossBar{top:calc(100px + env(safe-area-inset-top))}
+ #combo{top:24%}
+ #banner{font-size:28px}
+}
+body.touch #skills{right:calc(10px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));width:200px;height:200px}
+body.touch #bAtk{right:6px;bottom:6px}
+body.touch .s0{right:94px;bottom:4px}
+body.touch .s1{right:92px;bottom:68px}
+body.touch .s2{right:52px;bottom:122px}
+body.touch .s3{right:0px;bottom:94px}
+body.touch #bPot{right:142px;bottom:118px}
+#joy{position:absolute;left:0;top:30%;bottom:0;width:48%;pointer-events:auto;display:none}
+body.touch #joy{display:block}
+#joyB{position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(0,0,0,.22);border:2px solid rgba(255,255,255,.35);left:calc(24px + env(safe-area-inset-left));bottom:calc(24px + env(safe-area-inset-bottom))}
+#joyK{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:rgba(255,235,200,.75)}
+#ov{position:fixed;inset:0;background:rgba(10,6,2,.72);display:none;align-items:center;justify-content:center;z-index:5}
+#ov.show{display:flex}
+.pn{display:none;background:linear-gradient(#3a2614,#1d1208);border:2px solid #c9a060;border-radius:14px;padding:18px 20px;width:min(92vw,420px);max-height:92vh;overflow:auto;text-align:center;box-shadow:0 8px 30px #000}
+.pn.on{display:block}
+.pn h1{margin:0 0 6px;font-size:28px;color:#ffd77a;text-shadow:0 3px 0 #6a3a10}
+.pn h2{margin:0 0 8px;font-size:24px;color:#ff8a6a}
+.pn p{margin:6px 0;font-size:13px;line-height:1.55;color:#f2e2c4}
+.pn .ctl{text-align:left;font-size:12.5px;background:rgba(0,0,0,.3);border-radius:8px;padding:8px 10px;margin:8px 0}
+.bb{display:block;width:100%;margin:8px 0 0;padding:11px;font-size:17px;font-weight:900;border-radius:10px;border:2px solid #ffd77a;background:linear-gradient(#d9852a,#8a4210);color:#fff;font-family:inherit;text-shadow:0 2px 2px #000}
+.bb.alt{background:linear-gradient(#5a4a3a,#2a2018);border-color:#a08a6a}
+.bb:disabled{opacity:.45}
+.shopRow{display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(0,0,0,.3);border-radius:8px;padding:8px 10px;margin:6px 0;text-align:left;font-size:13px}
+.shopRow button{flex:none;width:auto;margin:0;padding:7px 12px;font-size:14px}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="topL">
+    <div id="lvRow"><span id="lv">Lv 1</span><span id="wpnT"></span></div>
+    <div class="bar hp"><i id="hpF"></i><span id="hpT"></span></div>
+    <div class="bar xp"><i id="xpF"></i></div>
+  </div>
+  <div id="topC"><div id="waveT">第 1 波</div><div id="mobT"></div></div>
+  <div id="topR"><span id="goldT">金 0</span><button class="tb" id="bShop">商店</button><button class="tb" id="bFs">全螢幕</button><button class="tb" id="bSnd">音效開</button></div>
+  <div id="bossBar"><div id="bossName"></div><div class="bar"><i id="bossF"></i></div></div>
+  <div id="combo"><b id="comboN">0</b><span>連斬</span></div>
+  <div id="banner"></div>
+  <div id="toast"></div>
+  <div id="dmgLayer"></div>
+  <div id="vig"></div>
+  <div id="joy"><div id="joyB"><div id="joyK"></div></div></div>
+  <div id="skills">
+    <button class="sk atk" id="bAtk"><span class="ic">攻</span><span class="kl">空白鍵</span></button>
+    <button class="sk s0" data-s="0"><span class="ic">旋</span><span class="kl">1 / Q</span><i class="cdw"></i><span class="cdt"></span></button>
+    <button class="sk s1" data-s="1"><span class="ic">突</span><span class="kl">2 / E</span><i class="cdw"></i><span class="cdt"></span></button>
+    <button class="sk s2" data-s="2"><span class="ic">爆</span><span class="kl">3 / R</span><i class="cdw"></i><span class="cdt"></span></button>
+    <button class="sk s3" data-s="3"><span class="ic">雷</span><span class="kl">4 / F</span><i class="cdw"></i><span class="cdt"></span></button>
+    <button class="sk pot" id="bPot"><span class="ic">藥</span><span class="cnt" id="potN">5</span><span class="kl">H</span><i class="cdw"></i><span class="cdt"></span></button>
+  </div>
+</div>
+<div id="ov" class="show">
+  <div class="pn on" id="pStart">
+    <h1>狂沙亂斬</h1>
+    <p>原型 H：3D 刷怪手感測試。把一大群怪拉在一起，一招清場，撿滿地的寶。</p>
+    <div class="ctl" id="ctlTxt"></div>
+    <p id="saveTxt"></p>
+    <button class="bb" id="bStart">開始戰鬥</button>
+    <button class="bb alt" id="bNew" style="display:none">從第 1 波開始</button>
+    <p style="font-size:11px;opacity:.6;margin-top:10px">載入中：<span id="loadT">準備中…</span></p>
+  </div>
+  <div class="pn" id="pDead">
+    <h2>你倒下了</h2>
+    <p id="deadTxt"></p>
+    <button class="bb" id="bRetry">重來</button>
+    <button class="bb alt" id="bRetry1">從第 1 波開始</button>
+    <button class="bb alt" id="bShop2">先去商店</button>
+  </div>
+  <div class="pn" id="pShop">
+    <h2 style="color:#ffd77a">商店</h2>
+    <p>金幣：<b id="shopGold">0</b></p>
+    <div class="shopRow"><span>補血藥水 ×3<br><small>每瓶回復 45% 生命</small></span><button class="bb" id="buyPot">50 金</button></div>
+    <div class="shopRow"><span id="enhTxt">武器強化</span><button class="bb" id="buyEnh">100 金</button></div>
+    <button class="bb alt" id="bShopBack">回去</button>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
