@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>吞噬深淵（原型 G）</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#05060f;color:#e8f0ff;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;touch-action:none}
+button{font-family:inherit;cursor:pointer;border:0;color:inherit}
+.ic{display:inline-block;vertical-align:middle;flex:none}
+#cv{position:fixed;inset:0;display:block}
+.scr{position:fixed;inset:0;display:none}.scr.on{display:block}
+/* 大廳 */
+#lobby{overflow-y:auto;touch-action:pan-y;background:radial-gradient(ellipse at 50% -10%,rgba(255,170,90,.28),rgba(0,0,0,0) 55%),radial-gradient(circle at 50% 120%,rgba(60,120,255,.35),rgba(0,0,0,0) 60%),linear-gradient(#141a3a,#070914)}
+#lobby .col{max-width:480px;margin:0 auto;padding:max(12px,env(safe-area-inset-top)) 12px 30px}
+.top{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.title{flex:1}.title b{display:block;font-size:26px;letter-spacing:3px;color:#cfe6ff;text-shadow:0 0 14px #3a8aff,0 2px 0 #000}.title span{font-size:12px;color:#ffc890}
+.pill{display:flex;align-items:center;gap:4px;background:rgba(0,0,0,.45);border:1px solid #5a7ac0;border-radius:20px;padding:4px 12px 4px 6px;font-weight:900;font-size:16px;color:#ffe080}
+.ibtn{width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.4);border:1px solid #5a7ac0;font-size:16px}
+.panel{background:rgba(20,28,60,.72);border:1px solid rgba(120,160,255,.25);border-radius:16px;padding:12px;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.panel h3{margin:0 0 8px;font-size:15px;display:flex;align-items:center;gap:6px;color:#ffd8a0}.panel h3 small{margin-left:auto;font-weight:400;font-size:11px;color:#9ab0d8}
+.big{display:block;width:100%;padding:14px;border-radius:16px;font-size:20px;font-weight:900;letter-spacing:2px;background:linear-gradient(#5ab0ff,#2a5ad8);color:#fff;text-shadow:0 2px 0 #102060;box-shadow:0 5px 0 #14306a,0 0 24px rgba(80,160,255,.45);margin-bottom:12px}
+.big small{display:block;font-size:12px;letter-spacing:0;font-weight:400;opacity:.85}
+.big:active{transform:translateY(3px);box-shadow:0 2px 0 #14306a}
+.lvls{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.lv{position:relative;border-radius:12px;background:linear-gradient(#2a3460,#161c38);border:1.5px solid #3a4a80;padding:6px 8px;text-align:left;display:flex;gap:6px;align-items:center;min-height:70px}
+.lv canvas{flex:none}.lv .t{flex:1;min-width:0}.lv .t b{display:block;font-size:14px}.lv .t i{font-style:normal;font-size:11px;color:#9ab0d8;display:block}
+.lv .st{color:#ffd84a;font-size:12px;letter-spacing:1px}
+.lv.sel{border-color:#7ad8ff;box-shadow:0 0 12px rgba(120,210,255,.5)}
+.lv.lock{opacity:.5}
+.up{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(150,180,255,.2)}
+.up:last-child{border:0}.up .e{font-size:24px;width:34px;text-align:center}.up .t{flex:1;font-size:12px;color:#b8c8e8}.up .t b{display:block;font-size:14px;color:#fff}
+.up .pips{display:flex;gap:2px;margin-top:3px}.up .pips i{width:9px;height:5px;border-radius:2px;background:rgba(255,255,255,.15)}.up .pips i.on{background:#7ad8ff}
+.buy{min-width:74px;padding:8px 6px;border-radius:10px;background:linear-gradient(#ffcf4a,#e08a10);color:#4a2400;font-weight:900;font-size:13px;box-shadow:0 3px 0 #8a4a00;display:flex;align-items:center;justify-content:center;gap:3px}
+.buy:disabled{filter:grayscale(1);opacity:.5}.buy.eq{background:linear-gradient(#5ab0ff,#2a5ad8);color:#fff;box-shadow:0 3px 0 #14306a}.buy.on{background:#2a8a4a;color:#fff;box-shadow:none}
+.skins{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.sk{border-radius:12px;background:rgba(0,0,0,.3);padding:6px 2px;text-align:center;font-size:10px;border:1.5px solid transparent}
+.sk.sel{border-color:#fff}.sk .ring{width:36px;height:36px;margin:0 auto 4px;border-radius:50%;background:radial-gradient(#000 55%,#04081a 70%)}
+.help{font-size:12px;line-height:1.7;color:#b8c8e8}
+/* 戰鬥 HUD */
+#hud{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(100%,560px);padding:max(6px,env(safe-area-inset-top)) 8px 0;pointer-events:none;display:flex;flex-direction:column;gap:5px}
+#hud .row{display:flex;gap:6px;align-items:center}
+#hud button{pointer-events:auto}
+.hb{background:rgba(6,10,30,.72);border:1px solid rgba(120,170,255,.4);border-radius:12px;padding:5px 10px;font-weight:900;font-size:14px;white-space:nowrap}
+#timer{font-size:24px;min-width:84px;text-align:center;padding:2px 10px}
+#timer.low{color:#ff6a6a;animation:pul .5s infinite alternate}
+@keyframes pul{to{transform:scale(1.08)}}
+#score{flex:1;text-align:right;color:#ffe080}
+#goal{font-size:12px;font-weight:700;padding:5px 10px}
+#goal .gb{height:7px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:4px;overflow:hidden;position:relative}
+#goal .gb i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#3a8aff,#7ad8ff)}
+#goal .gb i.ok{background:linear-gradient(90deg,#3ac06a,#9aff7a)}
+#bossBar{display:none;font-size:12px;font-weight:900;background:rgba(40,6,6,.8);border-color:#c04030}
+#bossBar .gb{height:8px;border-radius:4px;background:#300;margin-top:4px;overflow:hidden}#bossBar .gb i{display:block;height:100%;background:linear-gradient(90deg,#ff3030,#ffa040)}
+#pows{display:flex;gap:5px;justify-content:center}
+.pw{background:rgba(6,10,30,.8);border-radius:20px;padding:3px 10px;font-size:12px;font-weight:900;border:1.5px solid}
+#combo{position:fixed;right:max(12px,calc(50% - 270px));top:150px;transform-origin:right top;font-size:24px;font-weight:900;color:#fff;text-shadow:0 0 12px #3a8aff,0 3px 0 #000;pointer-events:none;display:none;white-space:nowrap}
+#combo small{font-size:12px;display:block;text-align:right;color:#9ad8ff}
+#btnAbil{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));width:76px;height:76px;border-radius:50%;background:radial-gradient(#3a6ad8,#14306a);border:3px solid #7ad8ff;font-size:13px;font-weight:900;color:#fff;display:none;box-shadow:0 0 18px rgba(80,160,255,.5)}
+#btnAbil.cd{filter:grayscale(.8) brightness(.7)}
+#btnAbil span{display:block;font-size:24px}
+#joyHint{position:fixed;left:50%;bottom:max(70px,12vh);transform:translateX(-50%);background:rgba(6,10,30,.8);border:1px solid #5a7ac0;border-radius:14px;padding:8px 14px;font-size:14px;font-weight:700;pointer-events:none;text-align:center;white-space:nowrap}
+#toasts{position:fixed;left:50%;top:34%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;z-index:5}
+.toast{background:rgba(6,10,30,.85);border:1px solid #5a7ac0;border-radius:20px;padding:5px 14px;font-size:14px;font-weight:700;animation:tin .25s ease-out,tout .4s ease-in 1.8s forwards;white-space:nowrap}
+#banner{position:fixed;left:0;right:0;top:40%;text-align:center;pointer-events:none;z-index:6}
+.bn{display:inline-block;padding:10px 22px;border-radius:14px;background:linear-gradient(90deg,rgba(6,10,30,0),rgba(6,10,30,.88) 15%,rgba(6,10,30,.88) 85%,rgba(6,10,30,0));font-size:clamp(18px,5.6vw,28px);font-weight:900;text-shadow:0 2px 0 #000;animation:tin .3s ease-out,tout .5s ease-in 1.9s forwards}
+.bn small{display:block;font-size:14px;color:#ffd8b0;font-weight:700}
+@keyframes tin{from{transform:scale(.6);opacity:0}}
+@keyframes tout{to{opacity:0;transform:translateY(-10px)}}
+/* 視窗 */
+#modal{position:fixed;inset:0;background:rgba(2,4,14,.72);display:none;align-items:center;justify-content:center;z-index:10;padding:14px}
+#modal.on{display:flex}
+.mbox{width:min(100%,400px);max-height:92vh;overflow-y:auto;touch-action:pan-y;background:linear-gradient(#1e2850,#10162e);border:1px solid rgba(120,170,255,.4);border-radius:18px;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,.6),0 0 30px rgba(60,120,255,.25);text-align:center;animation:tin .25s ease-out}
+.mbox h2{margin:0 0 6px;font-size:28px}.k-win h2{color:#ffd84a;text-shadow:0 0 16px rgba(255,200,60,.5)}.k-lose h2{color:#ff8a7a}
+.mbox p{font-size:13px;line-height:1.6;margin:6px 0;color:#c8d8f0}
+.mbox .stars{font-size:30px;color:#ffd84a;letter-spacing:4px}.mbox .stars i{color:#3a4268;font-style:normal}
+.rows{text-align:left;font-size:14px;margin:10px 0}.rows div{display:flex;justify-content:space-between;padding:4px 2px;border-bottom:1px dashed rgba(150,180,255,.2)}
+.rows b{color:#ffe080}
+.mbox .btns{display:flex;gap:8px;margin-top:12px}
+.mbox .btns button{flex:1;padding:12px 6px;border-radius:12px;font-size:15px;font-weight:900;background:#34406a;color:#fff;box-shadow:0 4px 0 #1a2040}
+.mbox .btns button.pri{background:linear-gradient(#5ab0ff,#2a5ad8);box-shadow:0 4px 0 #14306a}
+#load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:#05060f;z-index:20;font-weight:900;color:#9ad8ff}
+#load .lb{width:200px;height:8px;border-radius:4px;background:#111a30;overflow:hidden}#load .lb i{display:block;height:100%;width:0;background:#5ab0ff}
+</style>
+</head>
+<body>
+<div id="load"><div>吞噬深淵</div><div class="lb"><i id="loadBar"></i></div></div>
+<div id="lobby" class="scr"></div>
+<div id="game" class="scr">
+  <canvas id="cv"></canvas>
+  <div id="hud">
+    <div class="row"><button class="hb" id="btnPause">⏸</button><div class="hb" id="timer">2:00</div><div class="hb" id="score">0</div></div>
+    <div class="hb" id="goal"></div>
+    <div class="hb" id="bossBar"><span id="bossName"></span><div class="gb"><i id="bossHp"></i></div></div>
+    <div id="pows"></div>
+  </div>
+  <div id="combo"></div>
+  <button id="btnAbil"><span>💨</span><b id="abilTxt">衝刺</b></button>
+  <div id="joyHint"></div>
+  <div id="toasts"></div>
+  <div id="banner"></div>
+</div>
+<div id="modal"><div class="mbox" id="mbox"></div></div>
+<script src="proto-g.js?v=1"></script>
+</body>
+</html>
