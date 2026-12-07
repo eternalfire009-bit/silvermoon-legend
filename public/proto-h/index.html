@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:,">
-<title>原型 H：銀月大陸 v4</title>
+<title>原型 H：銀月大陸 v6</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 html,body{margin:0;height:100%;overflow:hidden;background:#1a1410;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:#fff;touch-action:none}
@@ -231,6 +231,62 @@ body.touch #placeBar{bottom:calc(84px + env(safe-area-inset-bottom))}
 .row.dctl span{line-height:2}
 @media (max-width:560px){ #cmdBar{bottom:calc(290px + env(safe-area-inset-bottom));max-width:94vw;left:3vw} #cmdBar button{font-size:11.5px;padding:4px 6px} #annc{font-size:12px;padding:6px 24px;top:calc(150px + env(safe-area-inset-top))} }
 @media (max-height:500px){ #cmdBar{bottom:calc(96px + env(safe-area-inset-bottom));max-width:44vw} #cmdBar button{font-size:11px;padding:3px 6px} #respBox{top:18%;padding:6px 12px} #respT{font-size:22px} #annc{top:calc(52px + env(safe-area-inset-top));font-size:12px} }
+
+/* ===== v6 ===== */
+#troopBar{position:fixed;display:none;gap:4px;align-items:center;z-index:6;background:rgba(20,14,8,.72);border:1px solid rgba(200,160,96,.7);border-radius:10px;padding:4px 6px;touch-action:none;user-select:none;-webkit-user-select:none}
+body:not(.touch) #troopBar{left:50%;transform:translateX(-50%);bottom:74px}
+body.touch #troopBar{left:calc(8px + env(safe-area-inset-left));bottom:calc(10px + env(safe-area-inset-bottom));max-width:calc(100vw - 290px);flex-wrap:wrap}
+.tb{position:relative;width:46px;height:46px;border-radius:9px;background:radial-gradient(circle at 40% 30%,#4a3a2a,#1a120a);border:2px solid #8a7050;display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none}
+.tb.sel{border-color:#fff;box-shadow:0 0 10px #9ad8ff}.tb.dim{opacity:.45}
+.ui{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#111;font-weight:900;font-size:15px;border:2px solid rgba(255,255,255,.7);box-shadow:0 1px 3px #000}
+.tb .un{position:absolute;right:1px;bottom:-1px;font-size:12px;color:#fff;text-shadow:0 1px 2px #000,0 0 2px #000}
+.tb em{position:absolute;font-style:normal;font-size:9.5px;font-weight:900;text-shadow:0 1px 2px #000}.tb .vt{left:1px;top:-2px;color:#ffd86a}.tb .fl{right:1px;top:-2px;color:#9ad8ff}
+.tbb{position:relative;font-family:inherit;font-size:11.5px;font-weight:900;color:#fff;background:linear-gradient(#4a5a7a,#1a2a4a);border:1px solid #9ad8ff;border-radius:7px;padding:5px 6px;cursor:pointer;white-space:nowrap}
+.tbb:disabled{opacity:.45}.tbb small{position:absolute;right:-5px;top:-7px;background:#2a6aff;border-radius:8px;padding:0 4px;font-size:10px}.tbb small.nw{background:#e03a2a}
+.tbf{font-size:11px;color:#9ad8ff;font-weight:900;white-space:nowrap}
+#tbGhost{position:fixed;left:0;top:0;z-index:9;display:none;pointer-events:none;opacity:.9}
+#escDrop{position:fixed;right:calc(8px + env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top));width:160px;height:110px;z-index:8;display:none;align-items:center;justify-content:center;text-align:center;border:3px dashed #9ad8ff;border-radius:12px;background:rgba(20,40,80,.8);color:#fff;font-weight:900;font-size:14px;pointer-events:none}
+#escDrop.hot{background:rgba(40,120,255,.9);border-color:#fff}
+#sendBox{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:8;display:none;width:min(92vw,360px);background:linear-gradient(#2a3a5a,#121a2a);border:2px solid #9ad8ff;border-radius:12px;padding:10px 12px;color:#fff;font-size:13px;box-shadow:0 6px 20px #000}
+#sendBox small{display:block;opacity:.85;font-size:11px;margin-top:3px}
+.sbT{display:flex;gap:4px;margin:6px 0}.sbT .pm.on{background:#2a6aff;border-color:#fff}
+.sbN{display:flex;align-items:center;gap:8px;margin:6px 0}.sbN b{font-size:20px;min-width:26px;text-align:center}.sbN small{display:inline;margin:0}
+.sbI{margin:4px 0}.sbB{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+#mapInfo .mActs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+#raidBar{pointer-events:auto;position:absolute;left:50%;top:calc(66px + env(safe-area-inset-top));transform:translateX(-50%);display:none;align-items:center;gap:6px;z-index:4;cursor:pointer;width:min(80vw,380px)}
+#raidBar .rbw{flex:1;position:relative;height:22px;border-radius:11px;overflow:hidden;background:#c0281a;border:2px solid #fff;box-shadow:0 2px 6px #000}
+#rbF{display:block;height:100%;width:50%;background:linear-gradient(90deg,#1a5aff,#5a9aff);transition:width .3s}
+#rbA,#rbE{position:absolute;top:2px;font-size:12px;font-weight:900;text-shadow:0 1px 2px #000}#rbA{left:8px}#rbE{right:8px}
+#rbH{position:absolute;left:0;right:0;top:24px;text-align:center;font-size:11px;font-weight:900;color:#ffe;text-shadow:0 1px 2px #000}
+#bLock{font-family:inherit;font-size:12px;font-weight:900;color:#fff;background:linear-gradient(#5a3a2a,#2a1a10);border:1px solid #ffd77a;border-radius:7px;padding:4px 7px;white-space:nowrap}#bLock.on{background:linear-gradient(#ff6a40,#c02010);border-color:#fff}
+#marq{position:absolute;left:0;right:0;top:calc(40px + env(safe-area-inset-top));height:30px;overflow:hidden;pointer-events:none;z-index:6;opacity:0;transition:opacity .3s}
+#marq.on{opacity:1}#marq span{position:absolute;white-space:nowrap;top:4px;left:100%;font-weight:900;font-size:16px;padding:2px 30px;border-radius:14px;animation:marq 9s linear forwards}
+#marq.q3 span{color:#ff7060;background:rgba(80,10,0,.75);text-shadow:0 0 8px #ff2a1a}
+#marq.q4 span{color:#e8a0ff;background:rgba(50,10,80,.8);text-shadow:0 0 10px #c040ff;font-size:17px}
+#marq.q5 span{color:#ffe27a;background:linear-gradient(90deg,rgba(90,50,0,.85),rgba(140,90,0,.85));text-shadow:0 0 12px #ffb000;font-size:18px;animation-duration:10s;border:1px solid #ffd860}
+#marq.q6 span{color:#fff;background:linear-gradient(90deg,#4a6a8a,#c8e8ff,#4a6a8a);background-size:200% 100%;text-shadow:0 0 10px #9ad8ff,0 0 3px #000;font-size:19px;animation:marq 11s linear forwards,shine 1.2s linear infinite;border:2px solid #fff}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(calc(-100vw - 100%))}}@keyframes shine{from{background-position:0 0}to{background-position:200% 0}}
+#bossArr{position:absolute;left:0;top:0;display:none;z-index:3;pointer-events:none;width:48px;height:48px}
+#bossArr i{display:block;width:48px;height:48px;font-style:normal;font-size:30px;line-height:48px;text-align:center;color:#ff3a2a;text-shadow:0 0 6px #000,0 0 2px #fff}
+#bossArr b{position:absolute;left:50%;top:44px;transform:translateX(-50%);white-space:nowrap;font-size:11px;color:#ffd0c8;text-shadow:0 1px 2px #000}
+#trvT{position:absolute;left:50%;top:calc(100px + env(safe-area-inset-top));transform:translateX(-50%);display:none;background:rgba(20,40,80,.8);border:1px solid #9ad8ff;border-radius:12px;padding:3px 10px;font-size:12px;font-weight:900;white-space:nowrap}
+#cmdBar.calm [data-cmd],#cmdBar.calm .ck{display:none}
+.gup{color:#6aff8a}small.prev{color:#c8e8c8}
+body:not(.touch) #bAct{bottom:130px}
+@media (max-width:560px){
+ body.touch #troopBar{left:0;right:0;max-width:none;bottom:calc(4px + env(safe-area-inset-bottom));border-radius:0;justify-content:center;flex-wrap:nowrap;padding:3px 4px;gap:3px}
+ .tb{width:40px;height:40px}.ui{width:26px;height:26px;font-size:13px}.tbb{font-size:10.5px;padding:4px 4px}.tbf{font-size:10px}
+ body.touch #hotbar{bottom:calc(58px + env(safe-area-inset-bottom))} body.touch #bAuto{bottom:calc(190px + env(safe-area-inset-bottom))}
+ body.touch #log{bottom:calc(194px + env(safe-area-inset-bottom))} #cmdBar{bottom:calc(338px + env(safe-area-inset-bottom))} body.touch #bAct{bottom:calc(264px + env(safe-area-inset-bottom))}
+ #goalT{bottom:calc(262px + env(safe-area-inset-bottom))} #raidBar{top:calc(122px + env(safe-area-inset-top))} #marq{top:calc(118px + env(safe-area-inset-top))}
+ #sendBox{bottom:calc(60px + env(safe-area-inset-bottom))} #escDrop{width:120px;height:120px}
+}
+@media (max-height:500px){
+ body.touch #troopBar{left:calc(36vw + 16px);max-width:calc(64vw - 270px);bottom:calc(6px + env(safe-area-inset-bottom))}
+ .tb{width:38px;height:38px}.ui{width:24px;height:24px;font-size:12px}.tbb{font-size:10.5px;padding:3px 4px}
+ #raidBar{top:calc(50px + env(safe-area-inset-top))}#marq{top:calc(28px + env(safe-area-inset-top))}#sendBox{bottom:8px;padding:7px 10px}
+ #pMap.on{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:start}#pMap.on h2{grid-column:1/-1}#pMap #bigMap{grid-row:2/5}
+}
 </style>
 </head>
 <body>
@@ -252,11 +308,12 @@ body.touch #placeBar{bottom:calc(84px + env(safe-area-inset-bottom))}
   <div id="hotbar"></div>
   <button id="bAuto">掛機<small>H</small></button>
   <div id="goalT"></div>
+  <div id="raidBar"><div class="rbw"><i id="rbF"></i><span id="rbA">我方 0</span><span id="rbE">敵方 0</span></div><button id="bLock">自動鎖定</button><span id="rbH"></span></div><div id="marq"></div><div id="bossArr"><i>➤</i><b></b></div><div id="trvT"></div>
   <div id="alertBox"><span id="alertT"></span><button id="bAlert">回基地</button></div>
   <div id="capBox"><span id="capT"></span><div class="bar"><i id="capF"></i></div></div>
   <button id="bAct">插旗佔領</button>
   <div id="placeBar"><div id="placeName"></div><div id="placeWhy"></div><button id="bRot">旋轉</button><button id="bOk">確認</button><button id="bCancel">取消</button></div>
-  <div id="cmdBar"><b>進攻</b><button data-cmd="hero">打英雄</button><button data-cmd="sol">打士兵</button><b>防守</b><button data-cmd="base">守整個基地</button><button data-cmd="main">守主城</button><button data-cmd="player">保護玩家</button></div>
+  <div id="cmdBar"><b>隨行</b><button data-esc="focus">集火</button><button data-esc="auto">自動</button><b class="ck">進攻</b><button data-cmd="hero">打英雄</button><button data-cmd="sol">打士兵</button><b class="ck">防守</b><button data-cmd="base">守整個基地</button><button data-cmd="main">守主城</button><button data-cmd="player">保護玩家</button></div>
   <div id="respBox"><h3>你陣亡了</h3><div id="respT">2:00</div><div class="bar"><i id="respF"></i></div><small>倒數結束會在基地重生・可以觀看戰場、對部隊下指令</small><button id="bRespDep">部隊調度</button><button id="bRespMap">大地圖</button></div>
   <div id="dunBox"><span id="dunT"></span><button id="bDunExit">離開</button></div>
   <div id="annc"></div>
@@ -283,11 +340,12 @@ body.touch #placeBar{bottom:calc(84px + env(safe-area-inset-bottom))}
   <div class="pn wide" id="pInv"><button class="pClose">關閉</button><h2>角色・裝備・背包</h2><div id="invBody"></div></div>
   <div class="pn" id="pBuild"><button class="pClose">關閉</button><h2>建造</h2><div id="buildBody"></div></div>
   <div class="pn" id="pBld"><button class="pClose">關閉</button><h2 id="bldTitle">建築</h2><div id="bldBody"></div></div>
-  <div class="pn wide" id="pMap"><button class="pClose">關閉</button><h2>大地圖・領地</h2><canvas id="bigMap"></canvas><div id="mapLegend"></div></div>
+  <div class="pn wide" id="pMap"><button class="pClose">關閉</button><h2>大地圖・領地</h2><canvas id="bigMap"></canvas><div id="mapInfo"></div><div id="mapLegend"></div></div>
   <div class="pn" id="pOff"><h2>歡迎回來</h2><p id="offTxt"></p><button class="bb" id="bOffOk">收下</button></div>
   <div class="pn wide" id="pDep"><button class="pClose">關閉</button><h2>部隊調度</h2><div id="depBody"></div></div>
   <div class="pn" id="pShop"><button class="pClose">關閉</button><h2 id="shopTitle">商店</h2><div id="shopBody"></div></div>
 </div>
 <script type="module" src="./game.js"></script>
+<div id="troopBar"></div><div id="tbGhost"></div><div id="escDrop">拖到這裡<br>帶在身邊（隨行）</div><div id="sendBox"></div>
 </body>
 </html>
