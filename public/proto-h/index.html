@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:,">
-<title>原型 H：銀月大陸 v8</title>
+<title>原型 H：銀月大陸 v9</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 html,body{margin:0;height:100%;overflow:hidden;background:#1a1410;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:#fff;touch-action:none}
@@ -385,6 +385,61 @@ body:not(.touch) #bAct{bottom:130px}
 #dbgPanel .dB{font-family:inherit;font-size:12px;font-weight:900;border:1px solid #888;background:#2a2030;color:#fff;border-radius:6px;padding:4px 7px;cursor:pointer}#dbgPanel .dB.on{background:#7a2a7a;border-color:#ff9aff}
 #dbgPanel input{width:64px;font-size:12px;padding:3px;border-radius:5px;border:1px solid #888;background:#111;color:#fff}#dbgPanel .dF{font-size:11px;opacity:.75;margin-top:4px}
 @media (max-height:500px){#kqT{font-size:10.5px}#dbgPanel{top:4px;max-height:calc(100vh - 8px)}#bDbg{top:52%}}
+
+/* ===== v9 ===== */
+.tbs .tb{position:relative;width:auto;height:auto;display:inline-block;cursor:pointer;white-space:nowrap;background:rgba(30,20,10,.75);border:1px solid rgba(255,220,150,.6);border-radius:6px;padding:5px 8px;font-size:12.5px;touch-action:manipulation}
+.tbs .tb.hl{background:#2a5aaa;border-color:#9ac0ff}.tbs .tb.mall{background:linear-gradient(#b07a10,#6a4300);border-color:#ffd86a}
+.tb.dot::after{content:'';position:absolute;right:-3px;top:-3px;width:9px;height:9px;border-radius:50%;background:#ff3a2a;border:1px solid #fff}
+#setPop{display:none;position:absolute;right:0;top:100%;text-align:left;margin-top:4px;background:rgba(20,14,8,.92);border:1px solid #8a7050;border-radius:8px;padding:6px;z-index:30;flex-wrap:wrap;gap:4px;justify-content:flex-end;width:200px;pointer-events:auto}
+#setPop.on{display:flex}#setPop .tb{width:auto;height:auto;display:inline-block;padding:5px 8px;font-size:12px;cursor:pointer;white-space:nowrap;background:rgba(30,20,10,.75);border:1px solid rgba(255,220,150,.6);border-radius:6px}#setPop .wide{width:100%}.spSep{width:100%;height:0}
+#topR .tbs{position:relative}#topR > div:not(.tbs):not(#setPop){width:fit-content;margin-left:auto;max-width:100%}#topR{pointer-events:auto}
+#scoreT{font-size:11.5px;font-weight:900;color:#ffd86a;text-shadow:0 1px 2px #000}
+#topC{position:absolute;left:50%;top:calc(58px + env(safe-area-inset-top));transform:translateX(-50%);width:min(52vw,460px);display:flex;flex-direction:column;align-items:center;gap:4px;z-index:7;pointer-events:none}
+#topC > *{position:static !important;transform:none !important;left:auto !important;right:auto !important;top:auto !important;bottom:auto !important;max-width:100% !important}
+#topC #raidBar{width:100% !important;pointer-events:auto;position:relative !important;margin-bottom:14px}#topC #alertBox{pointer-events:auto}#topC #capBox{width:100% !important}
+#noteBar{display:none;max-width:100%;text-align:center;font-size:15px;font-weight:900;color:#fff;background:rgba(30,20,8,.86);border:1px solid #ffd86a;border-radius:10px;padding:5px 14px;text-shadow:0 1px 2px #000;animation:nIn .25s ease-out}
+#noteBar.on{display:block}#noteBar small{display:block;font-size:12px;color:#ffe9b0;font-weight:700}
+#noteBar.big{font-size:17px;border-color:#ffb000;box-shadow:0 0 14px rgba(255,170,0,.45)}#noteBar.warn{background:rgba(90,12,8,.9);border-color:#ff6a5a}
+#noteBar.annc{background:rgba(60,30,0,.9)}#noteBar.plat{background:rgba(40,80,110,.92);border-color:#bff;text-shadow:0 0 8px #bff,0 1px 3px #000}
+#noteBar.q4{color:#e8a0ff;border-color:#c040ff}#noteBar.q5{color:#ffe27a;border-color:#ffd860}#noteBar.q6{color:#fff;border-color:#fff;background:linear-gradient(90deg,#4a6a8a,#7aa8d8,#4a6a8a)}
+@keyframes nIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+#annc,#marq,#banner{display:none !important}
+body:has(#ov.show) #bDbg{opacity:.25;pointer-events:none}
+.barBox{display:grid;grid-template-columns:1fr 2fr;border:1px solid #8a7050;border-radius:8px;overflow:hidden;margin:6px 0;background:rgba(0,0,0,.25)}
+.barL{display:flex;flex-direction:column;border-right:2px solid #8a7050}
+.bsel{display:block;text-align:left;font-family:inherit;color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(138,112,80,.5);padding:7px 7px;cursor:pointer}
+.bsel b{font-size:13.5px}.bsel small{display:block;font-size:11px}.bsel .role{color:#c8b890}.bsel .bl{color:#9ad8ff}.bsel.on{background:rgba(74,138,255,.28);box-shadow:inset 3px 0 0 #9ad8ff}.bsel.lock{opacity:.6}
+.barR{display:flex;flex-direction:column}.barNow{padding:8px 10px;border-bottom:1px solid #8a7050}.barNow .bt{font-size:15px}
+.barBtn{display:flex;align-items:center;gap:8px;margin-top:6px}.barBtn .bb{min-width:76px}
+.barNext{padding:6px 10px;background:rgba(40,80,40,.18)}.barNext .sub{margin:0 0 3px}
+.row.tw .ts.ok{color:#6aff8a;font-weight:900}.row.tw .ts.poor{color:#ff8a7a}.row.tw .ts.con{color:#ffd86a}.row.tw .ts.ruin{color:#ff6a5a}.row.tw .ts.lock,.row.tw .ts.max{color:#aaa}
+.tbtn{display:flex;flex-direction:column;gap:3px;align-items:stretch}
+.tbar{display:block;width:100%;max-width:220px;height:7px;background:#333;border-radius:4px;overflow:hidden;margin-top:3px}.tbar i{display:block;height:100%;background:#ffd86a}
+.mTabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}.mt{position:relative;font-family:inherit;font-weight:900;font-size:12.5px;color:#fff;background:#3a2a1a;border:1px solid #8a7050;border-radius:7px;padding:5px 9px;cursor:pointer}.mt.on{background:#2a5aaa;border-color:#9ac0ff}
+.rdot{position:absolute;right:-3px;top:-3px;width:8px;height:8px;border-radius:50%;background:#ff3a2a}
+.mGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px;margin:6px 0}
+.mCard{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;background:rgba(0,0,0,.3);border:1px solid #8a7050;border-radius:8px;padding:8px 4px}.mCard em{position:absolute;top:-7px;right:-4px;font-style:normal;font-size:10.5px;font-weight:900;background:#ff3a2a;color:#fff;border-radius:6px;padding:1px 5px}.mCard.dim{opacity:.55}
+.sw{display:block;width:44px;height:26px;border-radius:4px;border:1px solid #fff}
+.pGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:4px}.pCell{display:flex;flex-direction:column;gap:2px;background:rgba(0,0,0,.3);border:1px solid #5a4a3a;border-radius:6px;padding:3px}.pCell.can{border-color:#ffd86a}.pCell b{font-size:11px;color:#ffd86a}
+.pr{font-family:inherit;font-size:10.5px;color:#fff;background:#3a4a2a;border:1px solid #6a8a5a;border-radius:5px;padding:3px 2px;cursor:pointer;min-height:26px}.pr.paid{background:#5a3a0a;border-color:#ffb000}.pr.got{opacity:.35;text-decoration:line-through}.pr:disabled{cursor:default}
+.row.hot{border:1px solid #ffd86a;border-radius:6px}
+#modePick .mpR{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:3px 0}#modePick .mpR>span{min-width:64px;font-size:12.5px}#modePick small{font-size:11.5px;color:#ffe9b0}
+.mp{font-family:inherit;font-weight:900;font-size:12.5px;color:#fff;background:#3a2a1a;border:1px solid #8a7050;border-radius:7px;padding:4px 10px;cursor:pointer}.mp.on{background:#2a5aaa;border-color:#9ac0ff}.mp:disabled{opacity:.4}
+@media (max-width:560px){
+ .tbs .tb{padding:5px 6px;font-size:12px}
+ #topC{top:calc(268px + env(safe-area-inset-top));width:94vw}
+ #zoneT{max-width:calc(100vw - 262px) !important;white-space:normal}
+ #noteBar{font-size:13.5px;padding:4px 10px}#noteBar.big{font-size:14.5px}
+ .barBox{grid-template-columns:1fr 2fr}.bsel{padding:6px 5px}.bsel b{font-size:12.5px}.bsel small{font-size:10.5px}.barNow,.barNext{padding:6px 7px}
+}
+@media (max-height:500px){
+ .tbs .tb{padding:3px 6px;font-size:11.5px}
+ body.touch #topR .tbs{margin-right:calc(78px + env(safe-area-inset-right))}
+ #topC{top:calc(32px + env(safe-area-inset-top));left:calc(36vw + 6px);right:calc(364px + env(safe-area-inset-right));width:auto;transform:none}
+ #noteBar{font-size:12.5px;padding:3px 8px}#noteBar small{font-size:10.5px}#noteBar.big{font-size:13.5px}
+}
+#toast{z-index:8}
+@media (max-width:560px){#toast{top:57%;white-space:normal;max-width:86vw;text-align:center}}
 </style>
 </head>
 <body>
@@ -401,8 +456,8 @@ body:not(.touch) #bAct{bottom:130px}
     <div id="buffs"></div></div></div>
   <div id="resRow"></div><div id="trackBox"></div>
   <div id="tgt"><div id="tgtName"></div><div class="bar"><i id="tgtF"></i></div></div>
-  <div id="topR"><canvas id="mm" width="200" height="200"></canvas><div id="zoneT"></div><div id="kqT"></div><div id="dayT"></div><div id="goldT"></div><div id="matT"></div><div id="protT">🛡 新手保護中（第 1～2 天）</div>
-    <div class="tbs"><button class="tb hl" id="bBuild">建造</button><button class="tb hl" id="bMap">地圖</button><button class="tb hl" id="bDep">部隊</button><button class="tb" id="bInv">背包</button><button class="tb" id="bZin">＋</button><button class="tb" id="bZout">－</button><button class="tb" id="bFs">全螢幕</button><button class="tb" id="bSnd">音效開</button></div><div id="armyCtl"><button id="bGather">⚑ 全軍集結</button><button id="bRecAll">↩ 全軍召回</button></div></div>
+  <div id="topR"><canvas id="mm" width="200" height="200"></canvas><div id="zoneT"></div><div id="kqT"></div><div id="dayT"></div><div id="goldT"></div><div id="matT"></div><div id="protT">🛡 新手保護中（第 1～2 天）</div><div id="scoreT" style="display:none"></div>
+    <div class="tbs"><button class="tb hl" id="bBuild">建造</button><button class="tb hl" id="bMap">地圖</button><button class="tb hl" id="bDep">部隊</button><button class="tb" id="bInv">背包</button><button class="tb hl" id="bTown">城鎮</button><button class="tb mall" id="bMall">商城</button><button class="tb" id="bSet" title="設定">⚙</button></div><div id="setPop"><button class="tb" id="bZin">＋</button><button class="tb" id="bZout">－</button><button class="tb" id="bFs">全螢幕</button><button class="tb" id="bSnd">音效開</button><div class="spSep"></div><button class="tb wide" id="bAutoDef">掛機時自動守城：開</button><button class="tb wide" id="bSaveIO">存檔匯出／匯入</button></div><div id="armyCtl"><button id="bGather">⚑ 全軍集結</button><button id="bRecAll">↩ 全軍召回</button></div></div>
   <div id="log"></div>
   <div id="hotbar"></div>
   <button id="bAuto">掛機<small>H</small></button><button id="bAutoSet" title="掛機設定">⚙</button><div id="autoPop"></div>
@@ -416,6 +471,7 @@ body:not(.touch) #bAct{bottom:130px}
   <div id="respBox"><h3>你陣亡了</h3><div id="respT">2:00</div><div class="bar"><i id="respF"></i></div><small>倒數結束會在基地重生・可以觀看戰場、對部隊下指令</small><button id="bRespDep">部隊調度</button><button id="bRespMap">大地圖</button></div>
   <div id="dunBox"><span id="dunT"></span><button id="bDunExit">離開</button></div>
   <div id="annc"></div>
+  <div id="topC"><div id="noteBar"></div></div>
   <div id="banner"></div>
   <div id="toast"></div>
   <div id="vig"></div>
@@ -426,7 +482,7 @@ body:not(.touch) #bAct{bottom:130px}
     <p>原型 H v8：沒有主城的開放大地圖。放下主基地、插旗擴張、蓋生產建築；裝備有 <b style="color:#5ad85a">綠</b><b style="color:#4a9aff">藍</b><b style="color:#ff5a4a">紅</b><b style="color:#c070ff">紫</b><b style="color:#ffc23a">金</b><b style="color:#eaf8ff">白金</b> 稀有度，到鐵匠鋪升階；部隊可以分派到各格領地、跟隨或自由打怪；把領地連到「區域核心」打倒領主，就能讓整區變成安全區並解鎖地下城。金礦、鑽石礦、特殊遺跡被誰佔領都會全服公告。前 2 天有新手保護。</p>
     <div class="ctl" id="ctlTxt"></div>
     <p id="saveTxt"></p>
-    <div id="clsPick"><div class="sub">選擇職業</div><div class="clsGrid" id="clsGrid"></div></div>
+    <div id="clsPick"><div id="modePick"></div><div class="sub">選擇職業</div><div class="clsGrid" id="clsGrid"></div></div>
     <button class="bb" id="bStart">繼續遊戲</button>
     <button class="bb alt" id="bNew">建立新角色</button>
     <p style="font-size:11px;opacity:.6;margin-top:8px">載入：<span id="loadT">準備中…</span>・網址加 ?reset=1 可重置角色</p>
@@ -442,6 +498,9 @@ body:not(.touch) #bAct{bottom:130px}
   <div class="pn wide" id="pMap"><button class="pClose">關閉</button><h2>大地圖・領地</h2><div id="mapWrap"><canvas id="bigMap"></canvas><div class="mapTools"><button class="bb s" id="bMapHome">🏰 回主城</button><button class="bb s alt" id="bMapZin">＋</button><button class="bb s alt" id="bMapZout">－</button></div></div><div id="mapInfo"></div><div id="mapLegend"></div></div>
   <div class="pn" id="pOff"><h2>歡迎回來</h2><p id="offTxt"></p><button class="bb" id="bOffOk">收下</button></div>
   <div class="pn wide" id="pDep"><button class="pClose">關閉</button><h2>部隊調度</h2><div id="depBody"></div><div id="dpAsk"></div></div>
+  <div class="pn" id="pTown"><button class="pClose">關閉</button><h2>城鎮管理</h2><div id="townBody"></div></div>
+  <div class="pn" id="pMall"><button class="pClose">關閉</button><h2>商城</h2><div id="mallBody"></div></div>
+  <div class="pn" id="pSave"><button class="pClose">關閉</button><h2>存檔匯出／匯入</h2><p class="ihint">匯出：把整個存檔變成一串文字，可以貼到記事本保存或換裝置。匯入：貼上文字後按「匯入」，會覆蓋這台裝置目前的存檔。</p><textarea id="saveIO" rows="6" style="width:100%;font-size:11px"></textarea><div style="display:flex;gap:8px;margin-top:6px"><button class="bb s" id="bExp">匯出</button><button class="bb s alt" id="bImp">匯入</button></div><p id="saveMsg" class="ihint"></p></div>
   <div class="pn" id="pShop"><button class="pClose">關閉</button><h2 id="shopTitle">商店</h2><div id="shopBody"></div></div>
 </div>
 <script type="module" src="./game.js"></script>
