@@ -625,6 +625,13 @@
       "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
     },
     {
+      "id": "variant_proofs_h",
+      "path": "art-src/proto-h/variant_proofs_h.py",
+      "bytes": 912,
+      "sha256": "158cc4fc3e0b10c687b962ff99e31cbf14b627bd72d3505f2b8eefcc49583bf3",
+      "batch": "B4"
+    },
+    {
       "id": "world_mesh_h",
       "path": "art-src/proto-h/world_mesh_h.py",
       "bytes": 8846,
@@ -640,8 +647,15 @@
     {
       "id": "batch-4",
       "path": "docs/proto-h-art/previews/batch-4.png",
-      "bytes": 1050599,
-      "sha256": "af805cdb9c591fe8db322496812d1eef15178d773c29ac7e654d61a9ba7f2aa9",
+      "bytes": 1051266,
+      "sha256": "c39662b0756a05b2376b8370db19aef8492f2ddae3cc2199262b7169fcd7c906",
+      "batch": "B4"
+    },
+    {
+      "id": "chest_dungeon_opening",
+      "path": "docs/proto-h-art/previews/batch-4/chest_dungeon_opening.png",
+      "bytes": 42655,
+      "sha256": "11095825d27120d193d3489b589435d610df882fd8fd31cd637260219590b6e8",
       "batch": "B4"
     },
     {
