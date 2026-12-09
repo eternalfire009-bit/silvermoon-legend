@@ -1,6 +1,525 @@
 {
-  "batch": "B1",
+  "batch": "B2",
   "files": [
+    {
+      "id": "actor_company_h",
+      "path": "art-src/proto-h/actor_company_h.py",
+      "bytes": 12902,
+      "sha256": "2f11f0e21c7aab5821ed91adb6f24560930ab980e02bf6b56d9d395e31865e0b",
+      "batch": "B2"
+    },
+    {
+      "id": "actor_forms_h",
+      "path": "art-src/proto-h/actor_forms_h.py",
+      "bytes": 5554,
+      "sha256": "1e01b7a8155ce8202745867b2777c5a0e982f7e5f8b56e00fb36bb64302c4137",
+      "batch": "B2"
+    },
+    {
+      "id": "actor_lod_h",
+      "path": "art-src/proto-h/actor_lod_h.py",
+      "bytes": 2148,
+      "sha256": "5c5b87bcb56b1b6ff910c1ff397f3c4a811e30d9ae80f113ba315019d6faec54",
+      "batch": "B2"
+    },
+    {
+      "id": "actor_motion_h",
+      "path": "art-src/proto-h/actor_motion_h.py",
+      "bytes": 7098,
+      "sha256": "ced90df89767e72383b1b7d0afba758f0d350ebd897412a008a3e3662a2cd1ea",
+      "batch": "B2"
+    },
+    {
+      "id": "armory_h",
+      "path": "art-src/proto-h/armory_h.py",
+      "bytes": 13175,
+      "sha256": "8f8ed332ba17522c001beb27acb2d7d589bb701f92f437244616d18d1fb0b58e",
+      "batch": "B2"
+    },
+    {
+      "id": "bld_barracks",
+      "path": "art-src/proto-h/bld_barracks.py",
+      "bytes": 2604,
+      "sha256": "0ae316237d9a9da1596b8a9eecc1ad758e0c57be76882230a42f3c0b2d8d2a96"
+    },
+    {
+      "id": "bld_ironmine",
+      "path": "art-src/proto-h/bld_ironmine.py",
+      "bytes": 2732,
+      "sha256": "a67d9ff53f1d8b280fa648bd0a4bfdba70df1fb9c54937fb4b0be12c5718da7a"
+    },
+    {
+      "id": "bld_magic",
+      "path": "art-src/proto-h/bld_magic.py",
+      "bytes": 2440,
+      "sha256": "ba38ec6a9180332135838dba84f070847c67f846c9bf1b537fc8fd9fc76405f2"
+    },
+    {
+      "id": "bld_main",
+      "path": "art-src/proto-h/bld_main.py",
+      "bytes": 2358,
+      "sha256": "798173fd505b64d71356b8ada7637cc1ba9de4bccdf7d62112e32f380a9fa679"
+    },
+    {
+      "id": "boss_mini_lord",
+      "path": "art-src/proto-h/boss_mini_lord.py",
+      "bytes": 5799,
+      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
+    },
+    {
+      "id": "character_mesh_h",
+      "path": "art-src/proto-h/character_mesh_h.py",
+      "bytes": 9352,
+      "sha256": "fa410b4dca887662ad3f683ceae51625168d87a180777c5d11aea0c5790229a7",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_ecloak",
+      "path": "art-src/proto-h/cloak_ecloak.py",
+      "bytes": 143,
+      "sha256": "e343550212db30551fdb4b50e93464d615753b0167909e69c4329c831d0a20b7",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_mcloak",
+      "path": "art-src/proto-h/cloak_mcloak.py",
+      "bytes": 143,
+      "sha256": "eafae8a114ca0fbdf740946ddb324c9d4a651f862116b1849ac24bc03935a4e8",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_tcloak",
+      "path": "art-src/proto-h/cloak_tcloak.py",
+      "bytes": 143,
+      "sha256": "626a7eef79f46255a594319f1d55863f65469a3149179dd127def4fd23339bad",
+      "batch": "B2"
+    },
+    {
+      "id": "finish_pilot",
+      "path": "art-src/proto-h/finish_pilot.py",
+      "bytes": 7634,
+      "sha256": "80f1310407618beb7614ac919d460ca05286f1e523573152ab0b1b79f591f781"
+    },
+    {
+      "id": "h_architecture",
+      "path": "art-src/proto-h/h_architecture.py",
+      "bytes": 8071,
+      "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
+    },
+    {
+      "id": "helm_cap",
+      "path": "art-src/proto-h/helm_cap.py",
+      "bytes": 135,
+      "sha256": "1df91fcf6870ea69fe2d0dd4101d37b257b391cf199e380f48717e8fd23b9567",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_ironhelm",
+      "path": "art-src/proto-h/helm_ironhelm.py",
+      "bytes": 145,
+      "sha256": "61534cc44006fa7edc287c1961ad354b251103b0783e16a9b5697fbc42e1764e",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_khelm",
+      "path": "art-src/proto-h/helm_khelm.py",
+      "bytes": 139,
+      "sha256": "acdb7bd397bf2ce881d3daa0edc63f38d8536c7175bbaab7f36ae5c786342db9",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_archer",
+      "path": "art-src/proto-h/hero_archer.py",
+      "bytes": 278,
+      "sha256": "ddf26f801774ca4e25ac226ca5c84a4c911a4c4a1f5830575224539daab9591f",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_knight",
+      "path": "art-src/proto-h/hero_knight.py",
+      "bytes": 278,
+      "sha256": "f80c89798e8f29fe3ed3168c9102c6cdb73ce77283192a23506f7945c0b7517b",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_mage",
+      "path": "art-src/proto-h/hero_mage.py",
+      "bytes": 274,
+      "sha256": "acee1337d4ff04de731acbea5649bf8807a229419d00a304d24973bbbc2fb1be",
+      "batch": "B2"
+    },
+    {
+      "id": "mob_slime",
+      "path": "art-src/proto-h/mob_slime.py",
+      "bytes": 2372,
+      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
+    },
+    {
+      "id": "motion_envelope_h",
+      "path": "art-src/proto-h/motion_envelope_h.py",
+      "bytes": 3838,
+      "sha256": "119160beedfcdc217c84b5743444be8339b9edd7080fe81bd8e757e18cb1a966"
+    },
+    {
+      "id": "palette_h",
+      "path": "art-src/proto-h/palette_h.py",
+      "bytes": 2902,
+      "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
+    },
+    {
+      "id": "portrait_blender_h",
+      "path": "art-src/proto-h/portrait_blender_h.py",
+      "bytes": 4189,
+      "sha256": "cdb34deb3a835f93f7e57f81db2d803d4912a5677273ce8594a9ce799c9c6da6",
+      "batch": "B2"
+    },
+    {
+      "id": "portrait_item_h",
+      "path": "art-src/proto-h/portrait_item_h.py",
+      "bytes": 2183,
+      "sha256": "3878f9b5f21aadadbdc0675d3063b116caeb8aecd930eb4c37d831a492546224",
+      "batch": "B2"
+    },
+    {
+      "id": "proof_h",
+      "path": "art-src/proto-h/proof_h.py",
+      "bytes": 11699,
+      "sha256": "be7cb834c6b49e9dfcf092faf57d4830bc0523a678bbfe192e3f16ec8cb1bb77",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_hero_archer",
+      "path": "art-src/proto-h/ptr_hero_archer.py",
+      "bytes": 151,
+      "sha256": "465e4e6d257277375f44c0f4ab43a84edb9e2bb1114bf072bb20f8eab2e62f76",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_hero_knight",
+      "path": "art-src/proto-h/ptr_hero_knight.py",
+      "bytes": 151,
+      "sha256": "99135df3f49f687e78f90cbc90143dc360a11ccd53ff7bbae83498f2e664f125",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_hero_mage",
+      "path": "art-src/proto-h/ptr_hero_mage.py",
+      "bytes": 147,
+      "sha256": "69da93bdd8c833cfdf4781c0b9ff13b05cea82032bd73a6c2b8251386cedcd99",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_bow",
+      "path": "art-src/proto-h/ptr_unit_bow.py",
+      "bytes": 145,
+      "sha256": "b17ca0160f21a366fd895fee44bd16dd7c8258b7947a9e99163b5e09d2e2bea2",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_bow_p",
+      "path": "art-src/proto-h/ptr_unit_bow_p.py",
+      "bytes": 149,
+      "sha256": "46fcddc055965e447bec2644f381eb5ef47f4f7006b0cc4c4ca38069e03ab7dc",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_healer",
+      "path": "art-src/proto-h/ptr_unit_healer.py",
+      "bytes": 151,
+      "sha256": "43b43facd1aa35ac441951d56e5e6e0f004e4d4a5258148f8d8f489b9dd73560",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_healer_p",
+      "path": "art-src/proto-h/ptr_unit_healer_p.py",
+      "bytes": 155,
+      "sha256": "3265685f4c476d2adf1a75d7e525e95aefa2e540549e5ac395ac435437f1d679",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_mage",
+      "path": "art-src/proto-h/ptr_unit_mage.py",
+      "bytes": 147,
+      "sha256": "b8ac763381a2c9f8e582ef2555c349fd7ecaa24830ebcb90926034126b7b8fec",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_mage_p",
+      "path": "art-src/proto-h/ptr_unit_mage_p.py",
+      "bytes": 151,
+      "sha256": "9ab5353e2e72a71904d75823f1f769b41ca69702166ea8d3d909fdd54e52d765",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_spear",
+      "path": "art-src/proto-h/ptr_unit_spear.py",
+      "bytes": 149,
+      "sha256": "e6e05a84396daabfccff0a4e128ab1984423a8ad61f97fdfc15d7452f0714bde",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_spear_p",
+      "path": "art-src/proto-h/ptr_unit_spear_p.py",
+      "bytes": 153,
+      "sha256": "5244a64e7ffc209272a05358dc5125d8751c0f045522af6158a21efa2a1defe9",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_villager",
+      "path": "art-src/proto-h/ptr_unit_villager.py",
+      "bytes": 155,
+      "sha256": "8d97553d89cda1c8290cd688cf14f6af39836bc3402d5a511b20930bd9b7dc5c",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_villager_p",
+      "path": "art-src/proto-h/ptr_unit_villager_p.py",
+      "bytes": 159,
+      "sha256": "c6933120e846f6e92f43053954e485964234c5390d92bbd043b72db9b08ce16c",
+      "batch": "B2"
+    },
+    {
+      "id": "render_pilot",
+      "path": "art-src/proto-h/render_pilot.py",
+      "bytes": 7004,
+      "sha256": "285e7fe1c17c5d6687e31426ba4df857552a99113001454817134bb9c7859ff1"
+    },
+    {
+      "id": "rig_humanoid_h",
+      "path": "art-src/proto-h/rig_humanoid_h.py",
+      "bytes": 6288,
+      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_bow",
+      "path": "art-src/proto-h/unit_bow.py",
+      "bytes": 272,
+      "sha256": "9c53e4426edc4008c2233f7008435700d907726c028ce84edac7d809bd3a2228",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_healer",
+      "path": "art-src/proto-h/unit_healer.py",
+      "bytes": 278,
+      "sha256": "30bb36112c67495d32f4d1b3b48afc36c3c1f63919a6e051e15259b43e0498e2",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_mage",
+      "path": "art-src/proto-h/unit_mage.py",
+      "bytes": 274,
+      "sha256": "1523272612563d3d444197d80274b6b44f5b023d47ca9bb1cb09569e01560d1a",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_shield",
+      "path": "art-src/proto-h/unit_shield.py",
+      "bytes": 4193,
+      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
+    },
+    {
+      "id": "unit_spear",
+      "path": "art-src/proto-h/unit_spear.py",
+      "bytes": 276,
+      "sha256": "3091321b0e33f7015f90889986337725b3281f58558883ceb79cbeb67bb911ab",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_villager",
+      "path": "art-src/proto-h/unit_villager.py",
+      "bytes": 282,
+      "sha256": "ce1ee42633806a63c5bf658a0e98a20263292e8111a3e1f03df11fd8c32dcfe9",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_astaff",
+      "path": "art-src/proto-h/wpn_astaff.py",
+      "bytes": 139,
+      "sha256": "25a218eda6449e6c03f9297f515f4de6c10ccf0236309463da0fbdaa1169ee30",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_broad",
+      "path": "art-src/proto-h/wpn_broad.py",
+      "bytes": 137,
+      "sha256": "39d9da41d41a83d595e3436df44fe52f8848b63b28ed101b2ff19d67408e3c25",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_cbow",
+      "path": "art-src/proto-h/wpn_cbow.py",
+      "bytes": 135,
+      "sha256": "d2e14c5c651d4e3e9cbff46733f23e346e7dcfd41f51f4dfff1ebef8067bdc85",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_cstaff",
+      "path": "art-src/proto-h/wpn_cstaff.py",
+      "bytes": 139,
+      "sha256": "60fa61a5662647fb0da699fe01e98f151e35cd90a28c322c5a4d7605cdd0dbe0",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_dagger",
+      "path": "art-src/proto-h/wpn_dagger.py",
+      "bytes": 139,
+      "sha256": "c4c47f9ee563aa1c9a763b7a1ac04f9286b60ddc39a02357cc1bfbc470c6b1d8",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_ebow",
+      "path": "art-src/proto-h/wpn_ebow.py",
+      "bytes": 135,
+      "sha256": "1cf2873f95220c6a3522e6f5a5b65337b723e62e050d88d55fbea0069f11b961",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_katana",
+      "path": "art-src/proto-h/wpn_katana.py",
+      "bytes": 139,
+      "sha256": "44e903aa7a0f6ec23aadfa382974b2d582502c4cc6961aa87a8089a364dc0c8f",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_lbow",
+      "path": "art-src/proto-h/wpn_lbow.py",
+      "bytes": 135,
+      "sha256": "365672496d70a88107815fc5122f7afabccf56566f9e6294b2fe21c803634114",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_long",
+      "path": "art-src/proto-h/wpn_long.py",
+      "bytes": 135,
+      "sha256": "036573911cde8e81fe8bb41bdb795a59e56ca3aa8216f4967b147d27b0d463e3",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_mbow",
+      "path": "art-src/proto-h/wpn_mbow.py",
+      "bytes": 135,
+      "sha256": "e5dce3aab46c35892cc1186d40b22b3239be9d4169148c48d1c146b559278382",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_moon",
+      "path": "art-src/proto-h/wpn_moon.py",
+      "bytes": 135,
+      "sha256": "ec9597cfb575c6661575a25f0a9f0f542c2e9993b378ef5b4ea3053812f987ab",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_mstaff",
+      "path": "art-src/proto-h/wpn_mstaff.py",
+      "bytes": 139,
+      "sha256": "97c58a7785958096d8d6f8be1f8fe16923ee77bb2829f2fce26203148e3b24ab",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_ostaff",
+      "path": "art-src/proto-h/wpn_ostaff.py",
+      "bytes": 139,
+      "sha256": "10bc952d07cf326c4fb13b3e1cc3b8292a6fef1d6e4ef9ba2e61854864b181eb",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_sbow",
+      "path": "art-src/proto-h/wpn_sbow.py",
+      "bytes": 135,
+      "sha256": "8cf06c4636abdcda83e8a0fd951f5df3e7d9b2a8a40596d130d0d3796edb952f",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_shield",
+      "path": "art-src/proto-h/wpn_shield.py",
+      "bytes": 139,
+      "sha256": "4e00ec029f0fd8d0798a23227eaf0752cca0841fee15ac17d8f3692aab0c40c7",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_wstaff",
+      "path": "art-src/proto-h/wpn_wstaff.py",
+      "bytes": 139,
+      "sha256": "14ee5b9c00ce0f5f4409793b5f803fc458024b23652ef3ac9decce84ee6d2a85",
+      "batch": "B2"
+    },
+    {
+      "id": "batch-1",
+      "path": "docs/proto-h-art/previews/batch-1.png",
+      "bytes": 561542,
+      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
+    },
+    {
+      "id": "batch-2",
+      "path": "docs/proto-h-art/previews/batch-2.png",
+      "bytes": 515579,
+      "sha256": "74fbe796614c9425e885702fa69553ee66ad3d39600cb3fa0339ac24ff259f72",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_archer_poses",
+      "path": "docs/proto-h-art/previews/batch-2/hero_archer_poses.png",
+      "bytes": 45164,
+      "sha256": "4108f70587504f504b9ddcc2d4bb036c72936d7c243201b91fbf3b56aee5c777",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_knight_poses",
+      "path": "docs/proto-h-art/previews/batch-2/hero_knight_poses.png",
+      "bytes": 47568,
+      "sha256": "d4e0ce201841b264b172c36ebd69e86f77e8e0f4159ebbc91a59835d851758f0",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_mage_poses",
+      "path": "docs/proto-h-art/previews/batch-2/hero_mage_poses.png",
+      "bytes": 46792,
+      "sha256": "2dd7d707768a10a403b77a2dd7bdce0c233d2fd97d104cdd223a13cbab6d6dbc",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_bow_poses",
+      "path": "docs/proto-h-art/previews/batch-2/unit_bow_poses.png",
+      "bytes": 42220,
+      "sha256": "5b2cbe2168e93bbc101acc29729927d42d12a5642f03d9ac1be137398e9b124d",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_healer_poses",
+      "path": "docs/proto-h-art/previews/batch-2/unit_healer_poses.png",
+      "bytes": 47741,
+      "sha256": "b0a470e61e03613faae7e224002dd53d724ddcf1d5af486fa9d89049faf6ecee",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_mage_poses",
+      "path": "docs/proto-h-art/previews/batch-2/unit_mage_poses.png",
+      "bytes": 47225,
+      "sha256": "dccca573969df2f5189622f60a52812cc65fa60986f31103ad04c43bebe1eaf1",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_spear_poses",
+      "path": "docs/proto-h-art/previews/batch-2/unit_spear_poses.png",
+      "bytes": 50891,
+      "sha256": "8142beecb44e9d46f16436ab628fe22293d1f65b548a2117de075a54acbea3d4",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_villager_poses",
+      "path": "docs/proto-h-art/previews/batch-2/unit_villager_poses.png",
+      "bytes": 47794,
+      "sha256": "09a07de6cd6cf0b41633fec072855bf0879f2505733ea6bc057a0ec4e9454952",
+      "batch": "B2"
+    },
+    {
+      "id": "validation",
+      "path": "docs/proto-h-art/previews/batch-2/validation.json",
+      "bytes": 66342,
+      "sha256": "4525d906dd7868c2029cad94a187e896cce5db4f398274624f0b9ebe0fa44cdf",
+      "batch": "B2"
+    },
     {
       "id": "bld_barracks_turn",
       "path": "public/proto-h/art/_previews/bld_barracks_turn.png",
@@ -32,16 +551,436 @@
       "sha256": "40e45bc69fb69c7db29b7ca2f9f26be32ccd13b85036df23fcac03069fefac1a"
     },
     {
+      "id": "cloak_ecloak_game",
+      "path": "public/proto-h/art/_previews/cloak_ecloak_game.png",
+      "bytes": 4784,
+      "sha256": "41f4d69f39ac598c0b9e74787739e57c305b9a8a6610fea6341d2dbb70776d1d",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_ecloak_turn",
+      "path": "public/proto-h/art/_previews/cloak_ecloak_turn.png",
+      "bytes": 42051,
+      "sha256": "f14e001aec02e0e7680d0df76a7e4d7655faa6435cb97d4afe9afc8fde236bff",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_mcloak_game",
+      "path": "public/proto-h/art/_previews/cloak_mcloak_game.png",
+      "bytes": 5219,
+      "sha256": "5e68a8d40cb10e7c0a9dd647208494ab40bc050ccad73b172f8bb797406ffb28",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_mcloak_turn",
+      "path": "public/proto-h/art/_previews/cloak_mcloak_turn.png",
+      "bytes": 46071,
+      "sha256": "bbbdad532b89cf867b5d6b703594715d08fbf038b5303b120f74f36db36699aa",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_tcloak_game",
+      "path": "public/proto-h/art/_previews/cloak_tcloak_game.png",
+      "bytes": 4331,
+      "sha256": "5db8bb6ab721a7d03efe1414d7d82ffb2548c4012c2e95e2ff3a3144ff33766f",
+      "batch": "B2"
+    },
+    {
+      "id": "cloak_tcloak_turn",
+      "path": "public/proto-h/art/_previews/cloak_tcloak_turn.png",
+      "bytes": 40658,
+      "sha256": "5ce605fef2db80aefd61d3269d5244c6d57457c12b2d0e00e0b5612fcd36eb23",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_cap_game",
+      "path": "public/proto-h/art/_previews/helm_cap_game.png",
+      "bytes": 3803,
+      "sha256": "bd1fae732820c3deace5bd2bfda6e873b6bacc194ebef8c6b82e8036b67a049a",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_cap_turn",
+      "path": "public/proto-h/art/_previews/helm_cap_turn.png",
+      "bytes": 49102,
+      "sha256": "7d0f7955b96d636bff7af2a25861f39c98a212f1b788c965c27ddc3ffd5d7670",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_ironhelm_game",
+      "path": "public/proto-h/art/_previews/helm_ironhelm_game.png",
+      "bytes": 3953,
+      "sha256": "43db6cccd0ea75f5571a785727dc26dbb9a0dc333e6ea6248459f80d61716fb3",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_ironhelm_turn",
+      "path": "public/proto-h/art/_previews/helm_ironhelm_turn.png",
+      "bytes": 54651,
+      "sha256": "679a50886c5fac7808f3e28b05885bb1e15020ece2fd24b0de55a27eb4d0a0a6",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_khelm_game",
+      "path": "public/proto-h/art/_previews/helm_khelm_game.png",
+      "bytes": 4050,
+      "sha256": "514e95dbcc7308ec430de616159fca94ce74ddf7e7b6058997d43c641578b682",
+      "batch": "B2"
+    },
+    {
+      "id": "helm_khelm_turn",
+      "path": "public/proto-h/art/_previews/helm_khelm_turn.png",
+      "bytes": 61841,
+      "sha256": "b193452d2fe1e28ff2ce9a9d893db75e974d0a4865b262c56c8439715b7c697d",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_archer_game",
+      "path": "public/proto-h/art/_previews/hero_archer_game.png",
+      "bytes": 10136,
+      "sha256": "175591afa38e3ada6501c9e3427748966b9ed192e73160af7284c4d19b940bc3",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_archer_turn",
+      "path": "public/proto-h/art/_previews/hero_archer_turn.png",
+      "bytes": 71175,
+      "sha256": "4df25988b115d264bf29fe613b47194565b8c05f226540d13f155d19196a87a7",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_knight_game",
+      "path": "public/proto-h/art/_previews/hero_knight_game.png",
+      "bytes": 9880,
+      "sha256": "85c6826a0dbc268560bb86b60f1b64517dd0ad8dd5231bc708ea46469d9da6e7",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_knight_turn",
+      "path": "public/proto-h/art/_previews/hero_knight_turn.png",
+      "bytes": 70016,
+      "sha256": "d4ab43dde0e3515fa41e06d93a78dd7bae4dd4c7a59850e395298da5b09c35e9",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_mage_game",
+      "path": "public/proto-h/art/_previews/hero_mage_game.png",
+      "bytes": 10319,
+      "sha256": "038bea02901ef9f7bd27150517cc6d840255a4547183f1cde8210689a8fc6d97",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_mage_turn",
+      "path": "public/proto-h/art/_previews/hero_mage_turn.png",
+      "bytes": 73555,
+      "sha256": "62192b364c65dc4d9511b416959c9430369a3a0b82db8d4606c6591e46850ef6",
+      "batch": "B2"
+    },
+    {
       "id": "mob_slime_turn",
       "path": "public/proto-h/art/_previews/mob_slime_turn.png",
       "bytes": 76125,
       "sha256": "7ba0099c1a3a92b6bbeb10dfddf466f55931e47a30bddc8e13298db14cebc513"
     },
     {
+      "id": "unit_bow_game",
+      "path": "public/proto-h/art/_previews/unit_bow_game.png",
+      "bytes": 10141,
+      "sha256": "48364d66ab351d0025a3657f74733c00862d97e614f5f1a8a33b5eddb3e91c2b",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_bow_turn",
+      "path": "public/proto-h/art/_previews/unit_bow_turn.png",
+      "bytes": 70583,
+      "sha256": "a112649f14a04a790467ae3a76bc5a080b68e4945cc7383a47f953254d95f7ec",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_healer_game",
+      "path": "public/proto-h/art/_previews/unit_healer_game.png",
+      "bytes": 10361,
+      "sha256": "1d5caec33ccb54cd54dd4cb7fabd7bb427d788ef0b61e18bc3cf2508df841b4e",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_healer_turn",
+      "path": "public/proto-h/art/_previews/unit_healer_turn.png",
+      "bytes": 73995,
+      "sha256": "e39671a5ebec07f169731cb9e51739bcb611bd76e1993368f2ddd101d673f6b1",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_mage_game",
+      "path": "public/proto-h/art/_previews/unit_mage_game.png",
+      "bytes": 10474,
+      "sha256": "a708c7269f8b19cdceb63b5a8a0d9f87f358da55146adff5afa09a4080746377",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_mage_turn",
+      "path": "public/proto-h/art/_previews/unit_mage_turn.png",
+      "bytes": 74840,
+      "sha256": "5c91742fcbc72471cb2533d08cdd703ac48d2559bfeb73cd2dcdaf6034ab46d1",
+      "batch": "B2"
+    },
+    {
       "id": "unit_shield_turn",
       "path": "public/proto-h/art/_previews/unit_shield_turn.png",
       "bytes": 64430,
       "sha256": "7b06e8b891414fca56364b6e8845840ba675067f7d49230b61eb53573bb02793"
+    },
+    {
+      "id": "unit_spear_game",
+      "path": "public/proto-h/art/_previews/unit_spear_game.png",
+      "bytes": 10290,
+      "sha256": "7a658847e0b65dbb4cc188fa1fb2109a42ca450d4fa0eaff680ac92a4850629b",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_spear_turn",
+      "path": "public/proto-h/art/_previews/unit_spear_turn.png",
+      "bytes": 71918,
+      "sha256": "7e3123f8efa809934c91c531b6403c8de8e9e7fe397123b5ffed61da6443026f",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_villager_game",
+      "path": "public/proto-h/art/_previews/unit_villager_game.png",
+      "bytes": 9743,
+      "sha256": "673fdbe15cc04217b3c0c2e918057a4670ea8dbe590ad3c0b98f263dead26854",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_villager_turn",
+      "path": "public/proto-h/art/_previews/unit_villager_turn.png",
+      "bytes": 67841,
+      "sha256": "e8848d230a4ecb6b04f15d2cb3b55e86927d16ac2bd81b2e893339f2c46c5614",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_astaff_game",
+      "path": "public/proto-h/art/_previews/wpn_astaff_game.png",
+      "bytes": 4664,
+      "sha256": "3d2dbb8a3d40803ea68975a0ea1dbbbb1abb77bee37d72a8abccd9c0ed119aa6",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_astaff_turn",
+      "path": "public/proto-h/art/_previews/wpn_astaff_turn.png",
+      "bytes": 27697,
+      "sha256": "ef6e5babd9c1ff25004018404e52e061cc18da755ef0b7a5be7201f51a4b5da8",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_broad_game",
+      "path": "public/proto-h/art/_previews/wpn_broad_game.png",
+      "bytes": 4213,
+      "sha256": "e476430111099ced2be4947778db35b02032696e604c0a0b617f885584493870",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_broad_turn",
+      "path": "public/proto-h/art/_previews/wpn_broad_turn.png",
+      "bytes": 22661,
+      "sha256": "164b5b648e36365f4345497d4dafef3f285df3ac770e07a667e03a4787a63806",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_cbow_game",
+      "path": "public/proto-h/art/_previews/wpn_cbow_game.png",
+      "bytes": 3867,
+      "sha256": "7efc8fed65f41c5da1507d09e4c5744c677a21fec1c3afd10e6f13dc1a00dc35",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_cbow_turn",
+      "path": "public/proto-h/art/_previews/wpn_cbow_turn.png",
+      "bytes": 23509,
+      "sha256": "e711a6d02292bfe67656aad5c367e9b61771a0e34d83b9d8d4bf9ab9a061087f",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_cstaff_game",
+      "path": "public/proto-h/art/_previews/wpn_cstaff_game.png",
+      "bytes": 4158,
+      "sha256": "4f218addd015b720091de0126316f0374f78c260660cdbb744a10b044dffafe3",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_cstaff_turn",
+      "path": "public/proto-h/art/_previews/wpn_cstaff_turn.png",
+      "bytes": 23320,
+      "sha256": "21ff85028342d4072bd46fde6a57b77109b289ddeb5ebac26e0fdd524af3ab6c",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_dagger_game",
+      "path": "public/proto-h/art/_previews/wpn_dagger_game.png",
+      "bytes": 3538,
+      "sha256": "de60677dca49ec244956fa6fcf342a7560464d8f1db941cacc19cc4230ea9f21",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_dagger_turn",
+      "path": "public/proto-h/art/_previews/wpn_dagger_turn.png",
+      "bytes": 22949,
+      "sha256": "aaf23d9e443bac41ffac70b71179abe3a5e9f15d97a384655d0d9d4c268146fa",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_ebow_game",
+      "path": "public/proto-h/art/_previews/wpn_ebow_game.png",
+      "bytes": 3929,
+      "sha256": "440c1fd0859e1305d90950d6efb9fa52957c40eeba72c47e9a2d5c3274103aba",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_ebow_turn",
+      "path": "public/proto-h/art/_previews/wpn_ebow_turn.png",
+      "bytes": 21877,
+      "sha256": "548f20fe5711a6c5872a13b0d4d2ced1610fbde4b17cc634334249f3cc04e450",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_katana_game",
+      "path": "public/proto-h/art/_previews/wpn_katana_game.png",
+      "bytes": 3923,
+      "sha256": "f90ac201486d02c27f7ef9314b55c6f11145025c060f00a15fa149073c9e6d23",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_katana_turn",
+      "path": "public/proto-h/art/_previews/wpn_katana_turn.png",
+      "bytes": 22319,
+      "sha256": "bcefa3acb45d3ed4d2c497722f41999430acb9e9ab97f0399d90f8655fbca338",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_lbow_game",
+      "path": "public/proto-h/art/_previews/wpn_lbow_game.png",
+      "bytes": 3951,
+      "sha256": "53c6f0915525c30315b8958c9ba9397340d91c5be80aba10c607822f17e9c440",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_lbow_turn",
+      "path": "public/proto-h/art/_previews/wpn_lbow_turn.png",
+      "bytes": 19636,
+      "sha256": "c8c3b16bef3fa9e0aab3b72d5bd55b983a979f2f90380df68717f281e3970cd6",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_long_game",
+      "path": "public/proto-h/art/_previews/wpn_long_game.png",
+      "bytes": 3987,
+      "sha256": "254aeb01aad9f4c345c850bbe60fd4d95b1a1a25eae53ac68fede603f6b58f64",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_long_turn",
+      "path": "public/proto-h/art/_previews/wpn_long_turn.png",
+      "bytes": 19160,
+      "sha256": "5c782aae4b4f4309c6130a324b5f8ea4788c5854e81148d88e176474d51bb061",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_mbow_game",
+      "path": "public/proto-h/art/_previews/wpn_mbow_game.png",
+      "bytes": 4054,
+      "sha256": "87313ff993d3b28dd9f49bcd1d125c2950c263fd255b33d2a5fdc2b42ca66234",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_mbow_turn",
+      "path": "public/proto-h/art/_previews/wpn_mbow_turn.png",
+      "bytes": 25298,
+      "sha256": "672ac51d234a17ffc8270aab49d942e27249b799509ffc950e72a3f8455b989b",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_moon_game",
+      "path": "public/proto-h/art/_previews/wpn_moon_game.png",
+      "bytes": 4603,
+      "sha256": "06a5aa11f350161563ebadf4518c5fb7bd61b6c6d432fa8f0567f4074684980d",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_moon_turn",
+      "path": "public/proto-h/art/_previews/wpn_moon_turn.png",
+      "bytes": 26042,
+      "sha256": "dfd79efd5b0dc4c6957549fb8232df34a88a288173511d92856170245cf05c78",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_mstaff_game",
+      "path": "public/proto-h/art/_previews/wpn_mstaff_game.png",
+      "bytes": 4575,
+      "sha256": "af66fbdc24c27d6c55b8afafb8118ae36f9bd24e621d88825bdbfd4e7ee1e131",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_mstaff_turn",
+      "path": "public/proto-h/art/_previews/wpn_mstaff_turn.png",
+      "bytes": 23957,
+      "sha256": "fc379583a55ce2e730ac8ed405627ae21520d14459d60e4100111de82846bb74",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_ostaff_game",
+      "path": "public/proto-h/art/_previews/wpn_ostaff_game.png",
+      "bytes": 4576,
+      "sha256": "deddf1ee0c8b25afce0d6ee920bc61d5aad86c39b5ce0005a60ab18304a13257",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_ostaff_turn",
+      "path": "public/proto-h/art/_previews/wpn_ostaff_turn.png",
+      "bytes": 23344,
+      "sha256": "8f08e08f32ed8a2cbd4100b7b87773a21406cc12ff007c186597fd79268e7298",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_sbow_game",
+      "path": "public/proto-h/art/_previews/wpn_sbow_game.png",
+      "bytes": 3615,
+      "sha256": "1492d69c5af9f444f3ce66f88807a97e4f9d8bbf6f8d6d23abdf5aa8bc19606f",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_sbow_turn",
+      "path": "public/proto-h/art/_previews/wpn_sbow_turn.png",
+      "bytes": 23260,
+      "sha256": "307d52b1d799fdcf63f9d7aedbf24c9b718dc9211a891eb076c4103d34e6dbb5",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_shield_game",
+      "path": "public/proto-h/art/_previews/wpn_shield_game.png",
+      "bytes": 5286,
+      "sha256": "7626df072a0e73a8e41419258e7d1ffbe92d1eeadeb84888c84deb8b25c7d7bf",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_shield_turn",
+      "path": "public/proto-h/art/_previews/wpn_shield_turn.png",
+      "bytes": 44692,
+      "sha256": "ccd3df3b852304f37d7393de44f1e704c92ff63338dae6bbe77c5c4055729585",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_wstaff_game",
+      "path": "public/proto-h/art/_previews/wpn_wstaff_game.png",
+      "bytes": 4068,
+      "sha256": "49bdcc6e5ca5d49c2ccc8e420ea8ee056bc39a3e9e15bcf46b894c2ebe3a74f0",
+      "batch": "B2"
+    },
+    {
+      "id": "wpn_wstaff_turn",
+      "path": "public/proto-h/art/_previews/wpn_wstaff_turn.png",
+      "bytes": 21749,
+      "sha256": "b84b49e0d658c8123c394ad062c35f4d4d9c6050c60da330ae41e1300dc201f6",
+      "batch": "B2"
     },
     {
       "id": "ptr_bld_barracks",
@@ -86,16 +1025,107 @@
       "sha256": "734d9a26471a10475fcf83389a5b1ee6011630e5859a2a5d800f11585618a8dd"
     },
     {
+      "id": "ptr_hero_archer",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_archer.webp",
+      "bytes": 11876,
+      "sha256": "28a93d232c7522f3ac34daf180e5a6cdaaa1765e1a4ef80513866a0d752262e6",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_hero_knight",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_knight.webp",
+      "bytes": 10798,
+      "sha256": "d8178dfb71fb530391c1eb7fe80d441e2e3b7ebdf9c50473509f64a27ed961e6",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_hero_mage",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_mage.webp",
+      "bytes": 12052,
+      "sha256": "184c7b9e243499e6defb865b161a4c7a062e03602d8e7ea43b2aaf3a4654c46b",
+      "batch": "B2"
+    },
+    {
       "id": "ptr_mob_slime",
       "path": "public/proto-h/art/icons/portraits/ptr_mob_slime.webp",
       "bytes": 4664,
       "sha256": "ce376a5ef67eb95eebda5c2b06c75609096a0da7a0be2c32cbf0bae3e18b7777"
     },
     {
+      "id": "ptr_unit_bow",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_bow.webp",
+      "bytes": 11300,
+      "sha256": "f687671e3fcc59aac701abf66440afe6893862f005324def065fd8953acc730d",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_bow_p",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_bow_p.webp",
+      "bytes": 12004,
+      "sha256": "bfd3f52ef7e4f938bdf612281fea65eb3169ab638bc47846bce59942ec0b4602",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_healer",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_healer.webp",
+      "bytes": 13208,
+      "sha256": "f1d893cbcdc4d77f7d16d58acd483d34ad3ee8ffb75382ed597c8ae4ba336180",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_healer_p",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_healer_p.webp",
+      "bytes": 13588,
+      "sha256": "eedcf0f113da8dd882f8781f824cc65d1665116de2a7419ef6563222b37b16c1",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_mage",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_mage.webp",
+      "bytes": 12774,
+      "sha256": "4b98a5a4c7b8f10284da34b5e460758dca0f848e01fe01cecacf54530dc933f6",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_mage_p",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_mage_p.webp",
+      "bytes": 13406,
+      "sha256": "190db1602bf5052c3511fa03c41988b37e768105dcda4ab3796395fd3f51614e",
+      "batch": "B2"
+    },
+    {
       "id": "ptr_unit_shield",
       "path": "public/proto-h/art/icons/portraits/ptr_unit_shield.webp",
       "bytes": 6434,
       "sha256": "e8d22bf9eadebc2b794ddbffc3b613d436269a85082589415447412c70768632"
+    },
+    {
+      "id": "ptr_unit_spear",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_spear.webp",
+      "bytes": 12332,
+      "sha256": "08caf1bfb9c6a510e7b3a319b0a2745332396dbede5c6c48a8839b0c9b99772a",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_spear_p",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_spear_p.webp",
+      "bytes": 12562,
+      "sha256": "3394aa217d6112eea04340f9120933425335cf90c770e34c9c3d12770fc9c1b9",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_villager",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_villager.webp",
+      "bytes": 10806,
+      "sha256": "afeb391fc3a461b51f26df307ae3e9a34be633ea32577d21f59a822bf8257db1",
+      "batch": "B2"
+    },
+    {
+      "id": "ptr_unit_villager_p",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_villager_p.webp",
+      "bytes": 10806,
+      "sha256": "afeb391fc3a461b51f26df307ae3e9a34be633ea32577d21f59a822bf8257db1",
+      "batch": "B2"
     },
     {
       "id": "ic_res_crystal",
@@ -175,6 +1205,283 @@
       "bones": 0
     },
     {
+      "id": "cloak_ecloak",
+      "path": "public/proto-h/art/models/heroes/cloak_ecloak.glb",
+      "bytes": 10576,
+      "sha256": "c410b818d3905b0d44cc9bf719d807ef9928faecce943d778184555b387c3b76",
+      "batch": "B2",
+      "triangles": 312,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "cloak_mcloak",
+      "path": "public/proto-h/art/models/heroes/cloak_mcloak.glb",
+      "bytes": 11488,
+      "sha256": "3b38fc5805b1805d5ecd6c550c067becda63e9224c1f842a3368faeed69673de",
+      "batch": "B2",
+      "triangles": 312,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "cloak_tcloak",
+      "path": "public/proto-h/art/models/heroes/cloak_tcloak.glb",
+      "bytes": 10412,
+      "sha256": "cbdca6913d7910608c2a699c7ce5a0168a920ff31d79161f7f593432bcd8e8a6",
+      "batch": "B2",
+      "triangles": 304,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "helm_cap",
+      "path": "public/proto-h/art/models/heroes/helm_cap.glb",
+      "bytes": 7148,
+      "sha256": "b041f84409567d37ac2a6c2bee06d930b7f8ebdd857a2219b8ad02833aa76df0",
+      "batch": "B2",
+      "triangles": 180,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "helm_ironhelm",
+      "path": "public/proto-h/art/models/heroes/helm_ironhelm.glb",
+      "bytes": 7640,
+      "sha256": "12cbb367e54fbb008be90a0123fc5abbf9bd90d78cc2054b1bb2a85c266b4f81",
+      "batch": "B2",
+      "triangles": 208,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "helm_khelm",
+      "path": "public/proto-h/art/models/heroes/helm_khelm.glb",
+      "bytes": 8712,
+      "sha256": "cecf6b362e4dd7c512024dc9117bb625348ae5ecdce9c1eb97e2039b12c3ef63",
+      "batch": "B2",
+      "triangles": 268,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "hero_archer",
+      "path": "public/proto-h/art/models/heroes/hero_archer.glb",
+      "bytes": 146068,
+      "sha256": "94bacdec1f76fb896ea3d77f94c116e0161aa655748bb140b9b7500547eabb7a",
+      "batch": "B2",
+      "triangles": 4340,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast",
+        "Jump"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "hero_knight",
+      "path": "public/proto-h/art/models/heroes/hero_knight.glb",
+      "bytes": 145416,
+      "sha256": "c75c995766dc9b4a297854683079d01d69f4240f6a730ad09c46bab942a9589c",
+      "batch": "B2",
+      "triangles": 4308,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast",
+        "Jump"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "hero_mage",
+      "path": "public/proto-h/art/models/heroes/hero_mage.glb",
+      "bytes": 145756,
+      "sha256": "3c7fff136eaa371c4eea65df52ee90a85b2973c9bbf21950cc0505545ad69d09",
+      "batch": "B2",
+      "triangles": 4354,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast",
+        "Jump"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "wpn_astaff",
+      "path": "public/proto-h/art/models/heroes/wpn_astaff.glb",
+      "bytes": 17952,
+      "sha256": "45ec351ea0281c3d7ed88099701c3128328c72490a2fbf6332092f5e49f5bc5d",
+      "batch": "B2",
+      "triangles": 848,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_broad",
+      "path": "public/proto-h/art/models/heroes/wpn_broad.glb",
+      "bytes": 9420,
+      "sha256": "599f0f0689a95ca3ff58ccc2ddcbfdeb6e986c705be550e57de5de6def8710d8",
+      "batch": "B2",
+      "triangles": 324,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_cbow",
+      "path": "public/proto-h/art/models/heroes/wpn_cbow.glb",
+      "bytes": 10912,
+      "sha256": "cf438748a2f8424ffd72eaaf5b3183ff3c624b78313ee7f347ff92d3e8370147",
+      "batch": "B2",
+      "triangles": 420,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_cstaff",
+      "path": "public/proto-h/art/models/heroes/wpn_cstaff.glb",
+      "bytes": 14840,
+      "sha256": "ebb3744a227947bf644a66c650bf5180b5cb6fbdc44f18a4f4c6dd46f728424d",
+      "batch": "B2",
+      "triangles": 652,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_dagger",
+      "path": "public/proto-h/art/models/heroes/wpn_dagger.glb",
+      "bytes": 9404,
+      "sha256": "0bdcf939691b9c1c0b6872141d1eb9a54852251b999171ece10925ff21946f05",
+      "batch": "B2",
+      "triangles": 324,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_ebow",
+      "path": "public/proto-h/art/models/heroes/wpn_ebow.glb",
+      "bytes": 10912,
+      "sha256": "b014e57d9711c0d8e8b998a83c761d570856a2e4026257f80396b476633f642d",
+      "batch": "B2",
+      "triangles": 420,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_katana",
+      "path": "public/proto-h/art/models/heroes/wpn_katana.glb",
+      "bytes": 10164,
+      "sha256": "eaec1c68dee5d15b86ad1a6269ab09e67a109fd4f1b27db673641527c3ac9b36",
+      "batch": "B2",
+      "triangles": 368,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_lbow",
+      "path": "public/proto-h/art/models/heroes/wpn_lbow.glb",
+      "bytes": 10440,
+      "sha256": "bb8904bf6fca2f912d50da5613388bc1eaf6b1fdce265d7d828deff1dbf40640",
+      "batch": "B2",
+      "triangles": 396,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_long",
+      "path": "public/proto-h/art/models/heroes/wpn_long.glb",
+      "bytes": 9400,
+      "sha256": "7b0c93d25cf68dc04b31181914acefc4a41af6cee6e6db317e3586f7f7596ca9",
+      "batch": "B2",
+      "triangles": 324,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_mbow",
+      "path": "public/proto-h/art/models/heroes/wpn_mbow.glb",
+      "bytes": 11928,
+      "sha256": "2c6b579b72b49bcdca43a57aa8ce9af784510cab030888f52af5d1850b1b3a39",
+      "batch": "B2",
+      "triangles": 436,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_moon",
+      "path": "public/proto-h/art/models/heroes/wpn_moon.glb",
+      "bytes": 11052,
+      "sha256": "612f29352d91e9c30dc3942db128cc198086783cfd8c98ff6c7daca91688062c",
+      "batch": "B2",
+      "triangles": 372,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_mstaff",
+      "path": "public/proto-h/art/models/heroes/wpn_mstaff.glb",
+      "bytes": 15288,
+      "sha256": "e0a038c2c3f7b1eb007b6cbe155caa0df92a300a78511c70f30140b97e29a0fc",
+      "batch": "B2",
+      "triangles": 680,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_ostaff",
+      "path": "public/proto-h/art/models/heroes/wpn_ostaff.glb",
+      "bytes": 14608,
+      "sha256": "d284646642cf6016e729eb1099f18dd2a8bd8f1c7e51df38d9c05cebf00db496",
+      "batch": "B2",
+      "triangles": 676,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_sbow",
+      "path": "public/proto-h/art/models/heroes/wpn_sbow.glb",
+      "bytes": 10432,
+      "sha256": "0e8e2a1f8509dcb07e79ff6e9a8c68dbb217f834d8a05ff4b90be1814967cd94",
+      "batch": "B2",
+      "triangles": 396,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_shield",
+      "path": "public/proto-h/art/models/heroes/wpn_shield.glb",
+      "bytes": 11360,
+      "sha256": "9c3c847cd531c45caecff3fdf413ca8711a21e093fdf3d076f868d3bbd4ebe42",
+      "batch": "B2",
+      "triangles": 460,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "wpn_wstaff",
+      "path": "public/proto-h/art/models/heroes/wpn_wstaff.glb",
+      "bytes": 14156,
+      "sha256": "c57274ec5b71e4798002bf74c75a89f1f16f2d39ca7be9676fed938934c23421",
+      "batch": "B2",
+      "triangles": 652,
+      "clips": [],
+      "bones": 0
+    },
+    {
       "id": "mob_slime",
       "path": "public/proto-h/art/models/mobs/mob_slime.glb",
       "bytes": 18104,
@@ -189,6 +1496,59 @@
         "Death"
       ],
       "bones": 3
+    },
+    {
+      "id": "unit_bow",
+      "path": "public/proto-h/art/models/units/unit_bow.glb",
+      "bytes": 108916,
+      "sha256": "36b1f58861d069acefff339e3f06ebb3eea10c9f6d46c88ac4f07243bfe92d71",
+      "batch": "B2",
+      "triangles": 3086,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "unit_healer",
+      "path": "public/proto-h/art/models/units/unit_healer.glb",
+      "bytes": 111572,
+      "sha256": "6188aa1368f263600512fdf2da744a6aef655d1407fa5057b9976b95bed3d7fc",
+      "batch": "B2",
+      "triangles": 3056,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "unit_mage",
+      "path": "public/proto-h/art/models/units/unit_mage.glb",
+      "bytes": 113180,
+      "sha256": "bb4a8ef996f66d948068262ab89cef5b939fd3abeb1a03baf21594ad3d0c44af",
+      "batch": "B2",
+      "triangles": 3130,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast"
+      ],
+      "bones": 18
     },
     {
       "id": "unit_shield",
@@ -207,6 +1567,41 @@
       "bones": 18
     },
     {
+      "id": "unit_spear",
+      "path": "public/proto-h/art/models/units/unit_spear.glb",
+      "bytes": 110068,
+      "sha256": "ef9682ffd59769f065623c6322a2269b3d6d84761e47c15ce90f396adff83300",
+      "batch": "B2",
+      "triangles": 3102,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "unit_villager",
+      "path": "public/proto-h/art/models/units/unit_villager.glb",
+      "bytes": 97464,
+      "sha256": "641b0b5c13dbcbccff14070c781be9e35ab0ccd1f31278ebb632699227103c5c",
+      "batch": "B2",
+      "triangles": 2618,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Build"
+      ],
+      "bones": 18
+    },
+    {
       "id": "palette_h",
       "path": "public/proto-h/art/palette/palette_h.json",
       "bytes": 37649,
@@ -216,7 +1611,8 @@
       "id": "palette_h",
       "path": "public/proto-h/art/palette/palette_h.png",
       "bytes": 2177,
-      "sha256": "b91a5ca3411c49e1673338eb7d96dde484ecb2f874f21050f834aba022b8e1d6"
+      "sha256": "b91a5ca3411c49e1673338eb7d96dde484ecb2f874f21050f834aba022b8e1d6",
+      "batch": "B2"
     },
     {
       "id": "tile_r6_1",
@@ -265,96 +1661,6 @@
       "path": "public/proto-h/art/terrain/tile_r7_4.webp",
       "bytes": 13858,
       "sha256": "6241304352473112e20a9a9605ff36aea81f36cdbb9a07d7ff72c607fd26d0a4"
-    },
-    {
-      "id": "bld_barracks",
-      "path": "art-src/proto-h/bld_barracks.py",
-      "bytes": 2604,
-      "sha256": "0ae316237d9a9da1596b8a9eecc1ad758e0c57be76882230a42f3c0b2d8d2a96"
-    },
-    {
-      "id": "bld_ironmine",
-      "path": "art-src/proto-h/bld_ironmine.py",
-      "bytes": 2732,
-      "sha256": "a67d9ff53f1d8b280fa648bd0a4bfdba70df1fb9c54937fb4b0be12c5718da7a"
-    },
-    {
-      "id": "bld_magic",
-      "path": "art-src/proto-h/bld_magic.py",
-      "bytes": 2440,
-      "sha256": "ba38ec6a9180332135838dba84f070847c67f846c9bf1b537fc8fd9fc76405f2"
-    },
-    {
-      "id": "bld_main",
-      "path": "art-src/proto-h/bld_main.py",
-      "bytes": 2358,
-      "sha256": "798173fd505b64d71356b8ada7637cc1ba9de4bccdf7d62112e32f380a9fa679"
-    },
-    {
-      "id": "boss_mini_lord",
-      "path": "art-src/proto-h/boss_mini_lord.py",
-      "bytes": 5799,
-      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
-    },
-    {
-      "id": "character_mesh_h",
-      "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9089,
-      "sha256": "4cb202da9d5cba24fa8cdbef8d08d35dce35270213feec509813c4c48318b9a8"
-    },
-    {
-      "id": "finish_pilot",
-      "path": "art-src/proto-h/finish_pilot.py",
-      "bytes": 7634,
-      "sha256": "80f1310407618beb7614ac919d460ca05286f1e523573152ab0b1b79f591f781"
-    },
-    {
-      "id": "h_architecture",
-      "path": "art-src/proto-h/h_architecture.py",
-      "bytes": 8071,
-      "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
-    },
-    {
-      "id": "mob_slime",
-      "path": "art-src/proto-h/mob_slime.py",
-      "bytes": 2372,
-      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
-    },
-    {
-      "id": "motion_envelope_h",
-      "path": "art-src/proto-h/motion_envelope_h.py",
-      "bytes": 3838,
-      "sha256": "119160beedfcdc217c84b5743444be8339b9edd7080fe81bd8e757e18cb1a966"
-    },
-    {
-      "id": "palette_h",
-      "path": "art-src/proto-h/palette_h.py",
-      "bytes": 2902,
-      "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
-    },
-    {
-      "id": "render_pilot",
-      "path": "art-src/proto-h/render_pilot.py",
-      "bytes": 7004,
-      "sha256": "285e7fe1c17c5d6687e31426ba4df857552a99113001454817134bb9c7859ff1"
-    },
-    {
-      "id": "rig_humanoid_h",
-      "path": "art-src/proto-h/rig_humanoid_h.py",
-      "bytes": 6288,
-      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca"
-    },
-    {
-      "id": "unit_shield",
-      "path": "art-src/proto-h/unit_shield.py",
-      "bytes": 4193,
-      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
-    },
-    {
-      "id": "batch-1",
-      "path": "docs/proto-h-art/previews/batch-1.png",
-      "bytes": 561542,
-      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
     }
   ]
 }
