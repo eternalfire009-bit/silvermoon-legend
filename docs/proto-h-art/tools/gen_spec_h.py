@@ -185,6 +185,7 @@ for id,zh,sz,note in [('soft','柔邊圓點粒子','64×64','粒子用，加法�
 add('共用資源','palette_h','共用色盤貼圖（全部 GLB 共用）','—','2D','P1','B1','256×256 PNG；16×16 格 × 每格 16 px；＋ palette_h.json 說明每格用途',note='版面見 ART_SPEC_H.md §3.2。第 10 列是屋頂列（城市外觀會換這列）',path='palette/palette_h.png')
 add('共用資源','rig_humanoid_h','人形共用骨架與動畫（Blender 檔）','—','3D','P1','B1','—',note='英雄×3、士兵×5、村民、傭兵、骷髏共用同一組骨架與骨名；動畫只做一次再套用。以 art-src/proto-h/rig_humanoid_h.blend（或 .py）交付',path='art-src/proto-h/rig_humanoid_h.py')
 
+exec(open(os.path.join(HERE,'gen_v2_overlay.py'),encoding='utf8').read())
 # ---------------- outputs ----------------
 fields=['id','category','name_zh','game_name','type','priority','batch','budget','reuse_sm','path','notes']
 with open(os.path.join(ROOT,'art-assets-h.csv'),'w',newline='',encoding='utf-8-sig') as f:
@@ -209,7 +210,7 @@ tpl=open(os.path.join(HERE,'ART_SPEC_H.template.md'),encoding='utf8').read()
 body=''
 for c in cats:
     body+=f"\n### {c}（{sum(cnt[c].values())}）\n\n{tables[c]}\n"
-tpl=tpl.replace('{{SUMMARY}}',summ).replace('{{TABLES}}',body).replace('{{N3D}}',str(n3)).replace('{{N2D}}',str(n2)).replace('{{NTOTAL}}',str(len(ROWS)))
+tpl=tpl.replace('{{BATCHSUM}}',BATCHSUM).replace('{{SUMMARY}}',summ).replace('{{TABLES}}',body).replace('{{N3D}}',str(n3)).replace('{{N2D}}',str(n2)).replace('{{NTOTAL}}',str(len(ROWS)))
 # pilot
 pil=[r for r in ROWS if r['batch']=='B1']
 pt='| ID | 名稱 | 型別 | 預算／尺寸 | 輸出路徑 |\n|---|---|---|---|---|\n'
