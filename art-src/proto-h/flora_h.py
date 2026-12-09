@@ -42,11 +42,12 @@ def conifer(p,tall,lod):
     w=1.12 if tall else 1.28
     p.lathe(0,0,[(0,.24),(.32,.20),(h*.72,.12)],(1,9),4 if lod else 7)
     if not lod:roots(p,.56,.29,4)
-    for j,(fr,r) in enumerate(((.28,1),(.46,.85),(.63,.64),(.79,.39))):
-        if lod and j in (1,):continue
+    layers=((.27,1),(.53,.76),(.78,.42)) if tall else ((.28,1),(.46,.85),(.63,.64),(.79,.39))
+    for j,(fr,r) in enumerate(layers):
+        if lod and j==1:continue
         n=5 if lod else 12
         rings=[]
-        for k,(z,s) in enumerate(((fr,.70),(fr+.025,1),(min(.99,fr+.18),.57),(min(1,fr+.25),.03))):
+        for k,(z,s) in enumerate(((fr,.70),(fr+.025,1),(min(.99,fr+(.23 if tall else .18)),.57),(min(1,fr+(.32 if tall else .25)),.03))):
             ring=[]
             for i in range(n):
                 a=tau*i/n+j*.63
@@ -127,7 +128,7 @@ def palm(p,lod):
 
 def cactus(p,barrel,lod):
     if barrel:
-        for j,(x,y,r,h) in enumerate(((-.29,.07,.31,.57),(.15,.07,.43,.83),(.32,-.33,.23,.44))):
+        for j,(x,y,r,h) in enumerate(((-.29,.07,.31,.57),(.15,.07,.43,.76),(.32,-.33,.23,.44))):
             n=4 if lod else 9
             p.lathe(x,y,[(0,r*.6),(h*.32,r),(h*.70,r*.95),(h,r*.42)],(3,8),n,angle=.25,
                     pattern=lambda band,i:(3,6+2*(i%2)))
@@ -154,7 +155,10 @@ def bush(p,bloom,lod):
     if not lod:
         for j in range(6):
             a=j*2.39;x=.49*cos(a);y=.26*sin(a)-.15;z=.54+.18*(j%2)
-            if bloom:p.lathe(x,y,[(z,.045),(z+.06,.13),(z+.13,.06)],(5,4+j%3),5)
+            if bloom:
+                star=[(x+(.14 if k%2==0 else .056)*cos(k*pi/5),y+(.14 if k%2==0 else .056)*sin(k*pi/5),z+.064) for k in range(10)]
+                for k in range(10):p.face([(x,y,z+.04),star[k],star[(k+1)%10]],(5,4+j%3))
+                p.lathe(x,y,[(z+.052,.046),(z+.085,.038)],(8,1),4)
             else:p.lathe(x,y,[(z,.044),(z+.06,.078),(z+.11,.035)],(5,11),5)
 
 

@@ -151,8 +151,8 @@
     {
       "id": "flora_h",
       "path": "art-src/proto-h/flora_h.py",
-      "bytes": 9986,
-      "sha256": "565bb745c1d82c62d12734e175d177819346b31d48d563c6531c1fd51fc31fdf",
+      "bytes": 10309,
+      "sha256": "dfb4c6525ff9b56cbd7c6d052fccc273b8d22f128cb26bafadaa084df5fe61c7",
       "batch": "B4"
     },
     {
@@ -640,8 +640,8 @@
     {
       "id": "batch-4",
       "path": "docs/proto-h-art/previews/batch-4.png",
-      "bytes": 1051152,
-      "sha256": "571344261493a207a4de7466478789ee2fe06e535e5e83f8dba93e0f5a763757",
+      "bytes": 1050599,
+      "sha256": "af805cdb9c591fe8db322496812d1eef15178d773c29ac7e654d61a9ba7f2aa9",
       "batch": "B4"
     },
     {
@@ -654,8 +654,8 @@
     {
       "id": "validation",
       "path": "docs/proto-h-art/previews/batch-4/validation.json",
-      "bytes": 54091,
-      "sha256": "08760c867286e6843926a119a84f07afed4faaf918921ceb2b2d4deaa6a42e25",
+      "bytes": 54089,
+      "sha256": "07537df8d45bed7bb796812be5c3036eb6665dd76eadd399669e740537d6769e",
       "batch": "B4"
     },
     {
@@ -733,15 +733,15 @@
     {
       "id": "bush_b_game",
       "path": "public/proto-h/art/_previews/bush_b_game.png",
-      "bytes": 7812,
-      "sha256": "5ba60b10ed81ab5e3e7db2f95968e7d9aa7c00ed731aefaf3c616e1d96827f71",
+      "bytes": 7784,
+      "sha256": "a47dbf0a0775dd24af6ba9374591c5565a3ab7907a7ef67937724c3eeb0af9a8",
       "batch": "B4"
     },
     {
       "id": "bush_b_turn",
       "path": "public/proto-h/art/_previews/bush_b_turn.png",
-      "bytes": 51994,
-      "sha256": "fc3444ae664e196e3299b595f9abffa20d93e44bdbd408f1bfcf7cec6d0ec392",
+      "bytes": 50089,
+      "sha256": "fb268e3522b6035ea71b36e904e34ace50bd2095d1a5a4615d956e03b4eb6b8e",
       "batch": "B4"
     },
     {
@@ -761,15 +761,15 @@
     {
       "id": "cactus_b_game",
       "path": "public/proto-h/art/_previews/cactus_b_game.png",
-      "bytes": 6834,
-      "sha256": "b0a8e244fa396eb0b66de94641a1b22429a116cad81c8f81a374aff8caf89df0",
+      "bytes": 6716,
+      "sha256": "57bb9f241da672c8bc0c967aa5b67c16edc3a9fc559b7c00c4d7ff1373b69a3c",
       "batch": "B4"
     },
     {
       "id": "cactus_b_turn",
       "path": "public/proto-h/art/_previews/cactus_b_turn.png",
-      "bytes": 50059,
-      "sha256": "64c2105080319ea302d4af9542bc30e764d13d98b03237d99f95308e2b9ddfff",
+      "bytes": 51862,
+      "sha256": "d629d8e07c52132e0ac43d6fd12fec4db334143ebf7311b8e4eff14303b00a10",
       "batch": "B4"
     },
     {
@@ -1383,15 +1383,15 @@
     {
       "id": "tree_pine_b_game",
       "path": "public/proto-h/art/_previews/tree_pine_b_game.png",
-      "bytes": 18346,
-      "sha256": "fcd4237a35d261f736793bdf92f54ef620fbdbe8dbedc3e632fa04584f74927b",
+      "bytes": 17284,
+      "sha256": "579ea58b2972b6e04baa581aca9c1d72093d46952c90f382899c002c9c783400",
       "batch": "B4"
     },
     {
       "id": "tree_pine_b_turn",
       "path": "public/proto-h/art/_previews/tree_pine_b_turn.png",
-      "bytes": 40083,
-      "sha256": "935471af74e04bb6dd848ca9794ae5c19e247ca5ba8eaf6155fc76bcf5e8be15",
+      "bytes": 35710,
+      "sha256": "92caf89c2e038f0c800e2f66d6c68c121ec8fbdbf231e887840bc8ac376b472c",
       "batch": "B4"
     },
     {
@@ -1594,10 +1594,10 @@
     {
       "id": "bush_b",
       "path": "public/proto-h/art/models/props/bush_b.glb",
-      "bytes": 12788,
-      "sha256": "9c27c3c9ecd7ffc601869f1185d66157cc85e4456ab05b48d7fa8a92a5263871",
+      "bytes": 13128,
+      "sha256": "d0575fcf316a80d21028be92b057172290984b6a8939b433ef595ddd464dc8db",
       "batch": "B4",
-      "triangles": 288,
+      "triangles": 264,
       "clips": [],
       "bones": 0
     },
@@ -1615,7 +1615,7 @@
       "id": "cactus_b",
       "path": "public/proto-h/art/models/props/cactus_b.glb",
       "bytes": 13148,
-      "sha256": "66a0bca75af9de69d4d4c993b72d68588ebc31f25725421aaa40132f7a9db6c5",
+      "sha256": "0dc3906486851e5c602b841f521f5d52d60ad8263d75345c5b2ebd2fbe843e0c",
       "batch": "B4",
       "triangles": 282,
       "clips": [],
@@ -2066,10 +2066,10 @@
     {
       "id": "tree_pine_b",
       "path": "public/proto-h/art/models/props/tree_pine_b.glb",
-      "bytes": 20060,
-      "sha256": "f46c10ccab0e681919dda83be220bffc657101362eadfc46b3374d5930c06434",
+      "bytes": 16524,
+      "sha256": "1550bc23a4bcf9a611f4bc18c64f9f0521eb619faa230b12dfd0e359e0bb297a",
       "batch": "B4",
-      "triangles": 454,
+      "triangles": 362,
       "clips": [],
       "bones": 0
     },
