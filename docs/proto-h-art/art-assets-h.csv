@@ -1,236 +1,236 @@
 ﻿id,category,name_zh,game_name,type,priority,batch,budget,reuse_sm,path,notes
-bld_main,3D 建築,主基地,main,3D,P1,B1,≤5000 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_main.glb,碰撞半徑 r=3.2；目前積木 (5.5+0.4·Lv)² × (3+0.5·Lv)，Lv1≈5.9×5.9×3.5 → Lv8≈8.7×8.7×7；Lv2 起側邊有圓塔，Lv3 起金屋頂，旗桿高 7+Lv；3 個外觀等級 T1=Lv1–2、T2=Lv3–5、T3=Lv6–8；含 FlagCloth 節點
-bld_barracks,3D 建築,兵營,barracks,3D,P1,B1,≤3000 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_barracks.glb,r=3.0；目前 6×2.4×4 木屋＋紅屋頂＋門前 3 根長槍；Lv1–5 → T1/T2/T3 = Lv1–2 / 3–4 / 5
-bld_magic,3D 建築,魔法店（玩家稱「魔法殿」）,magic,3D,P1,B1,≤3000 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_magic.glb,r=2.6；目前圓柱塔 r1.8–2.2×高5＋紫色錐頂＋頂端發光球，總高約 8.4 m；Lv1–5。⚠ 全圖只能蓋 1 座
-bld_ironmine,3D 建築,鐵礦廠,ironmine,3D,P1,B1,≤2500 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_ironmine.glb,r=2.4；目前 3.6×2.2×3 深色屋＋橘色礦車；每分鐘產鐵礦；Lv1–5
-bld_lumber,3D 建築,伐木廠,lumber,3D,P1,B2,≤2500 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_lumber.glb,r=2.4；目前 3.6×2×3 木屋＋門前原木堆；Lv1–5
-bld_quarry,3D 建築,採石場,quarry,3D,P1,B2,≤2500 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_quarry.glb,r=2.4；目前 3.6×2×3 石屋＋門前石塊；Lv1–5
-bld_shop,3D 建築,商店,shop,3D,P1,B2,≤2500 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_shop.glb,r=2.4；目前 4×2.2×3.4 綠屋頂＋斜遮陽棚；Lv1–5
-bld_smith,3D 建築,武器店,smith,3D,P1,B2,≤2800 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_smith.glb,r=2.6；目前 4.6×2.4×3.8 灰石屋＋門前鐵砧；Lv1–5
-bld_forge,3D 建築,鐵匠鋪,forge,3D,P1,B2,≤3000 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_forge.glb,r=2.6；目前 4.4×2.4×3.8 深灰石屋＋煙囪＋爐火球＋鐵砧；全圖限 1 座；Lv1–5
-bld_crystalw,3D 建築,魔晶提煉所,crystalw,3D,P2,B3,≤2800 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_crystalw.glb,r=2.4；目前 3.6×2.2×3 藍屋頂＋屋頂上方懸浮魔晶（高4.6）；需主基地 Lv2
-bld_canteen,3D 建築,食堂,canteen,3D,P2,B3,≤2800 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_canteen.glb,r=2.6；目前 5×2.4×4 橘屋頂＋煙囪；回血與經驗加成
-bld_logi,3D 建築,後勤,logi,3D,P2,B3,≤2500 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_logi.glb,r=2.4；目前 4×2.2×3.4 橄欖綠屋頂＋門前 3 個木箱；全圖限 1 座
-bld_dungeon,3D 建築,地下城入口,dungeon,3D,P2,B3,≤3000 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_dungeon.glb,r=3.0；目前兩根方柱（±1.8，高3.6）＋橫樑 4.8 寬於 y=4＋紫色發光門面；全圖限 1 座
-bld_gate,3D 建築,傳送門,gate,3D,P2,B3,≤2000 tris（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_gate.glb,r=1.6；目前兩根圓柱（±1.2，高3.2）＋青色圓環 r1.05 於 y1.7＋發光圓盤（旋轉）；環與圓盤請做成獨立節點 Ring / Disc 以便旋轉
-bld_tower_lv1,3D 建築,防禦塔 Lv1,tower,3D,P1,B2,≤800 tris；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv1.glb,目前 圓柱 r1.0×高3.6＋平台 2.6×0.4×2.6 於 y3.8＋四角垛口 0.4×0.5×0.4（總高4.5 m），碰撞 r=1.2。Lv1 木製（#a07040）。一座塔一個 GLB，不含 Ruin（遊戲用縮放壓扁表示殘骸）
-bld_tower_lv2,3D 建築,防禦塔 Lv2,tower,3D,P1,B2,≤800 tris；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv2.glb,石製（#b0aca0）；同一輪廓，細節逐級加料
-bld_tower_lv3,3D 建築,防禦塔 Lv3,tower,3D,P1,B2,≤800 tris；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv3.glb,鐵製（#6a7080）；同一輪廓，細節逐級加料
-bld_tower_lv4,3D 建築,防禦塔 Lv4,tower,3D,P1,B2,≤800 tris；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv4.glb,鋼藍（#5a6a9a）；同一輪廓，細節逐級加料
-bld_tower_lv5,3D 建築,防禦塔 Lv5,tower,3D,P1,B2,≤800 tris；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv5.glb,紫晶（#7a5aa0）；同一輪廓，細節逐級加料
-bld_wall_lv1,3D 建築,圍欄 Lv1,wall,3D,P1,B2,≤250 tris；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv1.glb,一片 4 m 長×1.8 m 高×0.45 m 厚，兩端柱 0.3×2.1×0.6（x=±1.9），可首尾相接，碰撞圓 r=0.55 × 4 顆；木柵（#9a6a3a）
-bld_wall_lv2,3D 建築,圍欄 Lv2,wall,3D,P1,B2,≤250 tris；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv2.glb,石牆（#a0a09a）
-bld_wall_lv3,3D 建築,圍欄 Lv3,wall,3D,P1,B2,≤250 tris；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv3.glb,鐵牆（#5e6470）
-bld_wall_lv4,3D 建築,圍欄 Lv4,wall,3D,P1,B2,≤250 tris；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv4.glb,鋼藍（#4a5a7a）
-bld_wall_lv5,3D 建築,圍欄 Lv5,wall,3D,P1,B2,≤250 tris；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv5.glb,深紫鋼（#3a3a5a）
-bld_con_s,3D 建築,工地（小型（防禦塔 r1.3、傳送門））,conMesh / scaffold,3D,P2,B3,≤600 tris；含 Stage1（地基＋4 短柱）與 Stage2（半成品＋鷹架）節點,新畫,models/buildings/bld_con_s.glb,對應碰撞半徑 r=1.3 / 1.6；目前積木：圓盤地基 r×1.05、四角木柱 0.14、半透明方塊 1.3 高、橫桿 2 層
-bld_con_m,3D 建築,工地（中型（多數建築））,conMesh / scaffold,3D,P2,B3,≤600 tris；含 Stage1（地基＋4 短柱）與 Stage2（半成品＋鷹架）節點,新畫,models/buildings/bld_con_m.glb,對應碰撞半徑 r=2.4 / 2.6；目前積木：圓盤地基 r×1.05、四角木柱 0.14、半透明方塊 1.3 高、橫桿 2 層
-bld_con_l,3D 建築,工地（大型（兵營、地下城、主基地））,conMesh / scaffold,3D,P2,B3,≤600 tris；含 Stage1（地基＋4 短柱）與 Stage2（半成品＋鷹架）節點,新畫,models/buildings/bld_con_l.glb,對應碰撞半徑 r=3.0 / 3.2；目前積木：圓盤地基 r×1.05、四角木柱 0.14、半透明方塊 1.3 高、橫桿 2 層
-bld_ai_base,3D 建築,AI 基地（4 個 AI 共用，換色）,refreshAIBases,3D,P2,B3,≤3500 tris；Tint 材質放旗幟與屋頂,新畫,models/buildings/bld_ai_base.glb,目前：6×3.2×6 屋＋兩座防禦塔（x=±6、z=5）＋8 m 旗桿；被滅後只剩 r3 暗色圓盤（做成 Ruin 節點）。4 個 AI：狂風 #e05050、月影 #9a6aff、鐵血 #e0a030、白狐 #30c0b0
-hero_knight,3D 英雄,騎士,knight,3D,P1,B4,≤3000 tris；≤20 骨；人形共用骨架；動畫 Idle/Walk/Run/Attack/Cast/Hit/Death/Jump,新畫,models/heroes/hero_knight.glb,近戰，血厚；目前用同一隻機器人＋藍色身體＋程式拼的劍。 全高 1.9 m（現行 robot.glb 縮放到 1.9 m）。取代 robot.glb；武器另外做、掛 Socket_Weapon_R
-hero_mage,3D 英雄,法師,mage,3D,P1,B4,≤3000 tris；≤20 骨；人形共用骨架；動畫 Idle/Walk/Run/Attack/Cast/Hit/Death/Jump,新畫,models/heroes/hero_mage.glb,遠程，射程 7；拿法杖。 全高 1.9 m（現行 robot.glb 縮放到 1.9 m）。取代 robot.glb；武器另外做、掛 Socket_Weapon_R
-hero_archer,3D 英雄,弓箭手,archer,3D,P1,B4,≤3000 tris；≤20 骨；人形共用骨架；動畫 Idle/Walk/Run/Attack/Cast/Hit/Death/Jump,新畫,models/heroes/hero_archer.glb,遠程，射程 8；拿弓。 全高 1.9 m（現行 robot.glb 縮放到 1.9 m）。取代 robot.glb；武器另外做、掛 Socket_Weapon_R
-wpn_dagger,3D 英雄裝備,武器・短劍,dagger,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_dagger.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
-wpn_long,3D 英雄裝備,武器・長劍,long,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_long.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
-wpn_broad,3D 英雄裝備,武器・闊劍,broad,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_broad.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
-wpn_katana,3D 英雄裝備,武器・武士刀,katana,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_katana.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
-wpn_moon,3D 英雄裝備,武器・銀月之劍,moon,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_moon.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）；傳說級（rare），可加發光 Glow 節點
-wpn_wstaff,3D 英雄裝備,武器・木杖,wstaff,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_wstaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
-wpn_ostaff,3D 英雄裝備,武器・橡木杖,ostaff,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_ostaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
-wpn_cstaff,3D 英雄裝備,武器・水晶杖,cstaff,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_cstaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
-wpn_astaff,3D 英雄裝備,武器・魔導杖,astaff,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_astaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
-wpn_mstaff,3D 英雄裝備,武器・銀月法杖,mstaff,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_mstaff.glb,法杖：杖身 1.7 m，頂端環＋寶石；傳說級（rare），可加發光 Glow 節點
-wpn_sbow,3D 英雄裝備,武器・短弓,sbow,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_sbow.glb,弓：弧長半徑 0.55；弦獨立節點
-wpn_lbow,3D 英雄裝備,武器・長弓,lbow,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_lbow.glb,弓：弧長半徑 0.55；弦獨立節點
-wpn_cbow,3D 英雄裝備,武器・複合弓,cbow,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_cbow.glb,弓：弧長半徑 0.55；弦獨立節點
-wpn_ebow,3D 英雄裝備,武器・精靈弓,ebow,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_ebow.glb,弓：弧長半徑 0.55；弦獨立節點
-wpn_mbow,3D 英雄裝備,武器・銀月之弓,mbow,3D,P2,B5,≤300 tris；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_mbow.glb,弓：弧長半徑 0.55；弦獨立節點；傳說級（rare），可加發光 Glow 節點
-wpn_shield,3D 英雄裝備,騎士盾（圓盾）,shieldMesh,3D,P2,B5,≤300 tris,新畫,models/heroes/wpn_shield.glb,目前 圓盤 r0.42×厚0.08，木色 #8a5a2a；掛 Socket_Offhand_L
-cloak_tcloak,3D 英雄裝備,披風・旅行斗篷,tcloak,3D,P3,B6,≤300 tris；Tint 材質,新畫,models/heroes/cloak_tcloak.glb,目前 一片 0.62×0.95 平面掛在背後；改成有厚度的披風，掛 Socket_Back
-cloak_ecloak,3D 英雄裝備,披風・精靈斗篷,ecloak,3D,P3,B6,≤300 tris；Tint 材質,新畫,models/heroes/cloak_ecloak.glb,目前 一片 0.62×0.95 平面掛在背後；改成有厚度的披風，掛 Socket_Back
-cloak_mcloak,3D 英雄裝備,披風・銀月披風,mcloak,3D,P3,B6,≤300 tris；Tint 材質,新畫,models/heroes/cloak_mcloak.glb,目前 一片 0.62×0.95 平面掛在背後；改成有厚度的披風，掛 Socket_Back
-helm_cap,3D 英雄裝備,頭盔・皮帽,cap,3D,P3,B6,≤400 tris；掛 Socket_Head,新畫,models/heroes/helm_cap.glb,目前遊戲內頭盔沒有 3D 外觀（只有圖示），此項為新增
-helm_ironhelm,3D 英雄裝備,頭盔・鐵盔,ironhelm,3D,P3,B6,≤400 tris；掛 Socket_Head,新畫,models/heroes/helm_ironhelm.glb,目前遊戲內頭盔沒有 3D 外觀（只有圖示），此項為新增
-helm_khelm,3D 英雄裝備,頭盔・騎士頭盔,khelm,3D,P3,B6,≤400 tris；掛 Socket_Head,新畫,models/heroes/helm_khelm.glb,目前遊戲內頭盔沒有 3D 外觀（只有圖示），此項為新增
-unit_shield,3D 士兵,盾兵,UNIT.shield,3D,P1,B1,≤1500 tris；≤20 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/units/unit_shield.glb,血厚減傷、擋在前面；射程 1.7；舉盾＋短劍。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
-unit_bow,3D 士兵,弓兵,UNIT.bow,3D,P1,B2,≤1500 tris；≤20 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/units/unit_bow.glb,遠程射程 9；可進駐防禦塔；拿短弓。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
-unit_spear,3D 士兵,槍兵,UNIT.spear,3D,P1,B2,≤1500 tris；≤20 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/units/unit_spear.glb,射程 2.2；對大型怪 ×1.8；長槍。（巡邏兵＝槍兵／弓兵換金色 Tint，不另做） 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
-unit_mage,3D 士兵,法師兵,UNIT.mage,3D,P1,B2,≤1500 tris；≤20 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/units/unit_mage.glb,範圍魔法 r2.5，射程 8；法杖。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
-unit_healer,3D 士兵,治療兵,UNIT.healer,3D,P1,B2,≤1500 tris；≤20 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/units/unit_healer.glb,治療你與附近士兵，射程 8；白袍＋法杖／手持聖物。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
-unit_villager,3D 士兵,村民,mkVill,3D,P2,B3,≤1200 tris；≤20 骨；動畫 Idle/Walk/Build（敲擊）/Carry/Hit/Death,新畫,models/units/unit_villager.glb,目前與士兵共用同一個積木人（暖黃 Tint）；施工時走到工地。新增 Build 動畫（錘子敲打）
-mob_slime,3D 怪物,綠史萊姆,MOBS[0],3D,P1,B1,≤500 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_slime.glb,Lv2，新手平原。r0.5 h0.9 scale1；身體橢球約 1.1×0.9×1.1 m（目前 3 顆球＋白眼）。史萊姆沒有腿，Walk 用擠壓位移。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-mob_scorpion,3D 怪物,沙蠍,MOBS[1],3D,P1,B2,≤1200 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_scorpion.glb,Lv4，蠍沙丘。r0.5 h1.0 scale0.85；身長約 1.5 m（含鉗）、尾針高到 1.4 m。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-mob_skeleton,3D 怪物,骷髏兵,MOBS[2],3D,P1,B2,≤1500 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_skeleton.glb,Lv8，骷髏荒原。r0.6 h1.8；持短劍與圓盾；與人形共用骨架即可。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-mob_wolf,3D 怪物,沙狼,MOBS[3],3D,P1,B2,≤1500 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_wolf.glb,Lv11，狼嚎峽谷。r0.6 h1.1；身長約 1.85 m（鼻到尾），四足。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-mob_golem,3D 怪物,岩石魔,MOBS[4],3D,P1,B2,≤1500 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_golem.glb,Lv15，巨石遺跡。r0.95 h2.3；寬約 2.1 m；岩塊拼成、胸口橘色發光。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-mob_obsidian,3D 怪物,黑曜岩魔,MOBS[5],3D,P1,B2,≤1500 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_obsidian.glb,Lv20，黑曜深淵。r1.0 h2.5（scale1.1）；目前與岩石魔共用模型，這次請做成有明顯差異的黑曜石版本（黑色／紫色晶尖）。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-mob_mercenary,3D 怪物,傭兵,MOBS[6],3D,P1,B2,≤1500 tris；≤16 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death,新畫,models/mobs/mob_mercenary.glb,Lv5，也是 4 個 AI 的士兵（AI 以 Tint 上色）。r0.45 h1.7；白衣＋頭盔＋長劍＋小盾；與人形共用骨架。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
-boss_mini_lord,3D 王,小王（區域領主，24 區共用）,spawnCoreBoss,3D,P1,B1,≤4000 tris；≤24 骨；含 Band2_Add / Band3_Add 節點；動畫 Idle/Walk/Run/Attack/Slam/Hit/Death,新畫,models/bosses/boss_mini_lord.glb,外域 Lv≈RING_LV+5、中域、內域各一種外觀等級（Band1/2/3）。目前＝機器人×1.9（高 3.6 m）＋紫色 Tint，r=1.1，h=3.8。有「Slam」範圍重擊。「XX 領主」每區一隻、要擊殺指定數量的怪才會出現
-boss_crown_colossus,3D 王,皇冠王（巨像王）,spawnBoss / BOSS,3D,P1,B2,≤5000 tris；≤24 骨；動畫 Idle/Walk/Run/Attack/Slam/Hit/Death,新畫,models/bosses/boss_crown_colossus.glb,地圖正中央「巨像王座」，Lv26、HP4200、r=1.5、h=5。目前＝機器人×2.6（高 4.95 m）＋紅色 Tint。全圖只有 1 隻，主視覺最重要的一隻；周圍有 10 根石柱＋r7 祭壇（見道具）
-boss_fest_winter,3D 王,雪原巨熊（冬日祭）,FESTS.winter,3D,P3,B6,≤4000 tris；動畫同小王,新畫,models/bosses/boss_fest_winter.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋冰藍 Tint；此項為專屬模型，P3 可先用 Tint 版
-boss_fest_spring,3D 王,年獸（春節祭）,FESTS.spring,3D,P3,B6,≤4000 tris；動畫同小王,新畫,models/bosses/boss_fest_spring.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋紅金 Tint；此項為專屬模型，P3 可先用 Tint 版
-boss_fest_hallow,3D 王,南瓜魔王（萬聖夜）,FESTS.hallow,3D,P3,B6,≤4000 tris；動畫同小王,新畫,models/bosses/boss_fest_hallow.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋橘紫 Tint；此項為專屬模型，P3 可先用 Tint 版
-boss_fest_moon,3D 王,銀月守衛（銀月祭）,FESTS.moon,3D,P3,B6,≤4000 tris；動畫同小王,新畫,models/bosses/boss_fest_moon.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋銀白 Tint；此項為專屬模型，P3 可先用 Tint 版
-tree_pine,3D 地圖道具,樹（針葉）,tree_pine,3D,P1,B2,≤300 tris,新畫,models/props/tree_pine.glb,目前 樹幹圓柱 r0.18–0.25×1.6＋圓錐葉 r1.2×2.6（總高 3.9 m），每棵隨機縮放 0.8–1.5。葉子必須是獨立材質 Leaf（遊戲在玩家附近做溶解透視）；葉色用 Tint（新手平原綠、蠍沙丘沙黃、骷髏荒原枯黃）。新手平原／蠍沙丘 2 棵/格、骷髏荒原 1 棵/格；最多 1100 棵 Instanced
-tree_dead,3D 地圖道具,枯樹,tree_dead,3D,P2,B3,≤300 tris,新畫,models/props/tree_dead.glb,骷髏荒原用，目前＝同一棵樹縮短 80% 並染成枯褐；請做真的枯枝形狀
-rock_a,3D 地圖道具,岩石 A,rock_a,3D,P1,B2,≤150 tris,新畫,models/props/rock_a.glb,目前＝十二面體 r=1，隨機縮放 0.5–2.6（大的有碰撞）。3 種變體 A/B/C，最多 4200 顆 Instanced
-rock_b,3D 地圖道具,岩石 B,rock_b,3D,P1,B2,≤150 tris,新畫,models/props/rock_b.glb,
-rock_c,3D 地圖道具,岩石 C,rock_c,3D,P1,B2,≤150 tris,新畫,models/props/rock_c.glb,
-spire_a,3D 地圖道具,尖岩柱 A,spire_a,3D,P2,B3,≤120 tris,新畫,models/props/spire_a.glb,目前＝六角錐 r=1，高 2.5–5×縮放 1.1–2.5；狼嚎峽谷紅褐 #b06c47、黑曜深淵暗紫 #523d6b。Tint 上色
-spire_b,3D 地圖道具,尖岩柱 B,spire_b,3D,P2,B3,≤120 tris,新畫,models/props/spire_b.glb,
-column_a,3D 地圖道具,石柱（完整）,column_a,3D,P2,B3,≤200 tris,新畫,models/props/column_a.glb,目前 圓柱 r0.8–0.9、高 1–4.5；巨石遺跡／黑曜深淵與王座外圈 10 根（r=14 圓周）。碰撞 r=1
-column_b,3D 地圖道具,石柱（斷裂）,column_b,3D,P2,B3,≤200 tris,新畫,models/props/column_b.glb,
-throne_altar,3D 地圖道具,王座祭壇,throne_altar,3D,P2,B3,≤800 tris,新畫,models/props/throne_altar.glb,中央圓台 r7（目前 r7→7.5 厚 0.3，紫灰 #6a5a7a）；皇冠王站在這上面。可加符文、台階
-lair_stones,3D 地圖道具,巢穴標記石圈,lair_stones,3D,P2,B3,≤200 tris,新畫,models/props/lair_stones.glb,每格一個：5 顆小石 r2.6 圓周（目前 十二面體 ×0.36）；佔領後中央插領地旗
-flag_territory,3D 地圖道具,領地旗,flag_territory,3D,P1,B2,≤150 tris；含 Cloth 節點（Tint）,新畫,models/props/flag_territory.glb,目前 旗桿 r0.07×4.5 m＋旗面 1.3×0.8（x 偏移 0.65、高 3.9）；顏色=擁有者（玩家藍 #4a8aff、AI 四色）；佔領進行中旗子會從地下升起（桿 y 位移 −4.5×0.7）
-node_wood,3D 地圖道具,資源點・木材,node_wood,3D,P1,B2,≤250 tris,新畫,models/props/node_wood.glb,目前 樹墩＋2 根橫放原木＋小樹苗，約 1.2 m；碰撞 r=0.9；被採集會縮小（scale 0.7–1.0）
-node_stone,3D 地圖道具,資源點・石材,node_stone,3D,P1,B2,≤250 tris,新畫,models/props/node_stone.glb,目前 兩塊十二面體（0.9 / 0.5）
-node_iron,3D 地圖道具,資源點・鐵礦,node_iron,3D,P1,B2,≤250 tris,新畫,models/props/node_iron.glb,目前 深灰岩＋橘色 #e07a3a 礦塊（發光處放 Glow 材質）
-node_crystal,3D 地圖道具,資源點・魔晶,node_crystal,3D,P1,B2,≤250 tris,新畫,models/props/node_crystal.glb,目前 三根八面體水晶（#6ad8ff）高約 1.8 m；Glow 材質
-chest_dungeon,3D 地圖道具,地下城寶箱,chest_dungeon,3D,P2,B3,≤400 tris,新畫,models/props/chest_dungeon.glb,地下城 3 波打完出現；含 Open 動畫（蓋子翻開 1 秒，clip 名 Open）
-drop_coin,3D 地圖道具,掉落・金幣,drop_coin,3D,P2,B3,≤80 tris,新畫,models/props/drop_coin.glb,目前 圓盤；旋轉 0.5 rad/s；Glow 邊緣；最多 COIN_CAP 個 Instanced
-drop_gear,3D 地圖道具,掉落・裝備,drop_gear,3D,P2,B3,≤120 tris,新畫,models/props/drop_gear.glb,所有裝備共用一個「掉落袋／寶箱粒」模型，程式用稀有度顏色（白綠藍紅紫金白金）上 Tint
-drop_potion,3D 地圖道具,掉落・藥水,drop_potion,3D,P2,B3,≤100 tris,新畫,models/props/drop_potion.glb,藥水瓶，Tint 上色（紅/橙/藍/捲軸）
-proj_arrow,3D 地圖道具,箭矢（弓兵、防禦塔、弓箭手）,proj_arrow,3D,P2,B3,≤60 tris,新畫,models/props/proj_arrow.glb,目前 0.04×0.04×0.75 m 米色；沿 +Z 飛行；防禦塔箭 ×1.2
-proj_orb,3D 地圖道具,魔彈（法師、法師兵）,proj_orb,3D,P2,B3,≤120 tris,新畫,models/props/proj_orb.glb,目前 球 r0.2 紫色 #b08aff 加法混合；請做成可 Additive 的發光球＋小尾巴
-ptr_bld_main_t1,2D 頭像,主基地 T1（Lv1–2）,城鎮管理／建造選單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_main_t1.webp,
-ptr_bld_main_t2,2D 頭像,主基地 T2（Lv3–5）,城鎮管理／建造選單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_main_t2.webp,
-ptr_bld_main_t3,2D 頭像,主基地 T3（Lv6–8）,城鎮管理／建造選單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_main_t3.webp,
-ptr_bld_barracks,2D 頭像,兵營,BLD.barracks,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_barracks.webp,
-ptr_bld_magic,2D 頭像,魔法店,BLD.magic,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_magic.webp,
-ptr_bld_ironmine,2D 頭像,鐵礦廠,BLD.ironmine,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_ironmine.webp,
-ptr_bld_lumber,2D 頭像,伐木廠,BLD.lumber,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_lumber.webp,
-ptr_bld_quarry,2D 頭像,採石場,BLD.quarry,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_quarry.webp,
-ptr_bld_shop,2D 頭像,商店,BLD.shop,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_shop.webp,
-ptr_bld_smith,2D 頭像,武器店,BLD.smith,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_smith.webp,
-ptr_bld_forge,2D 頭像,鐵匠鋪,BLD.forge,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_forge.webp,
-ptr_bld_crystalw,2D 頭像,魔晶提煉所,BLD.crystalw,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_crystalw.webp,
-ptr_bld_canteen,2D 頭像,食堂,BLD.canteen,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_canteen.webp,
-ptr_bld_logi,2D 頭像,後勤,BLD.logi,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_logi.webp,
-ptr_bld_dungeon,2D 頭像,地下城入口,BLD.dungeon,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_dungeon.webp,
-ptr_bld_gate,2D 頭像,傳送門,BLD.gate,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_gate.webp,
-ptr_bld_tower,2D 頭像,防禦塔,BLD.tower,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_tower.webp,
-ptr_bld_wall,2D 頭像,圍欄,BLD.wall,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_bld_wall.webp,
-ptr_unit_shield,2D 頭像,盾兵,兵營面板左側清單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_shield.webp,
-ptr_unit_bow,2D 頭像,弓兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_bow.webp,
-ptr_unit_spear,2D 頭像,槍兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_spear.webp,
-ptr_unit_mage,2D 頭像,法師兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_mage.webp,
-ptr_unit_healer,2D 頭像,治療兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_healer.webp,
-ptr_unit_villager,2D 頭像,村民,兵營面板左側清單,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_villager.webp,
-ptr_mob_slime,2D 頭像,綠史萊姆,地圖提示／圖鑑／地下城,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_slime.webp,
-ptr_mob_scorpion,2D 頭像,沙蠍,地圖提示／圖鑑／地下城,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_scorpion.webp,
-ptr_mob_skeleton,2D 頭像,骷髏兵,地圖提示／圖鑑／地下城,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_skeleton.webp,
-ptr_mob_wolf,2D 頭像,沙狼,地圖提示／圖鑑／地下城,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_wolf.webp,
-ptr_mob_golem,2D 頭像,岩石魔,地圖提示／圖鑑／地下城,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_golem.webp,
-ptr_mob_obsidian,2D 頭像,黑曜岩魔,地圖提示／圖鑑／地下城,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_obsidian.webp,
-ptr_mob_mercenary,2D 頭像,傭兵,地圖提示／圖鑑／地下城,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_mob_mercenary.webp,
-ptr_boss_mini_1,2D 頭像,小王・外域,討伐進度／傷害排行／全服公告,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_mini_1.webp,
-ptr_boss_mini_2,2D 頭像,小王・中域,討伐進度／傷害排行／全服公告,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_mini_2.webp,
-ptr_boss_mini_3,2D 頭像,小王・內域,討伐進度／傷害排行／全服公告,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_mini_3.webp,
-ptr_boss_crown,2D 頭像,皇冠王（巨像王）,討伐進度／傷害排行／全服公告,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_crown.webp,
-ptr_boss_fest_winter,2D 頭像,雪原巨熊,祭典活動,2D,P3,B6,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_fest_winter.webp,
-ptr_boss_fest_spring,2D 頭像,年獸,祭典活動,2D,P3,B6,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_fest_spring.webp,
-ptr_boss_fest_hallow,2D 頭像,南瓜魔王,祭典活動,2D,P3,B6,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_fest_hallow.webp,
-ptr_boss_fest_moon,2D 頭像,銀月守衛,祭典活動,2D,P3,B6,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_boss_fest_moon.webp,
-ptr_hero_knight,2D 頭像,騎士,職業選擇卡／HUD 頭像,2D,P1,B4,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_hero_knight.webp,
-ptr_hero_mage,2D 頭像,法師,職業選擇卡／HUD 頭像,2D,P1,B4,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_hero_mage.webp,
-ptr_hero_archer,2D 頭像,弓箭手,職業選擇卡／HUD 頭像,2D,P1,B4,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫,新畫,icons/portraits/ptr_hero_archer.webp,
-ic_eq_dagger,2D 圖示・裝備,短劍,ITEMS.dagger（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_000_short_sword（短劍）,icons/items/ic_eq_dagger.webp,
-ic_eq_long,2D 圖示・裝備,長劍,ITEMS.long（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_002_long_sword（長劍）,icons/items/ic_eq_long.webp,
-ic_eq_broad,2D 圖示・裝備,闊劍,ITEMS.broad（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似，需修改：eq_004_twohand_sword（雙手劍）,icons/items/ic_eq_broad.webp,
-ic_eq_katana,2D 圖示・裝備,武士刀,ITEMS.katana（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_003_katana（武士刀）,icons/items/ic_eq_katana.webp,
-ic_eq_moon,2D 圖示・裝備,銀月之劍,ITEMS.moon（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,僅供參考：eq_006_silver_longsword（銀長劍）,icons/items/ic_eq_moon.webp,
-ic_eq_wstaff,2D 圖示・裝備,木杖,ITEMS.wstaff（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_020_wood_staff（木杖）,icons/items/ic_eq_wstaff.webp,
-ic_eq_ostaff,2D 圖示・裝備,橡木杖,ITEMS.ostaff（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_021_oak_wand（橡木魔杖）,icons/items/ic_eq_ostaff.webp,
-ic_eq_cstaff,2D 圖示・裝備,水晶杖,ITEMS.cstaff（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_022_crystal_staff（水晶杖）,icons/items/ic_eq_cstaff.webp,
-ic_eq_astaff,2D 圖示・裝備,魔導杖,ITEMS.astaff（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_023_mana_wand（瑪那魔杖）,icons/items/ic_eq_astaff.webp,
-ic_eq_mstaff,2D 圖示・裝備,銀月法杖,ITEMS.mstaff（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,僅供參考：eq_025_mithril_staff（秘銀法杖）,icons/items/ic_eq_mstaff.webp,
-ic_eq_sbow,2D 圖示・裝備,短弓,ITEMS.sbow（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_011_short_bow（短弓）,icons/items/ic_eq_sbow.webp,
-ic_eq_lbow,2D 圖示・裝備,長弓,ITEMS.lbow（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_012_long_bow（長弓）,icons/items/ic_eq_lbow.webp,
-ic_eq_cbow,2D 圖示・裝備,複合弓,ITEMS.cbow（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_130_composite_bow（複合弓）,icons/items/ic_eq_cbow.webp,
-ic_eq_ebow,2D 圖示・裝備,精靈弓,ITEMS.ebow（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_015_elf_longbow（精靈長弓）,icons/items/ic_eq_ebow.webp,
-ic_eq_mbow,2D 圖示・裝備,銀月之弓,ITEMS.mbow（weapon）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,僅供參考：eq_016_mithril_bow（秘銀弓）,icons/items/ic_eq_mbow.webp,
-ic_eq_cap,2D 圖示・裝備,皮帽,ITEMS.cap（helm）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_028_leather_cap（皮帽）,icons/items/ic_eq_cap.webp,
-ic_eq_ironhelm,2D 圖示・裝備,鐵盔,ITEMS.ironhelm（helm）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_029_iron_helm（鐵頭盔）,icons/items/ic_eq_ironhelm.webp,
-ic_eq_khelm,2D 圖示・裝備,騎士頭盔,ITEMS.khelm（helm）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_032_knight_visor（騎士面甲）,icons/items/ic_eq_khelm.webp,
-ic_eq_cloth,2D 圖示・裝備,布衣,ITEMS.cloth（armor）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_cloth.webp,
-ic_eq_leather,2D 圖示・裝備,皮甲,ITEMS.leather（armor）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_038_leather_armor（皮甲）,icons/items/ic_eq_leather.webp,
-ic_eq_chain,2D 圖示・裝備,鎖子甲,ITEMS.chain（armor）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_040_chain_mail（鏈甲）,icons/items/ic_eq_chain.webp,
-ic_eq_plate,2D 圖示・裝備,板甲,ITEMS.plate（armor）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_043_steel_plate（鋼板甲）,icons/items/ic_eq_plate.webp,
-ic_eq_cpants,2D 圖示・裝備,布褲,ITEMS.cpants（pants）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_cpants.webp,
-ic_eq_lpants,2D 圖示・裝備,皮褲,ITEMS.lpants（pants）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_lpants.webp,
-ic_eq_ilegs,2D 圖示・裝備,鐵護腿,ITEMS.ilegs（pants）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_ilegs.webp,
-ic_eq_shoes,2D 圖示・裝備,布鞋,ITEMS.shoes（boots）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_150_cloth_shoes（布鞋）,icons/items/ic_eq_shoes.webp,
-ic_eq_lboots,2D 圖示・裝備,皮靴,ITEMS.lboots（boots）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_062_leather_boots（皮靴）,icons/items/ic_eq_lboots.webp,
-ic_eq_iboots,2D 圖示・裝備,鐵靴,ITEMS.iboots（boots）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_063_iron_boots（鐵靴）,icons/items/ic_eq_iboots.webp,
-ic_eq_lgloves,2D 圖示・裝備,皮手套,ITEMS.lgloves（gloves）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_056_leather_gloves（皮手套）,icons/items/ic_eq_lgloves.webp,
-ic_eq_igloves,2D 圖示・裝備,鐵手套,ITEMS.igloves（gloves）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_057_iron_gloves（鐵手套）,icons/items/ic_eq_igloves.webp,
-ic_eq_pgloves,2D 圖示・裝備,力量手套,ITEMS.pgloves（gloves）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_060_power_gloves（力量手套）,icons/items/ic_eq_pgloves.webp,
-ic_eq_bring,2D 圖示・裝備,銅戒指,ITEMS.bring（ring）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_084_copper_ring（銅戒指）,icons/items/ic_eq_bring.webp,
-ic_eq_sring,2D 圖示・裝備,銀戒指,ITEMS.sring（ring）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_085_silver_ring（銀戒指）,icons/items/ic_eq_sring.webp,
-ic_eq_rring,2D 圖示・裝備,紅寶石戒指,ITEMS.rring（ring）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_rring.webp,
-ic_eq_pear,2D 圖示・裝備,珍珠耳環,ITEMS.pear（earring）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_pear.webp,
-ic_eq_sear,2D 圖示・裝備,藍寶耳環,ITEMS.sear（earring）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_sear.webp,
-ic_eq_mear,2D 圖示・裝備,魔力耳環,ITEMS.mear（earring）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_103_mana_earring（瑪那耳環）,icons/items/ic_eq_mear.webp,
-ic_eq_bneck,2D 圖示・裝備,骨項鍊,ITEMS.bneck（necklace）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_bneck.webp,
-ic_eq_lneck,2D 圖示・裝備,生命項鍊,ITEMS.lneck（necklace）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_097_life_necklace（生命項鍊）,icons/items/ic_eq_lneck.webp,
-ic_eq_dneck,2D 圖示・裝備,龍牙項鍊,ITEMS.dneck（necklace）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_184_dragon_tooth_necklace（龍牙項鍊）,icons/items/ic_eq_dneck.webp,
-ic_eq_tcloak,2D 圖示・裝備,旅行斗篷,ITEMS.tcloak（cloak）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：eq_140_traveler_cloak（旅人斗篷）,icons/items/ic_eq_tcloak.webp,
-ic_eq_ecloak,2D 圖示・裝備,精靈斗篷,ITEMS.ecloak（cloak）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：eq_050_elf_cloak（精靈斗篷）,icons/items/ic_eq_ecloak.webp,
-ic_eq_mcloak,2D 圖示・裝備,銀月披風,ITEMS.mcloak（cloak）,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_eq_mcloak.webp,
-ic_it_red,2D 圖示・道具,紅色藥水,ITEMS.red,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：item_red_potion（紅色藥水）,icons/items/ic_it_red.webp,
-ic_it_orange,2D 圖示・道具,橙色藥水,ITEMS.orange,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/items/ic_it_orange.webp,
-ic_it_blue,2D 圖示・道具,藍色藥水,ITEMS.blue,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,完全相同：item_blue_potion（藍色藥水）,icons/items/ic_it_blue.webp,
-ic_it_home,2D 圖示・道具,回家捲軸,ITEMS.home,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,近似：item_recall_scroll（回城卷軸）,icons/items/ic_it_home.webp,
-ic_sk_k_bash,2D 圖示・技能,重擊,SK.k_bash（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,近似：skill_00_bash（猛擊）,icons/skills/ic_sk_k_bash.webp,
-ic_sk_k_whirl,2D 圖示・技能,旋風斬,SK.k_whirl（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_04_whirlwind（旋風斬）,icons/skills/ic_sk_k_whirl.webp,
-ic_sk_k_power,2D 圖示・技能,攻擊強化,SK.k_power（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_k_power.webp,
-ic_sk_k_charge,2D 圖示・技能,衝鋒斬,SK.k_charge（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_k_charge.webp,
-ic_sk_k_quake,2D 圖示・技能,震地擊,SK.k_quake（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,近似：skill_03_stun_smash（衝擊之暈）,icons/skills/ic_sk_k_quake.webp,
-ic_sk_k_iron,2D 圖示・技能,鋼鐵意志,SK.k_iron（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,近似：skill_01_tough_armor（堅韌護甲）,icons/skills/ic_sk_k_iron.webp,
-ic_sk_k_sever,2D 圖示・技能,斷筋斬,SK.k_sever（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_k_sever.webp,
-ic_sk_k_storm,2D 圖示・技能,劍刃風暴,SK.k_storm（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_k_storm.webp,
-ic_sk_k_rage,2D 圖示・技能,狂暴,SK.k_rage（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_02_berserk（狂暴）,icons/skills/ic_sk_k_rage.webp,
-ic_sk_k_judge,2D 圖示・技能,審判之劍,SK.k_judge（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_40_judgment_sword（審判之劍）,icons/skills/ic_sk_k_judge.webp,
-ic_sk_k_rift,2D 圖示・技能,大地崩裂,SK.k_rift（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_k_rift.webp,
-ic_sk_k_undying,2D 圖示・技能,不屈,SK.k_undying（騎士）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_k_undying.webp,
-ic_sk_m_heal,2D 圖示・技能,治癒術,SK.m_heal（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_13_heal（治癒術）,icons/skills/ic_sk_m_heal.webp,
-ic_sk_m_fire,2D 圖示・技能,火球術,SK.m_fire（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_17_fireball（火球術）,icons/skills/ic_sk_m_fire.webp,
-ic_sk_m_bolt,2D 圖示・技能,雷電,SK.m_bolt（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,近似：skill_21_lightning（落雷）,icons/skills/ic_sk_m_bolt.webp,
-ic_sk_m_burst,2D 圖示・技能,爆裂術,SK.m_burst（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_m_burst.webp,
-ic_sk_m_ice,2D 圖示・技能,冰錐術,SK.m_ice（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_19_ice_spike（冰錐術）,icons/skills/ic_sk_m_ice.webp,
-ic_sk_m_amp,2D 圖示・技能,魔力增幅,SK.m_amp（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_38_mana_amp（魔力增幅）,icons/skills/ic_sk_m_amp.webp,
-ic_sk_m_meteor,2D 圖示・技能,隕石術,SK.m_meteor（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_33_meteor（隕石）,icons/skills/ic_sk_m_meteor.webp,
-ic_sk_m_ray,2D 圖示・技能,雷霆一擊,SK.m_ray（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_m_ray.webp,
-ic_sk_m_bigheal,2D 圖示・技能,大治癒術,SK.m_bigheal（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_m_bigheal.webp,
-ic_sk_m_hell,2D 圖示・技能,地獄火,SK.m_hell（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_m_hell.webp,
-ic_sk_m_death,2D 圖示・技能,死亡射線,SK.m_death（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_m_death.webp,
-ic_sk_m_shield,2D 圖示・技能,魔法屏障,SK.m_shield（法師）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_29_magic_barrier（魔法屏障）,icons/skills/ic_sk_m_shield.webp,
-ic_sk_a_power,2D 圖示・技能,強力射擊,SK.a_power（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_power.webp,
-ic_sk_a_multi,2D 圖示・技能,多重箭,SK.a_multi（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,近似：skill_06_triple_arrow（三連箭）,icons/skills/ic_sk_a_multi.webp,
-ic_sk_a_eye,2D 圖示・技能,鷹眼,SK.a_eye（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_36_hawk_eye（鷹眼）,icons/skills/ic_sk_a_eye.webp,
-ic_sk_a_pierce,2D 圖示・技能,穿透箭,SK.a_pierce（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_pierce.webp,
-ic_sk_a_rain,2D 圖示・技能,箭雨,SK.a_rain（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,完全相同：skill_11_arrow_rain（箭雨）,icons/skills/ic_sk_a_rain.webp,
-ic_sk_a_wind,2D 圖示・技能,疾風,SK.a_wind（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,近似：skill_07_wind_dash（風之疾走）,icons/skills/ic_sk_a_wind.webp,
-ic_sk_a_snipe,2D 圖示・技能,狙擊,SK.a_snipe（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_snipe.webp,
-ic_sk_a_bomb,2D 圖示・技能,爆炸箭,SK.a_bomb（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_bomb.webp,
-ic_sk_a_evade,2D 圖示・技能,迴避本能,SK.a_evade（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_evade.webp,
-ic_sk_a_fatal,2D 圖示・技能,致命一擊,SK.a_fatal（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_fatal.webp,
-ic_sk_a_meteor,2D 圖示・技能,流星箭雨,SK.a_meteor（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_meteor.webp,
-ic_sk_a_bless,2D 圖示・技能,精靈祝福,SK.a_bless（弓箭手）,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；技能石圓角方框風格,新畫,icons/skills/ic_sk_a_bless.webp,
-ic_res_wood,2D 圖示・資源,木材,MAT_N/SPM.wood,2D,P1,B1,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_wood.webp,
-ic_res_stone,2D 圖示・資源,石材,MAT_N/SPM.stone,2D,P1,B1,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_stone.webp,
-ic_res_iron,2D 圖示・資源,鐵礦,MAT_N/SPM.iron,2D,P1,B1,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫（Pilot：用來驗證新風格，即使有舊圖也請重畫；舊圖僅供參考：item_mat_iron）,icons/res/ic_res_iron.webp,
-ic_res_crystal,2D 圖示・資源,魔晶,MAT_N/SPM.crystal,2D,P1,B1,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫（Pilot：用來驗證新風格，即使有舊圖也請重畫；舊圖僅供參考：item_mat_crystal）,icons/res/ic_res_crystal.webp,
-ic_res_gold,2D 圖示・資源,金幣,MAT_N/SPM.gold,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,完全相同：item_gold_coin（金幣）,icons/res/ic_res_gold.webp,
-ic_res_dia,2D 圖示・資源,鑽石,MAT_N/SPM.dia,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,完全相同：item_diamond（鑽石）,icons/res/ic_res_dia.webp,
-ic_res_ember,2D 圖示・資源,紅焰石,MAT_N/SPM.ember,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_ember.webp,
-ic_res_soul,2D 圖示・資源,紫魂晶,MAT_N/SPM.soul,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_soul.webp,
-ic_res_scale,2D 圖示・資源,金龍鱗,MAT_N/SPM.scale,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,近似：item_mat_scale（龍鱗）,icons/res/ic_res_scale.webp,
-ic_res_heart,2D 圖示・資源,白金之心,MAT_N/SPM.heart,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_heart.webp,
-ic_res_badge,2D 圖示・資源,軍功徽章,MAT_N/SPM.badge,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_badge.webp,
-ic_res_tome,2D 圖示・資源,遺跡兵書,MAT_N/SPM.tome,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_tome.webp,
-ic_res_token,2D 圖示・資源,祭典代幣（4 個祭典 Tint 共用）,MAT_N/SPM.token,2D,P1,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字；另需 32×32 小尺寸可辨識（HUD 資源列）,新畫,icons/res/ic_res_token.webp,
+bld_main,3D 建築,主基地,main,3D,P1,B1,≤6000 tris（下限 1200）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_main.glb,碰撞半徑 r=3.2；目前積木 (5.5+0.4·Lv)² × (3+0.5·Lv)，Lv1≈5.9×5.9×3.5 → Lv8≈8.7×8.7×7；Lv2 起側邊有圓塔，Lv3 起金屋頂，旗桿高 7+Lv；3 個外觀等級 T1=Lv1–2、T2=Lv3–5、T3=Lv6–8；含 FlagCloth 節點
+bld_barracks,3D 建築,兵營,barracks,3D,P1,B1,≤3000 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_barracks.glb,r=3.0；目前 6×2.4×4 木屋＋紅屋頂＋門前 3 根長槍；Lv1–5 → T1/T2/T3 = Lv1–2 / 3–4 / 5
+bld_magic,3D 建築,魔法店（玩家稱「魔法殿」）,magic,3D,P1,B1,≤3000 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_magic.glb,r=2.6；目前圓柱塔 r1.8–2.2×高5＋紫色錐頂＋頂端發光球，總高約 8.4 m；Lv1–5。⚠ 全圖只能蓋 1 座
+bld_ironmine,3D 建築,鐵礦廠,ironmine,3D,P1,B1,≤2500 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_ironmine.glb,r=2.4；目前 3.6×2.2×3 深色屋＋橘色礦車；每分鐘產鐵礦；Lv1–5
+bld_lumber,3D 建築,伐木廠,lumber,3D,P1,B3,≤2500 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_lumber.glb,r=2.4；目前 3.6×2×3 木屋＋門前原木堆；Lv1–5
+bld_quarry,3D 建築,採石場,quarry,3D,P1,B3,≤2500 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_quarry.glb,r=2.4；目前 3.6×2×3 石屋＋門前石塊；Lv1–5
+bld_shop,3D 建築,商店,shop,3D,P1,B3,≤2500 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_shop.glb,⚠ 使用者回報：?art=new 預覽裡商店「Lv1 看起來完全是另一個醜東西」。原因＝預覽只接了 4 棟建築（主基地／兵營／魔法店／鐵礦廠），**商店還沒有模型，所有等級都顯示舊的綠色屋頂方塊**。這次請做出完整商店，T1／T2／T3 必須一眼看得出是同一棟（同腳印、同屋頂形狀、同招牌位置，只加建）。 r=2.4；目前 4×2.2×3.4 綠屋頂＋斜遮陽棚；Lv1–5
+bld_smith,3D 建築,武器店,smith,3D,P1,B3,≤2800 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_smith.glb,r=2.6；目前 4.6×2.4×3.8 灰石屋＋門前鐵砧；Lv1–5
+bld_forge,3D 建築,鐵匠鋪,forge,3D,P1,B3,≤3000 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_forge.glb,r=2.6；目前 4.4×2.4×3.8 深灰石屋＋煙囪＋爐火球＋鐵砧；全圖限 1 座；Lv1–5
+bld_crystalw,3D 建築,魔晶提煉所,crystalw,3D,P2,B3,≤2800 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_crystalw.glb,r=2.4；目前 3.6×2.2×3 藍屋頂＋屋頂上方懸浮魔晶（高4.6）；需主基地 Lv2
+bld_canteen,3D 建築,食堂,canteen,3D,P2,B3,≤2800 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_canteen.glb,r=2.6；目前 5×2.4×4 橘屋頂＋煙囪；回血與經驗加成
+bld_logi,3D 建築,後勤,logi,3D,P2,B3,≤2500 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_logi.glb,r=2.4；目前 4×2.2×3.4 橄欖綠屋頂＋門前 3 個木箱；全圖限 1 座
+bld_dungeon,3D 建築,地下城入口,dungeon,3D,P2,B3,≤3000 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_dungeon.glb,r=3.0；目前兩根方柱（±1.8，高3.6）＋橫樑 4.8 寬於 y=4＋紫色發光門面；全圖限 1 座
+bld_gate,3D 建築,傳送門,gate,3D,P2,B3,≤2000 tris（下限 700）（最高階）；1 GLB 含 Base/T2_Add/T3_Add/Ruin 節點,新畫,models/buildings/bld_gate.glb,r=1.6；目前兩根圓柱（±1.2，高3.2）＋青色圓環 r1.05 於 y1.7＋發光圓盤（旋轉）；環與圓盤請做成獨立節點 Ring / Disc 以便旋轉
+bld_tower_lv1,3D 建築,防禦塔 Lv1,tower,3D,P1,B3,≤800 tris（下限 150）；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv1.glb,目前 圓柱 r1.0×高3.6＋平台 2.6×0.4×2.6 於 y3.8＋四角垛口 0.4×0.5×0.4（總高4.5 m），碰撞 r=1.2。Lv1 木製（#a07040）。一座塔一個 GLB，不含 Ruin（遊戲用縮放壓扁表示殘骸）
+bld_tower_lv2,3D 建築,防禦塔 Lv2,tower,3D,P1,B3,≤800 tris（下限 150）；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv2.glb,石製（#b0aca0）；同一輪廓，細節逐級加料
+bld_tower_lv3,3D 建築,防禦塔 Lv3,tower,3D,P1,B3,≤800 tris（下限 150）；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv3.glb,鐵製（#6a7080）；同一輪廓，細節逐級加料
+bld_tower_lv4,3D 建築,防禦塔 Lv4,tower,3D,P1,B3,≤800 tris（下限 150）；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv4.glb,鋼藍（#5a6a9a）；同一輪廓，細節逐級加料
+bld_tower_lv5,3D 建築,防禦塔 Lv5,tower,3D,P1,B3,≤800 tris（下限 150）；單一網格、單一材質（Instanced）,新畫,models/buildings/bld_tower_lv5.glb,紫晶（#7a5aa0）；同一輪廓，細節逐級加料
+bld_wall_lv1,3D 建築,圍欄 Lv1,wall,3D,P1,B3,≤250 tris（下限 30）；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv1.glb,一片 4 m 長×1.8 m 高×0.45 m 厚，兩端柱 0.3×2.1×0.6（x=±1.9），可首尾相接，碰撞圓 r=0.55 × 4 顆；木柵（#9a6a3a）
+bld_wall_lv2,3D 建築,圍欄 Lv2,wall,3D,P1,B3,≤250 tris（下限 30）；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv2.glb,石牆（#a0a09a）
+bld_wall_lv3,3D 建築,圍欄 Lv3,wall,3D,P1,B3,≤250 tris（下限 30）；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv3.glb,鐵牆（#5e6470）
+bld_wall_lv4,3D 建築,圍欄 Lv4,wall,3D,P1,B3,≤250 tris（下限 30）；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv4.glb,鋼藍（#4a5a7a）
+bld_wall_lv5,3D 建築,圍欄 Lv5,wall,3D,P1,B3,≤250 tris（下限 30）；單一網格、單一材質（Instanced 最多 1000 片）,新畫,models/buildings/bld_wall_lv5.glb,深紫鋼（#3a3a5a）
+bld_con_s,3D 建築,工地（小型（防禦塔 r1.3、傳送門））,conMesh / scaffold,3D,P2,B3,≤600 tris（下限 150）；含 Stage1（地基＋4 短柱）與 Stage2（半成品＋鷹架）節點,新畫,models/buildings/bld_con_s.glb,對應碰撞半徑 r=1.3 / 1.6；目前積木：圓盤地基 r×1.05、四角木柱 0.14、半透明方塊 1.3 高、橫桿 2 層
+bld_con_m,3D 建築,工地（中型（多數建築））,conMesh / scaffold,3D,P2,B3,≤600 tris（下限 150）；含 Stage1（地基＋4 短柱）與 Stage2（半成品＋鷹架）節點,新畫,models/buildings/bld_con_m.glb,對應碰撞半徑 r=2.4 / 2.6；目前積木：圓盤地基 r×1.05、四角木柱 0.14、半透明方塊 1.3 高、橫桿 2 層
+bld_con_l,3D 建築,工地（大型（兵營、地下城、主基地））,conMesh / scaffold,3D,P2,B3,≤600 tris（下限 150）；含 Stage1（地基＋4 短柱）與 Stage2（半成品＋鷹架）節點,新畫,models/buildings/bld_con_l.glb,對應碰撞半徑 r=3.0 / 3.2；目前積木：圓盤地基 r×1.05、四角木柱 0.14、半透明方塊 1.3 高、橫桿 2 層
+bld_ai_base,3D 建築,AI 基地（4 個 AI 共用，換色）,refreshAIBases,3D,P2,B3,≤3500 tris（下限 700）；Tint 材質放旗幟與屋頂,新畫,models/buildings/bld_ai_base.glb,目前：6×3.2×6 屋＋兩座防禦塔（x=±6、z=5）＋8 m 旗桿；被滅後只剩 r3 暗色圓盤（做成 Ruin 節點）。4 個 AI：狂風 #e05050、月影 #9a6aff、鐵血 #e0a030、白狐 #30c0b0
+hero_knight,3D 英雄,騎士,knight,3D,P1,B2,≤7000 tris（下限 3500）；≤28 骨；人形共用骨架；動畫 Idle/Walk/Run/Attack/Cast/Hit/Death/Jump；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/heroes/hero_knight.glb,近戰，血厚；目前用同一隻機器人＋藍色身體＋程式拼的劍。 全高 1.9 m（現行 robot.glb 縮放到 1.9 m）。取代 robot.glb；武器另外做、掛 Socket_Weapon_R
+hero_mage,3D 英雄,法師,mage,3D,P1,B2,≤7000 tris（下限 3500）；≤28 骨；人形共用骨架；動畫 Idle/Walk/Run/Attack/Cast/Hit/Death/Jump；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/heroes/hero_mage.glb,遠程，射程 7；拿法杖。 全高 1.9 m（現行 robot.glb 縮放到 1.9 m）。取代 robot.glb；武器另外做、掛 Socket_Weapon_R
+hero_archer,3D 英雄,弓箭手,archer,3D,P1,B2,≤7000 tris（下限 3500）；≤28 骨；人形共用骨架；動畫 Idle/Walk/Run/Attack/Cast/Hit/Death/Jump；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/heroes/hero_archer.glb,遠程，射程 8；拿弓。 全高 1.9 m（現行 robot.glb 縮放到 1.9 m）。取代 robot.glb；武器另外做、掛 Socket_Weapon_R
+wpn_dagger,3D 英雄裝備,武器・短劍,dagger,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_dagger.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
+wpn_long,3D 英雄裝備,武器・長劍,long,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_long.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
+wpn_broad,3D 英雄裝備,武器・闊劍,broad,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_broad.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
+wpn_katana,3D 英雄裝備,武器・武士刀,katana,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_katana.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）
+wpn_moon,3D 英雄裝備,武器・銀月之劍,moon,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_moon.glb,劍：刀身目前 0.09×1.25×0.03（×1.25 縮放）；傳說級（rare），可加發光 Glow 節點
+wpn_wstaff,3D 英雄裝備,武器・木杖,wstaff,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_wstaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
+wpn_ostaff,3D 英雄裝備,武器・橡木杖,ostaff,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_ostaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
+wpn_cstaff,3D 英雄裝備,武器・水晶杖,cstaff,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_cstaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
+wpn_astaff,3D 英雄裝備,武器・魔導杖,astaff,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_astaff.glb,法杖：杖身 1.7 m，頂端環＋寶石
+wpn_mstaff,3D 英雄裝備,武器・銀月法杖,mstaff,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_mstaff.glb,法杖：杖身 1.7 m，頂端環＋寶石；傳說級（rare），可加發光 Glow 節點
+wpn_sbow,3D 英雄裝備,武器・短弓,sbow,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_sbow.glb,弓：弧長半徑 0.55；弦獨立節點
+wpn_lbow,3D 英雄裝備,武器・長弓,lbow,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_lbow.glb,弓：弧長半徑 0.55；弦獨立節點
+wpn_cbow,3D 英雄裝備,武器・複合弓,cbow,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_cbow.glb,弓：弧長半徑 0.55；弦獨立節點
+wpn_ebow,3D 英雄裝備,武器・精靈弓,ebow,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_ebow.glb,弓：弧長半徑 0.55；弦獨立節點
+wpn_mbow,3D 英雄裝備,武器・銀月之弓,mbow,3D,P2,B2,≤900 tris（下限 150）；原點在握把、刀身/杖身沿 +Y,新畫,models/heroes/wpn_mbow.glb,弓：弧長半徑 0.55；弦獨立節點；傳說級（rare），可加發光 Glow 節點
+wpn_shield,3D 英雄裝備,騎士盾（圓盾）,shieldMesh,3D,P2,B2,≤900 tris（下限 150）,新畫,models/heroes/wpn_shield.glb,目前 圓盤 r0.42×厚0.08，木色 #8a5a2a；掛 Socket_Offhand_L
+cloak_tcloak,3D 英雄裝備,披風・旅行斗篷,tcloak,3D,P3,B2,≤800 tris（下限 150）；Tint 材質,新畫,models/heroes/cloak_tcloak.glb,目前 一片 0.62×0.95 平面掛在背後；改成有厚度的披風，掛 Socket_Back
+cloak_ecloak,3D 英雄裝備,披風・精靈斗篷,ecloak,3D,P3,B2,≤800 tris（下限 150）；Tint 材質,新畫,models/heroes/cloak_ecloak.glb,目前 一片 0.62×0.95 平面掛在背後；改成有厚度的披風，掛 Socket_Back
+cloak_mcloak,3D 英雄裝備,披風・銀月披風,mcloak,3D,P3,B2,≤800 tris（下限 150）；Tint 材質,新畫,models/heroes/cloak_mcloak.glb,目前 一片 0.62×0.95 平面掛在背後；改成有厚度的披風，掛 Socket_Back
+helm_cap,3D 英雄裝備,頭盔・皮帽,cap,3D,P3,B2,≤900 tris（下限 150）；掛 Socket_Head,新畫,models/heroes/helm_cap.glb,目前遊戲內頭盔沒有 3D 外觀（只有圖示），此項為新增
+helm_ironhelm,3D 英雄裝備,頭盔・鐵盔,ironhelm,3D,P3,B2,≤900 tris（下限 150）；掛 Socket_Head,新畫,models/heroes/helm_ironhelm.glb,目前遊戲內頭盔沒有 3D 外觀（只有圖示），此項為新增
+helm_khelm,3D 英雄裝備,頭盔・騎士頭盔,khelm,3D,P3,B2,≤900 tris（下限 150）；掛 Socket_Head,新畫,models/heroes/helm_khelm.glb,目前遊戲內頭盔沒有 3D 外觀（只有圖示），此項為新增
+unit_shield,3D 士兵,盾兵,UNIT.shield,3D,P1,B1,≤4000 tris（下限 2000）；≤28 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/units/unit_shield.glb,血厚減傷、擋在前面；射程 1.7；舉盾＋短劍。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
+unit_bow,3D 士兵,弓兵,UNIT.bow,3D,P1,B2,≤4000 tris（下限 2000）；≤28 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/units/unit_bow.glb,遠程射程 9；可進駐防禦塔；拿短弓。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
+unit_spear,3D 士兵,槍兵,UNIT.spear,3D,P1,B2,≤4000 tris（下限 2000）；≤28 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/units/unit_spear.glb,射程 2.2；對大型怪 ×1.8；長槍。（巡邏兵＝槍兵／弓兵換金色 Tint，不另做） 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
+unit_mage,3D 士兵,法師兵,UNIT.mage,3D,P1,B2,≤4000 tris（下限 2000）；≤28 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/units/unit_mage.glb,範圍魔法 r2.5，射程 8；法杖。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
+unit_healer,3D 士兵,治療兵,UNIT.healer,3D,P1,B2,≤4000 tris（下限 2000）；≤28 骨；含 Promoted_Add 節點（晉升外觀）；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/units/unit_healer.glb,治療你與附近士兵，射程 8；白袍＋法杖／手持聖物。 高約 1.8 m（現行 soldierGeo：頭頂 y≈1.81、肩寬 0.55），碰撞 r=0.4。程式用 Tint 材質上色（目前 UCOL）
+unit_villager,3D 士兵,村民,mkVill,3D,P2,B2,≤3000 tris（下限 1500）；≤28 骨；動畫 Idle/Walk/Build（敲擊）/Carry/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/units/unit_villager.glb,目前與士兵共用同一個積木人（暖黃 Tint）；施工時走到工地。新增 Build 動畫（錘子敲打）
+mob_slime,3D 怪物,綠史萊姆,MOBS[0],3D,P1,B1,≤1200 tris（下限 600）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_slime.glb,Lv2，新手平原。r0.5 h0.9 scale1；身體橢球約 1.1×0.9×1.1 m（目前 3 顆球＋白眼）。史萊姆沒有腿，Walk 用擠壓位移。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+mob_scorpion,3D 怪物,沙蠍,MOBS[1],3D,P1,B3,≤3000 tris（下限 1500）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_scorpion.glb,Lv4，蠍沙丘。r0.5 h1.0 scale0.85；身長約 1.5 m（含鉗）、尾針高到 1.4 m。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+mob_skeleton,3D 怪物,骷髏兵,MOBS[2],3D,P1,B3,≤4000 tris（下限 2000）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_skeleton.glb,Lv8，骷髏荒原。r0.6 h1.8；持短劍與圓盾；與人形共用骨架即可。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+mob_wolf,3D 怪物,沙狼,MOBS[3],3D,P1,B3,≤3000 tris（下限 1500）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_wolf.glb,Lv11，狼嚎峽谷。r0.6 h1.1；身長約 1.85 m（鼻到尾），四足。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+mob_golem,3D 怪物,岩石魔,MOBS[4],3D,P1,B3,≤4000 tris（下限 2000）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_golem.glb,Lv15，巨石遺跡。r0.95 h2.3；寬約 2.1 m；岩塊拼成、胸口橘色發光。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+mob_obsidian,3D 怪物,黑曜岩魔,MOBS[5],3D,P1,B3,≤4500 tris（下限 2200）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_obsidian.glb,Lv20，黑曜深淵。r1.0 h2.5（scale1.1）；目前與岩石魔共用模型，這次請做成有明顯差異的黑曜石版本（黑色／紫色晶尖）。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+mob_mercenary,3D 怪物,傭兵,MOBS[6],3D,P1,B3,≤4000 tris（下限 2000）；≤24 骨；含 Elite_Add 節點；動畫 Idle/Walk/Run/Attack/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/mobs/mob_mercenary.glb,Lv5，也是 4 個 AI 的士兵（AI 以 Tint 上色）。r0.45 h1.7；白衣＋頭盔＋長劍＋小盾；與人形共用骨架。精英（小首領／守護者）= 同模型 ×1.6＋Elite_Add＋Tint，不另做
+boss_mini_lord,3D 王,小王（區域領主，24 區共用）,spawnCoreBoss,3D,P1,B1,≤9000 tris（下限 4500）；≤32 骨；含 Band2_Add / Band3_Add 節點；動畫 Idle/Walk/Run/Attack/Slam/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/bosses/boss_mini_lord.glb,外域 Lv≈RING_LV+5、中域、內域各一種外觀等級（Band1/2/3）。目前＝機器人×1.9（高 3.6 m）＋紫色 Tint，r=1.1，h=3.8。有「Slam」範圍重擊。「XX 領主」每區一隻、要擊殺指定數量的怪才會出現
+boss_crown_colossus,3D 王,皇冠王（巨像王）,spawnBoss / BOSS,3D,P1,B3,≤14000 tris（下限 7000）；≤32 骨；動畫 Idle/Walk/Run/Attack/Slam/Hit/Death；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/bosses/boss_crown_colossus.glb,地圖正中央「巨像王座」，Lv26、HP4200、r=1.5、h=5。目前＝機器人×2.6（高 4.95 m）＋紅色 Tint。全圖只有 1 隻，主視覺最重要的一隻；周圍有 10 根石柱＋r7 祭壇（見道具）
+boss_fest_winter,3D 王,雪原巨熊（冬日祭）,FESTS.winter,3D,P3,B3,≤9000 tris（下限 4500）；動畫同小王；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/bosses/boss_fest_winter.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋冰藍 Tint；此項為專屬模型，P3 可先用 Tint 版
+boss_fest_spring,3D 王,年獸（春節祭）,FESTS.spring,3D,P3,B3,≤9000 tris（下限 4500）；動畫同小王；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/bosses/boss_fest_spring.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋紅金 Tint；此項為專屬模型，P3 可先用 Tint 版
+boss_fest_hallow,3D 王,南瓜魔王（萬聖夜）,FESTS.hallow,3D,P3,B3,≤9000 tris（下限 4500）；動畫同小王；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/bosses/boss_fest_hallow.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋橘紫 Tint；此項為專屬模型，P3 可先用 Tint 版
+boss_fest_moon,3D 王,銀月守衛（銀月祭）,FESTS.moon,3D,P3,B3,≤9000 tris（下限 4500）；動畫同小王；含 LOD1 節點（≤30% 三角面，遠距離用）,新畫,models/bosses/boss_fest_moon.glb,目前是一般怪（依玩家等級挑 Lv2–5 怪）×3 HP＋銀白 Tint；此項為專屬模型，P3 可先用 Tint 版
+tree_pine,3D 地圖道具,樹（針葉）,tree_pine,3D,P1,B4,≤600 tris（下限 250）,新畫,models/props/tree_pine.glb,目前 樹幹圓柱 r0.18–0.25×1.6＋圓錐葉 r1.2×2.6（總高 3.9 m），每棵隨機縮放 0.8–1.5。葉子必須是獨立材質 Leaf（遊戲在玩家附近做溶解透視）；葉色用 Tint（新手平原綠、蠍沙丘沙黃、骷髏荒原枯黃）。新手平原／蠍沙丘 2 棵/格、骷髏荒原 1 棵/格；最多 1100 棵 Instanced
+tree_dead,3D 地圖道具,枯樹,tree_dead,3D,P2,B4,≤600 tris（下限 250）,新畫,models/props/tree_dead.glb,骷髏荒原用，目前＝同一棵樹縮短 80% 並染成枯褐；請做真的枯枝形狀
+rock_a,3D 地圖道具,岩石 A,rock_a,3D,P1,B4,≤300 tris（下限 80）,新畫,models/props/rock_a.glb,目前＝十二面體 r=1，隨機縮放 0.5–2.6（大的有碰撞）。3 種變體 A/B/C，最多 4200 顆 Instanced
+rock_b,3D 地圖道具,岩石 B,rock_b,3D,P1,B4,≤300 tris（下限 80）,新畫,models/props/rock_b.glb,
+rock_c,3D 地圖道具,岩石 C,rock_c,3D,P1,B4,≤300 tris（下限 80）,新畫,models/props/rock_c.glb,
+spire_a,3D 地圖道具,尖岩柱 A,spire_a,3D,P2,B4,≤300 tris（下限 40）,新畫,models/props/spire_a.glb,目前＝六角錐 r=1，高 2.5–5×縮放 1.1–2.5；狼嚎峽谷紅褐 #b06c47、黑曜深淵暗紫 #523d6b。Tint 上色
+spire_b,3D 地圖道具,尖岩柱 B,spire_b,3D,P2,B4,≤300 tris（下限 40）,新畫,models/props/spire_b.glb,
+column_a,3D 地圖道具,石柱（完整）,column_a,3D,P2,B4,≤350 tris（下限 80）,新畫,models/props/column_a.glb,目前 圓柱 r0.8–0.9、高 1–4.5；巨石遺跡／黑曜深淵與王座外圈 10 根（r=14 圓周）。碰撞 r=1
+column_b,3D 地圖道具,石柱（斷裂）,column_b,3D,P2,B4,≤350 tris（下限 80）,新畫,models/props/column_b.glb,
+throne_altar,3D 地圖道具,王座祭壇,throne_altar,3D,P2,B4,≤2200 tris（下限 500）,新畫,models/props/throne_altar.glb,中央圓台 r7（目前 r7→7.5 厚 0.3，紫灰 #6a5a7a）；皇冠王站在這上面。可加符文、台階
+lair_stones,3D 地圖道具,巢穴標記石圈,lair_stones,3D,P2,B4,≤500 tris（下限 100）,新畫,models/props/lair_stones.glb,每格一個：5 顆小石 r2.6 圓周（目前 十二面體 ×0.36）；佔領後中央插領地旗
+flag_territory,3D 地圖道具,領地旗,flag_territory,3D,P1,B4,≤350 tris（下限 80）；含 Cloth 節點（Tint）,新畫,models/props/flag_territory.glb,目前 旗桿 r0.07×4.5 m＋旗面 1.3×0.8（x 偏移 0.65、高 3.9）；顏色=擁有者（玩家藍 #4a8aff、AI 四色）；佔領進行中旗子會從地下升起（桿 y 位移 −4.5×0.7）
+node_wood,3D 地圖道具,資源點・木材,node_wood,3D,P1,B4,≤700 tris（下限 200）,新畫,models/props/node_wood.glb,目前 樹墩＋2 根橫放原木＋小樹苗，約 1.2 m；碰撞 r=0.9；被採集會縮小（scale 0.7–1.0）
+node_stone,3D 地圖道具,資源點・石材,node_stone,3D,P1,B4,≤700 tris（下限 200）,新畫,models/props/node_stone.glb,目前 兩塊十二面體（0.9 / 0.5）
+node_iron,3D 地圖道具,資源點・鐵礦,node_iron,3D,P1,B4,≤700 tris（下限 200）,新畫,models/props/node_iron.glb,目前 深灰岩＋橘色 #e07a3a 礦塊（發光處放 Glow 材質）
+node_crystal,3D 地圖道具,資源點・魔晶,node_crystal,3D,P1,B4,≤700 tris（下限 200）,新畫,models/props/node_crystal.glb,目前 三根八面體水晶（#6ad8ff）高約 1.8 m；Glow 材質
+chest_dungeon,3D 地圖道具,地下城寶箱,chest_dungeon,3D,P2,B4,≤900 tris（下限 300）,新畫,models/props/chest_dungeon.glb,地下城 3 波打完出現；含 Open 動畫（蓋子翻開 1 秒，clip 名 Open）
+drop_coin,3D 地圖道具,掉落・金幣,drop_coin,3D,P2,B4,≤200 tris（下限 40）,新畫,models/props/drop_coin.glb,目前 圓盤；旋轉 0.5 rad/s；Glow 邊緣；最多 COIN_CAP 個 Instanced
+drop_gear,3D 地圖道具,掉落・裝備,drop_gear,3D,P2,B4,≤250 tris（下限 60）,新畫,models/props/drop_gear.glb,所有裝備共用一個「掉落袋／寶箱粒」模型，程式用稀有度顏色（白綠藍紅紫金白金）上 Tint
+drop_potion,3D 地圖道具,掉落・藥水,drop_potion,3D,P2,B4,≤250 tris（下限 60）,新畫,models/props/drop_potion.glb,藥水瓶，Tint 上色（紅/橙/藍/捲軸）
+proj_arrow,3D 地圖道具,箭矢（弓兵、防禦塔、弓箭手）,proj_arrow,3D,P2,B4,≤150 tris（下限 30）,新畫,models/props/proj_arrow.glb,目前 0.04×0.04×0.75 m 米色；沿 +Z 飛行；防禦塔箭 ×1.2
+proj_orb,3D 地圖道具,魔彈（法師、法師兵）,proj_orb,3D,P2,B4,≤150 tris（下限 30）,新畫,models/props/proj_orb.glb,目前 球 r0.2 紫色 #b08aff 加法混合；請做成可 Additive 的發光球＋小尾巴
+ptr_bld_main_t1,2D 頭像,主基地 T1（Lv1–2）,城鎮管理／建造選單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_main_t1.webp,
+ptr_bld_main_t2,2D 頭像,主基地 T2（Lv3–5）,城鎮管理／建造選單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_main_t2.webp,
+ptr_bld_main_t3,2D 頭像,主基地 T3（Lv6–8）,城鎮管理／建造選單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_main_t3.webp,
+ptr_bld_barracks,2D 頭像,兵營,BLD.barracks,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_barracks.webp,
+ptr_bld_magic,2D 頭像,魔法店,BLD.magic,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_magic.webp,
+ptr_bld_ironmine,2D 頭像,鐵礦廠,BLD.ironmine,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_ironmine.webp,
+ptr_bld_lumber,2D 頭像,伐木廠,BLD.lumber,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_lumber.webp,
+ptr_bld_quarry,2D 頭像,採石場,BLD.quarry,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_quarry.webp,
+ptr_bld_shop,2D 頭像,商店,BLD.shop,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_shop.webp,
+ptr_bld_smith,2D 頭像,武器店,BLD.smith,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_smith.webp,
+ptr_bld_forge,2D 頭像,鐵匠鋪,BLD.forge,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_forge.webp,
+ptr_bld_crystalw,2D 頭像,魔晶提煉所,BLD.crystalw,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_crystalw.webp,
+ptr_bld_canteen,2D 頭像,食堂,BLD.canteen,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_canteen.webp,
+ptr_bld_logi,2D 頭像,後勤,BLD.logi,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_logi.webp,
+ptr_bld_dungeon,2D 頭像,地下城入口,BLD.dungeon,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_dungeon.webp,
+ptr_bld_gate,2D 頭像,傳送門,BLD.gate,2D,P2,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_gate.webp,
+ptr_bld_tower,2D 頭像,防禦塔,BLD.tower,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_tower.webp,
+ptr_bld_wall,2D 頭像,圍欄,BLD.wall,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_bld_wall.webp,
+ptr_unit_shield,2D 頭像,盾兵,兵營面板左側清單,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_shield.webp,
+ptr_unit_bow,2D 頭像,弓兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_bow.webp,
+ptr_unit_spear,2D 頭像,槍兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_spear.webp,
+ptr_unit_mage,2D 頭像,法師兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_mage.webp,
+ptr_unit_healer,2D 頭像,治療兵,兵營面板左側清單,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_healer.webp,
+ptr_unit_villager,2D 頭像,村民,兵營面板左側清單,2D,P2,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；另需「晉升後」版本 _p,新畫,icons/portraits/ptr_unit_villager.webp,
+ptr_mob_slime,2D 頭像,綠史萊姆,地圖提示／圖鑑／地下城,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_slime.webp,
+ptr_mob_scorpion,2D 頭像,沙蠍,地圖提示／圖鑑／地下城,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_scorpion.webp,
+ptr_mob_skeleton,2D 頭像,骷髏兵,地圖提示／圖鑑／地下城,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_skeleton.webp,
+ptr_mob_wolf,2D 頭像,沙狼,地圖提示／圖鑑／地下城,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_wolf.webp,
+ptr_mob_golem,2D 頭像,岩石魔,地圖提示／圖鑑／地下城,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_golem.webp,
+ptr_mob_obsidian,2D 頭像,黑曜岩魔,地圖提示／圖鑑／地下城,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_obsidian.webp,
+ptr_mob_mercenary,2D 頭像,傭兵,地圖提示／圖鑑／地下城,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_mob_mercenary.webp,
+ptr_boss_mini_1,2D 頭像,小王・外域,討伐進度／傷害排行／全服公告,2D,P1,B1,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_mini_1.webp,
+ptr_boss_mini_2,2D 頭像,小王・中域,討伐進度／傷害排行／全服公告,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_mini_2.webp,
+ptr_boss_mini_3,2D 頭像,小王・內域,討伐進度／傷害排行／全服公告,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_mini_3.webp,
+ptr_boss_crown,2D 頭像,皇冠王（巨像王）,討伐進度／傷害排行／全服公告,2D,P1,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_crown.webp,
+ptr_boss_fest_winter,2D 頭像,雪原巨熊,祭典活動,2D,P3,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_fest_winter.webp,
+ptr_boss_fest_spring,2D 頭像,年獸,祭典活動,2D,P3,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_fest_spring.webp,
+ptr_boss_fest_hallow,2D 頭像,南瓜魔王,祭典活動,2D,P3,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_fest_hallow.webp,
+ptr_boss_fest_moon,2D 頭像,銀月守衛,祭典活動,2D,P3,B3,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_boss_fest_moon.webp,
+ptr_hero_knight,2D 頭像,騎士,職業選擇卡／HUD 頭像,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_hero_knight.webp,
+ptr_hero_mage,2D 頭像,法師,職業選擇卡／HUD 頭像,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_hero_mage.webp,
+ptr_hero_archer,2D 頭像,弓箭手,職業選擇卡／HUD 頭像,2D,P1,B2,256×256 WebP（透明）；由對應 GLB 用 Blender 渲染，不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_hero_archer.webp,
+ic_eq_dagger,2D 圖示・裝備,短劍,ITEMS.dagger（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_000_short_sword（短劍）,icons/items/ic_eq_dagger.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_long,2D 圖示・裝備,長劍,ITEMS.long（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_002_long_sword（長劍）,icons/items/ic_eq_long.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_broad,2D 圖示・裝備,闊劍,ITEMS.broad（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似，需修改：eq_004_twohand_sword（雙手劍）,icons/items/ic_eq_broad.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_katana,2D 圖示・裝備,武士刀,ITEMS.katana（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_003_katana（武士刀）,icons/items/ic_eq_katana.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_moon,2D 圖示・裝備,銀月之劍,ITEMS.moon（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,僅供參考：eq_006_silver_longsword（銀長劍）,icons/items/ic_eq_moon.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_wstaff,2D 圖示・裝備,木杖,ITEMS.wstaff（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_020_wood_staff（木杖）,icons/items/ic_eq_wstaff.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_ostaff,2D 圖示・裝備,橡木杖,ITEMS.ostaff（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_021_oak_wand（橡木魔杖）,icons/items/ic_eq_ostaff.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_cstaff,2D 圖示・裝備,水晶杖,ITEMS.cstaff（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_022_crystal_staff（水晶杖）,icons/items/ic_eq_cstaff.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_astaff,2D 圖示・裝備,魔導杖,ITEMS.astaff（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_023_mana_wand（瑪那魔杖）,icons/items/ic_eq_astaff.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_mstaff,2D 圖示・裝備,銀月法杖,ITEMS.mstaff（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,僅供參考：eq_025_mithril_staff（秘銀法杖）,icons/items/ic_eq_mstaff.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_sbow,2D 圖示・裝備,短弓,ITEMS.sbow（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_011_short_bow（短弓）,icons/items/ic_eq_sbow.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_lbow,2D 圖示・裝備,長弓,ITEMS.lbow（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_012_long_bow（長弓）,icons/items/ic_eq_lbow.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_cbow,2D 圖示・裝備,複合弓,ITEMS.cbow（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_130_composite_bow（複合弓）,icons/items/ic_eq_cbow.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_ebow,2D 圖示・裝備,精靈弓,ITEMS.ebow（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_015_elf_longbow（精靈長弓）,icons/items/ic_eq_ebow.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_mbow,2D 圖示・裝備,銀月之弓,ITEMS.mbow（weapon）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,僅供參考：eq_016_mithril_bow（秘銀弓）,icons/items/ic_eq_mbow.webp,請直接用對應的 wpn_* GLB 渲染（同一視角：45° 斜放），保持 3D 與圖示一致
+ic_eq_cap,2D 圖示・裝備,皮帽,ITEMS.cap（helm）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_028_leather_cap（皮帽）,icons/items/ic_eq_cap.webp,
+ic_eq_ironhelm,2D 圖示・裝備,鐵盔,ITEMS.ironhelm（helm）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_029_iron_helm（鐵頭盔）,icons/items/ic_eq_ironhelm.webp,
+ic_eq_khelm,2D 圖示・裝備,騎士頭盔,ITEMS.khelm（helm）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_032_knight_visor（騎士面甲）,icons/items/ic_eq_khelm.webp,
+ic_eq_cloth,2D 圖示・裝備,布衣,ITEMS.cloth（armor）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_cloth.webp,
+ic_eq_leather,2D 圖示・裝備,皮甲,ITEMS.leather（armor）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_038_leather_armor（皮甲）,icons/items/ic_eq_leather.webp,
+ic_eq_chain,2D 圖示・裝備,鎖子甲,ITEMS.chain（armor）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_040_chain_mail（鏈甲）,icons/items/ic_eq_chain.webp,
+ic_eq_plate,2D 圖示・裝備,板甲,ITEMS.plate（armor）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_043_steel_plate（鋼板甲）,icons/items/ic_eq_plate.webp,
+ic_eq_cpants,2D 圖示・裝備,布褲,ITEMS.cpants（pants）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_cpants.webp,
+ic_eq_lpants,2D 圖示・裝備,皮褲,ITEMS.lpants（pants）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_lpants.webp,
+ic_eq_ilegs,2D 圖示・裝備,鐵護腿,ITEMS.ilegs（pants）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_ilegs.webp,
+ic_eq_shoes,2D 圖示・裝備,布鞋,ITEMS.shoes（boots）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_150_cloth_shoes（布鞋）,icons/items/ic_eq_shoes.webp,
+ic_eq_lboots,2D 圖示・裝備,皮靴,ITEMS.lboots（boots）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_062_leather_boots（皮靴）,icons/items/ic_eq_lboots.webp,
+ic_eq_iboots,2D 圖示・裝備,鐵靴,ITEMS.iboots（boots）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_063_iron_boots（鐵靴）,icons/items/ic_eq_iboots.webp,
+ic_eq_lgloves,2D 圖示・裝備,皮手套,ITEMS.lgloves（gloves）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_056_leather_gloves（皮手套）,icons/items/ic_eq_lgloves.webp,
+ic_eq_igloves,2D 圖示・裝備,鐵手套,ITEMS.igloves（gloves）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_057_iron_gloves（鐵手套）,icons/items/ic_eq_igloves.webp,
+ic_eq_pgloves,2D 圖示・裝備,力量手套,ITEMS.pgloves（gloves）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_060_power_gloves（力量手套）,icons/items/ic_eq_pgloves.webp,
+ic_eq_bring,2D 圖示・裝備,銅戒指,ITEMS.bring（ring）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_084_copper_ring（銅戒指）,icons/items/ic_eq_bring.webp,
+ic_eq_sring,2D 圖示・裝備,銀戒指,ITEMS.sring（ring）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_085_silver_ring（銀戒指）,icons/items/ic_eq_sring.webp,
+ic_eq_rring,2D 圖示・裝備,紅寶石戒指,ITEMS.rring（ring）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_rring.webp,
+ic_eq_pear,2D 圖示・裝備,珍珠耳環,ITEMS.pear（earring）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_pear.webp,
+ic_eq_sear,2D 圖示・裝備,藍寶耳環,ITEMS.sear（earring）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_sear.webp,
+ic_eq_mear,2D 圖示・裝備,魔力耳環,ITEMS.mear（earring）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_103_mana_earring（瑪那耳環）,icons/items/ic_eq_mear.webp,
+ic_eq_bneck,2D 圖示・裝備,骨項鍊,ITEMS.bneck（necklace）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_bneck.webp,
+ic_eq_lneck,2D 圖示・裝備,生命項鍊,ITEMS.lneck（necklace）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_097_life_necklace（生命項鍊）,icons/items/ic_eq_lneck.webp,
+ic_eq_dneck,2D 圖示・裝備,龍牙項鍊,ITEMS.dneck（necklace）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_184_dragon_tooth_necklace（龍牙項鍊）,icons/items/ic_eq_dneck.webp,
+ic_eq_tcloak,2D 圖示・裝備,旅行斗篷,ITEMS.tcloak（cloak）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：eq_140_traveler_cloak（旅人斗篷）,icons/items/ic_eq_tcloak.webp,
+ic_eq_ecloak,2D 圖示・裝備,精靈斗篷,ITEMS.ecloak（cloak）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：eq_050_elf_cloak（精靈斗篷）,icons/items/ic_eq_ecloak.webp,
+ic_eq_mcloak,2D 圖示・裝備,銀月披風,ITEMS.mcloak（cloak）,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_eq_mcloak.webp,
+ic_it_red,2D 圖示・道具,紅色藥水,ITEMS.red,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：item_red_potion（紅色藥水）,icons/items/ic_it_red.webp,
+ic_it_orange,2D 圖示・道具,橙色藥水,ITEMS.orange,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/items/ic_it_orange.webp,
+ic_it_blue,2D 圖示・道具,藍色藥水,ITEMS.blue,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：item_blue_potion（藍色藥水）,icons/items/ic_it_blue.webp,
+ic_it_home,2D 圖示・道具,回家捲軸,ITEMS.home,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：item_recall_scroll（回城卷軸）,icons/items/ic_it_home.webp,
+ic_sk_k_bash,2D 圖示・技能,重擊,SK.k_bash（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：skill_00_bash（猛擊）,icons/skills/ic_sk_k_bash.webp,使用者點名：重擊
+ic_sk_k_whirl,2D 圖示・技能,旋風斬,SK.k_whirl（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_04_whirlwind（旋風斬）,icons/skills/ic_sk_k_whirl.webp,
+ic_sk_k_power,2D 圖示・技能,攻擊強化,SK.k_power（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_k_power.webp,
+ic_sk_k_charge,2D 圖示・技能,衝鋒斬,SK.k_charge（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_k_charge.webp,使用者點名：衝鋒斬（口述「衝擊」）
+ic_sk_k_quake,2D 圖示・技能,震地擊,SK.k_quake（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：skill_03_stun_smash（衝擊之暈）,icons/skills/ic_sk_k_quake.webp,
+ic_sk_k_iron,2D 圖示・技能,鋼鐵意志,SK.k_iron（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：skill_01_tough_armor（堅韌護甲）,icons/skills/ic_sk_k_iron.webp,
+ic_sk_k_sever,2D 圖示・技能,斷筋斬,SK.k_sever（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_k_sever.webp,使用者點名：斷筋斬（口述「斷金斬」）
+ic_sk_k_storm,2D 圖示・技能,劍刃風暴,SK.k_storm（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_k_storm.webp,
+ic_sk_k_rage,2D 圖示・技能,狂暴,SK.k_rage（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_02_berserk（狂暴）,icons/skills/ic_sk_k_rage.webp,
+ic_sk_k_judge,2D 圖示・技能,審判之劍,SK.k_judge（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_40_judgment_sword（審判之劍）,icons/skills/ic_sk_k_judge.webp,使用者點名：審判之劍
+ic_sk_k_rift,2D 圖示・技能,大地崩裂,SK.k_rift（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_k_rift.webp,
+ic_sk_k_undying,2D 圖示・技能,不屈,SK.k_undying（騎士）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_k_undying.webp,
+ic_sk_m_heal,2D 圖示・技能,治癒術,SK.m_heal（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_13_heal（治癒術）,icons/skills/ic_sk_m_heal.webp,
+ic_sk_m_fire,2D 圖示・技能,火球術,SK.m_fire（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_17_fireball（火球術）,icons/skills/ic_sk_m_fire.webp,
+ic_sk_m_bolt,2D 圖示・技能,雷電,SK.m_bolt（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：skill_21_lightning（落雷）,icons/skills/ic_sk_m_bolt.webp,
+ic_sk_m_burst,2D 圖示・技能,爆裂術,SK.m_burst（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_m_burst.webp,
+ic_sk_m_ice,2D 圖示・技能,冰錐術,SK.m_ice（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_19_ice_spike（冰錐術）,icons/skills/ic_sk_m_ice.webp,
+ic_sk_m_amp,2D 圖示・技能,魔力增幅,SK.m_amp（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_38_mana_amp（魔力增幅）,icons/skills/ic_sk_m_amp.webp,
+ic_sk_m_meteor,2D 圖示・技能,隕石術,SK.m_meteor（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_33_meteor（隕石）,icons/skills/ic_sk_m_meteor.webp,
+ic_sk_m_ray,2D 圖示・技能,雷霆一擊,SK.m_ray（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_m_ray.webp,
+ic_sk_m_bigheal,2D 圖示・技能,大治癒術,SK.m_bigheal（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_m_bigheal.webp,
+ic_sk_m_hell,2D 圖示・技能,地獄火,SK.m_hell（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_m_hell.webp,
+ic_sk_m_death,2D 圖示・技能,死亡射線,SK.m_death（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_m_death.webp,
+ic_sk_m_shield,2D 圖示・技能,魔法屏障,SK.m_shield（法師）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_29_magic_barrier（魔法屏障）,icons/skills/ic_sk_m_shield.webp,
+ic_sk_a_power,2D 圖示・技能,強力射擊,SK.a_power（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_power.webp,
+ic_sk_a_multi,2D 圖示・技能,多重箭,SK.a_multi（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：skill_06_triple_arrow（三連箭）,icons/skills/ic_sk_a_multi.webp,
+ic_sk_a_eye,2D 圖示・技能,鷹眼,SK.a_eye（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_36_hawk_eye（鷹眼）,icons/skills/ic_sk_a_eye.webp,
+ic_sk_a_pierce,2D 圖示・技能,穿透箭,SK.a_pierce（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_pierce.webp,
+ic_sk_a_rain,2D 圖示・技能,箭雨,SK.a_rain（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：skill_11_arrow_rain（箭雨）,icons/skills/ic_sk_a_rain.webp,
+ic_sk_a_wind,2D 圖示・技能,疾風,SK.a_wind（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：skill_07_wind_dash（風之疾走）,icons/skills/ic_sk_a_wind.webp,
+ic_sk_a_snipe,2D 圖示・技能,狙擊,SK.a_snipe（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_snipe.webp,
+ic_sk_a_bomb,2D 圖示・技能,爆炸箭,SK.a_bomb（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_bomb.webp,
+ic_sk_a_evade,2D 圖示・技能,迴避本能,SK.a_evade（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_evade.webp,
+ic_sk_a_fatal,2D 圖示・技能,致命一擊,SK.a_fatal（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_fatal.webp,
+ic_sk_a_meteor,2D 圖示・技能,流星箭雨,SK.a_meteor（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_meteor.webp,
+ic_sk_a_bless,2D 圖示・技能,精靈祝福,SK.a_bless（弓箭手）,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/skills/ic_sk_a_bless.webp,
+ic_res_wood,2D 圖示・資源,木材,MAT_N/SPM.wood,2D,P1,B1,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_wood.webp,
+ic_res_stone,2D 圖示・資源,石材,MAT_N/SPM.stone,2D,P1,B1,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_stone.webp,
+ic_res_iron,2D 圖示・資源,鐵礦,MAT_N/SPM.iron,2D,P1,B1,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫（Pilot：用來驗證新風格，即使有舊圖也請重畫；舊圖僅供參考：item_mat_iron）,icons/res/ic_res_iron.webp,
+ic_res_crystal,2D 圖示・資源,魔晶,MAT_N/SPM.crystal,2D,P1,B1,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫（Pilot：用來驗證新風格，即使有舊圖也請重畫；舊圖僅供參考：item_mat_crystal）,icons/res/ic_res_crystal.webp,
+ic_res_gold,2D 圖示・資源,金幣,MAT_N/SPM.gold,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：item_gold_coin（金幣）,icons/res/ic_res_gold.webp,
+ic_res_dia,2D 圖示・資源,鑽石,MAT_N/SPM.dia,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,完全相同：item_diamond（鑽石）,icons/res/ic_res_dia.webp,
+ic_res_ember,2D 圖示・資源,紅焰石,MAT_N/SPM.ember,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_ember.webp,
+ic_res_soul,2D 圖示・資源,紫魂晶,MAT_N/SPM.soul,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_soul.webp,
+ic_res_scale,2D 圖示・資源,金龍鱗,MAT_N/SPM.scale,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,近似：item_mat_scale（龍鱗）,icons/res/ic_res_scale.webp,
+ic_res_heart,2D 圖示・資源,白金之心,MAT_N/SPM.heart,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_heart.webp,
+ic_res_badge,2D 圖示・資源,軍功徽章,MAT_N/SPM.badge,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_badge.webp,
+ic_res_tome,2D 圖示・資源,遺跡兵書,MAT_N/SPM.tome,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_tome.webp,
+ic_res_token,2D 圖示・資源,祭典代幣（4 個祭典 Tint 共用）,MAT_N/SPM.token,2D,P1,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/res/ic_res_token.webp,
 ui_frame_q0,2D 圖示・稀有度框,稀有度框・白,RAR[0] #e8e4dc,2D,P1,B5,128×128 WebP（透明，中空）,顏色需對齊 #e8e4dc：ui_frame_white（白色欄位外框）,ui/frames/ui_frame_q0.webp,
 ui_frame_q1,2D 圖示・稀有度框,稀有度框・綠,RAR[1] #5ad85a,2D,P1,B5,128×128 WebP（透明，中空）,顏色需對齊 #5ad85a：ui_frame_green（綠色欄位外框）,ui/frames/ui_frame_q1.webp,
 ui_frame_q2,2D 圖示・稀有度框,稀有度框・藍,RAR[2] #4a9aff,2D,P1,B5,128×128 WebP（透明，中空）,顏色需對齊 #4a9aff：ui_frame_blue（藍色欄位外框）,ui/frames/ui_frame_q2.webp,
@@ -238,12 +238,12 @@ ui_frame_q3,2D 圖示・稀有度框,稀有度框・紅,RAR[3] #ff5a4a,2D,P1,B5,
 ui_frame_q4,2D 圖示・稀有度框,稀有度框・紫,RAR[4] #c070ff,2D,P1,B5,128×128 WebP（透明，中空）,顏色需對齊 #c070ff：ui_frame_purple（紫色欄位外框）,ui/frames/ui_frame_q4.webp,
 ui_frame_q5,2D 圖示・稀有度框,稀有度框・金,RAR[5] #ffc23a,2D,P1,B5,128×128 WebP（透明，中空）,顏色需對齊 #ffc23a：ui_frame_gold（金色欄位外框）,ui/frames/ui_frame_q5.webp,
 ui_frame_q6,2D 圖示・稀有度框,稀有度框・白金,RAR[6] #eaf8ff,2D,P1,B5,128×128 WebP（透明，中空）,新畫（白金，需有流光感）,ui/frames/ui_frame_q6.webp,
-ic_buff_dmg,2D 圖示・增益,傷害,BUFFS.dmg,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,可參考：buff_berserk（狂暴）,icons/buffs/ic_buff_dmg.webp,
-ic_buff_def,2D 圖示・增益,受到傷害減少,BUFFS.def,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,可參考：buff_shield（保護罩）,icons/buffs/ic_buff_def.webp,
-ic_buff_aspd,2D 圖示・增益,攻速與移速,BUFFS.aspd,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,可參考：buff_haste_green（綠色加速）,icons/buffs/ic_buff_aspd.webp,
-ic_buff_eye,2D 圖示・增益,命中與暴擊,BUFFS.eye,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,可參考：buff_hawk_eye（鷹眼）,icons/buffs/ic_buff_eye.webp,
-ic_buff_evade,2D 圖示・增益,閃避,BUFFS.evade,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/buffs/ic_buff_evade.webp,
-ic_buff_hp,2D 圖示・增益,最大生命,BUFFS.hp,2D,P2,B5,128×128 WebP（透明）；與 3D 同一套色盤；不畫文字,新畫,icons/buffs/ic_buff_hp.webp,
+ic_buff_dmg,2D 圖示・增益,傷害,BUFFS.dmg,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,可參考：buff_berserk（狂暴）,icons/buffs/ic_buff_dmg.webp,
+ic_buff_def,2D 圖示・增益,受到傷害減少,BUFFS.def,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,可參考：buff_shield（保護罩）,icons/buffs/ic_buff_def.webp,
+ic_buff_aspd,2D 圖示・增益,攻速與移速,BUFFS.aspd,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,可參考：buff_haste_green（綠色加速）,icons/buffs/ic_buff_aspd.webp,
+ic_buff_eye,2D 圖示・增益,命中與暴擊,BUFFS.eye,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,可參考：buff_hawk_eye（鷹眼）,icons/buffs/ic_buff_eye.webp,
+ic_buff_evade,2D 圖示・增益,閃避,BUFFS.evade,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/buffs/ic_buff_evade.webp,
+ic_buff_hp,2D 圖示・增益,最大生命,BUFFS.hp,2D,P2,B5,128×128 WebP（不透明底板，alpha 255；另輸出 256×256 的 _256 版）；畫在共用底板 ui_plate 上；32 px 可辨識；不畫字,新畫,icons/buffs/ic_buff_hp.webp,
 ic_tile_wood,2D 圖示・地塊類型,林地,KIND_N.wood（地圖上目前用單字「林」）,2D,P2,B5,64×64 WebP（透明）；小地圖／大地圖用，必須在 24 px 下可辨,新畫,icons/tiles/ic_tile_wood.webp,
 ic_tile_stone,2D 圖示・地塊類型,採石場,KIND_N.stone（地圖上目前用單字「石」）,2D,P2,B5,64×64 WebP（透明）；小地圖／大地圖用，必須在 24 px 下可辨,新畫,icons/tiles/ic_tile_stone.webp,
 ic_tile_iron,2D 圖示・地塊類型,鐵礦場,KIND_N.iron（地圖上目前用單字「鐵」）,2D,P2,B5,64×64 WebP（透明）；小地圖／大地圖用，必須在 24 px 下可辨,新畫,icons/tiles/ic_tile_iron.webp,
@@ -320,13 +320,13 @@ skin_s_hallow,2D 外觀,城市外觀色盤・南瓜屋,COS.s_hallow,2D,P3,B6,與
 ic_skin_s_hallow,2D 外觀,城市外觀預覽・南瓜屋,COS.s_hallow,2D,P3,B6,256×256 WebP（透明）；主基地 T2 套用該色盤的渲染,新畫,ui/cosmetics/ic_skin_s_hallow.webp,
 skin_s_moon,2D 外觀,城市外觀色盤・銀月瓦,COS.s_moon,2D,P3,B6,與 palette_h.png 同尺寸、同版面，只改「屋頂列」（Row 10）；遊戲換這張貼圖即換全城屋頂,新畫,palette/skin_s_moon.png,
 ic_skin_s_moon,2D 外觀,城市外觀預覽・銀月瓦,COS.s_moon,2D,P3,B6,256×256 WebP（透明）；主基地 T2 套用該色盤的渲染,新畫,ui/cosmetics/ic_skin_s_moon.webp,
-ui_kit_panel,2D 介面套件,面板外框（深色木＋金屬）,index.html CSS,2D,P3,B7,9-slice 192×192,新畫,ui/kit/ui_kit_panel.webp,
-ui_kit_btn,2D 介面套件,按鈕（正常／按下／停用 三態）,index.html CSS,2D,P3,B7,9-slice 128×64 ×3,新畫,ui/kit/ui_kit_btn.webp,
-ui_kit_tab,2D 介面套件,分頁籤（選中／未選）,index.html CSS,2D,P3,B7,9-slice 128×48 ×2,新畫,ui/kit/ui_kit_tab.webp,
-ui_kit_bar,2D 介面套件,血／魔／經驗條外框,index.html CSS,2D,P3,B7,9-slice 256×32,新畫,ui/kit/ui_kit_bar.webp,
-ui_kit_notice,2D 介面套件,通知列底圖（warn／big／normal）,index.html CSS,2D,P3,B7,9-slice 512×64 ×3,新畫,ui/kit/ui_kit_notice.webp,
-ui_kit_loading,2D 介面套件,載入畫面主視覺,index.html CSS,2D,P3,B7,1920×1080 WebP（≤300 KB，無字）,新畫,ui/kit/ui_kit_loading.webp,
-ui_kit_class_card,2D 介面套件,職業選擇卡底圖,index.html CSS,2D,P3,B7,256×384 WebP,新畫,ui/kit/ui_kit_class_card.webp,
+ui_kit_panel,2D 介面套件,面板外框（深色木＋金屬）,index.html CSS,2D,P3,B6,9-slice 192×192,新畫,ui/kit/ui_kit_panel.webp,
+ui_kit_btn,2D 介面套件,按鈕（正常／按下／停用 三態）,index.html CSS,2D,P3,B6,9-slice 128×64 ×3,新畫,ui/kit/ui_kit_btn.webp,
+ui_kit_tab,2D 介面套件,分頁籤（選中／未選）,index.html CSS,2D,P3,B6,9-slice 128×48 ×2,新畫,ui/kit/ui_kit_tab.webp,
+ui_kit_bar,2D 介面套件,血／魔／經驗條外框,index.html CSS,2D,P3,B6,9-slice 256×32,新畫,ui/kit/ui_kit_bar.webp,
+ui_kit_notice,2D 介面套件,通知列底圖（warn／big／normal）,index.html CSS,2D,P3,B6,9-slice 512×64 ×3,新畫,ui/kit/ui_kit_notice.webp,
+ui_kit_loading,2D 介面套件,載入畫面主視覺,index.html CSS,2D,P3,B6,1920×1080 WebP（≤300 KB，無字）,新畫,ui/kit/ui_kit_loading.webp,
+ui_kit_class_card,2D 介面套件,職業選擇卡底圖,index.html CSS,2D,P3,B6,256×384 WebP,新畫,ui/kit/ui_kit_class_card.webp,
 tile_r7_1,2D 地形,新手平原 地磚 變體 1,RING_NAME[7],2D,P1,B1,512×512 WebP，四向無縫，≤90 KB；平均色約 #8ec266（±8%）,僅供參考：tile_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r7_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
 tile_r7_2,2D 地形,新手平原 地磚 變體 2,RING_NAME[7],2D,P1,B1,512×512 WebP，四向無縫，≤90 KB；平均色約 #8ec266（±8%）,僅供參考：tile_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r7_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
 tile_r7_3,2D 地形,新手平原 地磚 變體 3,RING_NAME[7],2D,P1,B1,512×512 WebP，四向無縫，≤90 KB；平均色約 #8ec266（±8%）,僅供參考：tile_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r7_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
@@ -335,34 +335,149 @@ tile_r6_1,2D 地形,蠍沙丘 地磚 變體 1,RING_NAME[6],2D,P1,B1,512×512 Web
 tile_r6_2,2D 地形,蠍沙丘 地磚 變體 2,RING_NAME[6],2D,P1,B1,512×512 WebP，四向無縫，≤90 KB；平均色約 #b3bd70（±8%）,僅供參考：tile_sand（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r6_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
 tile_r6_3,2D 地形,蠍沙丘 地磚 變體 3,RING_NAME[6],2D,P1,B1,512×512 WebP，四向無縫，≤90 KB；平均色約 #b3bd70（±8%）,僅供參考：tile_sand（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r6_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
 tile_r6_4,2D 地形,蠍沙丘 地磚 變體 4,RING_NAME[6],2D,P1,B1,512×512 WebP，四向無縫，≤90 KB；平均色約 #b3bd70（±8%）,僅供參考：tile_sand（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r6_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r5_1,2D 地形,骷髏荒原 地磚 變體 1,RING_NAME[5],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r5_2,2D 地形,骷髏荒原 地磚 變體 2,RING_NAME[5],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r5_3,2D 地形,骷髏荒原 地磚 變體 3,RING_NAME[5],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r5_4,2D 地形,骷髏荒原 地磚 變體 4,RING_NAME[5],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r4_1,2D 地形,狼嚎峽谷 地磚 變體 1,RING_NAME[4],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r4_2,2D 地形,狼嚎峽谷 地磚 變體 2,RING_NAME[4],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r4_3,2D 地形,狼嚎峽谷 地磚 變體 3,RING_NAME[4],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r4_4,2D 地形,狼嚎峽谷 地磚 變體 4,RING_NAME[4],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r3_1,2D 地形,巨石遺跡 地磚 變體 1,RING_NAME[3],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r3_2,2D 地形,巨石遺跡 地磚 變體 2,RING_NAME[3],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r3_3,2D 地形,巨石遺跡 地磚 變體 3,RING_NAME[3],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r3_4,2D 地形,巨石遺跡 地磚 變體 4,RING_NAME[3],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r2_1,2D 地形,黑曜深淵 地磚 變體 1,RING_NAME[2],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r2_2,2D 地形,黑曜深淵 地磚 變體 2,RING_NAME[2],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r2_3,2D 地形,黑曜深淵 地磚 變體 3,RING_NAME[2],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r2_4,2D 地形,黑曜深淵 地磚 變體 4,RING_NAME[2],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r1_1,2D 地形,巨像王座 地磚 變體 1,RING_NAME[1],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r1_2,2D 地形,巨像王座 地磚 變體 2,RING_NAME[1],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r1_3,2D 地形,巨像王座 地磚 變體 3,RING_NAME[1],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_r1_4,2D 地形,巨像王座 地磚 變體 4,RING_NAME[1],2D,P2,B3,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
-tile_owner_overlay,2D 地形,領地覆蓋層（邊框＋斜紋，Tint）,ovMesh（28×28 m，alpha 0.16）,2D,P3,B7,256×256 WebP（透明）；柔邊框＋極淡斜線；遊戲用擁有者顏色上 Tint,新畫,terrain/tile_owner_overlay.webp,
-fx_soft,2D 特效貼圖,柔邊圓點粒子,particle / FX,2D,P3,B7,64×64 WebP（透明，白色為主以便程式上色）；粒子用，加法混合,可參考：銀月傳說 fx_*,fx/fx_soft.webp,
-fx_ring,2D 特效貼圖,衝擊波環,particle / FX,2D,P3,B7,128×128 WebP（透明，白色為主以便程式上色）；ringFx,可參考：銀月傳說 fx_*,fx/fx_ring.webp,
-fx_slash,2D 特效貼圖,斬擊弧光,particle / FX,2D,P3,B7,256×128 WebP（透明，白色為主以便程式上色）；slash 技能,可參考：銀月傳說 fx_*,fx/fx_slash.webp,
-fx_scorch,2D 特效貼圖,焦痕貼花,particle / FX,2D,P3,B7,128×128 WebP（透明，白色為主以便程式上色）；boom／meteor／quake,可參考：銀月傳說 fx_*,fx/fx_scorch.webp,
-fx_spark,2D 特效貼圖,受擊火花,particle / FX,2D,P3,B7,64×64 WebP（透明，白色為主以便程式上色）；hit,可參考：銀月傳說 fx_*,fx/fx_spark.webp,
-fx_pillar,2D 特效貼圖,光柱（漸層）,particle / FX,2D,P3,B7,64×256 WebP（透明，白色為主以便程式上色）；pillarFx、掉落光柱,可參考：銀月傳說 fx_*,fx/fx_pillar.webp,
-fx_shadow,2D 特效貼圖,腳底陰影 blob,particle / FX,2D,P3,B7,128×128 WebP（透明，白色為主以便程式上色）；blobTex,可參考：銀月傳說 fx_*,fx/fx_shadow.webp,
-fx_lvup,2D 特效貼圖,升級光環,particle / FX,2D,P3,B7,256×256 WebP（透明，白色為主以便程式上色）；levelup,可參考：銀月傳說 fx_*,fx/fx_lvup.webp,
+tile_r5_1,2D 地形,骷髏荒原 地磚 變體 1,RING_NAME[5],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r5_2,2D 地形,骷髏荒原 地磚 變體 2,RING_NAME[5],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r5_3,2D 地形,骷髏荒原 地磚 變體 3,RING_NAME[5],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r5_4,2D 地形,骷髏荒原 地磚 變體 4,RING_NAME[5],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #9e9480（±8%）,僅供參考：tile_dry_grass（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r5_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r4_1,2D 地形,狼嚎峽谷 地磚 變體 1,RING_NAME[4],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r4_2,2D 地形,狼嚎峽谷 地磚 變體 2,RING_NAME[4],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r4_3,2D 地形,狼嚎峽谷 地磚 變體 3,RING_NAME[4],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r4_4,2D 地形,狼嚎峽谷 地磚 變體 4,RING_NAME[4],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #c78f6b（±8%）,僅供參考：tile_rock_ground（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r4_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r3_1,2D 地形,巨石遺跡 地磚 變體 1,RING_NAME[3],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r3_2,2D 地形,巨石遺跡 地磚 變體 2,RING_NAME[3],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r3_3,2D 地形,巨石遺跡 地磚 變體 3,RING_NAME[3],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r3_4,2D 地形,巨石遺跡 地磚 變體 4,RING_NAME[3],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #dbb880（±8%）,僅供參考：tile_ruin_stone（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r3_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r2_1,2D 地形,黑曜深淵 地磚 變體 1,RING_NAME[2],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r2_2,2D 地形,黑曜深淵 地磚 變體 2,RING_NAME[2],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r2_3,2D 地形,黑曜深淵 地磚 變體 3,RING_NAME[2],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r2_4,2D 地形,黑曜深淵 地磚 變體 4,RING_NAME[2],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #807585（±8%）,僅供參考：tile_volcanic（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r2_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r1_1,2D 地形,巨像王座 地磚 變體 1,RING_NAME[1],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_1.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r1_2,2D 地形,巨像王座 地磚 變體 2,RING_NAME[1],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_2.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r1_3,2D 地形,巨像王座 地磚 變體 3,RING_NAME[1],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_3.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_r1_4,2D 地形,巨像王座 地磚 變體 4,RING_NAME[1],2D,P2,B4,512×512 WebP，四向無縫，≤90 KB；平均色約 #6b577a（±8%）,僅供參考：tile_marble_floor（舊版為 64×64 2D 圖，且審核時曾被洗掉花紋）,terrain/tile_r1_4.webp,純俯視、低對比花紋；不要寫死陰影；邊緣不可有接縫（驗收會 2×2 拼接檢查）
+tile_owner_overlay,2D 地形,領地覆蓋層（邊框＋斜紋，Tint）,ovMesh（28×28 m，alpha 0.16）,2D,P3,B4,256×256 WebP（透明）；柔邊框＋極淡斜線；遊戲用擁有者顏色上 Tint,新畫,terrain/tile_owner_overlay.webp,
+fx_soft,2D 特效貼圖,柔邊圓點粒子,particle / FX,2D,P3,B6,64×64 WebP（透明，白色為主以便程式上色）；粒子用，加法混合,可參考：銀月傳說 fx_*,fx/fx_soft.webp,
+fx_ring,2D 特效貼圖,衝擊波環,particle / FX,2D,P3,B6,128×128 WebP（透明，白色為主以便程式上色）；ringFx,可參考：銀月傳說 fx_*,fx/fx_ring.webp,
+fx_slash,2D 特效貼圖,斬擊弧光,particle / FX,2D,P3,B6,256×128 WebP（透明，白色為主以便程式上色）；slash 技能,可參考：銀月傳說 fx_*,fx/fx_slash.webp,
+fx_scorch,2D 特效貼圖,焦痕貼花,particle / FX,2D,P3,B6,128×128 WebP（透明，白色為主以便程式上色）；boom／meteor／quake,可參考：銀月傳說 fx_*,fx/fx_scorch.webp,
+fx_spark,2D 特效貼圖,受擊火花,particle / FX,2D,P3,B6,64×64 WebP（透明，白色為主以便程式上色）；hit,可參考：銀月傳說 fx_*,fx/fx_spark.webp,
+fx_pillar,2D 特效貼圖,光柱（漸層）,particle / FX,2D,P3,B6,64×256 WebP（透明，白色為主以便程式上色）；pillarFx、掉落光柱,可參考：銀月傳說 fx_*,fx/fx_pillar.webp,
+fx_shadow,2D 特效貼圖,腳底陰影 blob,particle / FX,2D,P3,B6,128×128 WebP（透明，白色為主以便程式上色）；blobTex,可參考：銀月傳說 fx_*,fx/fx_shadow.webp,
+fx_lvup,2D 特效貼圖,升級光環,particle / FX,2D,P3,B6,256×256 WebP（透明，白色為主以便程式上色）；levelup,可參考：銀月傳說 fx_*,fx/fx_lvup.webp,
 palette_h,共用資源,共用色盤貼圖（全部 GLB 共用）,—,2D,P1,B1,256×256 PNG；16×16 格 × 每格 16 px；＋ palette_h.json 說明每格用途,新畫,palette/palette_h.png,版面見 ART_SPEC_H.md §3.2。第 10 列是屋頂列（城市外觀會換這列）
 rig_humanoid_h,共用資源,人形共用骨架與動畫（Blender 檔）,—,3D,P1,B1,—,新畫,art-src/proto-h/rig_humanoid_h.py,英雄×3、士兵×5、村民、傭兵、骷髏共用同一組骨架與骨名；動畫只做一次再套用。以 art-src/proto-h/rig_humanoid_h.blend（或 .py）交付
+tree_oak_a,3D 地圖道具,橡樹 A（闊葉）,tree_oak_a,3D,P1,B4,≤600 tris（下限 250）,新畫,models/props/tree_oak_a.glb,新手平原／林地主力樹：圓潤分層樹冠（3–4 團）、粗樹幹與樹根；葉＝Leaf 材質、幹＝Atlas。總高 4–5 m。需含 LOD1 節點；Instanced 用。
+tree_oak_b,3D 地圖道具,橡樹 B（大樹）,tree_oak_b,3D,P1,B4,≤600 tris（下限 250）,新畫,models/props/tree_oak_b.glb,比 A 更寬大、樹冠不對稱，可有一根粗枝；總高 5–6.5 m。需含 LOD1 節點；Instanced 用。
+tree_pine_b,3D 地圖道具,杉樹（高瘦）,tree_pine_b,3D,P1,B4,≤600 tris（下限 250）,新畫,models/props/tree_pine_b.glb,三層錐形樹冠＋樹幹，比 tree_pine 瘦長；總高 4.5–6 m。需含 LOD1 節點；Instanced 用。
+tree_birch,3D 地圖道具,白樺,tree_birch,3D,P2,B4,≤600 tris（下限 250）,新畫,models/props/tree_birch.glb,白幹＋黑斑、疏朗小樹冠；總高 3.5–5 m。需含 LOD1 節點；Instanced 用。
+tree_palm,3D 地圖道具,棕櫚（蠍沙丘）,tree_palm,3D,P2,B4,≤600 tris（下限 250）,新畫,models/props/tree_palm.glb,彎曲樹幹＋放射狀葉片（Leaf）；總高 4–5 m。需含 LOD1 節點；Instanced 用。
+tree_dead_b,3D 地圖道具,枯樹 B,tree_dead_b,3D,P2,B4,≤600 tris（下限 250）,新畫,models/props/tree_dead_b.glb,與 tree_dead 不同剪影：分叉多、有一根斷枝；骷髏荒原／狼嚎峽谷用。需含 LOD1 節點；Instanced 用。
+cactus_a,3D 地圖道具,仙人掌 A,cactus_a,3D,P2,B4,≤350 tris（下限 100）,新畫,models/props/cactus_a.glb,蠍沙丘：主幹＋2 臂，圓潤、有刺點；高 1.5–2.5 m。需含 LOD1 節點；Instanced 用。
+cactus_b,3D 地圖道具,仙人掌 B（球狀）,cactus_b,3D,P2,B4,≤350 tris（下限 100）,新畫,models/props/cactus_b.glb,蠍沙丘：矮圓球團簇＋小花；高 0.5–0.9 m。需含 LOD1 節點；Instanced 用。
+bush_a,3D 地圖道具,灌木 A,bush_a,3D,P1,B4,≤350 tris（下限 100）,新畫,models/props/bush_a.glb,圓團灌木，3 球疊合＋小果點；高 0.8–1.2 m；Leaf 材質。需含 LOD1 節點；Instanced 用。
+bush_b,3D 地圖道具,灌木 B（開花）,bush_b,3D,P2,B4,≤350 tris（下限 100）,新畫,models/props/bush_b.glb,同上但帶彩色小花（色盤第 8 列暖色點）。需含 LOD1 節點；Instanced 用。
+grass_tuft,3D 地圖道具,草叢,grass_tuft,3D,P1,B4,≤150 tris（下限 30）,新畫,models/props/grass_tuft.glb,一叢 5–8 片草葉，高 0.4–0.7 m，Leaf 材質；大量 Instanced 撒在平原（遊戲會隨機旋轉／縮放）。需含 LOD1 節點；Instanced 用。
+flower_patch,3D 地圖道具,花叢,flower_patch,3D,P2,B4,≤150 tris（下限 30）,新畫,models/props/flower_patch.glb,草叢＋3–5 朵小花；高 0.4–0.6 m。需含 LOD1 節點；Instanced 用。
+mushroom_cluster,3D 地圖道具,蘑菇叢,mushroom_cluster,3D,P3,B4,≤250 tris（下限 50）,新畫,models/props/mushroom_cluster.glb,2–3 朵紅帽白點蘑菇；高 0.3–0.6 m。需含 LOD1 節點；Instanced 用。
+stump,3D 地圖道具,樹墩（裝飾）,stump,3D,P2,B4,≤250 tris（下限 50）,新畫,models/props/stump.glb,年輪切面＋根；高 0.5 m。需含 LOD1 節點；Instanced 用。
+log_pile,3D 地圖道具,原木堆（裝飾）,log_pile,3D,P2,B4,≤250 tris（下限 50）,新畫,models/props/log_pile.glb,3–4 根原木，與 node_wood 不同（不可採集）。需含 LOD1 節點；Instanced 用。
+rock_d,3D 地圖道具,岩石 D（扁平石板）,rock_d,3D,P1,B4,≤300 tris（下限 80）,新畫,models/props/rock_d.glb,與 A/B/C 剪影不同：扁平、有層理；寬 1.5–2.5 m、高 0.5–0.9 m。需含 LOD1 節點；Instanced 用。
+rock_e,3D 地圖道具,岩石 E（苔蘚岩）,rock_e,3D,P1,B4,≤300 tris（下限 80）,新畫,models/props/rock_e.glb,頂面長苔（Leaf 色塊），新手平原／林地用；寬約 1.5 m。需含 LOD1 節點；Instanced 用。
+rock_f,3D 地圖道具,岩石 F（岩塊群）,rock_f,3D,P2,B4,≤300 tris（下限 80）,新畫,models/props/rock_f.glb,3 塊大小岩疊在一起的群組；寬 2–3 m。需含 LOD1 節點；Instanced 用。
+rock_sand,3D 地圖道具,砂岩（蠍沙丘）,rock_sand,3D,P2,B4,≤300 tris（下限 80）,新畫,models/props/rock_sand.glb,暖黃風蝕岩，帶橫向紋；寬 1.5–2.5 m。需含 LOD1 節點；Instanced 用。
+rock_dark,3D 地圖道具,黑岩（黑曜深淵）,rock_dark,3D,P2,B4,≤300 tris（下限 80）,新畫,models/props/rock_dark.glb,黑紫色稜面岩，邊緣帶一點 Glow 紫光；寬 1.5–2.5 m。需含 LOD1 節點；Instanced 用。
+pebbles,3D 地圖道具,碎石堆,pebbles,3D,P1,B4,≤300 tris（下限 40）,新畫,models/props/pebbles.glb,5–8 顆小石，貼地散落，總寬約 1 m。需含 LOD1 節點；Instanced 用。
+boulder_big,3D 地圖道具,巨石,boulder_big,3D,P2,B4,≤600 tris（下限 150）,新畫,models/props/boulder_big.glb,高 2.5–3.5 m 的大圓石，有碰撞 r≈1.6；稀有地標用。需含 LOD1 節點；Instanced 用。
+bone_pile,3D 地圖道具,骨堆（骷髏荒原）,bone_pile,3D,P2,B4,≤300 tris（下限 80）,新畫,models/props/bone_pile.glb,頭骨＋肋骨＋散骨，約 1.2 m。需含 LOD1 節點；Instanced 用。
+ribcage,3D 地圖道具,巨獸肋骨,ribcage,3D,P2,B4,≤500 tris（下限 100）,新畫,models/props/ribcage.glb,半埋在地的巨大肋骨拱，高 2.5 m；骷髏荒原地標。需含 LOD1 節點；Instanced 用。
+crystal_deco,3D 地圖道具,裝飾水晶簇,crystal_deco,3D,P2,B4,≤500 tris（下限 100）,新畫,models/props/crystal_deco.glb,3–5 根不同高的晶柱（Glow），高 0.8–2 m；巨石遺跡／黑曜深淵。需含 LOD1 節點；Instanced 用。
+ruin_arch,3D 地圖道具,斷裂石拱門,ruin_arch,3D,P2,B4,≤700 tris（下限 200）,新畫,models/props/ruin_arch.glb,巨石遺跡地標：半塌拱門，寬 4 m、高 4.5 m，碰撞用 2 根柱。需含 LOD1 節點；Instanced 用。
+ruin_wall,3D 地圖道具,殘牆,ruin_wall,3D,P2,B4,≤400 tris（下限 100）,新畫,models/props/ruin_wall.glb,斷牆片段，長 3–4 m、高 1.2–2 m，有缺口與青苔。需含 LOD1 節點；Instanced 用。
+obsidian_shard,3D 地圖道具,黑曜石尖晶,obsidian_shard,3D,P2,B4,≤300 tris（下限 40）,新畫,models/props/obsidian_shard.glb,黑底紫邊的尖晶叢，高 1–2.5 m；黑曜深淵。需含 LOD1 節點；Instanced 用。
+signpost,3D 地圖道具,路標,signpost,3D,P3,B4,≤200 tris（下限 40）,新畫,models/props/signpost.glb,木製路標牌（無文字），高 1.6 m；領地邊界可用。需含 LOD1 節點；Instanced 用。
+ui_inv_panel_bg,2D 背包介面,背包面板底圖（暗木＋皮革質感）,renderInv #pInv,2D,P1,B5,1024×768 WebP（不透明，≤110 KB）,新畫,ui/inv/ui_inv_panel_bg.webp,左側 40% 留給裝備人偶、右側 60% 留給格子與屬性；中間不放高對比花紋，字要讀得清楚。四角有金屬包角
+ui_inv_doll_bg_knight,2D 背包介面,裝備人偶舞台・騎士,#dollC 背後,2D,P1,B5,384×512 WebP（不透明）,新畫,ui/inv/ui_inv_doll_bg_knight.webp,角色站台（石台＋職業色光暈）；中間留空給 3D 角色（遊戲用 hero_knight.glb 即時渲染）
+ui_inv_doll_bg_mage,2D 背包介面,裝備人偶舞台・法師,#dollC 背後,2D,P1,B5,384×512 WebP（不透明）,新畫,ui/inv/ui_inv_doll_bg_mage.webp,角色站台（石台＋職業色光暈）；中間留空給 3D 角色（遊戲用 hero_mage.glb 即時渲染）
+ui_inv_doll_bg_archer,2D 背包介面,裝備人偶舞台・弓箭手,#dollC 背後,2D,P1,B5,384×512 WebP（不透明）,新畫,ui/inv/ui_inv_doll_bg_archer.webp,角色站台（石台＋職業色光暈）；中間留空給 3D 角色（遊戲用 hero_archer.glb 即時渲染）
+ui_inv_slot,2D 背包介面,裝備／背包格（空）,cellH,2D,P1,B5,96×96 WebP（不透明，9-slice 邊 16 px）,新畫,ui/inv/ui_inv_slot.webp,深色凹槽＋金屬細框；稀有度框（ui_frame_q*）會疊在上面
+ui_inv_slot_sel,2D 背包介面,格子選取框,invSel,2D,P1,B5,96×96 WebP（透明）,新畫,ui/inv/ui_inv_slot_sel.webp,金色發光邊框
+ui_inv_slot_locked,2D 背包介面,格子鎖定,locked cell,2D,P2,B5,96×96 WebP（不透明）,新畫,ui/inv/ui_inv_slot_locked.webp,
+ui_inv_cp_badge,2D 背包介面,戰力徽章底圖,cpBox,2D,P2,B5,256×96 WebP（透明，無字）,新畫,ui/inv/ui_inv_cp_badge.webp,
+ic_slot_weapon,2D 背包介面,空欄位提示・武器,SLOTS.weapon（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_weapon.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_helm,2D 背包介面,空欄位提示・頭盔,SLOTS.helm（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_helm.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_armor,2D 背包介面,空欄位提示・盔甲,SLOTS.armor（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_armor.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_pants,2D 背包介面,空欄位提示・褲子,SLOTS.pants（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_pants.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_boots,2D 背包介面,空欄位提示・鞋子,SLOTS.boots（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_boots.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_gloves,2D 背包介面,空欄位提示・手套,SLOTS.gloves（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_gloves.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_ring,2D 背包介面,空欄位提示・戒指,SLOTS.ring（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_ring.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_earring,2D 背包介面,空欄位提示・耳環,SLOTS.earring（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_earring.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_necklace,2D 背包介面,空欄位提示・項鍊,SLOTS.necklace（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_necklace.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_slot_cloak,2D 背包介面,空欄位提示・披風,SLOTS.cloak（ghostIcon）,2D,P1,B5,64×64 WebP（透明）,新畫,ui/inv/ic_slot_cloak.webp,單色剪影（暗金 #6a6050）；目前遊戲用程式畫的簡陋圖示
+ic_stat_str,2D 背包介面,屬性圖示・力量 STR,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_str.webp,在 24 px 下可辨識
+ic_stat_dex,2D 背包介面,屬性圖示・敏捷 DEX,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_dex.webp,在 24 px 下可辨識
+ic_stat_int,2D 背包介面,屬性圖示・智力 INT,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_int.webp,在 24 px 下可辨識
+ic_stat_con,2D 背包介面,屬性圖示・體質 CON,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_con.webp,在 24 px 下可辨識
+ic_stat_hp,2D 背包介面,屬性圖示・生命,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_hp.webp,在 24 px 下可辨識
+ic_stat_mp,2D 背包介面,屬性圖示・魔力,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_mp.webp,在 24 px 下可辨識
+ic_stat_atk,2D 背包介面,屬性圖示・攻擊,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_atk.webp,在 24 px 下可辨識
+ic_stat_def,2D 背包介面,屬性圖示・防禦,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_def.webp,在 24 px 下可辨識
+ic_stat_hit,2D 背包介面,屬性圖示・命中,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_hit.webp,在 24 px 下可辨識
+ic_stat_crit,2D 背包介面,屬性圖示・暴擊,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_crit.webp,在 24 px 下可辨識
+ic_stat_power,2D 背包介面,屬性圖示・戰力,ATTR_N / statG,2D,P2,B5,64×64 WebP（透明）,新畫,ui/inv/ic_stat_power.webp,在 24 px 下可辨識
+ic_it_reloc,2D 圖示・道具,遷城卷軸,S.cons.reloc,2D,P1,B5,128×128 WebP（不透明底板 alpha 255）,新畫,icons/items/ic_it_reloc.webp,與 ic_it_home 同系列但不同色（藍紫）
+ui_bg_shop,2D 面板背景,面板背景・商店（藥水）,openShop id=pot,2D,P1,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_shop.webp,貨架＋藥水瓶＋櫃檯，暖黃木調。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_smith,2D 面板背景,面板背景・武器店,openShop id=gear,2D,P1,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_smith.webp,**使用者回報現在背景太普通**：做成有武器架、鐵砧、牆上掛劍／盾／弓的鍛造鋪內景，要有景深與暖色爐光。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_forge,2D 面板背景,面板背景・鐵匠鋪（強化）,openForge,2D,P1,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_forge.webp,熔爐、鐵錘、火光，橘紅色調。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_mage,2D 面板背景,面板背景・魔法店（技能三選一）,openMage,2D,P1,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_mage.webp,高塔內部、書架、水晶球、紫色魔光。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_barracks,2D 面板背景,面板背景・兵營,barracksH,2D,P1,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_barracks.webp,練兵場一角：木欄、兵器架、軍旗。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_town,2D 面板背景,面板背景・城鎮管理,renderTown,2D,P2,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_town.webp,俯瞰小鎮（淡化，作為半透明背景）。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_build,2D 面板背景,面板背景・建造選單,renderBuild,2D,P2,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_build.webp,工地／藍圖桌。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_dungeon,2D 面板背景,面板背景・地下城,pDun,2D,P2,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_dungeon.webp,幽暗石窟入口。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_bg_dead,2D 面板背景,面板背景・死亡畫面,pDead,2D,P2,B5,960×540 WebP（不透明，≤120 KB）,新畫,ui/bg/ui_bg_dead.webp,暗色、倒下的劍，中央留空。**中央與右側 60% 要低對比（文字會疊上去）**，主視覺偏左或偏上；不畫字。
+ui_map_frame_mini,2D 地圖介面,小地圖外框,#mm minimap,2D,P1,B5,256×256 WebP（透明，中央鏤空 150 px 圓角方）,新畫,ui/map/ui_map_frame_mini.webp,金屬＋寶石角飾，內緣陰影；要壓住遊戲內粗糙的方格地圖（遊戲同時換成下面的 ui_map_tile_r*）
+ui_map_frame_big,2D 地圖介面,大地圖外框,drawBigMap,2D,P1,B5,1024×768 WebP（透明，中央鏤空）,新畫,ui/map/ui_map_frame_big.webp,羊皮紙＋金屬邊的地圖桌風格
+ui_map_compass,2D 地圖介面,指北針,minimap,2D,P2,B5,128×128 WebP（透明）,新畫,ui/map/ui_map_compass.webp,
+ui_map_tile_r7,2D 地圖介面,地圖地塊紋理・新手平原,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r7.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #8ec266（±8%）；擁有者顏色會疊在上面
+ui_map_tile_r6,2D 地圖介面,地圖地塊紋理・蠍沙丘,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r6.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #b3bd70（±8%）；擁有者顏色會疊在上面
+ui_map_tile_r5,2D 地圖介面,地圖地塊紋理・骷髏荒原,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r5.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #9e9480（±8%）；擁有者顏色會疊在上面
+ui_map_tile_r4,2D 地圖介面,地圖地塊紋理・狼嚎峽谷,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r4.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #c78f6b（±8%）；擁有者顏色會疊在上面
+ui_map_tile_r3,2D 地圖介面,地圖地塊紋理・巨石遺跡,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r3.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #dbb880（±8%）；擁有者顏色會疊在上面
+ui_map_tile_r2,2D 地圖介面,地圖地塊紋理・黑曜深淵,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r2.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #807585（±8%）；擁有者顏色會疊在上面
+ui_map_tile_r1,2D 地圖介面,地圖地塊紋理・巨像王座,TILE_FILL / drawBigMap,2D,P1,B5,64×64 WebP（不透明，四向無縫）,新畫,ui/map/ui_map_tile_r1.webp,小地圖／大地圖每個地塊的底紋（草點、沙紋、碎石…），低對比；平均色約 #6b577a（±8%）；擁有者顏色會疊在上面
+ic_map_player,2D 地圖介面,地圖標記・玩家箭頭,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_player.webp,會旋轉；白＋黑邊
+ic_map_base,2D 地圖介面,地圖標記・主城圖示,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_base.webp,現行 castleIcon（脈動）
+ic_map_ai_base,2D 地圖介面,地圖標記・AI 基地,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_ai_base.webp,Tint 上色
+ic_map_boss,2D 地圖介面,地圖標記・皇冠王／守護者標記,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_boss.webp,紅色圓＋白邊
+ic_map_lord,2D 地圖介面,地圖標記・區域領主標記,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_lord.webp,紫色皇冠
+ic_map_ally,2D 地圖介面,地圖標記・我方部隊點,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_ally.webp,小圖
+ic_map_flag,2D 地圖介面,地圖標記・領地旗點,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_flag.webp,金框
+ic_map_siege,2D 地圖介面,地圖標記・圍城警示,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_siege.webp,紅色
+ic_map_ruin,2D 地圖介面,地圖標記・遺跡標記,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_ruin.webp,紫色
+ic_map_quest,2D 地圖介面,地圖標記・任務目標指引,drawMinimap / drawBigMap,2D,P2,B5,48×48 WebP（透明）,新畫,ui/map/ic_map_quest.webp,金色箭頭
+ui_hud_portrait_frame,2D HUD,玩家頭像框,index.html HUD,2D,P1,B6,160×160 透明 WebP,新畫,ui/hud/ui_hud_portrait_frame.webp,HUD 左上圓形頭像外框（職業色可由程式 Tint）
+ui_hud_skillslot,2D HUD,技能欄位框,index.html HUD,2D,P1,B6,112×112 透明 WebP,新畫,ui/hud/ui_hud_skillslot.webp,HUD 下方 1–4 技能鍵，含鎖定／冷卻／可用三態（3 張）
+ui_hud_potslot,2D HUD,藥水欄位框,index.html HUD,2D,P1,B6,112×112 透明 WebP,新畫,ui/hud/ui_hud_potslot.webp,HUD 下方 5–8 藥水鍵
+ui_hud_bar_hp,2D HUD,血條外框＋填色,index.html HUD,2D,P1,B6,256×32 透明 WebP,新畫,ui/hud/ui_hud_bar_hp.webp,紅色
+ui_hud_bar_mp,2D HUD,魔力條,index.html HUD,2D,P1,B6,256×32 透明 WebP,新畫,ui/hud/ui_hud_bar_mp.webp,藍色
+ui_hud_bar_exp,2D HUD,經驗條,index.html HUD,2D,P2,B6,256×16 透明 WebP,新畫,ui/hud/ui_hud_bar_exp.webp,金色
+ui_hud_auto_btn,2D HUD,掛機按鈕,index.html HUD,2D,P2,B6,128×128 透明（開／關 2 態） WebP,新畫,ui/hud/ui_hud_auto_btn.webp,右下「掛機」
+ui_hud_joy_base,2D HUD,虛擬搖桿底座,index.html HUD,2D,P2,B6,256×256 透明 WebP,新畫,ui/hud/ui_hud_joy_base.webp,觸控
+ui_hud_joy_knob,2D HUD,虛擬搖桿把手,index.html HUD,2D,P2,B6,128×128 透明 WebP,新畫,ui/hud/ui_hud_joy_knob.webp,觸控
+ic_btn_build,2D HUD,按鈕圖示・建造,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_build.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_map,2D HUD,按鈕圖示・地圖,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_map.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_troops,2D HUD,按鈕圖示・部隊,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_troops.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_bag,2D HUD,按鈕圖示・背包,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_bag.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_town,2D HUD,按鈕圖示・城鎮,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_town.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_mall,2D HUD,按鈕圖示・商城,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_mall.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_settings,2D HUD,按鈕圖示・設定,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_settings.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_recall,2D HUD,按鈕圖示・全軍召回,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_recall.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ic_btn_gather,2D HUD,按鈕圖示・全軍集結,右上選單,2D,P1,B6,64×64 WebP（透明）,新畫,ui/hud/ic_btn_gather.webp,24–32 px 要能辨識；取代現在的純文字按鈕
+ui_start_bg,2D 介面套件,開始／職業選擇畫面背景,#pStart,2D,P1,B6,1280×720 WebP（不透明，≤150 KB）,新畫,ui/kit/ui_start_bg.webp,銀月大陸遠景（城堡、月亮、山脈）；中下方留空給職業卡
+ui_emblem,2D 介面套件,銀月徽記（無文字）,title,2D,P1,B6,512×512 WebP（透明）,新畫,ui/kit/ui_emblem.webp,新月＋劍／盾，金銀色；做遊戲 icon 與開始畫面標誌
+ui_plate,2D 介面套件,圖示共用底板（5 色）,icon plate,2D,P1,B6,128×128 WebP ×5（道具灰褐／技能藍(騎士)／紫(法師)／綠(弓)／資源暖黃）,新畫,ui/kit/ui_plate.webp,所有 ic_* 的共用底板（圓角方形、不透明 alpha 255、四角透明），其他圖示先畫在底板上再輸出
+ptr_unit_shield_p,2D 頭像,盾兵（晉升後）,兵營面板（晉升單位）,2D,P1,B1,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_shield_p.webp,
+ptr_unit_bow_p,2D 頭像,弓兵（晉升後）,兵營面板（晉升單位）,2D,P1,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_bow_p.webp,
+ptr_unit_spear_p,2D 頭像,槍兵（晉升後）,兵營面板（晉升單位）,2D,P1,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_spear_p.webp,
+ptr_unit_mage_p,2D 頭像,法師兵（晉升後）,兵營面板（晉升單位）,2D,P1,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_mage_p.webp,
+ptr_unit_healer_p,2D 頭像,治療兵（晉升後）,兵營面板（晉升單位）,2D,P1,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_healer_p.webp,
+ptr_unit_villager_p,2D 頭像,村民（晉升後）,兵營面板（晉升單位）,2D,P3,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；villager 無晉升，此項可略,新畫,icons/portraits/ptr_unit_villager_p.webp,

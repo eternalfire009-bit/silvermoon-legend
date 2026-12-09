@@ -1,0 +1,503 @@
+{
+ "note": "id -> [min_tris, max_tris]（由 gen_spec_h.py 產生；validate_glb_h.py 讀取）",
+ "bones_max": {
+  "hero": 28,
+  "unit": 28,
+  "mob": 24,
+  "boss": 32
+ },
+ "tris": {
+  "hero_knight": [
+   3500,
+   7000
+  ],
+  "hero_mage": [
+   3500,
+   7000
+  ],
+  "hero_archer": [
+   3500,
+   7000
+  ],
+  "unit_shield": [
+   2000,
+   4000
+  ],
+  "unit_bow": [
+   2000,
+   4000
+  ],
+  "unit_spear": [
+   2000,
+   4000
+  ],
+  "unit_mage": [
+   2000,
+   4000
+  ],
+  "unit_healer": [
+   2000,
+   4000
+  ],
+  "unit_villager": [
+   1500,
+   3000
+  ],
+  "mob_slime": [
+   600,
+   1200
+  ],
+  "mob_scorpion": [
+   1500,
+   3000
+  ],
+  "mob_wolf": [
+   1500,
+   3000
+  ],
+  "mob_skeleton": [
+   2000,
+   4000
+  ],
+  "mob_golem": [
+   2000,
+   4000
+  ],
+  "mob_mercenary": [
+   2000,
+   4000
+  ],
+  "mob_obsidian": [
+   2200,
+   4500
+  ],
+  "boss_mini_lord": [
+   4500,
+   9000
+  ],
+  "boss_crown_colossus": [
+   7000,
+   14000
+  ],
+  "boss_fest_winter": [
+   4500,
+   9000
+  ],
+  "boss_fest_spring": [
+   4500,
+   9000
+  ],
+  "boss_fest_hallow": [
+   4500,
+   9000
+  ],
+  "boss_fest_moon": [
+   4500,
+   9000
+  ],
+  "bld_main": [
+   1200,
+   6000
+  ],
+  "bld_barracks": [
+   700,
+   3000
+  ],
+  "bld_magic": [
+   700,
+   3000
+  ],
+  "bld_ironmine": [
+   700,
+   2500
+  ],
+  "bld_lumber": [
+   700,
+   2500
+  ],
+  "bld_quarry": [
+   700,
+   2500
+  ],
+  "bld_shop": [
+   700,
+   2500
+  ],
+  "bld_smith": [
+   700,
+   2800
+  ],
+  "bld_forge": [
+   700,
+   3000
+  ],
+  "bld_crystalw": [
+   700,
+   2800
+  ],
+  "bld_canteen": [
+   700,
+   2800
+  ],
+  "bld_logi": [
+   700,
+   2500
+  ],
+  "bld_dungeon": [
+   700,
+   3000
+  ],
+  "bld_gate": [
+   700,
+   2000
+  ],
+  "bld_tower_lv1": [
+   150,
+   800
+  ],
+  "bld_tower_lv2": [
+   150,
+   800
+  ],
+  "bld_tower_lv3": [
+   150,
+   800
+  ],
+  "bld_tower_lv4": [
+   150,
+   800
+  ],
+  "bld_tower_lv5": [
+   150,
+   800
+  ],
+  "bld_wall_lv1": [
+   30,
+   250
+  ],
+  "bld_wall_lv2": [
+   30,
+   250
+  ],
+  "bld_wall_lv3": [
+   30,
+   250
+  ],
+  "bld_wall_lv4": [
+   30,
+   250
+  ],
+  "bld_wall_lv5": [
+   30,
+   250
+  ],
+  "bld_con_s": [
+   150,
+   600
+  ],
+  "bld_con_m": [
+   150,
+   600
+  ],
+  "bld_con_l": [
+   150,
+   600
+  ],
+  "bld_ai_base": [
+   700,
+   3500
+  ],
+  "wpn_dagger": [
+   150,
+   900
+  ],
+  "wpn_long": [
+   150,
+   900
+  ],
+  "wpn_broad": [
+   150,
+   900
+  ],
+  "wpn_katana": [
+   150,
+   900
+  ],
+  "wpn_moon": [
+   150,
+   900
+  ],
+  "wpn_wstaff": [
+   150,
+   900
+  ],
+  "wpn_ostaff": [
+   150,
+   900
+  ],
+  "wpn_cstaff": [
+   150,
+   900
+  ],
+  "wpn_astaff": [
+   150,
+   900
+  ],
+  "wpn_mstaff": [
+   150,
+   900
+  ],
+  "wpn_sbow": [
+   150,
+   900
+  ],
+  "wpn_lbow": [
+   150,
+   900
+  ],
+  "wpn_cbow": [
+   150,
+   900
+  ],
+  "wpn_ebow": [
+   150,
+   900
+  ],
+  "wpn_mbow": [
+   150,
+   900
+  ],
+  "wpn_shield": [
+   150,
+   900
+  ],
+  "cloak_tcloak": [
+   150,
+   800
+  ],
+  "cloak_ecloak": [
+   150,
+   800
+  ],
+  "cloak_mcloak": [
+   150,
+   800
+  ],
+  "helm_cap": [
+   150,
+   900
+  ],
+  "helm_ironhelm": [
+   150,
+   900
+  ],
+  "helm_khelm": [
+   150,
+   900
+  ],
+  "tree_pine": [
+   250,
+   600
+  ],
+  "tree_dead": [
+   250,
+   600
+  ],
+  "rock_a": [
+   80,
+   300
+  ],
+  "rock_b": [
+   80,
+   300
+  ],
+  "rock_c": [
+   80,
+   300
+  ],
+  "spire_a": [
+   40,
+   300
+  ],
+  "spire_b": [
+   40,
+   300
+  ],
+  "column_a": [
+   80,
+   350
+  ],
+  "column_b": [
+   80,
+   350
+  ],
+  "throne_altar": [
+   500,
+   2200
+  ],
+  "lair_stones": [
+   100,
+   500
+  ],
+  "flag_territory": [
+   80,
+   350
+  ],
+  "node_wood": [
+   200,
+   700
+  ],
+  "node_stone": [
+   200,
+   700
+  ],
+  "node_iron": [
+   200,
+   700
+  ],
+  "node_crystal": [
+   200,
+   700
+  ],
+  "chest_dungeon": [
+   300,
+   900
+  ],
+  "drop_coin": [
+   40,
+   200
+  ],
+  "drop_gear": [
+   60,
+   250
+  ],
+  "drop_potion": [
+   60,
+   250
+  ],
+  "proj_arrow": [
+   30,
+   150
+  ],
+  "proj_orb": [
+   30,
+   150
+  ],
+  "tree_oak_a": [
+   250,
+   600
+  ],
+  "tree_oak_b": [
+   250,
+   600
+  ],
+  "tree_pine_b": [
+   250,
+   600
+  ],
+  "tree_birch": [
+   250,
+   600
+  ],
+  "tree_palm": [
+   250,
+   600
+  ],
+  "tree_dead_b": [
+   250,
+   600
+  ],
+  "cactus_a": [
+   100,
+   350
+  ],
+  "cactus_b": [
+   100,
+   350
+  ],
+  "bush_a": [
+   100,
+   350
+  ],
+  "bush_b": [
+   100,
+   350
+  ],
+  "grass_tuft": [
+   30,
+   150
+  ],
+  "flower_patch": [
+   30,
+   150
+  ],
+  "mushroom_cluster": [
+   50,
+   250
+  ],
+  "stump": [
+   50,
+   250
+  ],
+  "log_pile": [
+   50,
+   250
+  ],
+  "rock_d": [
+   80,
+   300
+  ],
+  "rock_e": [
+   80,
+   300
+  ],
+  "rock_f": [
+   80,
+   300
+  ],
+  "rock_sand": [
+   80,
+   300
+  ],
+  "rock_dark": [
+   80,
+   300
+  ],
+  "pebbles": [
+   40,
+   300
+  ],
+  "boulder_big": [
+   150,
+   600
+  ],
+  "bone_pile": [
+   80,
+   300
+  ],
+  "ribcage": [
+   100,
+   500
+  ],
+  "crystal_deco": [
+   100,
+   500
+  ],
+  "ruin_arch": [
+   200,
+   700
+  ],
+  "ruin_wall": [
+   100,
+   400
+  ],
+  "obsidian_shard": [
+   40,
+   300
+  ],
+  "signpost": [
+   40,
+   200
+  ]
+ }
+}
