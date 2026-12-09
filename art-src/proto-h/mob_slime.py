@@ -6,14 +6,14 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from character_mesh_h import Sculpt,export
 from rig_humanoid_h import quat
 
-BUDGET=500
+BUDGET=1200
 bones=[('Root',None,(0,0,0)),('BodyJoint','Root',(0,0,0)),('Crest','BodyJoint',(0,.72,-.07))]
 model=Sculpt()
 body=('Tint',12,1)
 model.rings([(0,0,0,.38,.35),(-.025,.09,.02,.54,.46),
              (0,.29,0,.59,.51),(.03,.54,-.025,.53,.475),
              (.065,.76,-.05,.38,.31),(.07,.85,-.08,.21,.16),(.11,.88,-.09,.09,.07)],
-             'BodyJoint',body,11,.12)
+             'BodyJoint',body,15,.12)
 # A pale scalloped collar of gel and two emphatic inset eyes read at 45 pixels.
 for x in [-.20,.20]:
     s=-1 if x<0 else 1
@@ -31,14 +31,16 @@ model.rings([(.08,.79,-.06,.25,.21),(.08,.865,-.06,.215,.175)],'Crest',('Atlas',
 for x,h in [(-.095,.992),(.081,1.095),(.23,1.008)]:
     model.rings([(x,.84,-.06,.075,.075),(x,.901,-.06,.08,.055),
                  (x+.015,h,-.065,.008,.008)],'Crest',('Atlas',4,2),4,.785)
-clips={}
-def squash(name,frames,heights,leans):
-    clips[name]=(frames,{('BodyJoint','scale'):[(1+(1-h)*.5,h,1+(1-h)*.5) for h in heights],
-                        ('Crest','rotation'):[quat(a,0,0) for a in leans]})
-squash('Idle',[0,29,60],[1,1.035,1],[0,4,0])
-squash('Walk',[0,7,14,21,28],[1,.955,1.035,.964,1],[0,6,-4,4,0])
-squash('Run',[0,4,9,14,18],[1,.924,1.055,.935,1],[0,9,-7,5,0])
-squash('Attack',[0,5,9,13,18],[1,.925,1.076,.967,1],[0,-16,15,4,0])
-squash('Hit',[0,3,6,9],[1,.93,1.026,1],[0,-16,6,0])
-squash('Death',[0,8,18,24,30],[1,1.035,.92,.914,.914],[0,-6,14,20,20])
-export('mob_slime','mobs',BUDGET,model,bones,clips,(.22,.79,.14))
+# Pressed bubbles, an amber seed and the forest reflection gathered across its upper lobe.
+from actor_forms_h import bulb,A,G,sweep
+from actor_motion_h import gels
+model.group='Body'
+for x,y,z,r in [(-.27,.70,.21,.087),(-.382,.57,.246,.047),(.288,.46,.345,.073),
+                  (.398,.30,.322,.047),(.055,.733,.26,.047),(-.345,.23,.365,.058)]:
+    bulb(model,(x,y,z),(r,r*.79,r*.40),'BodyJoint',A(3,2),8,3)
+for s in [-1,1]:
+    bulb(model,(s*.198,.52,.473),(.029,.036,.018),'BodyJoint',A(0,0),7,2)
+    sweep(model,[(s*.33,.382,.399,.019),(s*.375,.39,.375,.032),(s*.405,.411,.357,.016)],'BodyJoint',A(3,5),6)
+bulb(model,(.032,.272,.492),(.080,.068,.027),'BodyJoint',A(4,5),9,3)
+bulb(model,(.034,.279,.516),(.047,.044,.018),'BodyJoint',G(12),7,2)
+export('mob_slime','mobs',BUDGET,model,bones,gels(),(.22,.79,.14))

@@ -121,6 +121,8 @@ class Glb:
 
 def export(asset_id,folder,budget,sculpt,bones,clips,tint,sockets=None):
     groups=rigid_meshes(sculpt,bones)
+    from actor_lod_h import build_lod
+    groups["LOD1"]=build_lod(groups)
     glb=Glb()
     doc=glb.doc
     doc['nodes'].append({'name':asset_id,'children':[]})
@@ -160,22 +162,26 @@ def export(asset_id,folder,budget,sculpt,bones,clips,tint,sockets=None):
         for mat,(verts,indices,_) in parts.items():
             pos,uv,joint=zip(*verts)
             all_positions.extend(pos)
-            for v,j in zip(pos,joint):extent_by_joint[names[j]].add(v)
+            if group != "LOD1":
+                for v,j in zip(pos,joint):extent_by_joint[names[j]].add(v)
             # JOINTS_0 and normalized WEIGHTS_0 use four bytes each per vertex.
             attr={'POSITION':glb.accessor(pos,'VEC3','f',min=list(map(min,zip(*pos))),
                                           max=list(map(max,zip(*pos)))),
                   'TEXCOORD_0':glb.accessor(uv,'VEC2','f'),
                   'JOINTS_0':glb.accessor([(j,0,0,0) for j in joint],'VEC4','B'),
                   'WEIGHTS_0':glb.accessor([(255,0,0,0)]*len(pos),'VEC4','B',normalized=True)}
+            if group=='LOD1':
+                del attr['JOINTS_0'],attr['WEIGHTS_0']
             primitives.append({'attributes':attr,'material':materials.index(mat),
                                'indices':glb.accessor([(x,) for x in indices],'SCALAR','H')})
-            triangles+=len(indices)//3
+            if group!="LOD1":triangles+=len(indices)//3
         doc['nodes'][0]['children'].append(len(doc['nodes']))
         doc['nodes'].append({'name':group,'skin':0,'mesh':len(doc['meshes'])})
+        if group=='LOD1': del doc['nodes'][-1]['skin']
         doc['meshes'].append({'name':group,'primitives':primitives})
 
-    from motion_envelope_h import fit_clips
-    clips=fit_clips(bones,clips,extent_by_joint)
+    from actor_motion_h import grounded
+    clips=grounded(bones,clips,extent_by_joint)
     doc['animations']=[]
     for name,(frames,tracks,additional) in clips.items():
         times=[[f/30] for f in frames]

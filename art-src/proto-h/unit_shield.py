@@ -6,7 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from character_mesh_h import Sculpt,export
 from rig_humanoid_h import humanoid,gestures,SOCKETS
 
-BUDGET=1500
+BUDGET=4000
 m=Sculpt()
 steel=('Atlas',8,5)
 light=('Atlas',8,2)
@@ -71,4 +71,8 @@ m.rings([(-.287,1.365,0,.16,.161),(-.271,1.45,-.005,.171,.159),
          (-.25,1.51,-.005,.083,.095)],'UpperArm.R',brass,7)
 m.plaque([(-.07,1.775),(-.065,1.877),(-.168,1.972),(-.06,1.961),(.007,1.914),(.029,1.791)],
          .009,.097,'Head',('Atlas',5,7),.015)
-export('unit_shield','units',BUDGET,m,humanoid(),gestures(),(.19,.43,.63),SOCKETS)
+from actor_forms_h import armor_fittings
+from actor_motion_h import gestures_v2
+m.group='Body'
+armor_fittings(m)
+export('unit_shield','units',BUDGET,m,humanoid(),gestures_v2("unit_shield"),(.19,.43,.63),SOCKETS)

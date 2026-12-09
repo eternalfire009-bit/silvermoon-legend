@@ -6,7 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from character_mesh_h import Sculpt,export
 from rig_humanoid_h import humanoid,gestures,SOCKETS
 
-BUDGET=4000
+BUDGET=9000
 m=Sculpt()
 dark=('Atlas',8,15)
 armor=('Atlas',7,13)
@@ -99,8 +99,22 @@ for sign in [-1,1]:
              .110,.116,'Chest',gold,.035)
 gem(0,1.738,.164,.068,.098,'Head',gold)
 gem(0,1.744,.195,.038,.057,'Head',('Glow',11,9))
+from actor_forms_h import armor_fittings
+from actor_motion_h import gestures_v2
+m.group='Body'
+armor_fittings(m, royal=True)
+# Rank II adds two wing-shaped gold gorgets, rank III lengthens into a swept sunburst.
+from actor_forms_h import sweep,bulb,A,G
+for tier,count,length in [('Band2_Add',3,.14),('Band3_Add',4,.22)]:
+    m.group=tier
+    for sign,side in [(-1,'R'),(1,'L')]:
+        for j in range(count):
+            x=sign*(.22+j*.055); y=1.39-j*.022; z=-.077-j*.024
+            sweep(m,[(x,y,z,.063),(x+sign*.048,y+.107,z-.023,.065),
+                     (x+sign*(length+.018*j),y+.17+.021*j,z-.06,.013)],'UpperArm.'+side,A(4,4+j),8)
+        bulb(m,(sign*.225,1.435,-.048),(.084,.062,.071),'UpperArm.'+side,G(9),9,3)
 scale=1.90
 for parts in m.parts.values():
     for i,(v,faces,joint,color) in enumerate(parts):
         parts[i]=([(x*scale,y*scale,z*scale) for x,y,z in v],faces,joint,color)
-export('boss_mini_lord','bosses',BUDGET,m,humanoid(scale),gestures(lord=True),(.50,.20,.72),SOCKETS)
+export('boss_mini_lord','bosses',BUDGET,m,humanoid(scale),gestures_v2("boss_mini_lord"),(.50,.20,.72),SOCKETS)

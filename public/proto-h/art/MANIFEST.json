@@ -2,269 +2,25 @@
   "batch": "B1",
   "files": [
     {
-      "id": "bld_barracks_turn",
-      "path": "public/proto-h/art/_previews/bld_barracks_turn.png",
-      "bytes": 278706,
-      "sha256": "f4e9ea3e39e5241c6002fa9775205712de92e64a84a7a6df3cb716747574fb96"
+      "id": "actor_forms_h",
+      "path": "art-src/proto-h/actor_forms_h.py",
+      "bytes": 5554,
+      "sha256": "1e01b7a8155ce8202745867b2777c5a0e982f7e5f8b56e00fb36bb64302c4137",
+      "batch": "B1"
     },
     {
-      "id": "bld_ironmine_turn",
-      "path": "public/proto-h/art/_previews/bld_ironmine_turn.png",
-      "bytes": 227758,
-      "sha256": "db3b6bf589554daac3c18783662e363075af405165fe1a0b8bbd9117de97c9a8"
+      "id": "actor_lod_h",
+      "path": "art-src/proto-h/actor_lod_h.py",
+      "bytes": 2148,
+      "sha256": "5c5b87bcb56b1b6ff910c1ff397f3c4a811e30d9ae80f113ba315019d6faec54",
+      "batch": "B1"
     },
     {
-      "id": "bld_magic_turn",
-      "path": "public/proto-h/art/_previews/bld_magic_turn.png",
-      "bytes": 243915,
-      "sha256": "13ba9c0577aeae4454559515be73398773e026bff5a5dc8d2d20936ad159d8bf"
-    },
-    {
-      "id": "bld_main_turn",
-      "path": "public/proto-h/art/_previews/bld_main_turn.png",
-      "bytes": 441913,
-      "sha256": "4943bb72e6a11c69d19c0835ec4cdc2bed6591c20fa0122e2845f5fa424317a8"
-    },
-    {
-      "id": "boss_mini_lord_turn",
-      "path": "public/proto-h/art/_previews/boss_mini_lord_turn.png",
-      "bytes": 103371,
-      "sha256": "40e45bc69fb69c7db29b7ca2f9f26be32ccd13b85036df23fcac03069fefac1a"
-    },
-    {
-      "id": "mob_slime_turn",
-      "path": "public/proto-h/art/_previews/mob_slime_turn.png",
-      "bytes": 76125,
-      "sha256": "7ba0099c1a3a92b6bbeb10dfddf466f55931e47a30bddc8e13298db14cebc513"
-    },
-    {
-      "id": "unit_shield_turn",
-      "path": "public/proto-h/art/_previews/unit_shield_turn.png",
-      "bytes": 64430,
-      "sha256": "7b06e8b891414fca56364b6e8845840ba675067f7d49230b61eb53573bb02793"
-    },
-    {
-      "id": "ptr_bld_barracks",
-      "path": "public/proto-h/art/icons/portraits/ptr_bld_barracks.webp",
-      "bytes": 9012,
-      "sha256": "443f337c588ce63ececb7117aef4c4fbc906ba4dceea7d97d1d66bd2ea46261d"
-    },
-    {
-      "id": "ptr_bld_ironmine",
-      "path": "public/proto-h/art/icons/portraits/ptr_bld_ironmine.webp",
-      "bytes": 8160,
-      "sha256": "e9eb9e0f61b90d4ae9ff88b8d3b4219d4cff97527d713677fad2ce6d384db539"
-    },
-    {
-      "id": "ptr_bld_magic",
-      "path": "public/proto-h/art/icons/portraits/ptr_bld_magic.webp",
-      "bytes": 7660,
-      "sha256": "247488fc92558f101f42efb20ae85cd1a3251eeec05a1c76b93424a3755ac87b"
-    },
-    {
-      "id": "ptr_bld_main_t1",
-      "path": "public/proto-h/art/icons/portraits/ptr_bld_main_t1.webp",
-      "bytes": 9556,
-      "sha256": "e6b6c4ae4bf91f0e51fb313836cad10fc1e67f72e804e64412f01125103ecd46"
-    },
-    {
-      "id": "ptr_bld_main_t2",
-      "path": "public/proto-h/art/icons/portraits/ptr_bld_main_t2.webp",
-      "bytes": 10038,
-      "sha256": "22af808bf20a024557514636c0e3b37d504fdedc8a1cd8d64f20d36ac15b03bf"
-    },
-    {
-      "id": "ptr_bld_main_t3",
-      "path": "public/proto-h/art/icons/portraits/ptr_bld_main_t3.webp",
-      "bytes": 9738,
-      "sha256": "c24ffced2454a4e4f663a5b1539f9f1fb83b6fec811d50088dfc22aa4132fc64"
-    },
-    {
-      "id": "ptr_boss_mini_1",
-      "path": "public/proto-h/art/icons/portraits/ptr_boss_mini_1.webp",
-      "bytes": 8784,
-      "sha256": "734d9a26471a10475fcf83389a5b1ee6011630e5859a2a5d800f11585618a8dd"
-    },
-    {
-      "id": "ptr_mob_slime",
-      "path": "public/proto-h/art/icons/portraits/ptr_mob_slime.webp",
-      "bytes": 4664,
-      "sha256": "ce376a5ef67eb95eebda5c2b06c75609096a0da7a0be2c32cbf0bae3e18b7777"
-    },
-    {
-      "id": "ptr_unit_shield",
-      "path": "public/proto-h/art/icons/portraits/ptr_unit_shield.webp",
-      "bytes": 6434,
-      "sha256": "e8d22bf9eadebc2b794ddbffc3b613d436269a85082589415447412c70768632"
-    },
-    {
-      "id": "ic_res_crystal",
-      "path": "public/proto-h/art/icons/res/ic_res_crystal.webp",
-      "bytes": 4434,
-      "sha256": "76502dc19ea29c0e25511998cbd2284b29044fc3efb59041d0bfd764c06850be"
-    },
-    {
-      "id": "ic_res_iron",
-      "path": "public/proto-h/art/icons/res/ic_res_iron.webp",
-      "bytes": 4440,
-      "sha256": "638f89e2b4cbb3cad2b34f6868feec72ec14988d15bcd715ac61cbf2e6aefe3f"
-    },
-    {
-      "id": "ic_res_stone",
-      "path": "public/proto-h/art/icons/res/ic_res_stone.webp",
-      "bytes": 3690,
-      "sha256": "ce2f0f6fe6bcd1cebb602e7e09c0b338e4eca3015311de4114e2897ac5d26214"
-    },
-    {
-      "id": "ic_res_wood",
-      "path": "public/proto-h/art/icons/res/ic_res_wood.webp",
-      "bytes": 4842,
-      "sha256": "7fbfd9483b113e4e7086b5934b8888eb341f3dc19bd5a98255c32e5166976bb4"
-    },
-    {
-      "id": "boss_mini_lord",
-      "path": "public/proto-h/art/models/bosses/boss_mini_lord.glb",
-      "bytes": 66048,
-      "sha256": "39dffc7471713cd5a33c885119adc14ebb61fa4aeb9193c0947441cbd85c2183",
-      "triangles": 1718,
-      "clips": [
-        "Idle",
-        "Walk",
-        "Run",
-        "Attack",
-        "Slam",
-        "Hit",
-        "Death"
-      ],
-      "bones": 18
-    },
-    {
-      "id": "bld_barracks",
-      "path": "public/proto-h/art/models/buildings/bld_barracks.glb",
-      "bytes": 84204,
-      "sha256": "1db33079a2701c7681a6f465536800a3fbec5465c8a147590b7855ec44205c3f",
-      "triangles": 856,
-      "clips": [],
-      "bones": 0
-    },
-    {
-      "id": "bld_ironmine",
-      "path": "public/proto-h/art/models/buildings/bld_ironmine.glb",
-      "bytes": 82908,
-      "sha256": "751f45530976e866a4884dc9966f3dcdf168545ca576ea43137471af80f1bcb5",
-      "triangles": 822,
-      "clips": [],
-      "bones": 0
-    },
-    {
-      "id": "bld_magic",
-      "path": "public/proto-h/art/models/buildings/bld_magic.glb",
-      "bytes": 114236,
-      "sha256": "4c64d148c4bb1a68b5b333e86314c77609db130c6ed06f5f94e16660cbf507a7",
-      "triangles": 1268,
-      "clips": [],
-      "bones": 0
-    },
-    {
-      "id": "bld_main",
-      "path": "public/proto-h/art/models/buildings/bld_main.glb",
-      "bytes": 117568,
-      "sha256": "787b2e2d641d1ec414c9683d3074f24b04fb57dff403e9860f779bf1c4c81842",
-      "triangles": 1380,
-      "clips": [],
-      "bones": 0
-    },
-    {
-      "id": "mob_slime",
-      "path": "public/proto-h/art/models/mobs/mob_slime.glb",
-      "bytes": 18104,
-      "sha256": "f818f17fdf0b5cbe1c03e82332a8fc16699c65d91e2bce9f2eb2be31402f04e3",
-      "triangles": 356,
-      "clips": [
-        "Idle",
-        "Walk",
-        "Run",
-        "Attack",
-        "Hit",
-        "Death"
-      ],
-      "bones": 3
-    },
-    {
-      "id": "unit_shield",
-      "path": "public/proto-h/art/models/units/unit_shield.glb",
-      "bytes": 46428,
-      "sha256": "c68660c202655b74498283079f26bed5469c31f377e1ad5a467322a917979bfa",
-      "triangles": 1046,
-      "clips": [
-        "Idle",
-        "Walk",
-        "Run",
-        "Attack",
-        "Hit",
-        "Death"
-      ],
-      "bones": 18
-    },
-    {
-      "id": "palette_h",
-      "path": "public/proto-h/art/palette/palette_h.json",
-      "bytes": 37649,
-      "sha256": "25f14bcc212588ce9d60686773803cfff826ac8fa52fbee5e80543df779775e1"
-    },
-    {
-      "id": "palette_h",
-      "path": "public/proto-h/art/palette/palette_h.png",
-      "bytes": 2177,
-      "sha256": "b91a5ca3411c49e1673338eb7d96dde484ecb2f874f21050f834aba022b8e1d6"
-    },
-    {
-      "id": "tile_r6_1",
-      "path": "public/proto-h/art/terrain/tile_r6_1.webp",
-      "bytes": 11874,
-      "sha256": "f631ba1c3c1a6649de825e5be439f2a19d57e01042a1e84a8c5576fbceea3e8e"
-    },
-    {
-      "id": "tile_r6_2",
-      "path": "public/proto-h/art/terrain/tile_r6_2.webp",
-      "bytes": 11454,
-      "sha256": "80d388cb0c7d413e2d58c6a975342984a5d73f3fd276272f5ec3704e8fb285fe"
-    },
-    {
-      "id": "tile_r6_3",
-      "path": "public/proto-h/art/terrain/tile_r6_3.webp",
-      "bytes": 11666,
-      "sha256": "94143ccfd6c9a0c044b09bcc3755f18cf7e90e9dcb11fba91cb8b585104360c0"
-    },
-    {
-      "id": "tile_r6_4",
-      "path": "public/proto-h/art/terrain/tile_r6_4.webp",
-      "bytes": 11970,
-      "sha256": "86ef9aac32b841c1a622ff1be6ea07ee69cd5d22df80dac3528296c9fb4ea5c8"
-    },
-    {
-      "id": "tile_r7_1",
-      "path": "public/proto-h/art/terrain/tile_r7_1.webp",
-      "bytes": 14104,
-      "sha256": "4a09eb517eb9a9cce99017e02ff713ec5b8edb4744409482f072014d11745257"
-    },
-    {
-      "id": "tile_r7_2",
-      "path": "public/proto-h/art/terrain/tile_r7_2.webp",
-      "bytes": 13860,
-      "sha256": "0097e1fa9638215a66ecc02dc931c2185b3850a33de764bd08bfc30917229bba"
-    },
-    {
-      "id": "tile_r7_3",
-      "path": "public/proto-h/art/terrain/tile_r7_3.webp",
-      "bytes": 14252,
-      "sha256": "df67b63e983edaae87768c5b06702a4515521ad420c75e247be2f0745e6e7c5c"
-    },
-    {
-      "id": "tile_r7_4",
-      "path": "public/proto-h/art/terrain/tile_r7_4.webp",
-      "bytes": 13858,
-      "sha256": "6241304352473112e20a9a9605ff36aea81f36cdbb9a07d7ff72c607fd26d0a4"
+      "id": "actor_motion_h",
+      "path": "art-src/proto-h/actor_motion_h.py",
+      "bytes": 7098,
+      "sha256": "ced90df89767e72383b1b7d0afba758f0d350ebd897412a008a3e3662a2cd1ea",
+      "batch": "B1"
     },
     {
       "id": "bld_barracks",
@@ -293,14 +49,16 @@
     {
       "id": "boss_mini_lord",
       "path": "art-src/proto-h/boss_mini_lord.py",
-      "bytes": 5799,
-      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
+      "bytes": 6533,
+      "sha256": "7eea20d5407251c00984ba5bc8797e40653d9300f95b9b8374f9e1ef7cb4b34c",
+      "batch": "B1"
     },
     {
       "id": "character_mesh_h",
       "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9089,
-      "sha256": "4cb202da9d5cba24fa8cdbef8d08d35dce35270213feec509813c4c48318b9a8"
+      "bytes": 9352,
+      "sha256": "fa410b4dca887662ad3f683ceae51625168d87a180777c5d11aea0c5790229a7",
+      "batch": "B1"
     },
     {
       "id": "finish_pilot",
@@ -315,10 +73,67 @@
       "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
     },
     {
+      "id": "ic_res_crystal",
+      "path": "art-src/proto-h/ic_res_crystal.py",
+      "bytes": 159,
+      "sha256": "eaab1422703e9855e82412587b2c0e6d36c71fe6f646762dac60a30666730e38",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_iron",
+      "path": "art-src/proto-h/ic_res_iron.py",
+      "bytes": 153,
+      "sha256": "c3681f3c274931ddb0621f0478cb022c7440f5830b661f5c606affb99b52dd65",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_stone",
+      "path": "art-src/proto-h/ic_res_stone.py",
+      "bytes": 155,
+      "sha256": "aa6e0eab9f2f3940ab2e05c82cbef562fed2bcfe02340c0acccbb7a7adca5e42",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_wood",
+      "path": "art-src/proto-h/ic_res_wood.py",
+      "bytes": 153,
+      "sha256": "675ab9b6a4d3a9d06c3bbb6f3ec5173c8d92d360007366fda210ac6b9d89f988",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_crystal",
+      "path": "art-src/proto-h/illustrations/ic_res_crystal.png",
+      "bytes": 56787,
+      "sha256": "fbc49ca3733efc077f0d5502aa26b842321e97c626772e0b69cf45515725aeb7",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_iron",
+      "path": "art-src/proto-h/illustrations/ic_res_iron.png",
+      "bytes": 81265,
+      "sha256": "2534d37bb8546a73a9dc22bcd793eae3d1f3b8a08e9a3944cca47b153a5c6621",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_stone",
+      "path": "art-src/proto-h/illustrations/ic_res_stone.png",
+      "bytes": 73162,
+      "sha256": "bb02d485f53501de7b9ba80cb5468c98dcc4042f2e11254df9f73b984f1db98c",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_wood",
+      "path": "art-src/proto-h/illustrations/ic_res_wood.png",
+      "bytes": 89346,
+      "sha256": "acb8d588db7d37bb65ba97dec63f6d2ef5a4167cf7bc703399bbaa3af951bb79",
+      "batch": "B1"
+    },
+    {
       "id": "mob_slime",
       "path": "art-src/proto-h/mob_slime.py",
-      "bytes": 2372,
-      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
+      "bytes": 2541,
+      "sha256": "f061c546ca476db7dad50a8bea1659ff0eff31fefdf94c478c8443f9e4fbdd1b",
+      "batch": "B1"
     },
     {
       "id": "motion_envelope_h",
@@ -333,6 +148,69 @@
       "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
     },
     {
+      "id": "plate_h_v2",
+      "path": "art-src/proto-h/plate_h_v2.py",
+      "bytes": 2437,
+      "sha256": "8c23989e73d0721f03cda902543db80e9e6f16c5ee6a9a9cf88be49e733d4bf9",
+      "batch": "B1"
+    },
+    {
+      "id": "portrait_blender_h",
+      "path": "art-src/proto-h/portrait_blender_h.py",
+      "bytes": 4189,
+      "sha256": "cdb34deb3a835f93f7e57f81db2d803d4912a5677273ce8594a9ce799c9c6da6",
+      "batch": "B1"
+    },
+    {
+      "id": "portrait_item_h",
+      "path": "art-src/proto-h/portrait_item_h.py",
+      "bytes": 2183,
+      "sha256": "3878f9b5f21aadadbdc0675d3063b116caeb8aecd930eb4c37d831a492546224",
+      "batch": "B1"
+    },
+    {
+      "id": "proof_h",
+      "path": "art-src/proto-h/proof_h.py",
+      "bytes": 11699,
+      "sha256": "be7cb834c6b49e9dfcf092faf57d4830bc0523a678bbfe192e3f16ec8cb1bb77",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_magic",
+      "path": "art-src/proto-h/ptr_bld_magic.py",
+      "bytes": 147,
+      "sha256": "8976a3954c195d60336e92b1233d57b51e5363d4a559a38c0ed47aa5b3a1f303",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_boss_mini_1",
+      "path": "art-src/proto-h/ptr_boss_mini_1.py",
+      "bytes": 151,
+      "sha256": "f7106c7a9b0bd86fb31e6d083d4970980804344ce7ea65925d8e6fcf95c443d5",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_mob_slime",
+      "path": "art-src/proto-h/ptr_mob_slime.py",
+      "bytes": 147,
+      "sha256": "1c744e6b994ff4fd87f0d709066eb6d64c0e1d357e536e694ed7ef6554573d29",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_unit_shield",
+      "path": "art-src/proto-h/ptr_unit_shield.py",
+      "bytes": 151,
+      "sha256": "81f5101aeaea1a75e0d3724ea7cdaa6e6913fe6d950d89d431efe9f513f2f103",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_unit_shield_p",
+      "path": "art-src/proto-h/ptr_unit_shield_p.py",
+      "bytes": 155,
+      "sha256": "d5a2d10d4e8d36b7e2fa0cbaa3a0deaff28b9a84a35f76e4b0c854b2728ff9d4",
+      "batch": "B1"
+    },
+    {
       "id": "render_pilot",
       "path": "art-src/proto-h/render_pilot.py",
       "bytes": 7004,
@@ -342,19 +220,562 @@
       "id": "rig_humanoid_h",
       "path": "art-src/proto-h/rig_humanoid_h.py",
       "bytes": 6288,
-      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca"
+      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca",
+      "batch": "B1"
     },
     {
       "id": "unit_shield",
       "path": "art-src/proto-h/unit_shield.py",
-      "bytes": 4193,
-      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
+      "bytes": 4322,
+      "sha256": "e167a3c5bd86653aa17ac6a8c950de18d42f76fbf39f68c49a9448efee014453",
+      "batch": "B1"
     },
     {
       "id": "batch-1",
       "path": "docs/proto-h-art/previews/batch-1.png",
-      "bytes": 561542,
-      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
+      "bytes": 430426,
+      "sha256": "455d24e5e869956913cd9d26c4fc52630ce599a2067c64f0f17cb828d736b0ac",
+      "batch": "B1"
+    },
+    {
+      "id": "before-after",
+      "path": "docs/proto-h-art/previews/batch-1/before-after.png",
+      "bytes": 326670,
+      "sha256": "1ab4c8335116a45ec867afdc3ace2d50d7f7bcf497f1efa4c5f09037fae3910a",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_barracks_tiers",
+      "path": "docs/proto-h-art/previews/batch-1/bld_barracks_tiers.png",
+      "bytes": 45259,
+      "sha256": "6180c2f4e0d98d2c869decfbfff3364cde3e5dfc61d10c96b5d5729ba2aeba5f",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_ironmine_tiers",
+      "path": "docs/proto-h-art/previews/batch-1/bld_ironmine_tiers.png",
+      "bytes": 36713,
+      "sha256": "e8af86a86f55e43481448c465ebb3feb70642ba845f816306821f336433db218",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_magic_tiers",
+      "path": "docs/proto-h-art/previews/batch-1/bld_magic_tiers.png",
+      "bytes": 37973,
+      "sha256": "74c728d64e0d997e2c4726dd9fe5b9a468aba62b0c3118c20621a6559258315a",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_main_tiers",
+      "path": "docs/proto-h-art/previews/batch-1/bld_main_tiers.png",
+      "bytes": 41985,
+      "sha256": "b7aedbfce3eed370b76130a512a8c5a328c8e29181c03ee46fab218671d748ea",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_attack",
+      "path": "docs/proto-h-art/previews/batch-1/boss_mini_lord_attack.png",
+      "bytes": 88416,
+      "sha256": "67963585b8a0d05ba797d82430671331badd1564a6180de6310d8f66a9b29d23",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_death",
+      "path": "docs/proto-h-art/previews/batch-1/boss_mini_lord_death.png",
+      "bytes": 81094,
+      "sha256": "a88e1e0cb2f45c911c454014307aa7de4e9f8c8d4f8c7ae395f0d284b17ddea2",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_poses",
+      "path": "docs/proto-h-art/previews/batch-1/boss_mini_lord_poses.png",
+      "bytes": 58923,
+      "sha256": "ef85012a162009abc1944e05d76d687a099c6e74673a8488f3755e88462daee0",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_run",
+      "path": "docs/proto-h-art/previews/batch-1/boss_mini_lord_run.png",
+      "bytes": 83871,
+      "sha256": "1a735e9b82fa563e4407e7416ab770f5e2e6ed0ec345b1b46e42b5abfa14cae7",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_walk",
+      "path": "docs/proto-h-art/previews/batch-1/boss_mini_lord_walk.png",
+      "bytes": 84868,
+      "sha256": "a5c32e8b8755284570c0c4db5afcbbc1952cc4b01d95210a3d3809e565acfe86",
+      "batch": "B1"
+    },
+    {
+      "id": "icons-32-64-128",
+      "path": "docs/proto-h-art/previews/batch-1/icons-32-64-128.png",
+      "bytes": 123518,
+      "sha256": "2be39c317d4040a33840bb709712558ab3a6cb6393fe7aad0adf3cc9b2963c04",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_attack",
+      "path": "docs/proto-h-art/previews/batch-1/mob_slime_attack.png",
+      "bytes": 56609,
+      "sha256": "5d726f9290d21f1025684015b6741d6cf10a2a34f94f9f33629904d0c90e615c",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_death",
+      "path": "docs/proto-h-art/previews/batch-1/mob_slime_death.png",
+      "bytes": 37062,
+      "sha256": "a960a8f13cc8cf50d77ca88bb18d0d8363647cc18a7425114be7dc47991553a4",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_poses",
+      "path": "docs/proto-h-art/previews/batch-1/mob_slime_poses.png",
+      "bytes": 22939,
+      "sha256": "5a13d26abab4e645dd60e6b5a6ec6e53f6ea029423f6c058047fb1093de603b6",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_run",
+      "path": "docs/proto-h-art/previews/batch-1/mob_slime_run.png",
+      "bytes": 65071,
+      "sha256": "fdebfdbe76c3ae551c5699e3c17df81691644741a00623f1a63967378eee55ac",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_walk",
+      "path": "docs/proto-h-art/previews/batch-1/mob_slime_walk.png",
+      "bytes": 65941,
+      "sha256": "100b65baf32a7f6dd79e346e350831f050663db5df5b1fff94d65d51084c0be5",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_attack",
+      "path": "docs/proto-h-art/previews/batch-1/unit_shield_attack.png",
+      "bytes": 82509,
+      "sha256": "17893a2dac3c65dace3b7651a9eba8872770a26e12e1699990649da9a9bb16f7",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_death",
+      "path": "docs/proto-h-art/previews/batch-1/unit_shield_death.png",
+      "bytes": 76050,
+      "sha256": "6b135b63d889606e1d41209a1466bb50dfd9ab89f6924a076726ace82d29aa5c",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_poses",
+      "path": "docs/proto-h-art/previews/batch-1/unit_shield_poses.png",
+      "bytes": 53220,
+      "sha256": "afdcf558264b9e59d08acc804f03f8d7f96463fce0380aa34bf2ec27690c39f8",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_run",
+      "path": "docs/proto-h-art/previews/batch-1/unit_shield_run.png",
+      "bytes": 78579,
+      "sha256": "c97b9429d0e119fb4c0fefb899c71603df6343d76303d4fed9a34c5ddc18a9ea",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_walk",
+      "path": "docs/proto-h-art/previews/batch-1/unit_shield_walk.png",
+      "bytes": 79560,
+      "sha256": "79bd63ba7a257f5e330f481208a39de881a05a327760d437b817ab440d9d2242",
+      "batch": "B1"
+    },
+    {
+      "id": "validation",
+      "path": "docs/proto-h-art/previews/batch-1/validation.json",
+      "bytes": 19494,
+      "sha256": "de48a1ff795d9d7b56d13d1ec2c6de9ddaf008863f4284c28410e37df0634cd4",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_barracks_game",
+      "path": "public/proto-h/art/_previews/bld_barracks_game.png",
+      "bytes": 35315,
+      "sha256": "d9741255c5c9d9a997606f52f2e9dff2fed73a938279dd2e6c85bd5532ac2356",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_barracks_turn",
+      "path": "public/proto-h/art/_previews/bld_barracks_turn.png",
+      "bytes": 81244,
+      "sha256": "a79eb12eae786f33a2370497fb3240733dd15e5b17210ba23696bdb9937fbc95",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_ironmine_game",
+      "path": "public/proto-h/art/_previews/bld_ironmine_game.png",
+      "bytes": 19434,
+      "sha256": "a361e162786c64ddc99397430fa742ab73481c508ab8081577afdb3ec9ef77b0",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_ironmine_turn",
+      "path": "public/proto-h/art/_previews/bld_ironmine_turn.png",
+      "bytes": 69658,
+      "sha256": "ee549008f59fb03ee7e632859dfc7e4732c144e87b58b8f66a6a665e5fe9f577",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_magic_game",
+      "path": "public/proto-h/art/_previews/bld_magic_game.png",
+      "bytes": 43715,
+      "sha256": "7b25ed5e157641b475afc1871842efbd0621421fa47c92063618d586608948eb",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_magic_turn",
+      "path": "public/proto-h/art/_previews/bld_magic_turn.png",
+      "bytes": 66321,
+      "sha256": "689cb338e5e93a8a4a5c165638c76c6477da9ac7a2e3098ccf8990de7f77238e",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_main_game",
+      "path": "public/proto-h/art/_previews/bld_main_game.png",
+      "bytes": 45899,
+      "sha256": "c9a8eee954bb1b39553754553766a5f9e0014d4818f8c86457b4a4c890b8459c",
+      "batch": "B1"
+    },
+    {
+      "id": "bld_main_turn",
+      "path": "public/proto-h/art/_previews/bld_main_turn.png",
+      "bytes": 69310,
+      "sha256": "b6d00623d5c6d9cfb86bed7985c76cb7e526257d325871f93fefa3d95f66a260",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_game",
+      "path": "public/proto-h/art/_previews/boss_mini_lord_game.png",
+      "bytes": 29669,
+      "sha256": "168f3bd5c764e723b97d7bad1424a4c4189759bd0928c441487fc24456e9497e",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord_turn",
+      "path": "public/proto-h/art/_previews/boss_mini_lord_turn.png",
+      "bytes": 83520,
+      "sha256": "b2b5da8e1960b8b12bad95af695789ecfd35f8c8b0d7b80b7e02739e85889b02",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_game",
+      "path": "public/proto-h/art/_previews/mob_slime_game.png",
+      "bytes": 7667,
+      "sha256": "9dae7b066244483c4f10e7f10b7bb2cfc07587e312d4c66bdea0ce81461a19c0",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime_turn",
+      "path": "public/proto-h/art/_previews/mob_slime_turn.png",
+      "bytes": 68614,
+      "sha256": "772e4969527d2be8e762d2175b0168a2572da9e4335e69c2d85bf940d9633ba9",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_game",
+      "path": "public/proto-h/art/_previews/unit_shield_game.png",
+      "bytes": 10870,
+      "sha256": "a0c37111690857dfe1ee5024b9b2e4f5c5bb64ba431370f482c2cdf076ec833e",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield_turn",
+      "path": "public/proto-h/art/_previews/unit_shield_turn.png",
+      "bytes": 74919,
+      "sha256": "d7b9d4a1b0202f615dba70ca3f26d03f8b39042ed2d40f3d395dab504cfa222d",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_barracks",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_barracks.webp",
+      "bytes": 9012,
+      "sha256": "443f337c588ce63ececb7117aef4c4fbc906ba4dceea7d97d1d66bd2ea46261d",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_ironmine",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_ironmine.webp",
+      "bytes": 8160,
+      "sha256": "e9eb9e0f61b90d4ae9ff88b8d3b4219d4cff97527d713677fad2ce6d384db539",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_magic",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_magic.webp",
+      "bytes": 8444,
+      "sha256": "4e0330ad9459d200c8ba39bf3fedf1186b3885bf1ed4ad875d34eb916c012846",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_main_t1",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_main_t1.webp",
+      "bytes": 9556,
+      "sha256": "e6b6c4ae4bf91f0e51fb313836cad10fc1e67f72e804e64412f01125103ecd46",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_main_t2",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_main_t2.webp",
+      "bytes": 10038,
+      "sha256": "22af808bf20a024557514636c0e3b37d504fdedc8a1cd8d64f20d36ac15b03bf",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_bld_main_t3",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_main_t3.webp",
+      "bytes": 9738,
+      "sha256": "c24ffced2454a4e4f663a5b1539f9f1fb83b6fec811d50088dfc22aa4132fc64",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_boss_mini_1",
+      "path": "public/proto-h/art/icons/portraits/ptr_boss_mini_1.webp",
+      "bytes": 13558,
+      "sha256": "88d8e17aeb314f9cd31baeec3fa6d3e817af9f01da44384383c31786bdb86ecd",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_mob_slime",
+      "path": "public/proto-h/art/icons/portraits/ptr_mob_slime.webp",
+      "bytes": 9048,
+      "sha256": "be2973f5cb2901642b7602b94cc4466f7451818374a047b15321fd5515f53094",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_unit_shield",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_shield.webp",
+      "bytes": 12684,
+      "sha256": "0c068804b7205146c560a36d4d67b31211e1dbbd7512a27756e82f1e3a1db574",
+      "batch": "B1"
+    },
+    {
+      "id": "ptr_unit_shield_p",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_shield_p.webp",
+      "bytes": 12618,
+      "sha256": "838a69d8aef30cb0d9eab6d67c38b056e251e724d61d66d1559d97268aac66e6",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_crystal",
+      "path": "public/proto-h/art/icons/res/ic_res_crystal.webp",
+      "bytes": 4394,
+      "sha256": "dd9aa8e21f54c31b7d6a5fdc0bd505c57c59fc01f771ae9a85c43104cda010e6",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_crystal_256",
+      "path": "public/proto-h/art/icons/res/ic_res_crystal_256.webp",
+      "bytes": 10676,
+      "sha256": "f500e4902ae52827dcc98499ffa9a489689a4ed4e43acfbfb31d15100410f2a7",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_iron",
+      "path": "public/proto-h/art/icons/res/ic_res_iron.webp",
+      "bytes": 4716,
+      "sha256": "19a16fbd78525f5f7b41e25476ca10a1de5b9d7ffad7f5737de404aef580b95f",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_iron_256",
+      "path": "public/proto-h/art/icons/res/ic_res_iron_256.webp",
+      "bytes": 11682,
+      "sha256": "01de4f49dfe339c13de9e5b8292292f26e79e7029ee73d4ee09457493de9e90c",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_stone",
+      "path": "public/proto-h/art/icons/res/ic_res_stone.webp",
+      "bytes": 4288,
+      "sha256": "4402e22dceb6ba9a3c895ca7f8ebe626485e74e5ab42c716b55773ddabf1a36f",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_stone_256",
+      "path": "public/proto-h/art/icons/res/ic_res_stone_256.webp",
+      "bytes": 10318,
+      "sha256": "416951dac3243fe711ec6eebce322960dc4d86de100332cdd2c50c00d5c85dcf",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_wood",
+      "path": "public/proto-h/art/icons/res/ic_res_wood.webp",
+      "bytes": 5302,
+      "sha256": "e43cbc67d09e81cc8a1df48f6f04e5a735949ac22688d3bc599060e44bf1c6cd",
+      "batch": "B1"
+    },
+    {
+      "id": "ic_res_wood_256",
+      "path": "public/proto-h/art/icons/res/ic_res_wood_256.webp",
+      "bytes": 14040,
+      "sha256": "a2b4b6139890771570769519cfb09824c39da8b41134279f8d3e8669eab6f0d2",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord",
+      "path": "public/proto-h/art/models/bosses/boss_mini_lord.glb",
+      "bytes": 164364,
+      "sha256": "d3d0a0e7279d170ad4df50fae3f4a0e5784653da3686f64a6d5a82608af4d662",
+      "batch": "B1",
+      "triangles": 4978,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Slam"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "bld_barracks",
+      "path": "public/proto-h/art/models/buildings/bld_barracks.glb",
+      "bytes": 84204,
+      "sha256": "1db33079a2701c7681a6f465536800a3fbec5465c8a147590b7855ec44205c3f",
+      "batch": "B1",
+      "triangles": 856,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "bld_ironmine",
+      "path": "public/proto-h/art/models/buildings/bld_ironmine.glb",
+      "bytes": 82908,
+      "sha256": "751f45530976e866a4884dc9966f3dcdf168545ca576ea43137471af80f1bcb5",
+      "batch": "B1",
+      "triangles": 822,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "bld_magic",
+      "path": "public/proto-h/art/models/buildings/bld_magic.glb",
+      "bytes": 114236,
+      "sha256": "4c64d148c4bb1a68b5b333e86314c77609db130c6ed06f5f94e16660cbf507a7",
+      "batch": "B1",
+      "triangles": 1268,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "bld_main",
+      "path": "public/proto-h/art/models/buildings/bld_main.glb",
+      "bytes": 117568,
+      "sha256": "787b2e2d641d1ec414c9683d3074f24b04fb57dff403e9860f779bf1c4c81842",
+      "batch": "B1",
+      "triangles": 1380,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "mob_slime",
+      "path": "public/proto-h/art/models/mobs/mob_slime.glb",
+      "bytes": 44268,
+      "sha256": "ea9a23e383c8cf00e81fe23767d5f1c1cbe22136ac8589b051a4cf7c40d63b4b",
+      "batch": "B1",
+      "triangles": 1018,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ],
+      "bones": 3
+    },
+    {
+      "id": "unit_shield",
+      "path": "public/proto-h/art/models/units/unit_shield.glb",
+      "bytes": 97484,
+      "sha256": "e28c85861a778bb1fc0edead151595ad1b80879f4459183bfa48c5c3f33242fa",
+      "batch": "B1",
+      "triangles": 2514,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ],
+      "bones": 18
+    },
+    {
+      "id": "palette_h",
+      "path": "public/proto-h/art/palette/palette_h.json",
+      "bytes": 37649,
+      "sha256": "25f14bcc212588ce9d60686773803cfff826ac8fa52fbee5e80543df779775e1",
+      "batch": "B1"
+    },
+    {
+      "id": "palette_h",
+      "path": "public/proto-h/art/palette/palette_h.png",
+      "bytes": 2177,
+      "sha256": "b91a5ca3411c49e1673338eb7d96dde484ecb2f874f21050f834aba022b8e1d6",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r6_1",
+      "path": "public/proto-h/art/terrain/tile_r6_1.webp",
+      "bytes": 11874,
+      "sha256": "f631ba1c3c1a6649de825e5be439f2a19d57e01042a1e84a8c5576fbceea3e8e",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r6_2",
+      "path": "public/proto-h/art/terrain/tile_r6_2.webp",
+      "bytes": 11454,
+      "sha256": "80d388cb0c7d413e2d58c6a975342984a5d73f3fd276272f5ec3704e8fb285fe",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r6_3",
+      "path": "public/proto-h/art/terrain/tile_r6_3.webp",
+      "bytes": 11666,
+      "sha256": "94143ccfd6c9a0c044b09bcc3755f18cf7e90e9dcb11fba91cb8b585104360c0",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r6_4",
+      "path": "public/proto-h/art/terrain/tile_r6_4.webp",
+      "bytes": 11970,
+      "sha256": "86ef9aac32b841c1a622ff1be6ea07ee69cd5d22df80dac3528296c9fb4ea5c8",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r7_1",
+      "path": "public/proto-h/art/terrain/tile_r7_1.webp",
+      "bytes": 14104,
+      "sha256": "4a09eb517eb9a9cce99017e02ff713ec5b8edb4744409482f072014d11745257",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r7_2",
+      "path": "public/proto-h/art/terrain/tile_r7_2.webp",
+      "bytes": 13860,
+      "sha256": "0097e1fa9638215a66ecc02dc931c2185b3850a33de764bd08bfc30917229bba",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r7_3",
+      "path": "public/proto-h/art/terrain/tile_r7_3.webp",
+      "bytes": 14252,
+      "sha256": "df67b63e983edaae87768c5b06702a4515521ad420c75e247be2f0745e6e7c5c",
+      "batch": "B1"
+    },
+    {
+      "id": "tile_r7_4",
+      "path": "public/proto-h/art/terrain/tile_r7_4.webp",
+      "bytes": 13858,
+      "sha256": "6241304352473112e20a9a9605ff36aea81f36cdbb9a07d7ff72c607fd26d0a4",
+      "batch": "B1"
     }
   ]
 }
