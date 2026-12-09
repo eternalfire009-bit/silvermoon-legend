@@ -1,6 +1,2098 @@
 {
-  "batch": "B1",
+  "batch": "B5",
   "files": [
+    {
+      "id": "bld_barracks",
+      "path": "art-src/proto-h/bld_barracks.py",
+      "bytes": 2604,
+      "sha256": "0ae316237d9a9da1596b8a9eecc1ad758e0c57be76882230a42f3c0b2d8d2a96"
+    },
+    {
+      "id": "bld_ironmine",
+      "path": "art-src/proto-h/bld_ironmine.py",
+      "bytes": 2732,
+      "sha256": "a67d9ff53f1d8b280fa648bd0a4bfdba70df1fb9c54937fb4b0be12c5718da7a"
+    },
+    {
+      "id": "bld_magic",
+      "path": "art-src/proto-h/bld_magic.py",
+      "bytes": 2440,
+      "sha256": "ba38ec6a9180332135838dba84f070847c67f846c9bf1b537fc8fd9fc76405f2"
+    },
+    {
+      "id": "bld_main",
+      "path": "art-src/proto-h/bld_main.py",
+      "bytes": 2358,
+      "sha256": "798173fd505b64d71356b8ada7637cc1ba9de4bccdf7d62112e32f380a9fa679"
+    },
+    {
+      "id": "boss_mini_lord",
+      "path": "art-src/proto-h/boss_mini_lord.py",
+      "bytes": 5799,
+      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
+    },
+    {
+      "id": "character_mesh_h",
+      "path": "art-src/proto-h/character_mesh_h.py",
+      "bytes": 9089,
+      "sha256": "4cb202da9d5cba24fa8cdbef8d08d35dce35270213feec509813c4c48318b9a8"
+    },
+    {
+      "id": "finish_pilot",
+      "path": "art-src/proto-h/finish_pilot.py",
+      "bytes": 7634,
+      "sha256": "80f1310407618beb7614ac919d460ca05286f1e523573152ab0b1b79f591f781"
+    },
+    {
+      "id": "h_architecture",
+      "path": "art-src/proto-h/h_architecture.py",
+      "bytes": 8071,
+      "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
+    },
+    {
+      "id": "heraldry_h",
+      "path": "art-src/proto-h/heraldry_h.py",
+      "bytes": 11304,
+      "sha256": "769e6c1d2f6491572b331c4bc6cd50c518a9c8fe5a87f06e0e63f427bac01553",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_aspd",
+      "path": "art-src/proto-h/ic_buff_aspd.py",
+      "bytes": 145,
+      "sha256": "2f60100d41d038776cf9a8e0260bd74547f9bdffdc730a68e691b8d6d6eb640d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_def",
+      "path": "art-src/proto-h/ic_buff_def.py",
+      "bytes": 143,
+      "sha256": "c91d78da613a67d9ee2fa7a678182876eacfa95ef73b671bac292e4ef53d8844",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_dmg",
+      "path": "art-src/proto-h/ic_buff_dmg.py",
+      "bytes": 143,
+      "sha256": "3d19b1f097081a7c59e01cabad7854113c1b2fc0646ca5f070b4f3454da67852",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_evade",
+      "path": "art-src/proto-h/ic_buff_evade.py",
+      "bytes": 147,
+      "sha256": "b1658d01ec39ae7ffe0b0d97d3f355ea1896604929f58b57e0df605c82fd2bee",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_eye",
+      "path": "art-src/proto-h/ic_buff_eye.py",
+      "bytes": 143,
+      "sha256": "1eb92b17ae3f8703dba468aed683c7a96a3676ea4245621efd09606e43910c6b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_hp",
+      "path": "art-src/proto-h/ic_buff_hp.py",
+      "bytes": 141,
+      "sha256": "655f9d6ea60c316da07b889c39b34b77830ac046cc469a94ae84a5df4bbe9ac1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_astaff",
+      "path": "art-src/proto-h/ic_eq_astaff.py",
+      "bytes": 145,
+      "sha256": "6ba3bd56cd9f1906a9aee76aac5caee8d95d282bccfce6e518d6a2dfddbe41db",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bneck",
+      "path": "art-src/proto-h/ic_eq_bneck.py",
+      "bytes": 143,
+      "sha256": "2408cc98861795235a34c1f04a2bb46973a5ff674a9fff1a6fd8e501cf1b1818",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bring",
+      "path": "art-src/proto-h/ic_eq_bring.py",
+      "bytes": 143,
+      "sha256": "ef60b1ac21e28dcd62045bffd53db55702de79fd51dd4482e1a1a2a6de7ff882",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_broad",
+      "path": "art-src/proto-h/ic_eq_broad.py",
+      "bytes": 143,
+      "sha256": "fcb5e7e1e26c6aab1f35e87a0c96558f0b9d839682b9ba3aceac6b40af8b45af",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cap",
+      "path": "art-src/proto-h/ic_eq_cap.py",
+      "bytes": 139,
+      "sha256": "4857443ce2db14e2a9f272e04e7b6bba24d1ccf9738ccb9282206af6877ca382",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cbow",
+      "path": "art-src/proto-h/ic_eq_cbow.py",
+      "bytes": 141,
+      "sha256": "4e1e302a8fefd2cd092ac671ae70efcbb200634b703547ba5ca699ad884906a6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_chain",
+      "path": "art-src/proto-h/ic_eq_chain.py",
+      "bytes": 143,
+      "sha256": "683c312404b24d51e9f7ca02aaee48eb04865345845961c07e98d11dff558242",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cloth",
+      "path": "art-src/proto-h/ic_eq_cloth.py",
+      "bytes": 143,
+      "sha256": "5d7409579d2f97ae3caeb3b263a37ea58f9a9840524311a9f886a03c9a718465",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cpants",
+      "path": "art-src/proto-h/ic_eq_cpants.py",
+      "bytes": 145,
+      "sha256": "8df4acb341c3ab966904378b237131966039c78cc7652ec99507104ffabeb98c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cstaff",
+      "path": "art-src/proto-h/ic_eq_cstaff.py",
+      "bytes": 145,
+      "sha256": "99936f74b9680f36d6e575fefb5a2ddfbc38e3321f1fd9ef87c782a78cc6392e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dagger",
+      "path": "art-src/proto-h/ic_eq_dagger.py",
+      "bytes": 145,
+      "sha256": "4483a15108658b94da37beaa8d5159b8a418c20b21a718484c6e826da828c7b9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dneck",
+      "path": "art-src/proto-h/ic_eq_dneck.py",
+      "bytes": 143,
+      "sha256": "08890be4ffcd3b0f2721a22a145348701c6ec9164b76f26d82e8fd11239ca06e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ebow",
+      "path": "art-src/proto-h/ic_eq_ebow.py",
+      "bytes": 141,
+      "sha256": "3ec47029c075738f9f6bc82e870a404a6b8e5804671126e65adc49ab8066f7c5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ecloak",
+      "path": "art-src/proto-h/ic_eq_ecloak.py",
+      "bytes": 145,
+      "sha256": "ffc81a52e545a184ed00955478b4b1dfbc6a4c46a5f527fa0cfd4c443de210b2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_iboots",
+      "path": "art-src/proto-h/ic_eq_iboots.py",
+      "bytes": 145,
+      "sha256": "56d75f10c2e8916ca35a1c44c09d320c7c813dd71d78dfd4ce5c72dac5a28794",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_igloves",
+      "path": "art-src/proto-h/ic_eq_igloves.py",
+      "bytes": 147,
+      "sha256": "8eeb62875b2f2b56130fa2965e4540d9a2f4d13fcf5292a55e85e0b8ac3c7887",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ilegs",
+      "path": "art-src/proto-h/ic_eq_ilegs.py",
+      "bytes": 143,
+      "sha256": "5982c7fe7b4ead2e2be4e274dbae1017dd77be6d22044c69d82e74e4f4b25b4d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ironhelm",
+      "path": "art-src/proto-h/ic_eq_ironhelm.py",
+      "bytes": 149,
+      "sha256": "d9a095de9d4e9e066fd077a0a640c9b0d52c28106817e080fd7484e14a62bc91",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_katana",
+      "path": "art-src/proto-h/ic_eq_katana.py",
+      "bytes": 145,
+      "sha256": "abd396cb27fcfc7a3e97d6abb5c4c8362e62bd80050737b1e589a151e2d8c579",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_khelm",
+      "path": "art-src/proto-h/ic_eq_khelm.py",
+      "bytes": 143,
+      "sha256": "4c9d67309088e3016e0c043641b91968dd014282b9f0f71e7a30ee840b40c288",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lboots",
+      "path": "art-src/proto-h/ic_eq_lboots.py",
+      "bytes": 145,
+      "sha256": "0d933bd9e40bb518746cc7acc6f7888769fab7db84b2a76df4ebc1277faaec2e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lbow",
+      "path": "art-src/proto-h/ic_eq_lbow.py",
+      "bytes": 141,
+      "sha256": "23e90207c05e87f9125355867a265e639c956f181a943628caf257e963065a60",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_leather",
+      "path": "art-src/proto-h/ic_eq_leather.py",
+      "bytes": 147,
+      "sha256": "5b41226c343cb476ce630bbffeda348ee2226fb8f2e5d9fadd70e7b018abbe07",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lgloves",
+      "path": "art-src/proto-h/ic_eq_lgloves.py",
+      "bytes": 147,
+      "sha256": "92e78df564d83cc18614ac5ba9f3d1826bb5e5ee4b8059c8b2fe8a293ec80dab",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lneck",
+      "path": "art-src/proto-h/ic_eq_lneck.py",
+      "bytes": 143,
+      "sha256": "19556fac5fc0bcddeab547953c0fbe10e5c1e1a9ca8c614bf860b411f6ef9134",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_long",
+      "path": "art-src/proto-h/ic_eq_long.py",
+      "bytes": 141,
+      "sha256": "983ad71a852804f493999f9f1de6d4da2ad3aa6f1faf9e13757c5ca026a507a9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lpants",
+      "path": "art-src/proto-h/ic_eq_lpants.py",
+      "bytes": 145,
+      "sha256": "da2d193b174f96c93eae93fefbc3e6a8a46cf2dcd8feec5cfe5532d89666c45c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mbow",
+      "path": "art-src/proto-h/ic_eq_mbow.py",
+      "bytes": 141,
+      "sha256": "54bcaddaecfc71ffbba6573db4d93d91b837acc4eb1bc0e6329b46d8478a54ce",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mcloak",
+      "path": "art-src/proto-h/ic_eq_mcloak.py",
+      "bytes": 145,
+      "sha256": "88835238b2609c2f30e99b43c7039b3d5dc5bb1f5bcc1478dc116e4e53c694af",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mear",
+      "path": "art-src/proto-h/ic_eq_mear.py",
+      "bytes": 141,
+      "sha256": "16b5d3099fbdafb31301bd89431d6eac5eef8458d21c53f41b1aa390bca2616f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_moon",
+      "path": "art-src/proto-h/ic_eq_moon.py",
+      "bytes": 141,
+      "sha256": "9ea250226aeeafcbecb2e93bf13684876748c4445ceeace9ca8606f43202cfb7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mstaff",
+      "path": "art-src/proto-h/ic_eq_mstaff.py",
+      "bytes": 145,
+      "sha256": "cf98aab33c9d4de657e6b02fd714d1310ead9c6c9daeb9b5b7d82d46bd57be14",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ostaff",
+      "path": "art-src/proto-h/ic_eq_ostaff.py",
+      "bytes": 145,
+      "sha256": "91d8cc5b63b4c74fd00bce6ccec9e7328bb8268efa2694b519beee75c2d96c56",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pear",
+      "path": "art-src/proto-h/ic_eq_pear.py",
+      "bytes": 141,
+      "sha256": "419add0009e5630262918405b859edc302109c19cd3775b6f3a85ca7f97581c1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pgloves",
+      "path": "art-src/proto-h/ic_eq_pgloves.py",
+      "bytes": 147,
+      "sha256": "657f64f3e605a70dd5c3f9cbdd1370d4a3be5482357107640190ed23aabee0fd",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_plate",
+      "path": "art-src/proto-h/ic_eq_plate.py",
+      "bytes": 143,
+      "sha256": "6161600aea6b1459a3d96066510bb77442a3ad1fc9064d3106f83963f724fa13",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_rring",
+      "path": "art-src/proto-h/ic_eq_rring.py",
+      "bytes": 143,
+      "sha256": "2147b51dd56dfb73d4dc20e1096e75bd4d25c9897b1f85a6f4cd9f23ddb82700",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sbow",
+      "path": "art-src/proto-h/ic_eq_sbow.py",
+      "bytes": 141,
+      "sha256": "273ce940e21a15baa45d0f71084132f69d13a21e5768e05a61bf143514b8fe63",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sear",
+      "path": "art-src/proto-h/ic_eq_sear.py",
+      "bytes": 141,
+      "sha256": "91f25120e52c2c2260943052c68dbcccdd6d74053976cc9eccae825c091e7319",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_shoes",
+      "path": "art-src/proto-h/ic_eq_shoes.py",
+      "bytes": 143,
+      "sha256": "17150e86fc2ae33b2233ac626fd70d7b4aeb03a2275a200d3f9fa2fdf0b4bb5d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sring",
+      "path": "art-src/proto-h/ic_eq_sring.py",
+      "bytes": 143,
+      "sha256": "ad5d4cb9e1be96ee5fc0065235925254d406e54e16aa412aab8d1b041ad4e404",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_tcloak",
+      "path": "art-src/proto-h/ic_eq_tcloak.py",
+      "bytes": 145,
+      "sha256": "ac0e43884fc05f45a9ef80de476c6cd212eb03e83949bb52595a794fe01479b1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_wstaff",
+      "path": "art-src/proto-h/ic_eq_wstaff.py",
+      "bytes": 145,
+      "sha256": "1da3977b223ce9e314d8d267ea8bdca5950d1b70b0ba02fc59f398221c4c562e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_blue",
+      "path": "art-src/proto-h/ic_it_blue.py",
+      "bytes": 141,
+      "sha256": "5c4410369a5a98241649c9dd2ce076f323fd374c76bb7bd33d909d98338335e3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_home",
+      "path": "art-src/proto-h/ic_it_home.py",
+      "bytes": 141,
+      "sha256": "71c00f3dbc2fdfb049f93056bc6cdf1ae5476fe44169379ec18e5ec35504278e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_orange",
+      "path": "art-src/proto-h/ic_it_orange.py",
+      "bytes": 145,
+      "sha256": "02ca88f22d3286e77320fc916f26174ba7fe3fb5af7b0a304a6262e25d826d08",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_red",
+      "path": "art-src/proto-h/ic_it_red.py",
+      "bytes": 139,
+      "sha256": "c6797e52ff4c00e67f95bc4e23848aebc5cbe2f39338f3ddfb7c7029a371645c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_reloc",
+      "path": "art-src/proto-h/ic_it_reloc.py",
+      "bytes": 143,
+      "sha256": "1ae531d707b2cdecb6b3dbf6443e303470585e53df252d85de784fa4dccf464b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_ai_base",
+      "path": "art-src/proto-h/ic_map_ai_base.py",
+      "bytes": 149,
+      "sha256": "ef1b662657ab0ff68f3597855428ebcedeedd6467e3ad6b02f3c407e74ba671c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_ally",
+      "path": "art-src/proto-h/ic_map_ally.py",
+      "bytes": 143,
+      "sha256": "fe7fdac308db4b57dd871772da3c6adc389cbf6d69aec2afceda3f0f93910332",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_base",
+      "path": "art-src/proto-h/ic_map_base.py",
+      "bytes": 143,
+      "sha256": "16081e6947351e4e03764e94c291762e2e3e2d6139b32fe5fcddb8a8ca3f4127",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_boss",
+      "path": "art-src/proto-h/ic_map_boss.py",
+      "bytes": 143,
+      "sha256": "490ff912df6086eb8090d45f66df906d737f36969ec9cf8e8dd9ec3d1030933a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_crown",
+      "path": "art-src/proto-h/ic_map_crown.py",
+      "bytes": 145,
+      "sha256": "b7c988a230852012a57c78893436da4c28e578d4a1babbdd10f1eafcc6e9eceb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_flag",
+      "path": "art-src/proto-h/ic_map_flag.py",
+      "bytes": 143,
+      "sha256": "549009c0f58097616ca69aaf569c5c0b2842538fd7ccf24bb5c6d090d276177c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_lord",
+      "path": "art-src/proto-h/ic_map_lord.py",
+      "bytes": 143,
+      "sha256": "812a17e24919e517061860d4bc732f2c4f221531bcfebda4238663935277d84c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_player",
+      "path": "art-src/proto-h/ic_map_player.py",
+      "bytes": 147,
+      "sha256": "b4563ea82d7cc7f0da9c9314f7b31b7a54ce1aab5dbb9ea5e1baa276d3845068",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_quest",
+      "path": "art-src/proto-h/ic_map_quest.py",
+      "bytes": 145,
+      "sha256": "87333cd6038358eb0bebecebbe02e6978adad17fbc106608b049976da855c07c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_ruin",
+      "path": "art-src/proto-h/ic_map_ruin.py",
+      "bytes": 143,
+      "sha256": "7dc91b4f7bcc9b070305cb4496577d2a695d4984b9405befad42dde035821834",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_siege",
+      "path": "art-src/proto-h/ic_map_siege.py",
+      "bytes": 145,
+      "sha256": "deada70522b8bf4082a183f45836f95a5fb6a632022bf5625a235e1117b35384",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_badge",
+      "path": "art-src/proto-h/ic_res_badge.py",
+      "bytes": 145,
+      "sha256": "1fc6cacd8e0d42730ca895b5c8cd65abc7da53596576e9a5dd2d503a18edfb3f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_dia",
+      "path": "art-src/proto-h/ic_res_dia.py",
+      "bytes": 141,
+      "sha256": "7753e9f10316fc4344a9b335fd286a243441480903e94350a570909b2d5f2abc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_ember",
+      "path": "art-src/proto-h/ic_res_ember.py",
+      "bytes": 145,
+      "sha256": "3ecfd7e17998f7e6d04d66d6702c7061e306a139552d028936048eb34bbf4ea7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_gold",
+      "path": "art-src/proto-h/ic_res_gold.py",
+      "bytes": 143,
+      "sha256": "5ab5b1f55b1ddc97d652aef2ecb4443c69fd9a3ce91503b5c5ab1bde279f7f53",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_heart",
+      "path": "art-src/proto-h/ic_res_heart.py",
+      "bytes": 145,
+      "sha256": "833e3124ab13437e106e94e55a3e24ab0f9f7a6d1bf98f1ad3863e624542fbbf",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_scale",
+      "path": "art-src/proto-h/ic_res_scale.py",
+      "bytes": 145,
+      "sha256": "7a5bb7d00b92b751e19a7a2aad4baeaf14179ac5fdd540a0c903402f5986ed77",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_soul",
+      "path": "art-src/proto-h/ic_res_soul.py",
+      "bytes": 143,
+      "sha256": "62953eec2887726691893cfc7a940b9f129dff8bdab39d6ae218bf55c57036c7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_token",
+      "path": "art-src/proto-h/ic_res_token.py",
+      "bytes": 145,
+      "sha256": "52855d5946e9354d60055628f211ee91e58b5e09a15bcdd6287ba97c924e039d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_tome",
+      "path": "art-src/proto-h/ic_res_tome.py",
+      "bytes": 143,
+      "sha256": "03d84588112643651e013b41b18de01ee0df6dd01a4a01514e80b6e0d7707b54",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bless",
+      "path": "art-src/proto-h/ic_sk_a_bless.py",
+      "bytes": 147,
+      "sha256": "bc5022f24ed683212ca86babcb16a3691d9bd4c5a00c86711e0c8b005901aa83",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bomb",
+      "path": "art-src/proto-h/ic_sk_a_bomb.py",
+      "bytes": 145,
+      "sha256": "ccf3b7e5ee540cb49f72e9e6f4fac8668635329d4c6ad70c1aeea0bb190c08dc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_evade",
+      "path": "art-src/proto-h/ic_sk_a_evade.py",
+      "bytes": 147,
+      "sha256": "155a725e3384197e9cf84ef1e9fd028f94c49de206bb22e2e6b13c19d606cc48",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_eye",
+      "path": "art-src/proto-h/ic_sk_a_eye.py",
+      "bytes": 143,
+      "sha256": "ed0e564c7426f4f0355bed4021e2c9da7f15ac9f97ef33fb36d62d59883b37ed",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_fatal",
+      "path": "art-src/proto-h/ic_sk_a_fatal.py",
+      "bytes": 147,
+      "sha256": "0a98d57e1bc3e4cac187a9373927a729e8350fee00fc09a5c9598d647bd0c39a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_meteor",
+      "path": "art-src/proto-h/ic_sk_a_meteor.py",
+      "bytes": 149,
+      "sha256": "1daadfc7a74840497bc7b7383db28bcb4b8d5848ef7856fbce6dee9937752998",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_multi",
+      "path": "art-src/proto-h/ic_sk_a_multi.py",
+      "bytes": 147,
+      "sha256": "a7f729e64fa6b53e2d738ff503ca083e3e308ea267d4c9a1c2438d88ca1dbfd8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_pierce",
+      "path": "art-src/proto-h/ic_sk_a_pierce.py",
+      "bytes": 149,
+      "sha256": "a818e3fe1e16649d6c854c860d17abcd6be438348d91c8f98b967e7b58162a83",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_power",
+      "path": "art-src/proto-h/ic_sk_a_power.py",
+      "bytes": 147,
+      "sha256": "05fb2cdc81826614095cee2ef5cb70b85000dcb8cdca0a52c6f2e3e445a41cd4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_rain",
+      "path": "art-src/proto-h/ic_sk_a_rain.py",
+      "bytes": 145,
+      "sha256": "65014d70bdc01aabc647039e441e200be0ac44e4b23b0f774ab506e0997a2a49",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_snipe",
+      "path": "art-src/proto-h/ic_sk_a_snipe.py",
+      "bytes": 147,
+      "sha256": "e0aeb9b71a3338c81bb0fb1c571c64157f77b21d968a99f55091b99c3777a9fd",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_wind",
+      "path": "art-src/proto-h/ic_sk_a_wind.py",
+      "bytes": 145,
+      "sha256": "268e8ea549eedd97b8efc2f35288c5010ad16286e5f520e56bad06c82c97046e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_bash",
+      "path": "art-src/proto-h/ic_sk_k_bash.py",
+      "bytes": 145,
+      "sha256": "ffd8e7346d33a554b9420057866ac5f02f6c8fafe1958a3a00c1dff824c4ae22",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_charge",
+      "path": "art-src/proto-h/ic_sk_k_charge.py",
+      "bytes": 149,
+      "sha256": "1d758e2f6eda21efcbe3daa0326f73b85414897ecf6e6424e83fe6e0c078450a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_iron",
+      "path": "art-src/proto-h/ic_sk_k_iron.py",
+      "bytes": 145,
+      "sha256": "fc776a34faeb281657acd5c848356c93bbaf14088328791d245f5e1d9a33bd51",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_judge",
+      "path": "art-src/proto-h/ic_sk_k_judge.py",
+      "bytes": 147,
+      "sha256": "43d2fa135180864346c553e10d3b35b10e506ad69085cc596ec973befb832be2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_power",
+      "path": "art-src/proto-h/ic_sk_k_power.py",
+      "bytes": 147,
+      "sha256": "5a693f1f7bc374e1013bb70e109ad3d3a6e66bcd48fd30b013c339447de0eeb6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_quake",
+      "path": "art-src/proto-h/ic_sk_k_quake.py",
+      "bytes": 147,
+      "sha256": "0fe9cf4e602519f7b52166e669c89d4ddfe028ab72bf610f88a87250c45e8ea8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rage",
+      "path": "art-src/proto-h/ic_sk_k_rage.py",
+      "bytes": 145,
+      "sha256": "4150170896cd697f71a8c0b06d1fbc2c4ad63021f5ff766d2d8ac42d7520f3ac",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rift",
+      "path": "art-src/proto-h/ic_sk_k_rift.py",
+      "bytes": 145,
+      "sha256": "eddaa1e62f8b6e17bc0bbda78d4b7218e369c37aa41b569292bf182a6b444042",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_sever",
+      "path": "art-src/proto-h/ic_sk_k_sever.py",
+      "bytes": 147,
+      "sha256": "f7e725e17051b21e89fedb1cca2ec0786baf22a396e12c8aa0be00b3d56cf3c0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_storm",
+      "path": "art-src/proto-h/ic_sk_k_storm.py",
+      "bytes": 147,
+      "sha256": "7a3f1d8b0000df2477af83520c4b391831e5806b39d21243aac26a24ba676358",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_undying",
+      "path": "art-src/proto-h/ic_sk_k_undying.py",
+      "bytes": 151,
+      "sha256": "b7c21228a7910d51a884f47b047fa12594f52b00241fcfdcf4149aa5914bb212",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_whirl",
+      "path": "art-src/proto-h/ic_sk_k_whirl.py",
+      "bytes": 147,
+      "sha256": "5864a20ce7c5f0850746934b1038af21c22743f74bf649693bcd81896b44fb82",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_amp",
+      "path": "art-src/proto-h/ic_sk_m_amp.py",
+      "bytes": 143,
+      "sha256": "c92cbafdc1e7b00aab89e2d814ff43bc1bbcdd8f6619ee1ae79e7c6f8eaee5f2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bigheal",
+      "path": "art-src/proto-h/ic_sk_m_bigheal.py",
+      "bytes": 151,
+      "sha256": "da2fe32657b8b2fc92c754338229a3990cfaf2acb24c2dff0dbab798fa28e584",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bolt",
+      "path": "art-src/proto-h/ic_sk_m_bolt.py",
+      "bytes": 145,
+      "sha256": "e826ae08317c4612e133129d34d6adc2a3fe48dd46e880011cafec7dd9bf114c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_burst",
+      "path": "art-src/proto-h/ic_sk_m_burst.py",
+      "bytes": 147,
+      "sha256": "1776c7418f5142419131ae6c2e7241184dc0c01d8c27e7782a50eb001ee04736",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_death",
+      "path": "art-src/proto-h/ic_sk_m_death.py",
+      "bytes": 147,
+      "sha256": "a99cc90be38fc95576870354e3420e78e69053e28f972b9427286adb44484acf",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_fire",
+      "path": "art-src/proto-h/ic_sk_m_fire.py",
+      "bytes": 145,
+      "sha256": "2a247162917aba105f855ea425fc8bb0765c3dd73a24823c13e9addc6aa65d46",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_heal",
+      "path": "art-src/proto-h/ic_sk_m_heal.py",
+      "bytes": 145,
+      "sha256": "937d38436661050f15504b3a78ec72eb8d74e953139a6817c7668f14cad34f2a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_hell",
+      "path": "art-src/proto-h/ic_sk_m_hell.py",
+      "bytes": 145,
+      "sha256": "86ca5565d2a03de467e07b797f4628a136be1cc91462081c3a1d16d29066aafe",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ice",
+      "path": "art-src/proto-h/ic_sk_m_ice.py",
+      "bytes": 143,
+      "sha256": "27e177a1ff6d1d411d7636c981578e96c953571887ed571818d0a5376629d9bb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_meteor",
+      "path": "art-src/proto-h/ic_sk_m_meteor.py",
+      "bytes": 149,
+      "sha256": "a7884d83a84e13023be43c7128c147a20aa4a82d1a28ed6e04e228523d1d02fb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ray",
+      "path": "art-src/proto-h/ic_sk_m_ray.py",
+      "bytes": 143,
+      "sha256": "88875ff73b9e13eb000dc5edf67eecd3886c548cb9636d29b63d6ac311aef981",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_shield",
+      "path": "art-src/proto-h/ic_sk_m_shield.py",
+      "bytes": 149,
+      "sha256": "63975a2bcf0c50e34a1af2cc5944ae7f10aad79b2287c98f893720b45af38788",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_armor",
+      "path": "art-src/proto-h/ic_slot_armor.py",
+      "bytes": 147,
+      "sha256": "2c697bba3fe830a1176fe6bf1f3d64412160b8a2060acdabf82b9b79df34617d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_boots",
+      "path": "art-src/proto-h/ic_slot_boots.py",
+      "bytes": 147,
+      "sha256": "460137c133ff66ebc75c054e30fcf059beb2a161581813f0ad531c8569c99da3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_cloak",
+      "path": "art-src/proto-h/ic_slot_cloak.py",
+      "bytes": 147,
+      "sha256": "3dfdd22edbea6446b61fbfa73a374b852540cb8af673b19119e740deb6f223c7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_earring",
+      "path": "art-src/proto-h/ic_slot_earring.py",
+      "bytes": 151,
+      "sha256": "259b20babb84666730c803c159d638dc34560d3ca0985979d395769094609026",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_gloves",
+      "path": "art-src/proto-h/ic_slot_gloves.py",
+      "bytes": 149,
+      "sha256": "ef25479af46bfe0e4593b87c6a628918522d631360fec79ec7f3c6dfb34d09e0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_helm",
+      "path": "art-src/proto-h/ic_slot_helm.py",
+      "bytes": 145,
+      "sha256": "2f1ffd4013d42ccffdc014113be4f44c436686b44aad3ff0b7156d4da818022f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_necklace",
+      "path": "art-src/proto-h/ic_slot_necklace.py",
+      "bytes": 153,
+      "sha256": "3f2c240cdb48604a0522d8e3f725c417e6ad6c9743d4379d61d6d8d3620b827c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_pants",
+      "path": "art-src/proto-h/ic_slot_pants.py",
+      "bytes": 147,
+      "sha256": "eddbf03f7eeee89948a5f11a66c83f31b7ec135b48cf3a73075955d8828a2201",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_ring",
+      "path": "art-src/proto-h/ic_slot_ring.py",
+      "bytes": 145,
+      "sha256": "dbed058f1d65c0f214c05234675d454a7e44b4fb3a23dd7ec0983c8b9014ae11",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_weapon",
+      "path": "art-src/proto-h/ic_slot_weapon.py",
+      "bytes": 149,
+      "sha256": "cb3c16f12c197f294df90e33e9223d13b780a7ba9313435b5c1ffaf3d83edc8b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_atk",
+      "path": "art-src/proto-h/ic_stat_atk.py",
+      "bytes": 143,
+      "sha256": "bc5d946461ab03b4da2f76c8bea48991b3026742fef262eb47a6185b4814e369",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_con",
+      "path": "art-src/proto-h/ic_stat_con.py",
+      "bytes": 143,
+      "sha256": "8926b13238dc9fdef473f4744905a063ff3292108f3dc5094b41b940bbf37e2e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_crit",
+      "path": "art-src/proto-h/ic_stat_crit.py",
+      "bytes": 145,
+      "sha256": "60f82ea310d0e8272b9caebc641e22fba5ae46bf5df32a3c08914b726c6ea124",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_def",
+      "path": "art-src/proto-h/ic_stat_def.py",
+      "bytes": 143,
+      "sha256": "40e91d9174fa705b24c73f9544f54d1fd99452827d1943d2e4357c4da82d6142",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_dex",
+      "path": "art-src/proto-h/ic_stat_dex.py",
+      "bytes": 143,
+      "sha256": "55bddf5d2cd9116a88c8cd41aa97999079cf29c62141e36be22a90e59de2b436",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_hit",
+      "path": "art-src/proto-h/ic_stat_hit.py",
+      "bytes": 143,
+      "sha256": "3c8fc24bf8101d6d32f3d06d111870a7e6f5789874d642313ee44141b8a43d42",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_hp",
+      "path": "art-src/proto-h/ic_stat_hp.py",
+      "bytes": 141,
+      "sha256": "0ce9be1a49bff8256adf981c56f1945ce3e394becfc6789248bfd4b6f7b4572d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_int",
+      "path": "art-src/proto-h/ic_stat_int.py",
+      "bytes": 143,
+      "sha256": "68e80301bc5ae168a262abbec4ac4f00f029c8ea3e85328046e9bee587ac54a0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_mp",
+      "path": "art-src/proto-h/ic_stat_mp.py",
+      "bytes": 141,
+      "sha256": "49cae2db1d260ed6aab04f5a8b9269282b2b24a9a6b48b306e15eebc1951449d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_power",
+      "path": "art-src/proto-h/ic_stat_power.py",
+      "bytes": 147,
+      "sha256": "9f5c3ad2b7e8fad105694f64bcd32f4dc1cd22c6fca83ec8ba012c65a47d12d2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_str",
+      "path": "art-src/proto-h/ic_stat_str.py",
+      "bytes": 143,
+      "sha256": "71345b873fca18a2062e4dadb33d21a0b5774d88d7953f183b8823a5b0e9f1f1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_crystal",
+      "path": "art-src/proto-h/ic_tile_crystal.py",
+      "bytes": 151,
+      "sha256": "bf021a701ac1a8b9a9bb82fe3fa64ce473dacd1b8fe96c8bcee6ad64b224ed0d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_diamond",
+      "path": "art-src/proto-h/ic_tile_diamond.py",
+      "bytes": 151,
+      "sha256": "caa4be3f5c15fae88542edba19e3f6d4a8349344a9564ab559eaeeae48badd2f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_gold",
+      "path": "art-src/proto-h/ic_tile_gold.py",
+      "bytes": 145,
+      "sha256": "c03844cbc0f2b563c60b4cf7d54ae2b7f0e76a89bcef10a068c589b9a31e805c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_iron",
+      "path": "art-src/proto-h/ic_tile_iron.py",
+      "bytes": 145,
+      "sha256": "540e5f7617ada438449fb81c973380a5ae9e8b866cb12a333a01df805ddc92ad",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_ruin",
+      "path": "art-src/proto-h/ic_tile_ruin.py",
+      "bytes": 145,
+      "sha256": "6733cb330aa6f6d0f8adaef3939e2342d5e4df3f9a5e412bd5f25a3cd99cd6ee",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_stone",
+      "path": "art-src/proto-h/ic_tile_stone.py",
+      "bytes": 147,
+      "sha256": "081cd9fb3dd1013f3da3553a4451408d327edc34c3aa666e5d1db897da9b5f72",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_throne",
+      "path": "art-src/proto-h/ic_tile_throne.py",
+      "bytes": 149,
+      "sha256": "141e635881a1d8328c42e0b62b5d2c3e8151493a5697a062450ea8db43c2ae73",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_wood",
+      "path": "art-src/proto-h/ic_tile_wood.py",
+      "bytes": 145,
+      "sha256": "2cb42762c67ba1741177b1d69be894688640543ccf9696e2c395852a4b570c7b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_astaff",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_astaff.webp",
+      "bytes": 18552,
+      "sha256": "05cbbb21b88c4a6d28cf74bd742fbc2dff54fab327e5c5f5781de1e5d87b4a8c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bneck",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_bneck.webp",
+      "bytes": 44012,
+      "sha256": "9bb46a2b9d6ac07f68e80c31626e72194fc877a35b1b069affd1d9509833dff2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bring",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_bring.webp",
+      "bytes": 54756,
+      "sha256": "95dac181adb32e8c36b055b82cdbaf5abba62175b68c36a227237e1b65afd270",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_broad",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_broad.webp",
+      "bytes": 17038,
+      "sha256": "21be352c071f6aa45767259bc26ffee215a5bf737d8d16423a22281013114d4a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cap",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_cap.webp",
+      "bytes": 16734,
+      "sha256": "d8f6e22d3b37d7a5363297113f7d9e0e136cc4fafff7c3d0a8b57ce4ba289150",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cbow",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_cbow.webp",
+      "bytes": 24828,
+      "sha256": "6d16cfc7d0e46ca5635e254700986e172d4079476aa2cf89444ac21b62f9d06f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_chain",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_chain.webp",
+      "bytes": 60270,
+      "sha256": "21ea377f6d5c02494f0ce11e2da925844e36e78cbfb1b6c5e3d5bcc0cd1dcab1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cloth",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_cloth.webp",
+      "bytes": 43556,
+      "sha256": "becaf91c02da4e5c4c51a3f61aa6f25c41a24cd057f1e63c2aedaf941d8949fb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cpants",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_cpants.webp",
+      "bytes": 33288,
+      "sha256": "34379e1ac7c82b5cada1e32ee37933601d20539f4128dc1ad17051931dbf5986",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cstaff",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_cstaff.webp",
+      "bytes": 15784,
+      "sha256": "fc2618aecf739f182438c005863e6f9e986e83a65c14719628c800ba051bd5b7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dagger",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_dagger.webp",
+      "bytes": 15884,
+      "sha256": "c32e8b1b29bea244f30a518986cae73920fe4b5a1496d193488a8c9746cc9883",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dneck",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_dneck.webp",
+      "bytes": 43096,
+      "sha256": "6f0f18b4f2c53c4e074733df24c78d44191a3a3a5be0cf3fd3a75f66f70739b1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ebow",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_ebow.webp",
+      "bytes": 25536,
+      "sha256": "90902692ae81dc69320a1b15c9c3a11fba022099be84cb16a00883080749309b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ecloak",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_ecloak.webp",
+      "bytes": 19268,
+      "sha256": "bcd262063ffc5e2b2874b52e49486158c3b2e354507b53546c3660f1a2fedf29",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_iboots",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_iboots.webp",
+      "bytes": 43094,
+      "sha256": "ba08f6b642887c4c4ea2cd7e0e62228525d359536c2885a1ade1e04446abfa5a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_igloves",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_igloves.webp",
+      "bytes": 39832,
+      "sha256": "837f45b21044fb48db80b1cc314738ef6e4cabd0dec0f436c82254c6f676dc1a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ilegs",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_ilegs.webp",
+      "bytes": 46292,
+      "sha256": "a30ca448eceb9bd9ae2e55356c79b3e91a7b92ad70921915a59903c5adf762d5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ironhelm",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_ironhelm.webp",
+      "bytes": 20524,
+      "sha256": "dfb94597341f25f3b090771b4d63215d1979822c37e8cd6b598327736b158f00",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_katana",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_katana.webp",
+      "bytes": 13770,
+      "sha256": "a657f78a3a44d1e93a7150806aaa175424d6ed23f5004fb8b744a6a1bceedb11",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_khelm",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_khelm.webp",
+      "bytes": 23778,
+      "sha256": "8d1dd6b7fb161d26fe34e6536ceb9d9974ce8a055f47debbcf5cf5070d94e960",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lboots",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_lboots.webp",
+      "bytes": 44860,
+      "sha256": "655c2f6e40b8d30746f354a33f56f4ae9f66a67155765e0fd6950a05e5a4fedb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lbow",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_lbow.webp",
+      "bytes": 22600,
+      "sha256": "47845eef723bc606a7fc0d46ef558ccac09e717dfab92c9fd453a552a77fd87c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_leather",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_leather.webp",
+      "bytes": 48806,
+      "sha256": "4a3807493e77bfff004fe7ecc64823c7a7386a75c92b94212c6afae0ccfabefc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lgloves",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_lgloves.webp",
+      "bytes": 38240,
+      "sha256": "064ad27e2f02dd9a706964f12f49d1433d4529c494a36f40ac13a20dcd5fb191",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lneck",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_lneck.webp",
+      "bytes": 53068,
+      "sha256": "7823367dd7f6af1eedebd6b26400adda56a79a351ed09fd3de8c555b4bb107a8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_long",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_long.webp",
+      "bytes": 15596,
+      "sha256": "be1e7d6ea19160aa58be1b757a6298cc21e92c61bb782e12cae9b94a33dd14ff",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lpants",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_lpants.webp",
+      "bytes": 39634,
+      "sha256": "8a540bbba18d546172cabc95d34459ab270c12157304b76ea6056dba972c5b76",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mbow",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_mbow.webp",
+      "bytes": 26688,
+      "sha256": "60e64542d3d3b3a0fcd54308860d8543a4810d9d1263e7166240f00f6947b2e2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mcloak",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_mcloak.webp",
+      "bytes": 19676,
+      "sha256": "2651ac6ac040b2fe78a03e427ca1c811ca9bf2bd982792c4607022a0e741fa2b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mear",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_mear.webp",
+      "bytes": 42458,
+      "sha256": "ebba0b45a400ea9342713046e5952b01935b53f7c2c11a581e29e91cc5850d45",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_moon",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_moon.webp",
+      "bytes": 18644,
+      "sha256": "031668d2e2e1663fad9cb7ffa2f0d41776e1bc369d44e9e2be9c687a7c58f5f4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mstaff",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_mstaff.webp",
+      "bytes": 17002,
+      "sha256": "e200d0bfef342ec99807504a6886302c389ba4713a7a1c1d7ac37c3c540fd4d9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ostaff",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_ostaff.webp",
+      "bytes": 16868,
+      "sha256": "fcab00987eb8da4e94e8f691c9ecb6b37fabfb529524ebe24343104511a2c9ae",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pear",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_pear.webp",
+      "bytes": 45244,
+      "sha256": "bdbc9eaf4c49c4faeb8c398c73c75bf9e08943b70cb063a31bdee17bc1ba7922",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pgloves",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_pgloves.webp",
+      "bytes": 41128,
+      "sha256": "04eb3313e76e6265b288dbffa19dd06e56064f00e0ee9e8d1ccb1957577c58e6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_plate",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_plate.webp",
+      "bytes": 50084,
+      "sha256": "b7246c1fc8d92dc18b553185b4741fe76946c2ef649c271b836c8a488397c45d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_rring",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_rring.webp",
+      "bytes": 43848,
+      "sha256": "b34bbca2da45507296faf635c8d2c8498f47ea1ed0ab6b0ed725b00f5a916512",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sbow",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_sbow.webp",
+      "bytes": 23556,
+      "sha256": "847c7da8fc94712bba288cdd7879bf88b8ef3775557d87f437f77a432e49e80f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sear",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_sear.webp",
+      "bytes": 42798,
+      "sha256": "4bcbcdb86cded4754e33f90591abc720dac28bdb902cf6cdf173222e3f69866e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_shoes",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_shoes.webp",
+      "bytes": 33228,
+      "sha256": "2a8b179cc842fdf9d7f65d18532423213ae6e2153c6dc6e8370e7a92bc54f5a2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sring",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_sring.webp",
+      "bytes": 40386,
+      "sha256": "76bbf20ddf920aac5a87081943c76bfbff5dd8fb03a2be3bc961152e10047467",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_tcloak",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_tcloak.webp",
+      "bytes": 19754,
+      "sha256": "9a7ef4bd1f8a53bd9271e35818a3449d77b6c9d8c3519d1e4e23cbd87a2ca201",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_wstaff",
+      "path": "art-src/proto-h/illustrations/ui5/ic_eq_wstaff.webp",
+      "bytes": 14732,
+      "sha256": "c639e66e04b29d56a3bb0a59269512c212d3fb983ac1fe4eb28c3ffbdff180c1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_blue",
+      "path": "art-src/proto-h/illustrations/ui5/ic_it_blue.webp",
+      "bytes": 27548,
+      "sha256": "6a38960d1b0325ce60f9af328ea0f83752f881153abfe5fa1fb9be02b783445d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_home",
+      "path": "art-src/proto-h/illustrations/ui5/ic_it_home.webp",
+      "bytes": 53042,
+      "sha256": "55aa6d83ff18f3265a454ad9e97f896cd1aec9b6c7dd7dc6fdf4fce0b6327e00",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_orange",
+      "path": "art-src/proto-h/illustrations/ui5/ic_it_orange.webp",
+      "bytes": 38218,
+      "sha256": "3383a1f7c5de9f09ff9a3dbf8205d8063f868ed61aa4f76401b6ecf16d94c205",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_red",
+      "path": "art-src/proto-h/illustrations/ui5/ic_it_red.webp",
+      "bytes": 32784,
+      "sha256": "dfb699185c352a88414ac05051a0b016318385c9b265fb171f3c467b4d9de70a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_reloc",
+      "path": "art-src/proto-h/illustrations/ui5/ic_it_reloc.webp",
+      "bytes": 40554,
+      "sha256": "61a5c0b353e77b760c124cb44320e6e9fd5e3a1338e37d94641d6b0550673f63",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_badge",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_badge.webp",
+      "bytes": 35764,
+      "sha256": "844a8d85d9bc4ff9d640f6ea50180a16e7e545bd72f18e842660849de34deef1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_dia",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_dia.webp",
+      "bytes": 36548,
+      "sha256": "c85c04d4a923d6cbcc03aa81ceee0f553eb41d423ef65166d7304f5f0e00460e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_ember",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_ember.webp",
+      "bytes": 38342,
+      "sha256": "ec6a5a77fb338cbe1c4e74e41a4ecc917414fbae64d37ee5591210d982c67fdf",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_gold",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_gold.webp",
+      "bytes": 46792,
+      "sha256": "1f211be3263057493cecf9189e163f3dc91d49b66faedee300191115e857e078",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_heart",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_heart.webp",
+      "bytes": 56360,
+      "sha256": "566107dc9b3991996b377f8fa1c10977a2bf4d8bfdb04f22e72955ea20d9dae5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_scale",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_scale.webp",
+      "bytes": 42916,
+      "sha256": "59e9efe4cf3ace787c0d3fe5d70e86240e65c0455ed1e294cd32ae917a3e241d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_soul",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_soul.webp",
+      "bytes": 38298,
+      "sha256": "88581ea137972c7c52e961dd71a535b6673c3044996676b5031e03f00237efc3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_token",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_token.webp",
+      "bytes": 51594,
+      "sha256": "ade49284dfd08b0b76d19ad8be148872d00f84b9e98340ef856357372521578e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_tome",
+      "path": "art-src/proto-h/illustrations/ui5/ic_res_tome.webp",
+      "bytes": 58146,
+      "sha256": "3c94034a2d3005322bbe10fcc896e8aca4b7dcd9ac27a30efbdf27d7f2600732",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bless",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_bless.webp",
+      "bytes": 61170,
+      "sha256": "d467a17756af20c692e58e24ae70a95a2a7cf7706f90eed5959459a0b23432f4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bomb",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_bomb.webp",
+      "bytes": 37750,
+      "sha256": "b4946074ea69e9c31d5f78db96eb647bbdf6bfd257a1465d3bb293c2d679222c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_evade",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_evade.webp",
+      "bytes": 51084,
+      "sha256": "5aa31764f4c955d102060bf2a794010ae97c9f467c0dd3120ec815184bd313e1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_eye",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_eye.webp",
+      "bytes": 44414,
+      "sha256": "f431190ad62b2ff189a13c5833e2a191f6d1edb93327e5ab457193a293758f43",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_fatal",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_fatal.webp",
+      "bytes": 44208,
+      "sha256": "c01dfba33b606edadb43f051a20fde99aee08e06ddd1caa6b2f05b56339e782d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_meteor",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_meteor.webp",
+      "bytes": 51824,
+      "sha256": "fb0b4fee67a30c6b766abc32e4fd5f3a5b4e462efd1c3ac2d2817ed16d4665c9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_multi",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_multi.webp",
+      "bytes": 13890,
+      "sha256": "a813c01d3641e9cdf1c2da05a7c93adcd3b685444ce20dafc8950cb5d03aa576",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_pierce",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_pierce.webp",
+      "bytes": 35686,
+      "sha256": "744c3f0b7c43ddd9b981cbf037d44e91e730fd3a6eb55025fd227664144535bf",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_power",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_power.webp",
+      "bytes": 40954,
+      "sha256": "bd998c0d5537f48d7dd1bcee8ab3870d022e51e75eb90787282b99bb8f2da18e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_rain",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_rain.webp",
+      "bytes": 69402,
+      "sha256": "6bd29936ace59f96552f79a424f050e8810cbbb5c0e607d2facc377d27e087b9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_snipe",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_snipe.webp",
+      "bytes": 38104,
+      "sha256": "b756da8e82d05a9ade25e7498e890550c420bd5895ab920d1750e28a365365ac",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_wind",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_a_wind.webp",
+      "bytes": 59918,
+      "sha256": "3873d253a213b65be07adb3f5a7d89e02187df0bb074aecb29cd9c3bbe751a68",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_bash",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_bash.webp",
+      "bytes": 43786,
+      "sha256": "8e50715ac11c959e9dea0955be29fe38de215f1e76587013f07073f59a6174af",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_charge",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_charge.webp",
+      "bytes": 34760,
+      "sha256": "2465fdb07a96572e840039483bd6d08e0c1100b0f5c14737cfefaff47efcb271",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_iron",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_iron.webp",
+      "bytes": 39496,
+      "sha256": "fe43a97ecfe41d8e03e48e3f3ec535c7a3b8031a1a6e521f830bcea0f797de3b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_judge",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_judge.webp",
+      "bytes": 51122,
+      "sha256": "6a82f33d841a654cc456b6056fb61223dd0a58e684f4fa4edc198c59505eefba",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_power",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_power.webp",
+      "bytes": 33716,
+      "sha256": "780fa3d55ee895e54fe7ce0c2978cc4613069a7509bacb620bb9d3f7ee9442f8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_quake",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_quake.webp",
+      "bytes": 46828,
+      "sha256": "949f2b1bb724ff8a66c92b84712863198d597489166b2520756c1e8417a2bc4e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rage",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_rage.webp",
+      "bytes": 52912,
+      "sha256": "febb91bd1c19e7a2c069ca2ab0d17c5c350942d02aba245dda9b4dcfa001cfe9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rift",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_rift.webp",
+      "bytes": 37820,
+      "sha256": "d385f68065cd24b383a91e6de25cffbb10ca81c24e8a5869e87b8b064212bbc1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_sever",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_sever.webp",
+      "bytes": 28630,
+      "sha256": "9f4f257fca9ef9b09b2ad52eb551500cbb3c9af83d54aa26d412a757cb66efa6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_storm",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_storm.webp",
+      "bytes": 73406,
+      "sha256": "5307b2a8a8877ddd10d9e92beb97975ce3b40c410a13bde93ab9fd489ed81faa",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_undying",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_undying.webp",
+      "bytes": 53246,
+      "sha256": "2c4ce10bbdf825eaca81aaf24d6da24ec7db19ac852e4a687993592a188e41fc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_whirl",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_k_whirl.webp",
+      "bytes": 65252,
+      "sha256": "c305060bba5fc2856f489b3e881fbec85ff4d922bf37ca03d27b3d1b895fa2cd",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_amp",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_amp.webp",
+      "bytes": 47378,
+      "sha256": "769193cb14bf73b13a1d93419d215041c8a3f863ae4d8623b3eb70721be1636a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bigheal",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_bigheal.webp",
+      "bytes": 58168,
+      "sha256": "4449c7971c34271fd2ef635610e267df551198a0aade5ac0f5fd307a9aab12bd",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bolt",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_bolt.webp",
+      "bytes": 35016,
+      "sha256": "c79acc4a151b48169cbf6ec3de93062cf6ee6d6385e1385114f67300cd5ec58d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_burst",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_burst.webp",
+      "bytes": 57668,
+      "sha256": "bc53d1b75313a3ea646e77529fd92cb98cbcd086f9cc14af50ee9f3826f71c32",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_death",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_death.webp",
+      "bytes": 24630,
+      "sha256": "f4a40119473c89e6ad137de1033e599e2f9c9bdaacc50a41bc5427c7773af088",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_fire",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_fire.webp",
+      "bytes": 36086,
+      "sha256": "7582277cd24fc7e22e45179cb598f4a7d767bea190dbfca7830a9cdaf022e5c7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_heal",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_heal.webp",
+      "bytes": 43474,
+      "sha256": "5f756ef5487cede0c16072d91e1667936c68f2b217dcac334a20dab0650025b9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_hell",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_hell.webp",
+      "bytes": 52214,
+      "sha256": "9bc5a0f00b8c8a830f6c412362d372af64e13459118a89a58f8936f7ac8079f6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ice",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_ice.webp",
+      "bytes": 44588,
+      "sha256": "fca95b5cbd16eae692bf0a80304cb62ac6efea5fb5920b387178fd6febff8c1c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_meteor",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_meteor.webp",
+      "bytes": 42338,
+      "sha256": "fae9b7940a57ef99850de1c17f41af5c08d2961b1d34904fc015fb7aa6235f01",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ray",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_ray.webp",
+      "bytes": 38860,
+      "sha256": "99bb10a8a453a8ebd5db314150661220353c28f652d6cf9d92f07037e6b1e9ef",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_shield",
+      "path": "art-src/proto-h/illustrations/ui5/ic_sk_m_shield.webp",
+      "bytes": 42156,
+      "sha256": "53a9fd9dc07c084972b411123a84f48cbea455f060698887328afc82637d6614",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_barracks",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_barracks.webp",
+      "bytes": 163750,
+      "sha256": "684998241c36ee84cd20cc4fc897434bb6506f281359bf55390944be5bd87a22",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_build",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_build.webp",
+      "bytes": 154294,
+      "sha256": "accc62a1504dcef1d5c824da99fa006144126f40c54ba68b848a690b0ff83ad4",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_dead",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_dead.webp",
+      "bytes": 91272,
+      "sha256": "08e69a5d581f2386b7f7b65ba1e1735cc8a99f49726c7bde9f546d4e5f5cf0b5",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_dungeon",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_dungeon.webp",
+      "bytes": 105710,
+      "sha256": "a9cf94b4db8469b4b8da5c130dfdfdd3cfedc5e5b66949698bab4556f8760d0b",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_forge",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_forge.webp",
+      "bytes": 124764,
+      "sha256": "5204e071d5f3b90b8ae166bcbe468e110f325fe6aa95da145bfcd7b4149407f5",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_mage",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_mage.webp",
+      "bytes": 100088,
+      "sha256": "0e6e11045d0ee6a324d2458933d5dfe9cc4aa58dcbdc5b7029d269668c495e4d",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_shop",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_shop.webp",
+      "bytes": 148584,
+      "sha256": "0d3d0b1c5dcdc071ea3565eaa38b400bc53008360c8f26abd8cd8cdd1e562f2b",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_smith",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_smith.webp",
+      "bytes": 131012,
+      "sha256": "cec25a315ae8c8dc9da153d1be2e5354fd51c414311e9e3987cfe38108148b9a",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_town",
+      "path": "art-src/proto-h/illustrations/ui5/ui_bg_town.webp",
+      "bytes": 123460,
+      "sha256": "7ecf3d7dd9a0c416e4ea7be8158cf25851f7391b2714bb0dba35817300f7d812",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_archer",
+      "path": "art-src/proto-h/illustrations/ui5/ui_inv_doll_bg_archer.webp",
+      "bytes": 98076,
+      "sha256": "97cc9380e98863eb65804fc01c7d646fb79a0972c204f1f2a9ef7cf3e559a66f",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_knight",
+      "path": "art-src/proto-h/illustrations/ui5/ui_inv_doll_bg_knight.webp",
+      "bytes": 64360,
+      "sha256": "4b28312d981616ade1d87c01e508b49d45f782264b06d45d4ec9ab51f0debcf1",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_mage",
+      "path": "art-src/proto-h/illustrations/ui5/ui_inv_doll_bg_mage.webp",
+      "bytes": 82094,
+      "sha256": "ceba378629cba191df9e772340bd2782cdc2d6ef04734911ede68a31c3090822",
+      "batch": "B5"
+    },
+    {
+      "id": "mob_slime",
+      "path": "art-src/proto-h/mob_slime.py",
+      "bytes": 2372,
+      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
+    },
+    {
+      "id": "motion_envelope_h",
+      "path": "art-src/proto-h/motion_envelope_h.py",
+      "bytes": 3838,
+      "sha256": "119160beedfcdc217c84b5743444be8339b9edd7080fe81bd8e757e18cb1a966"
+    },
+    {
+      "id": "palette_h",
+      "path": "art-src/proto-h/palette_h.py",
+      "bytes": 2902,
+      "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
+    },
+    {
+      "id": "plate_h_v2",
+      "path": "art-src/proto-h/plate_h_v2.py",
+      "bytes": 2437,
+      "sha256": "8c23989e73d0721f03cda902543db80e9e6f16c5ee6a9a9cf88be49e733d4bf9",
+      "batch": "B5"
+    },
+    {
+      "id": "render_item_h",
+      "path": "art-src/proto-h/render_item_h.py",
+      "bytes": 4435,
+      "sha256": "f3e3d72d70e7112f26c7a877ee40dffdff3100e757d147a7812ab8e7286cb1e6",
+      "batch": "B5"
+    },
+    {
+      "id": "render_pilot",
+      "path": "art-src/proto-h/render_pilot.py",
+      "bytes": 7004,
+      "sha256": "285e7fe1c17c5d6687e31426ba4df857552a99113001454817134bb9c7859ff1"
+    },
+    {
+      "id": "rig_humanoid_h",
+      "path": "art-src/proto-h/rig_humanoid_h.py",
+      "bytes": 6288,
+      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca"
+    },
+    {
+      "id": "surface_h",
+      "path": "art-src/proto-h/surface_h.py",
+      "bytes": 4511,
+      "sha256": "c3c7bed14c832f1b5316d2cd7bd4ce2edfff8a361446ccdbc787b359a2aef7ae",
+      "batch": "B5"
+    },
+    {
+      "id": "ui5_catalog",
+      "path": "art-src/proto-h/ui5_catalog.json",
+      "bytes": 18890,
+      "sha256": "9cbd45e316bbc94178c27c33a5252f0028b45154af2ac6609d059a0cfb6bdb29",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_b5_h",
+      "path": "art-src/proto-h/ui_b5_h.py",
+      "bytes": 6801,
+      "sha256": "95a409e324c1d1f4399346232a4d2724d4b4e2bc634f1d9ee8744676265a2fc3",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_barracks",
+      "path": "art-src/proto-h/ui_bg_barracks.py",
+      "bytes": 149,
+      "sha256": "0bf1d62d04a8a1c1407b519329906e9b25dac3870f689043b27ee30a7f1d06e5",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_build",
+      "path": "art-src/proto-h/ui_bg_build.py",
+      "bytes": 143,
+      "sha256": "827af90022ce5906b29f7449e6051764f8bd72bc4c682c5209b2eefaee2dd721",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_dead",
+      "path": "art-src/proto-h/ui_bg_dead.py",
+      "bytes": 141,
+      "sha256": "1c7f2518b933470281948f75a58474d46334473f53d6d183fdd3ee4081465fc3",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_dungeon",
+      "path": "art-src/proto-h/ui_bg_dungeon.py",
+      "bytes": 147,
+      "sha256": "f128995e2751fc5ebd081b61858c2b8059982eb499395c41a839e26c78e6710e",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_forge",
+      "path": "art-src/proto-h/ui_bg_forge.py",
+      "bytes": 143,
+      "sha256": "c3d72b9c01efecf17cb0c5f0ce5d469cba1deda2e130e7644bb0c3dce08b8da2",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_mage",
+      "path": "art-src/proto-h/ui_bg_mage.py",
+      "bytes": 141,
+      "sha256": "5ef168826af7c24ba0bc0a4ffb5ea9b9e9b4b4cbc08d825238222292ec799a84",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_shop",
+      "path": "art-src/proto-h/ui_bg_shop.py",
+      "bytes": 141,
+      "sha256": "7112d6db08fc121093da68aad95acf6223948944bc5b989c86ff76da54c2f76d",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_smith",
+      "path": "art-src/proto-h/ui_bg_smith.py",
+      "bytes": 143,
+      "sha256": "2de4bb721e3158bc0faa034e6c090d762342418c32af75946d3244ba94eb29eb",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_bg_town",
+      "path": "art-src/proto-h/ui_bg_town.py",
+      "bytes": 141,
+      "sha256": "aba61a6757c56c89300a0641ff1fcddd69f617c3a0ccfa995bb913efcfefa4bb",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q0",
+      "path": "art-src/proto-h/ui_frame_q0.py",
+      "bytes": 143,
+      "sha256": "014baba1c354c5c768d4c7d3feff51c535c99d97f4f19c57b5e4774dd2f8dd12",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q1",
+      "path": "art-src/proto-h/ui_frame_q1.py",
+      "bytes": 143,
+      "sha256": "e117b49c1868b5aacc3e1e321e5366931ffeb25f1ead07dc84a8c094f59dc28d",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q2",
+      "path": "art-src/proto-h/ui_frame_q2.py",
+      "bytes": 143,
+      "sha256": "710fd65e5fb98c51d330456772ef503afe37cfe8287264fe1079885948035122",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q3",
+      "path": "art-src/proto-h/ui_frame_q3.py",
+      "bytes": 143,
+      "sha256": "f9b8957bd20c80697b8ffdae933d4454934a4cac354273e369c36ac386eef12a",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q4",
+      "path": "art-src/proto-h/ui_frame_q4.py",
+      "bytes": 143,
+      "sha256": "312410daa7a443aff2635e0d1a4a6bd5b7be922561cd65aa2e27f7401d9d1aae",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q5",
+      "path": "art-src/proto-h/ui_frame_q5.py",
+      "bytes": 143,
+      "sha256": "b06d33334288235de0d4a4158eb0412a45cbd8c5d138ee286d0037468c9308ff",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q6",
+      "path": "art-src/proto-h/ui_frame_q6.py",
+      "bytes": 143,
+      "sha256": "f3d31d938b939d38099be918e3da57516a824e9a500a3ce2bae8225774c5a273",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_cp_badge",
+      "path": "art-src/proto-h/ui_inv_cp_badge.py",
+      "bytes": 151,
+      "sha256": "d0375cb11207b5ed287f2eb45735fe9ab3e19f2ef6d3de9a9a29cc62d5009b67",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_archer",
+      "path": "art-src/proto-h/ui_inv_doll_bg_archer.py",
+      "bytes": 163,
+      "sha256": "ecdb2d96f85a0b49b1093fd6e8e80c4d6f426c22161a8c032087f95a64651ff3",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_knight",
+      "path": "art-src/proto-h/ui_inv_doll_bg_knight.py",
+      "bytes": 163,
+      "sha256": "8a9d70eae89f84b42dc7920d60ae6d2c38a7aec269597efd67f4623e56808c65",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_mage",
+      "path": "art-src/proto-h/ui_inv_doll_bg_mage.py",
+      "bytes": 159,
+      "sha256": "f52e5d956f6ce5e7fae8c94399f37ea2e04753f387f232d569a0bf69d6a5d4cd",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_panel_bg",
+      "path": "art-src/proto-h/ui_inv_panel_bg.py",
+      "bytes": 151,
+      "sha256": "c7056496b4ddbf5001f67dd56d2dd16e388924f72020f5ccf87c1c90933fea92",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_slot",
+      "path": "art-src/proto-h/ui_inv_slot.py",
+      "bytes": 143,
+      "sha256": "e067540067d2547bad50cc68b3ab6bef764ce00499dcdb3ea45db1f9083b9de3",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_slot_locked",
+      "path": "art-src/proto-h/ui_inv_slot_locked.py",
+      "bytes": 157,
+      "sha256": "0661918febe216c4bb596d89c62e9084a73b91d8e282f46dcbf5efe7a4d5f5cd",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_slot_sel",
+      "path": "art-src/proto-h/ui_inv_slot_sel.py",
+      "bytes": 151,
+      "sha256": "d007ccffb18725b1b6efb9c1f5c6438eaaa2948ac26cd73d8e9df5007f308da5",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_compass",
+      "path": "art-src/proto-h/ui_map_compass.py",
+      "bytes": 149,
+      "sha256": "36fdc3a42ce3ca6460d2bd718e0eb29ef6c2cd213009b54d9895692c15382e8d",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_frame_big",
+      "path": "art-src/proto-h/ui_map_frame_big.py",
+      "bytes": 153,
+      "sha256": "542cffe4278cd7dc29c40c45e5a545f95fdf973803fdf9658d9b783a35e65a7c",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_frame_mini",
+      "path": "art-src/proto-h/ui_map_frame_mini.py",
+      "bytes": 155,
+      "sha256": "ac3d86c2214493c2f1725efd38bbc92429e81b8eedaab0f844053da5f25dc834",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r1",
+      "path": "art-src/proto-h/ui_map_tile_r1.py",
+      "bytes": 149,
+      "sha256": "29c300a83484e601902c777c2ff7ae1e0bb9bf7d0ea9458c03cb7caa4b4fd9bb",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r2",
+      "path": "art-src/proto-h/ui_map_tile_r2.py",
+      "bytes": 149,
+      "sha256": "32bb4ccd1078c6be9a97ac587dff544dd7f568c09693040e6926c2866036c33a",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r3",
+      "path": "art-src/proto-h/ui_map_tile_r3.py",
+      "bytes": 149,
+      "sha256": "3f904724893674268796b21d7f44a0d12b8e32a1bdc1f9e8120abe8da201e3e1",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r4",
+      "path": "art-src/proto-h/ui_map_tile_r4.py",
+      "bytes": 149,
+      "sha256": "856f06fd79d9d7c4282b2bfbd4df99b82859a5f0ece04d5e014a58641febe62f",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r5",
+      "path": "art-src/proto-h/ui_map_tile_r5.py",
+      "bytes": 149,
+      "sha256": "65010bbf7dedb3254cf0f88264abe79494299e63645b5a9fb0d2608ad8621465",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r6",
+      "path": "art-src/proto-h/ui_map_tile_r6.py",
+      "bytes": 149,
+      "sha256": "2c966e1d2e29b716b0d74931dbe26d70ca776e66f1533f9212da28a42bd92a0b",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r7",
+      "path": "art-src/proto-h/ui_map_tile_r7.py",
+      "bytes": 149,
+      "sha256": "7056c3aed0add4bb3f0b44f2833cd6f074532e4c39fbac09fa42e255c1b27ea1",
+      "batch": "B5"
+    },
+    {
+      "id": "unit_shield",
+      "path": "art-src/proto-h/unit_shield.py",
+      "bytes": 4193,
+      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
+    },
+    {
+      "id": "batch-1",
+      "path": "docs/proto-h-art/previews/batch-1.png",
+      "bytes": 561542,
+      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
+    },
+    {
+      "id": "batch-5",
+      "path": "docs/proto-h-art/previews/batch-5.png",
+      "bytes": 2245195,
+      "sha256": "9d7410a904d16636c82a635ded42c77a4189d8d68e8b84e097c14743e59018d7",
+      "batch": "B5"
+    },
+    {
+      "id": "icons-32-64-128",
+      "path": "docs/proto-h-art/previews/batch-5/icons-32-64-128.png",
+      "bytes": 3546834,
+      "sha256": "8cbe1ecdfe148f494e6705b5f1d525a7abbe654a9c62a749dac83479c94f1faa",
+      "batch": "B5"
+    },
     {
       "id": "bld_barracks_turn",
       "path": "public/proto-h/art/_previews/bld_barracks_turn.png",
@@ -42,6 +2134,1026 @@
       "path": "public/proto-h/art/_previews/unit_shield_turn.png",
       "bytes": 64430,
       "sha256": "7b06e8b891414fca56364b6e8845840ba675067f7d49230b61eb53573bb02793"
+    },
+    {
+      "id": "ic_buff_aspd",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_aspd.webp",
+      "bytes": 4084,
+      "sha256": "b4cf942b6910264d17c99711d7aaaa82b4bb4a242844a0980a5b1d0603376c0f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_aspd_256",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_aspd_256.webp",
+      "bytes": 10080,
+      "sha256": "4830ba911825e1540c6595e1dc2d5755fb4cad52c923303b9835bf47598bfe15",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_def",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_def.webp",
+      "bytes": 4070,
+      "sha256": "a9e7c483809760340226fc0cea61654c07044a963601f11c41a1a534e246c97b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_def_256",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_def_256.webp",
+      "bytes": 9478,
+      "sha256": "9a24f3b6d03d68ea38f5bacb932809f976bce33f935aae39513e1db7cf09663d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_dmg",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_dmg.webp",
+      "bytes": 3770,
+      "sha256": "80923b9522e31a5a6b6516f46f2226c85652aab09b2706989ba18861d6195e11",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_dmg_256",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_dmg_256.webp",
+      "bytes": 9206,
+      "sha256": "0e590c6f1b78a65c239d2747b345987a0914e12786a3ef563b2c6c226938437a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_evade",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_evade.webp",
+      "bytes": 3856,
+      "sha256": "5469494185d159e571bfdc0a1e76ee6fc36a778089f73e7c16596cf8cfba037c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_evade_256",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_evade_256.webp",
+      "bytes": 9152,
+      "sha256": "2971719a13cd5ccac10ea0da5b999fdf16b7bce38d8bfc8ce7dc3760ce12fbf6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_eye",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_eye.webp",
+      "bytes": 3800,
+      "sha256": "d2620f20888715ec99a0a7c5089eb2026cc310bf94615d3c71e3488d52da6c1f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_eye_256",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_eye_256.webp",
+      "bytes": 9086,
+      "sha256": "076cb8154b435ca611a5409e51c5520c07900c4dacd631b9cc83abffea586584",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_hp",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_hp.webp",
+      "bytes": 3420,
+      "sha256": "aa976f2606d5d61cd1804a321d4f67a87c6108fd2e363978cea0263afbbee1e4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_buff_hp_256",
+      "path": "public/proto-h/art/icons/buffs/ic_buff_hp_256.webp",
+      "bytes": 7904,
+      "sha256": "0e170d91b4a78b1e56ff987446beeba69ea26d2cad9bdced2cba3af429bd7015",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_astaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_astaff.png",
+      "bytes": 4063,
+      "sha256": "c4825f23938f3477b4db55d0c0c81828b0f263a8470476289fa45c8ccf0a3e9c",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/mana_wand.png"
+    },
+    {
+      "id": "ic_eq_astaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_astaff.webp",
+      "bytes": 2664,
+      "sha256": "2f5fe46c60f24a9321cf73c9ce742067049b61811e567c4e13a5a4751c7ccad0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_astaff_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_astaff_256.webp",
+      "bytes": 6594,
+      "sha256": "5b33f5f9e150e9334cafcc75f12d739a9ddfd364752688a46e484f21ab8d0009",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bneck",
+      "path": "public/proto-h/art/icons/items/ic_eq_bneck.webp",
+      "bytes": 5246,
+      "sha256": "51388832ca6a282622cfc3e5b4fd96a8e4782ea80c9de4f78d2adb03565cb463",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bneck_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_bneck_256.webp",
+      "bytes": 13786,
+      "sha256": "df2cc11897e3b65af6e9642a798d29bf07ce82cdfc6e69ec5150b2f6ecb370ae",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bring",
+      "path": "public/proto-h/art/icons/items/ic_eq_bring.png",
+      "bytes": 10651,
+      "sha256": "d1bd4bfff5eb7876822522f88173268a1e72b65d60ae906fa7fdf8ae0ee2d4ca",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/copper_ring.png"
+    },
+    {
+      "id": "ic_eq_bring",
+      "path": "public/proto-h/art/icons/items/ic_eq_bring.webp",
+      "bytes": 6616,
+      "sha256": "27f29f0b515d62cb86f041338f1809b75e5aee80c73e9a6d01ce91d2e87c4de1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_bring_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_bring_256.webp",
+      "bytes": 18532,
+      "sha256": "f1cfe581ccbf16f011fbc2694eab663571ed77a389e7096efe8ebb415cb32d3c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_broad",
+      "path": "public/proto-h/art/icons/items/ic_eq_broad.webp",
+      "bytes": 3068,
+      "sha256": "d3aa9c551e7ceba3a2a39f34227459c00f33be6218e1e97a61003395ac9ba8b0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_broad_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_broad_256.webp",
+      "bytes": 7172,
+      "sha256": "5a1de3cd43a3849a0cd2fe71ff24a0deeae17e0b73c192e737c0288634fc1c69",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cap",
+      "path": "public/proto-h/art/icons/items/ic_eq_cap.png",
+      "bytes": 12496,
+      "sha256": "a1e6410de7f68f4d0a3faf3a697841475f0b36f58beeb78863fb6651dc3ffcb3",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/leather_cap.png"
+    },
+    {
+      "id": "ic_eq_cap",
+      "path": "public/proto-h/art/icons/items/ic_eq_cap.webp",
+      "bytes": 3076,
+      "sha256": "3eb99f1757fb48fcdedb687e5e92f4caf0538c068505b106a36703244baa52f3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cap_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_cap_256.webp",
+      "bytes": 7138,
+      "sha256": "93d7a0383f6c40d1b4a3c88ff7d4ea26fd6f046b73aed6f44df2a662e86da5ac",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_cbow.png",
+      "bytes": 5984,
+      "sha256": "9d877114b6408ab8a8c320bdbd9ba27f67d7f84732687a70328aefa350898e15",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/composite_bow.png"
+    },
+    {
+      "id": "ic_eq_cbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_cbow.webp",
+      "bytes": 3140,
+      "sha256": "979f4b4769a6830905cca8967f1462e9a4e409c43894fbd517d6dc9c3d4833ba",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cbow_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_cbow_256.webp",
+      "bytes": 7932,
+      "sha256": "b5f332dff41b26d96a3ab912cd6f66a5e945fcc3cd88ba69775cdc61b3a09747",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_chain",
+      "path": "public/proto-h/art/icons/items/ic_eq_chain.png",
+      "bytes": 12709,
+      "sha256": "298f14db8357b2de59fa3da01bc3a6c17591e01f4a08db2f0da4fbce828da705",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/chain_mail.png"
+    },
+    {
+      "id": "ic_eq_chain",
+      "path": "public/proto-h/art/icons/items/ic_eq_chain.webp",
+      "bytes": 7144,
+      "sha256": "c426328dfeb3cbdae7f76feb53b3dff3cee7134e5dc42115f52630d16ce7b29c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_chain_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_chain_256.webp",
+      "bytes": 20908,
+      "sha256": "6b8960398c17064005828a4ca466c760c01bbe4da2b6bf7c0e60e5ad51be7585",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cloth",
+      "path": "public/proto-h/art/icons/items/ic_eq_cloth.webp",
+      "bytes": 5876,
+      "sha256": "c3a11876c4be03992c278a9307a3c40ba8dce54ed0016584701f52992df8640b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cloth_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_cloth_256.webp",
+      "bytes": 15700,
+      "sha256": "796322972c50f0adf7d01f7b1bfcf2a39bb13f900c725b7ae563248aa049a513",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cpants",
+      "path": "public/proto-h/art/icons/items/ic_eq_cpants.webp",
+      "bytes": 4674,
+      "sha256": "8a32d50179510c1aa8236257f8187d1b3f8bb06ad9baf16315df2f7d91672bdc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cpants_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_cpants_256.webp",
+      "bytes": 11910,
+      "sha256": "5fc3668b58427fff56dd24c3a80cd1ee9bbb57294f028015adf276d8c47bc30e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cstaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_cstaff.png",
+      "bytes": 3148,
+      "sha256": "c8c6949d7d74be76ab434bcd3de78be9f74af0acba94793060fed05d2a82197c",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/crystal_staff.png"
+    },
+    {
+      "id": "ic_eq_cstaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_cstaff.webp",
+      "bytes": 2576,
+      "sha256": "487a839e2f8ede0b24105241dbf6072a804e692137953ffcb7e15d377b809052",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_cstaff_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_cstaff_256.webp",
+      "bytes": 6226,
+      "sha256": "bbe12553c0eb779f11861817a885e6bd194ea8451cf056404db6cf3230e44404",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dagger",
+      "path": "public/proto-h/art/icons/items/ic_eq_dagger.png",
+      "bytes": 6324,
+      "sha256": "a784174d84bcdae19d3b3d8d7debbbdc6047ab9e3a0f9ca71ed81c2de5c7e4b7",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/short_sword.png"
+    },
+    {
+      "id": "ic_eq_dagger",
+      "path": "public/proto-h/art/icons/items/ic_eq_dagger.webp",
+      "bytes": 2840,
+      "sha256": "57e85ad88aae9dae795f22c3d333f77a39e6b849339dc0c36d8737650f126e32",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dagger_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_dagger_256.webp",
+      "bytes": 6800,
+      "sha256": "ae4aeb564b04091afcfaead77bbb93fcd648e8d46e483c3ff5e5fa541b0b910a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dneck",
+      "path": "public/proto-h/art/icons/items/ic_eq_dneck.png",
+      "bytes": 9599,
+      "sha256": "0bd1e9249b5c214a08cca68332379624d3f9ab705ee9eb9716e44d13140b0cf0",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/dragon_tooth_necklace.png"
+    },
+    {
+      "id": "ic_eq_dneck",
+      "path": "public/proto-h/art/icons/items/ic_eq_dneck.webp",
+      "bytes": 5156,
+      "sha256": "5e06f33121182a5cd09a8028a59fe0c3251ff34b3c092e395b854a7485faf48b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_dneck_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_dneck_256.webp",
+      "bytes": 14434,
+      "sha256": "32886787778f99a2b09b80768d9a014c39b5b9ab67b2658f2de86efe0bdfd331",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ebow",
+      "path": "public/proto-h/art/icons/items/ic_eq_ebow.png",
+      "bytes": 3702,
+      "sha256": "efc9d099245873a51209228f67b6f9950acfba912d4143fa58e39bfaf66151d2",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/elf_longbow.png"
+    },
+    {
+      "id": "ic_eq_ebow",
+      "path": "public/proto-h/art/icons/items/ic_eq_ebow.webp",
+      "bytes": 3290,
+      "sha256": "2fef68e53cb0727c534b7587d4477c7d2f470818cb6bdf0098c210763e3f7b9e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ebow_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_ebow_256.webp",
+      "bytes": 7984,
+      "sha256": "cb3616d084b09dcdc5ee843aa84bd71a78e4e31a08f401a54081c8bc586565df",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ecloak",
+      "path": "public/proto-h/art/icons/items/ic_eq_ecloak.png",
+      "bytes": 10160,
+      "sha256": "d655cc21382652190ff1e508fbbdbdd6eb31198296380831780c5541967f3db5",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/elf_cloak.png"
+    },
+    {
+      "id": "ic_eq_ecloak",
+      "path": "public/proto-h/art/icons/items/ic_eq_ecloak.webp",
+      "bytes": 3276,
+      "sha256": "c9c093d71d4b6f1c2972847f4c352448d58a547cb6984f36855be9035573cc87",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ecloak_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_ecloak_256.webp",
+      "bytes": 7940,
+      "sha256": "d047fd96c3cc8743dc8cbdc60c7b9783a2c77d09484cb4e9e14dad5a80dd5064",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_iboots",
+      "path": "public/proto-h/art/icons/items/ic_eq_iboots.png",
+      "bytes": 10838,
+      "sha256": "23a973c350c3582ec8c33193e2e960dc6ecfbacba7d43ef30aa94108ce5d03c6",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/iron_boots.png"
+    },
+    {
+      "id": "ic_eq_iboots",
+      "path": "public/proto-h/art/icons/items/ic_eq_iboots.webp",
+      "bytes": 5650,
+      "sha256": "a2930082c52fdb72e23c85355891909c4e2787ee3aa8a534f07fddb0adfb51fe",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_iboots_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_iboots_256.webp",
+      "bytes": 15070,
+      "sha256": "e77d8403b9d084f4c507e14927a1920626fd136a31f4331d73c8517887be31c8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_igloves",
+      "path": "public/proto-h/art/icons/items/ic_eq_igloves.png",
+      "bytes": 14451,
+      "sha256": "5a054b744a48f56ce138d4f174db06252d72b48f40a44364fe0e1d07a812c3ac",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/iron_gloves.png"
+    },
+    {
+      "id": "ic_eq_igloves",
+      "path": "public/proto-h/art/icons/items/ic_eq_igloves.webp",
+      "bytes": 5234,
+      "sha256": "88ed97c476275b44a0fd38ecae2ef6435b41c30448098b4bddcfd5be9af9d5a6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_igloves_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_igloves_256.webp",
+      "bytes": 13570,
+      "sha256": "4e94a689315da5d8d2e812754efb3e9f98359b9cd2606aab0eef94cf60d64f72",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ilegs",
+      "path": "public/proto-h/art/icons/items/ic_eq_ilegs.webp",
+      "bytes": 5640,
+      "sha256": "36445514876c28983a02a3de71a4092dcef3fa70cd70729881050659fbebfe27",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ilegs_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_ilegs_256.webp",
+      "bytes": 15348,
+      "sha256": "293eb85161fca995391eed2826332646d36545295bd4610b0afa1e6d01bbade8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ironhelm",
+      "path": "public/proto-h/art/icons/items/ic_eq_ironhelm.png",
+      "bytes": 12031,
+      "sha256": "254684db792a4d052d750b9fe177d11b4006ddd5755ecfc224c1b842ab75d226",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/iron_helm.png"
+    },
+    {
+      "id": "ic_eq_ironhelm",
+      "path": "public/proto-h/art/icons/items/ic_eq_ironhelm.webp",
+      "bytes": 3662,
+      "sha256": "a262da4dc12137e2dc0d3d9abf1c48abd514c7c812269cde98c838cfe5fbf6e6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ironhelm_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_ironhelm_256.webp",
+      "bytes": 8144,
+      "sha256": "1bf5c5ad892b670e6ffbd23fbf79ef136ae694f90c53f74d5826889a13400b0f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_katana",
+      "path": "public/proto-h/art/icons/items/ic_eq_katana.png",
+      "bytes": 3170,
+      "sha256": "083acb33058fcf825c906bdd5724ab95727f3458b97b37cf845c39d0880cb5d8",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/katana.png"
+    },
+    {
+      "id": "ic_eq_katana",
+      "path": "public/proto-h/art/icons/items/ic_eq_katana.webp",
+      "bytes": 2480,
+      "sha256": "a02ffbbb5ef59fd8178597734df57b50b48e7286c0e16b0021cf9b7680ed8194",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_katana_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_katana_256.webp",
+      "bytes": 6080,
+      "sha256": "34bed071fdca0bba250adeb62f849a14716ffa9445bd06ed1289806a32c651aa",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_khelm",
+      "path": "public/proto-h/art/icons/items/ic_eq_khelm.png",
+      "bytes": 13471,
+      "sha256": "f0aeb54edb3343b51568dcfb3199ee5e1f483cf0589369c9bed4926d4e785908",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/knight_visor.png"
+    },
+    {
+      "id": "ic_eq_khelm",
+      "path": "public/proto-h/art/icons/items/ic_eq_khelm.webp",
+      "bytes": 3910,
+      "sha256": "9d63e2e78abe7ffe2ea864b5212f356e7a97ccaa04645bfffc219e5e098cfbee",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_khelm_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_khelm_256.webp",
+      "bytes": 9136,
+      "sha256": "25a6f9bc73a169fe8491cfeda6bd80a8fbc9eb8263f377dd244a7f0281ba7ed0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lboots",
+      "path": "public/proto-h/art/icons/items/ic_eq_lboots.png",
+      "bytes": 10258,
+      "sha256": "28c79b9883eee4a89e7f85bbcbb10f8195c60169c5a347716582ed2064941720",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/leather_boots.png"
+    },
+    {
+      "id": "ic_eq_lboots",
+      "path": "public/proto-h/art/icons/items/ic_eq_lboots.webp",
+      "bytes": 5676,
+      "sha256": "22c7fd0917526657d934cb1ebed16368b56422690d81d48c4ee6c1b8d4f9cfb6",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lboots_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_lboots_256.webp",
+      "bytes": 14842,
+      "sha256": "e5768642a65305dae027e2889bbaa1cc25f18e60910cbdce2da933f5fbabe9fd",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_lbow.png",
+      "bytes": 3712,
+      "sha256": "9bd99ad1113bed0d46755d796fb0090bed9c7d8d46f31c1001842e7af70ba6c5",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/long_bow.png"
+    },
+    {
+      "id": "ic_eq_lbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_lbow.webp",
+      "bytes": 2956,
+      "sha256": "3685d0695c2142c247091e93ec319572f104f93b20aba9ff02bd21d9534abf96",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lbow_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_lbow_256.webp",
+      "bytes": 7302,
+      "sha256": "3b13a89476ce24e299c3e486eeb3d33b30e192339da093cc9a29f40ec7cc2bc3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_leather",
+      "path": "public/proto-h/art/icons/items/ic_eq_leather.png",
+      "bytes": 11307,
+      "sha256": "36396afaff72eecee04c8dc4cfb43fe0610720ff45fc1cfbb4d03d0a28963059",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/leather_armor.png"
+    },
+    {
+      "id": "ic_eq_leather",
+      "path": "public/proto-h/art/icons/items/ic_eq_leather.webp",
+      "bytes": 6222,
+      "sha256": "a5a21d740ecfe0bce3e3f18e2efaf43aba5e2e70c416de70d2d545583941d4bb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_leather_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_leather_256.webp",
+      "bytes": 17140,
+      "sha256": "9be4a0168e743dafd33b78cbc9b493bc11e8db6495fa429e73e870c587487333",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lgloves",
+      "path": "public/proto-h/art/icons/items/ic_eq_lgloves.png",
+      "bytes": 12963,
+      "sha256": "f2643dfacbd9228fe2350f46c9a9baa674599433d40f0a22b732802bf4d160f9",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/leather_gloves.png"
+    },
+    {
+      "id": "ic_eq_lgloves",
+      "path": "public/proto-h/art/icons/items/ic_eq_lgloves.webp",
+      "bytes": 5024,
+      "sha256": "b67cc9bd729db86b010adaf7fa8aee1f5c6f2c3b100a83b0cf4d3179b3d5d2ce",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lgloves_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_lgloves_256.webp",
+      "bytes": 13472,
+      "sha256": "467ad300943613d82e585a7f0eda2774efd0bfe450d8fc9bcb883ad20d6376ff",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lneck",
+      "path": "public/proto-h/art/icons/items/ic_eq_lneck.png",
+      "bytes": 7045,
+      "sha256": "6e8ce61109fdb2a492b89e2e8414a22dc76091fca6ab7da65cc7224826d24646",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/life_necklace.png"
+    },
+    {
+      "id": "ic_eq_lneck",
+      "path": "public/proto-h/art/icons/items/ic_eq_lneck.webp",
+      "bytes": 6116,
+      "sha256": "c1965d60aa33fa473d73ed2450ba2d3cbcbb85d16655ef13969dfbaafbab752c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lneck_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_lneck_256.webp",
+      "bytes": 16288,
+      "sha256": "982c49d629acbed6fa7222416577af46ce6f2b3c0e5e50089d0424cf29cf6cbb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_long",
+      "path": "public/proto-h/art/icons/items/ic_eq_long.png",
+      "bytes": 3928,
+      "sha256": "56dc584a2bda264f807160f29dc6d2f5dd56733e4e27ccd49a25e3d1b298012f",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/long_sword.png"
+    },
+    {
+      "id": "ic_eq_long",
+      "path": "public/proto-h/art/icons/items/ic_eq_long.webp",
+      "bytes": 2720,
+      "sha256": "e9e32e07db05071d6539462fed97a742be427b14a60873231054476ca52fc277",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_long_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_long_256.webp",
+      "bytes": 6566,
+      "sha256": "20219da17488c9aeb21d912e05a0624d658a818c40e114174876b33145dc3622",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lpants",
+      "path": "public/proto-h/art/icons/items/ic_eq_lpants.webp",
+      "bytes": 5252,
+      "sha256": "7191e8f39f7986ec00a9c0fcb13191b5d07318103f2c7225080e0cbe8441eb38",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_lpants_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_lpants_256.webp",
+      "bytes": 14042,
+      "sha256": "080f6a7c99cc19016bcea1935555cc13175653930dc58f3cf6653a5287bf5832",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_mbow.webp",
+      "bytes": 3366,
+      "sha256": "1fb04ef055cbad172e1c2263c1201bb75c29b4e38045566998570479489364a5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mbow_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_mbow_256.webp",
+      "bytes": 8472,
+      "sha256": "58cacf3af138cde223b448ca557dcf80de03287e029a01ab32fece0656253676",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mcloak",
+      "path": "public/proto-h/art/icons/items/ic_eq_mcloak.webp",
+      "bytes": 3416,
+      "sha256": "f5dd7a812f10ac4868a329969ff58ad5632d3a444d8c7644ac8f25589e1c390d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mcloak_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_mcloak_256.webp",
+      "bytes": 8096,
+      "sha256": "b9ce8a914e033a9eb8a15d488c48617e3fdebf9aede2c74e1900eecbbf2cb8b5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mear",
+      "path": "public/proto-h/art/icons/items/ic_eq_mear.png",
+      "bytes": 7750,
+      "sha256": "a228ca2c34eae74829bc07a5bbaf00871dc4803be102026ce5e919ab4e46a4a1",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/mana_earring.png"
+    },
+    {
+      "id": "ic_eq_mear",
+      "path": "public/proto-h/art/icons/items/ic_eq_mear.webp",
+      "bytes": 5016,
+      "sha256": "e258d1eef97ff32aa86a9e6b8904b9bd8721377e30d1513d0fc9f5c2eccfce94",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mear_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_mear_256.webp",
+      "bytes": 13498,
+      "sha256": "ace21162de87b496e919ed9b2b2c08397bc05acb8352fa171717212fa7472691",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_moon",
+      "path": "public/proto-h/art/icons/items/ic_eq_moon.webp",
+      "bytes": 3078,
+      "sha256": "98e759021b5e7b2d1fd528060fce611c1a84b59b425cbf8620940afe68bcbd9c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_moon_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_moon_256.webp",
+      "bytes": 7448,
+      "sha256": "a7dac7cc3af33b5c625d1f925800103fae7a9c7f27d5252a461e8f8feb5fa60e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mstaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_mstaff.webp",
+      "bytes": 2602,
+      "sha256": "7c4abf3484a2a7f0bb8263f3ae84a27d3634672a836e5f062c7bb616c7c066ee",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_mstaff_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_mstaff_256.webp",
+      "bytes": 6436,
+      "sha256": "95b4c5f97f77b147f6f085dc1bec27211a37c9973b15304f6555b1e650883590",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ostaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_ostaff.png",
+      "bytes": 3464,
+      "sha256": "0edd75a0658aa2bfbfeeea929e0d7073efc39f9c825dc42673b1e5d537942a63",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/oak_wand.png"
+    },
+    {
+      "id": "ic_eq_ostaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_ostaff.webp",
+      "bytes": 2540,
+      "sha256": "466f6180fade45af9e5d272dc7060300856c72b23fc0dd588500c3f07cfd96b8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_ostaff_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_ostaff_256.webp",
+      "bytes": 6458,
+      "sha256": "67bdee2d8cde3dbd55411d99dfcff3540784f87d0a8378f45d32e21be2302943",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pear",
+      "path": "public/proto-h/art/icons/items/ic_eq_pear.webp",
+      "bytes": 5406,
+      "sha256": "fb60a4a711b7101aade49975e4eb2d12dfcb03c0ee41851070d5d03449c77487",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pear_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_pear_256.webp",
+      "bytes": 13758,
+      "sha256": "60fa6eeea21d55d929ccae861a7d2d0e22a6398ebeafad816c881644cd6bd8d3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pgloves",
+      "path": "public/proto-h/art/icons/items/ic_eq_pgloves.png",
+      "bytes": 13407,
+      "sha256": "608e35c97370c5559570eb522a6d2dcf9b0feb975dbc697544b0a0c98df01d39",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/power_gloves.png"
+    },
+    {
+      "id": "ic_eq_pgloves",
+      "path": "public/proto-h/art/icons/items/ic_eq_pgloves.webp",
+      "bytes": 5324,
+      "sha256": "9af71a86bbaa0f3ad41bd6a93cfc4002b032ca15fb31c4839b2cacf6c6bf0135",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_pgloves_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_pgloves_256.webp",
+      "bytes": 14780,
+      "sha256": "1c480b99a04863d76c5bb46c7e56f47d04b4ddcf5df3c000bf2403214c47e526",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_plate",
+      "path": "public/proto-h/art/icons/items/ic_eq_plate.png",
+      "bytes": 13088,
+      "sha256": "ba2b376f1c5a0c8381ce1fd3214c6980ddc1d9dc600fde0985eedc1b589ac4bd",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/steel_plate.png"
+    },
+    {
+      "id": "ic_eq_plate",
+      "path": "public/proto-h/art/icons/items/ic_eq_plate.webp",
+      "bytes": 6636,
+      "sha256": "de275bc892f3eff26f1bf0c91b53def40efb60b8b8b852ced1f57a00d62d04de",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_plate_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_plate_256.webp",
+      "bytes": 18014,
+      "sha256": "8f5cae727ba0dcbae4581e7678636ca65e4dacaa7c922590ba7356c7a660e808",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_rring",
+      "path": "public/proto-h/art/icons/items/ic_eq_rring.webp",
+      "bytes": 5912,
+      "sha256": "8223601892547866d5230e3cb087eb5697e73d1863e3800c865f2d90ecf3f19f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_rring_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_rring_256.webp",
+      "bytes": 15024,
+      "sha256": "17f41a3feca1f036cfd2b6241a296a3a01510c8a69d04ed5d4f6b4710df146b4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_sbow.png",
+      "bytes": 4211,
+      "sha256": "8b26dfde712ff42b2908c38e7ce51567b095227e06825657b0f3815734d8d032",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/short_bow.png"
+    },
+    {
+      "id": "ic_eq_sbow",
+      "path": "public/proto-h/art/icons/items/ic_eq_sbow.webp",
+      "bytes": 3194,
+      "sha256": "0ba6166aca457f98fccddcec08045ddaa8ec8681576c291cf1dbc67f98530d03",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sbow_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_sbow_256.webp",
+      "bytes": 7760,
+      "sha256": "db52e1f23ad3bc367f1390fcfd85b3096aef8c85efa7c7245ff8d2a383c1ee16",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sear",
+      "path": "public/proto-h/art/icons/items/ic_eq_sear.webp",
+      "bytes": 5422,
+      "sha256": "93011a14db844144e66f29c4956be9698d565810618c5312e6abfd5e89329ed3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sear_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_sear_256.webp",
+      "bytes": 14242,
+      "sha256": "c66802486a8cc465d350160c49c6d8b5a459d6622b4d3b19211a7eda2417cd39",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_shoes",
+      "path": "public/proto-h/art/icons/items/ic_eq_shoes.png",
+      "bytes": 11628,
+      "sha256": "97106fbf746d3e74f5b20ef604a19f72508ec413f1a94d1a7f5405e0a72650e5",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/cloth_shoes.png"
+    },
+    {
+      "id": "ic_eq_shoes",
+      "path": "public/proto-h/art/icons/items/ic_eq_shoes.webp",
+      "bytes": 4914,
+      "sha256": "b719ff1acda9a6d13f1112209475df855f819a5bc41c5238421b788dbfb19e10",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_shoes_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_shoes_256.webp",
+      "bytes": 12568,
+      "sha256": "3d43fb07b5bca7ca7b4e42ca56f42407559970dd56fdeef2e1f9d73e1886c402",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sring",
+      "path": "public/proto-h/art/icons/items/ic_eq_sring.png",
+      "bytes": 12142,
+      "sha256": "bf4aca35c61baca94bd5065ad18a425f9399efdcfaa5243abea7d37240c74513",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/silver_ring.png"
+    },
+    {
+      "id": "ic_eq_sring",
+      "path": "public/proto-h/art/icons/items/ic_eq_sring.webp",
+      "bytes": 5050,
+      "sha256": "bca60ca777517b97fefd94048f5f3b4acdd4543a8493cf0d1bbe8ad51f950f12",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_sring_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_sring_256.webp",
+      "bytes": 13020,
+      "sha256": "9022035f55486081db52726a3b0f7e0a9434b8b3cebbe420029b3a9f3efae0dc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_tcloak",
+      "path": "public/proto-h/art/icons/items/ic_eq_tcloak.png",
+      "bytes": 12374,
+      "sha256": "7c006dfbda8b0102780d05c04a9cf9f2ac0fc87110a19ccaae2d091a8a0293af",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/traveler_cloak.png"
+    },
+    {
+      "id": "ic_eq_tcloak",
+      "path": "public/proto-h/art/icons/items/ic_eq_tcloak.webp",
+      "bytes": 3330,
+      "sha256": "758bd596f1d22be1ed93d1bfdd89e4826f2a085d1c41fa04fdbc59fbdf9e6adf",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_tcloak_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_tcloak_256.webp",
+      "bytes": 7896,
+      "sha256": "d6539fb187b3f32b14902e18ff505788a13255065e6eb4ecb11e9f40d8c9a71e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_wstaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_wstaff.png",
+      "bytes": 2819,
+      "sha256": "c8be9de1e3fd1efc0a1e87955cd129be2a2301d4aedabb0b271fc352eb82b8db",
+      "batch": "B5",
+      "reused_from": "public/assets/equipment/wood_staff.png"
+    },
+    {
+      "id": "ic_eq_wstaff",
+      "path": "public/proto-h/art/icons/items/ic_eq_wstaff.webp",
+      "bytes": 2556,
+      "sha256": "cd659fc5282da1155a5b14a9cbf35843e647fc8835d137f408108c72c049413e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_eq_wstaff_256",
+      "path": "public/proto-h/art/icons/items/ic_eq_wstaff_256.webp",
+      "bytes": 6212,
+      "sha256": "e858a9e44e1f89e9c59c0151dfd725a3df8256d53f494f55e92ab103b629e303",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_blue",
+      "path": "public/proto-h/art/icons/items/ic_it_blue.png",
+      "bytes": 10066,
+      "sha256": "0792f531396966d9b44c9df5671c77d21c5227205894fffd7dd96e155fdeaceb",
+      "batch": "B5",
+      "reused_from": "public/assets/items/potion_blue.png"
+    },
+    {
+      "id": "ic_it_blue",
+      "path": "public/proto-h/art/icons/items/ic_it_blue.webp",
+      "bytes": 4262,
+      "sha256": "57b7e58e3b157db74b5e1dfa73b2b29e9a88e662de2b5d6596b8ebfa598eea66",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_blue_256",
+      "path": "public/proto-h/art/icons/items/ic_it_blue_256.webp",
+      "bytes": 11008,
+      "sha256": "68210d0ca38447429b2fefef9e6a579a8d7e75cc7c9e195859056a41bfe17bad",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_home",
+      "path": "public/proto-h/art/icons/items/ic_it_home.png",
+      "bytes": 14072,
+      "sha256": "6b32af8c425a94ab574388714733b442bb6a1defe45cae009d11bc40d8e2471f",
+      "batch": "B5",
+      "reused_from": "public/assets/items/scroll_recall.png"
+    },
+    {
+      "id": "ic_it_home",
+      "path": "public/proto-h/art/icons/items/ic_it_home.webp",
+      "bytes": 6406,
+      "sha256": "621e5bd5241af4e1150507e03c98e5a899b1dab892ac58f0791181ae1496ea38",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_home_256",
+      "path": "public/proto-h/art/icons/items/ic_it_home_256.webp",
+      "bytes": 16830,
+      "sha256": "efa30fb45832849321090f5137cb70e7a3b968b4bd4655b4d928c093a539cbb3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_orange",
+      "path": "public/proto-h/art/icons/items/ic_it_orange.webp",
+      "bytes": 5242,
+      "sha256": "cb2b016dbb2091b8631d24b06403e9ceb85f8232e301d4c248ac349a11daef5a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_orange_256",
+      "path": "public/proto-h/art/icons/items/ic_it_orange_256.webp",
+      "bytes": 13830,
+      "sha256": "1bd440463e289a9054a309d5bb687704632185d9302cb9509cc3e897b3a3ed75",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_red",
+      "path": "public/proto-h/art/icons/items/ic_it_red.png",
+      "bytes": 10884,
+      "sha256": "b428fd6d13a2ddc9f61a8d449c92b030247e8fccb1176c1ddfe8b8759ed49ebc",
+      "batch": "B5",
+      "reused_from": "public/assets/items/potion_red.png"
+    },
+    {
+      "id": "ic_it_red",
+      "path": "public/proto-h/art/icons/items/ic_it_red.webp",
+      "bytes": 4826,
+      "sha256": "8edb4369472063c1079ad0e41f58ccd0b489d4a4f0cfaa1f7b3ce8b1f1bad5f7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_red_256",
+      "path": "public/proto-h/art/icons/items/ic_it_red_256.webp",
+      "bytes": 12512,
+      "sha256": "9a88b2a4cb5d7663c32a65a746205001e39974ab5e292df8756b3f954cb9a5ab",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_reloc",
+      "path": "public/proto-h/art/icons/items/ic_it_reloc.webp",
+      "bytes": 5416,
+      "sha256": "c16a31a039a7f2dcb4e4c09d5767b40378ed97a083ff721f738985a55a57ab6a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_it_reloc_256",
+      "path": "public/proto-h/art/icons/items/ic_it_reloc_256.webp",
+      "bytes": 14898,
+      "sha256": "d466071898e8a25f4a4f879eb2ef59b0e5298f7dbdc47edc1def17880371ce83",
+      "batch": "B5"
     },
     {
       "id": "ptr_bld_barracks",
@@ -98,10 +3210,96 @@
       "sha256": "e8d22bf9eadebc2b794ddbffc3b613d436269a85082589415447412c70768632"
     },
     {
+      "id": "ic_res_badge",
+      "path": "public/proto-h/art/icons/res/ic_res_badge.webp",
+      "bytes": 4552,
+      "sha256": "d41a07f79aec5694bc1462aaf87a0233ec322114dd8cb67236b25a20f8848f4c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_badge_256",
+      "path": "public/proto-h/art/icons/res/ic_res_badge_256.webp",
+      "bytes": 11646,
+      "sha256": "eb88be72c246ed0feaa5440bd4be0c94917106b73982ec10cee8560fb0e77aed",
+      "batch": "B5"
+    },
+    {
       "id": "ic_res_crystal",
       "path": "public/proto-h/art/icons/res/ic_res_crystal.webp",
       "bytes": 4434,
       "sha256": "76502dc19ea29c0e25511998cbd2284b29044fc3efb59041d0bfd764c06850be"
+    },
+    {
+      "id": "ic_res_dia",
+      "path": "public/proto-h/art/icons/res/ic_res_dia.png",
+      "bytes": 10545,
+      "sha256": "be3a1a49cf107ce44932bf2c7c6185473cb8807775587c108b96739c9c3b9b7a",
+      "batch": "B5",
+      "reused_from": "public/assets/items/diamond.png"
+    },
+    {
+      "id": "ic_res_dia",
+      "path": "public/proto-h/art/icons/res/ic_res_dia.webp",
+      "bytes": 5422,
+      "sha256": "7ab57012a2c469c95c5661bff6df7ff3f91996b1003c2371468a6267728a0800",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_dia_256",
+      "path": "public/proto-h/art/icons/res/ic_res_dia_256.webp",
+      "bytes": 13968,
+      "sha256": "329bc17a59e81aa4f3a544fa51ced08ee022651fb41d6aca3868682b5c157ac1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_ember",
+      "path": "public/proto-h/art/icons/res/ic_res_ember.webp",
+      "bytes": 5430,
+      "sha256": "5d7c41cd1af733186959613153312e56a96765aff2d459631c4ba1e59a2be376",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_ember_256",
+      "path": "public/proto-h/art/icons/res/ic_res_ember_256.webp",
+      "bytes": 14178,
+      "sha256": "8ced871ee3884ead6938ad8c8ccd3f75efd62714ee248115fa09e24cc3c4be60",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_gold",
+      "path": "public/proto-h/art/icons/res/ic_res_gold.png",
+      "bytes": 18083,
+      "sha256": "e99bad5c3c95bcda8de1f681d3025fd70ec65116e395127d244f5575f1fb0928",
+      "batch": "B5",
+      "reused_from": "public/assets/items/gold_coin.png"
+    },
+    {
+      "id": "ic_res_gold",
+      "path": "public/proto-h/art/icons/res/ic_res_gold.webp",
+      "bytes": 6602,
+      "sha256": "846760bf203a1d2c216607cd375d795fa8811d86e306e0c233d48e93c0334960",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_gold_256",
+      "path": "public/proto-h/art/icons/res/ic_res_gold_256.webp",
+      "bytes": 17004,
+      "sha256": "073c619eeb97126cd72d29666c85f5fabac887d6588985a98b179f1f4586a9e4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_heart",
+      "path": "public/proto-h/art/icons/res/ic_res_heart.webp",
+      "bytes": 7042,
+      "sha256": "233120accffb827b9306b4a07f2a1d52d3052464ced398d469abe35a10e26d63",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_heart_256",
+      "path": "public/proto-h/art/icons/res/ic_res_heart_256.webp",
+      "bytes": 19638,
+      "sha256": "3575d771ed0cb18f43577b571efb4dd0adedcfa101510bfd412401599e582352",
+      "batch": "B5"
     },
     {
       "id": "ic_res_iron",
@@ -110,16 +3308,783 @@
       "sha256": "638f89e2b4cbb3cad2b34f6868feec72ec14988d15bcd715ac61cbf2e6aefe3f"
     },
     {
+      "id": "ic_res_scale",
+      "path": "public/proto-h/art/icons/res/ic_res_scale.png",
+      "bytes": 13197,
+      "sha256": "55cac4fb275390d8034be9d5dde9fa7a40814cb68a2bfbe8203783838499f3e9",
+      "batch": "B5",
+      "reused_from": "public/assets/items/mat_scale.png"
+    },
+    {
+      "id": "ic_res_scale",
+      "path": "public/proto-h/art/icons/res/ic_res_scale.webp",
+      "bytes": 5590,
+      "sha256": "c556c9b1cc81a6710294d5153eab61d8579a794badb524a7ee9bb031baff2cc5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_scale_256",
+      "path": "public/proto-h/art/icons/res/ic_res_scale_256.webp",
+      "bytes": 15070,
+      "sha256": "cdf1b1559f57faa5102a9ee5bcd9e7e3eee1b4beb8ab4f7ef9e41af39559977e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_soul",
+      "path": "public/proto-h/art/icons/res/ic_res_soul.webp",
+      "bytes": 5362,
+      "sha256": "0f608302c622a6a71d9fba61d3df32ed07a88a02f03ed2b6124044d0650eac82",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_soul_256",
+      "path": "public/proto-h/art/icons/res/ic_res_soul_256.webp",
+      "bytes": 14102,
+      "sha256": "a3d6ca008b64c97d7b6234e20cc74105d2a011c5c46b4f4b44a32cd9a1540811",
+      "batch": "B5"
+    },
+    {
       "id": "ic_res_stone",
       "path": "public/proto-h/art/icons/res/ic_res_stone.webp",
       "bytes": 3690,
       "sha256": "ce2f0f6fe6bcd1cebb602e7e09c0b338e4eca3015311de4114e2897ac5d26214"
     },
     {
+      "id": "ic_res_token",
+      "path": "public/proto-h/art/icons/res/ic_res_token.webp",
+      "bytes": 7274,
+      "sha256": "2f55e0761f8135d242f58a4d5cf74c2ea4110e8425e4262bad17d7be3d93b34a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_token_256",
+      "path": "public/proto-h/art/icons/res/ic_res_token_256.webp",
+      "bytes": 19662,
+      "sha256": "914f255620d7d8d2f2f9c9789711d63fca62c1be49447ff4b8597108ada86ef5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_tome",
+      "path": "public/proto-h/art/icons/res/ic_res_tome.webp",
+      "bytes": 7598,
+      "sha256": "0a8487af21dd9c62b1d8597dc589b4728a06b342075ec4b560e6ed9e8222ac37",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_res_tome_256",
+      "path": "public/proto-h/art/icons/res/ic_res_tome_256.webp",
+      "bytes": 21394,
+      "sha256": "3b04dcc49de0067430a3d35db35ede3672ee1c07b5220ed15b73022c1f199b67",
+      "batch": "B5"
+    },
+    {
       "id": "ic_res_wood",
       "path": "public/proto-h/art/icons/res/ic_res_wood.webp",
       "bytes": 4842,
       "sha256": "7fbfd9483b113e4e7086b5934b8888eb341f3dc19bd5a98255c32e5166976bb4"
+    },
+    {
+      "id": "ic_sk_a_bless",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_bless.webp",
+      "bytes": 6900,
+      "sha256": "d92974ffdb03c05f2a9b5006f0810fe51616a639993e3cc71f054314e4babc17",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bless_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_bless_256.webp",
+      "bytes": 18902,
+      "sha256": "8b19c1f78de2a9c09e7f9c20750837eca4701706d305be5a8d1d710bb67ba742",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bomb",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_bomb.webp",
+      "bytes": 4646,
+      "sha256": "339628f8a7786bc126598e7f470fabe151e04c6a4d919fa5ac773a8cf7476695",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_bomb_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_bomb_256.webp",
+      "bytes": 12184,
+      "sha256": "5126c1aa0d0ed656ac07f7aa555784d3f9055f789aea29f0898b14dc6d9d4db4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_evade",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_evade.webp",
+      "bytes": 5782,
+      "sha256": "1b02f5c59adb6dd7b89afa043d21f5e033f839d54634c779492be9e737bb08eb",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_evade_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_evade_256.webp",
+      "bytes": 15940,
+      "sha256": "81cbf73d345f4981741b2476b216e5bb6476d500661a3274dfa0ef1ef6efb13d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_eye",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_eye.png",
+      "bytes": 22018,
+      "sha256": "60bcd962931985613875cfcb97d4ef7037bf1b90edb8f4b8fa0151a42bbe2669",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/hawk_eye.png"
+    },
+    {
+      "id": "ic_sk_a_eye",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_eye.webp",
+      "bytes": 5744,
+      "sha256": "719f1b94b0ec5e7be629040ee1cd8982ba0a50eb4f788619fa66f2668248eefc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_eye_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_eye_256.webp",
+      "bytes": 15064,
+      "sha256": "46ddc3244e049610ff8c00d0f664bb233d7fb088c61cebb67cfa74f16d6de2a5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_fatal",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_fatal.webp",
+      "bytes": 6034,
+      "sha256": "4b581d1a38c509c3756aae82650b9815a974822ef55724e66cc27c68977db434",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_fatal_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_fatal_256.webp",
+      "bytes": 15724,
+      "sha256": "93efccde91dfd07bf306db55b34a250e4ae604481bdb7112f06067e61324081f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_meteor",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_meteor.webp",
+      "bytes": 5602,
+      "sha256": "60214967c68ffef4d05148b2aec53e58a64058a58cfa2c51f41ec4cc14a8d71c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_meteor_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_meteor_256.webp",
+      "bytes": 15072,
+      "sha256": "afd4d4aea89ab9c277cd2f7375885f97143fd9ae781f9d873db6a8a3d9dbcb12",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_multi",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_multi.png",
+      "bytes": 24494,
+      "sha256": "697731801a33a0bf15f1660d5a18d729ecaa3567d9f00f9ae07d00e56245c3d2",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/triple_arrow.png"
+    },
+    {
+      "id": "ic_sk_a_multi",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_multi.webp",
+      "bytes": 4604,
+      "sha256": "3bf13a3e18b1e39edc72943e8c96893cfec525e2eb30808c70ccdd8d1643f7f1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_multi_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_multi_256.webp",
+      "bytes": 12116,
+      "sha256": "3659567ecbac86dd4dc9d6e489d4ebd71344d32157811a0fa94c90f48bd7b0c0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_pierce",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_pierce.webp",
+      "bytes": 4962,
+      "sha256": "3876412717496f5ebeda8fa324f4f1b88b428a1e0a0b183cc3ee72d2512f5a2e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_pierce_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_pierce_256.webp",
+      "bytes": 13376,
+      "sha256": "7fde93e0b6416319f5006a2cdf6ebc9515662a447609d94c66411189166c6e45",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_power",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_power.webp",
+      "bytes": 5004,
+      "sha256": "1408a2e9e140ff12098bc4979eb6e793c0dd6e580b729e844be61398add01604",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_power_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_power_256.webp",
+      "bytes": 13370,
+      "sha256": "42e2aaf2c550e4a6f4f0fd585211353daa4e26a763692630167b1cc01c6bcfaa",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_rain",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_rain.png",
+      "bytes": 20949,
+      "sha256": "ca887884e99f659734cd977e7df5e78f3cbebe48b107028e1e973318d353bf35",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/arrow_rain.png"
+    },
+    {
+      "id": "ic_sk_a_rain",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_rain.webp",
+      "bytes": 6480,
+      "sha256": "9c635e6d70d463ef2eb3d13c6f3ce599d50e30a9529c2edcb8b5fdd6d9684c09",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_rain_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_rain_256.webp",
+      "bytes": 18086,
+      "sha256": "42ad731506746e09bca738c212b8b4272a6eb38c4e600b994d4ffa4ce352761c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_snipe",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_snipe.webp",
+      "bytes": 4590,
+      "sha256": "63f9897ffa4eb7742e852ad16e421c64ceb50d8976198ee4e2358c860871e26a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_snipe_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_snipe_256.webp",
+      "bytes": 12692,
+      "sha256": "7508c0c65f3f3d0bd7900827dac30b2ec4f37ca0a46def2ee3487b8ce83c3292",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_wind",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_wind.png",
+      "bytes": 21844,
+      "sha256": "6da5d5d5ba6104a814f34fa5a135abdeeb2d25f4ad758bef90901e3e60f8dc79",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/wind_dash.png"
+    },
+    {
+      "id": "ic_sk_a_wind",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_wind.webp",
+      "bytes": 6446,
+      "sha256": "e85c80943c0c9aa11fbae25d55ac5a099378ead46fe931027a222ae445baf9b7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_a_wind_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_a_wind_256.webp",
+      "bytes": 17820,
+      "sha256": "442ac27db092970278cc79f3aca6faef7729dfffb223298818aeab8e8dc5032a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_bash",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_bash.png",
+      "bytes": 20993,
+      "sha256": "24521613379ea4ae7b8b9c0ba1ed337fc37b0cf688c0994c29a9339290ed8f7e",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/bash.png"
+    },
+    {
+      "id": "ic_sk_k_bash",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_bash.webp",
+      "bytes": 5308,
+      "sha256": "a95794c9176c923616c318322b46e3f2a1c18ecf68a981e35b48eb1c11e8eafc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_bash_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_bash_256.webp",
+      "bytes": 14168,
+      "sha256": "3876c021083e7628cd1feb6e500683e8afea84b4e23fb2aaa1e06c8fc5c7c2de",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_charge",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_charge.webp",
+      "bytes": 4130,
+      "sha256": "3baad0531e1427f5bcf91b2843d22926d8ad4fcabd992a9c74a8d6c62841f51d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_charge_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_charge_256.webp",
+      "bytes": 11172,
+      "sha256": "00f222503767ff44d851a5f5dc86430d054cd055c72e6b82ab14a9875c8657d8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_iron",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_iron.png",
+      "bytes": 25888,
+      "sha256": "029ca6e4827afef853940527f3eae1f35698f581ba77e4ff0eaf5ee416401c83",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/tough_armor.png"
+    },
+    {
+      "id": "ic_sk_k_iron",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_iron.webp",
+      "bytes": 5544,
+      "sha256": "a57dfb648809c9cf7efdea3f1b35b240c36b8509608bd30212fb37eb63164c4c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_iron_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_iron_256.webp",
+      "bytes": 14596,
+      "sha256": "a4fdf4548320bd0447ccca4b7c6016730ea31ee49b2700ffd5e5be967d607423",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_judge",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_judge.png",
+      "bytes": 24996,
+      "sha256": "013d5352f699e6cdf36fca9fdb9807b7cbfc2178e38104f6834fa75a702f1ec0",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/judgment_sword.png"
+    },
+    {
+      "id": "ic_sk_k_judge",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_judge.webp",
+      "bytes": 5500,
+      "sha256": "92577e1b9e573600909ad962dd6ed06ea10107d6d433fcda63e24c0e2571acb0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_judge_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_judge_256.webp",
+      "bytes": 15072,
+      "sha256": "82c0f515e63197fb439d6136bb1e87839cb4860e775bf2d8abf8638ccbda81a3",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_power",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_power.webp",
+      "bytes": 4254,
+      "sha256": "64c01137d829892f816656e254f01fd3773e7f9a17f00f16d744042f56850e10",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_power_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_power_256.webp",
+      "bytes": 11338,
+      "sha256": "a46e3222902572a8b2e416368c4f47c6cf48f20de02a553b0dd744f33240fce8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_quake",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_quake.png",
+      "bytes": 25619,
+      "sha256": "ef7926d5618323ca4ab55f7b63adac2f6eb3f0ba5cf0a1f7ba26e263ac4c0226",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/stun_smash.png"
+    },
+    {
+      "id": "ic_sk_k_quake",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_quake.webp",
+      "bytes": 5832,
+      "sha256": "988c4880a0bd51539dca0189f90e534db7abd2480bf2340afaeac9954a2d1a8a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_quake_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_quake_256.webp",
+      "bytes": 16124,
+      "sha256": "1146056c8e70921ed45f66a3e9a6455b7446767c6ae459692d8bd93ac47ad03e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rage",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_rage.png",
+      "bytes": 25609,
+      "sha256": "edd328f672da03e9fe80584cce52fab7b3b0024f8f4072798bf6f9d4d0dfd94c",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/berserk.png"
+    },
+    {
+      "id": "ic_sk_k_rage",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_rage.webp",
+      "bytes": 6588,
+      "sha256": "ecbff908587145a1370ad366a2cff6ae294f0c2eae0bc91611d27cca1a701aff",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rage_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_rage_256.webp",
+      "bytes": 17212,
+      "sha256": "260218365ed1ecc3ee6bc77257a85536c3fa5e525555e04970b67cb9446957d2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rift",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_rift.webp",
+      "bytes": 4942,
+      "sha256": "7db0ea4d073d044b2b4715a19aee02d212d7407786cce19cfc477b89324b8c39",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_rift_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_rift_256.webp",
+      "bytes": 13074,
+      "sha256": "4faf26deed4f2e862d5ad647c76952e773552bde7c8098a280027f3f89ddc48a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_sever",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_sever.webp",
+      "bytes": 3848,
+      "sha256": "32fdf179f9dd5e40cffa1db7ab4046f264898b0dda1476b8ed8616c9f4493a37",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_sever_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_sever_256.webp",
+      "bytes": 9926,
+      "sha256": "df6f5624c7eebc4d557d7da4858f6895cc0b49a676fd535201705eee1c5a58cf",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_storm",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_storm.webp",
+      "bytes": 7820,
+      "sha256": "cdec1a34f0d3d9107e0305992f9da233dc44ff9450c217bc49768af5863f16ef",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_storm_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_storm_256.webp",
+      "bytes": 21210,
+      "sha256": "12b6dae7019a95c4e1026f935ef47fd0f2deacd8aa37629a171d17ba93a66c18",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_undying",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_undying.webp",
+      "bytes": 6254,
+      "sha256": "099a15b6cf4a6a2d4734611a46a45676ca3fb689e4477520bb8cbd9be431278e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_undying_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_undying_256.webp",
+      "bytes": 17904,
+      "sha256": "3efeabc5d11b5e38a562607926d54feed2cb0bb4ed3e0252a8e2664ed4fe3d09",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_whirl",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_whirl.png",
+      "bytes": 25018,
+      "sha256": "89dac0b4f52f68d7c119d28705ad29aa34f3706c361b5fa8e1b211ab8e2808c3",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/whirlwind.png"
+    },
+    {
+      "id": "ic_sk_k_whirl",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_whirl.webp",
+      "bytes": 6768,
+      "sha256": "13214c31257e948abb9cd18b1ee04dcf6019214eb6d44e8bba9bacd3103040ee",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_k_whirl_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_k_whirl_256.webp",
+      "bytes": 18148,
+      "sha256": "ad8daaeb4f16e44a2481ef79d48d52d0e772563757271c52ace491b25651d278",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_amp",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_amp.png",
+      "bytes": 11261,
+      "sha256": "5f3ed92d2f31e1bc2a7dd5810c2c6e2cc30d907200428bf4b01e9722a56cc516",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/mana_amp.png"
+    },
+    {
+      "id": "ic_sk_m_amp",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_amp.webp",
+      "bytes": 5570,
+      "sha256": "3ad10a619176e51a546e65e550be35b87930e1378755ca0e6fafd285f5ed68f5",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_amp_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_amp_256.webp",
+      "bytes": 13978,
+      "sha256": "af871b346ff3a01d0bfa9d52ca488b7434e5521a3facd93dce501a743dfe46b9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bigheal",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_bigheal.webp",
+      "bytes": 6892,
+      "sha256": "0d3030ecf5598d7cf79e7cd7040246cabf6d3235491840deb2b629705ee042ea",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bigheal_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_bigheal_256.webp",
+      "bytes": 17244,
+      "sha256": "f72f9d06844fc9aacc3db6a933a1bde560a617853affa072d753a72ce8fa1c31",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bolt",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_bolt.png",
+      "bytes": 24663,
+      "sha256": "f14a1862056cc481ddc2e4c2662301eacb646291026b82f00683adbf4d3acff8",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/lightning.png"
+    },
+    {
+      "id": "ic_sk_m_bolt",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_bolt.webp",
+      "bytes": 4442,
+      "sha256": "d7ffac54a18049b1f506a087d8b8ca8d819b7ade779dc6d2fbc37ff8f55ee33c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_bolt_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_bolt_256.webp",
+      "bytes": 11130,
+      "sha256": "cd096ffb43b2fe8ef2e98e8327c987d13a51300358cff6dbe4199b49aab50d93",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_burst",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_burst.webp",
+      "bytes": 6158,
+      "sha256": "c9e94bd6e9c6a5d96c1e1871072606f292a95383c17071a7e44a1c775c04e6b9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_burst_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_burst_256.webp",
+      "bytes": 15816,
+      "sha256": "a6916dce6f16732a7b7dde8afad6baf4dbe2eba62fcf89ac3a79d2dfadd9cf13",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_death",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_death.webp",
+      "bytes": 3502,
+      "sha256": "41f07798fa5c3ff46c841f3125103a8ae1eda275f2defa44fab5a1220f2a0246",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_death_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_death_256.webp",
+      "bytes": 8820,
+      "sha256": "fa9d2470af867ddf36b403a8daa5179ffdf97185a5d89c78d6a47d2ac5529e6c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_fire",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_fire.png",
+      "bytes": 20436,
+      "sha256": "c0545e3dfffaadc6b1466105d094eb7c2359342977d7f31f17c885dc34bc8410",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/fireball.png"
+    },
+    {
+      "id": "ic_sk_m_fire",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_fire.webp",
+      "bytes": 4702,
+      "sha256": "4ebc7f91f14150499027b187bc261d12dac22b188b39d252623efc24309f027a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_fire_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_fire_256.webp",
+      "bytes": 12274,
+      "sha256": "bc3a3be0d880ea2db5bc34dcf37d1c39163d9067172e4b85c382edda5db13cc8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_heal",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_heal.png",
+      "bytes": 21327,
+      "sha256": "9d467e34168b2fce0f325f51f133f52df74e8d339ac43cc255d8c11cff77656b",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/heal.png"
+    },
+    {
+      "id": "ic_sk_m_heal",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_heal.webp",
+      "bytes": 5270,
+      "sha256": "fcceb7a587fd7d0f7dfb8aa2239a374d5f9724bc3bb0d2352c5ba1229e2e3c0d",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_heal_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_heal_256.webp",
+      "bytes": 13826,
+      "sha256": "4882b08d7423b852ff3339c50a17d99e5d8fc99254032ba31db1cf83c84a92f1",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_hell",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_hell.webp",
+      "bytes": 6218,
+      "sha256": "9ff9f690e7d68e5df392f845f1b790f00d8eb333f957e0f1245ceb9b0d4d4b05",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_hell_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_hell_256.webp",
+      "bytes": 16114,
+      "sha256": "4e85711de7b3ec89858f736f926f8ea5acfa7b3a21b3a178ba86d67022464721",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ice",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_ice.png",
+      "bytes": 21754,
+      "sha256": "647269613cbf2c180ddaecf399f3b28fcf5d8bfe32cd8d854dd4c9feace71978",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/ice_spike.png"
+    },
+    {
+      "id": "ic_sk_m_ice",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_ice.webp",
+      "bytes": 5198,
+      "sha256": "3d7c9795924eb7ffd87f7d5d814345d3f9ac0101819dc1f5a70505c89d64f0ea",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ice_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_ice_256.webp",
+      "bytes": 13764,
+      "sha256": "2324fd1bd9bdd8093c3836d31af7de1152b5a701cee47ec2e6cfd7912eebe530",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_meteor",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_meteor.png",
+      "bytes": 24852,
+      "sha256": "e2258c9bfd641cd8ab043d2ae3ebe7f2b3ed7bdf6a9090d4a7b43306f297f062",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/meteor.png"
+    },
+    {
+      "id": "ic_sk_m_meteor",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_meteor.webp",
+      "bytes": 5448,
+      "sha256": "548882de5cce7fdee3733f08f2bd1b7092b2b3f5624f2661c7c2c18014d02b00",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_meteor_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_meteor_256.webp",
+      "bytes": 14104,
+      "sha256": "103663068c044fedc2bb12857809bf4d02703000ad73364209d3c43267bbb4f7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ray",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_ray.webp",
+      "bytes": 4898,
+      "sha256": "9d5ab64548c9f67c9829ac0adce8c6a36eeb4c46fb04ce2b5347514c27c4a37c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_ray_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_ray_256.webp",
+      "bytes": 12982,
+      "sha256": "f5e7b884c4a0701b56cbca234248567ff403126014a52e6158cac5647918fff9",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_shield",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_shield.png",
+      "bytes": 25647,
+      "sha256": "91b58c459b91f12bace025cfbe038fd792ecc8d4fe9e37757891f35492aa5def",
+      "batch": "B5",
+      "reused_from": "public/assets/skills/magic_barrier.png"
+    },
+    {
+      "id": "ic_sk_m_shield",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_shield.webp",
+      "bytes": 5682,
+      "sha256": "a72b4e984ad7ffa8510a5404b62b56aeb0a22f86e3ad246d0456944bdf3a0584",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_sk_m_shield_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_m_shield_256.webp",
+      "bytes": 14910,
+      "sha256": "e8292c51549d83e7e90065debfb1d6a36919459212967accb2cfdc985df7c0d8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_crown",
+      "path": "public/proto-h/art/icons/tiles/ic_map_crown.webp",
+      "bytes": 2370,
+      "sha256": "5288226112a2d971b0b75ce9fe44a9601cceb6a5c9733dd4038d1d2d3418f827",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_crystal",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_crystal.webp",
+      "bytes": 2454,
+      "sha256": "2cbd35a6ebc1cd48fc607bea071bcca4a6062f09d3787acf85be6b69a0e1d419",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_diamond",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_diamond.webp",
+      "bytes": 1912,
+      "sha256": "b2899023c70421d4a5971f84c8011b7def0527c7fc1d92671eb0cdbc99478b09",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_gold",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_gold.webp",
+      "bytes": 2808,
+      "sha256": "97bb9e0ce0f242a74ea8a4f7eeeaeea2cf92aa7da651c8492d8bbc1b69cdb4f7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_iron",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_iron.webp",
+      "bytes": 1868,
+      "sha256": "eaa621d7f4a1f40164f25d16240c664321f23a3315b59efacc1227440b2efe61",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_ruin",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_ruin.webp",
+      "bytes": 1932,
+      "sha256": "45e3a030304176ea9812517853d5c2e274afba0173b73c76743e54bb4c246c77",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_stone",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_stone.webp",
+      "bytes": 1856,
+      "sha256": "734082cf6f2438e9617c7d3af55dcffbf01e3101ec8e4dc59b1c4bc9248dc8e7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_throne",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_throne.webp",
+      "bytes": 2542,
+      "sha256": "b9cd84847d9f46841f3cfeb5b3d26c3fcfc77b3d402e1f8ca5ef52acd3d265ae",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_tile_wood",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_wood.webp",
+      "bytes": 2314,
+      "sha256": "e6cdcb9fedd8b49901a2a3d12bd3fc1ced334015105215db8ed2858f6a892e1a",
+      "batch": "B5"
     },
     {
       "id": "boss_mini_lord",
@@ -267,94 +4232,459 @@
       "sha256": "6241304352473112e20a9a9605ff36aea81f36cdbb9a07d7ff72c607fd26d0a4"
     },
     {
-      "id": "bld_barracks",
-      "path": "art-src/proto-h/bld_barracks.py",
-      "bytes": 2604,
-      "sha256": "0ae316237d9a9da1596b8a9eecc1ad758e0c57be76882230a42f3c0b2d8d2a96"
+      "id": "ui_bg_barracks",
+      "path": "public/proto-h/art/ui/bg/ui_bg_barracks.webp",
+      "bytes": 94112,
+      "sha256": "c32c84710a19631f18034ad0ada2c82f6c07da57b6da9c1e2bf7caedf128c807",
+      "batch": "B5"
     },
     {
-      "id": "bld_ironmine",
-      "path": "art-src/proto-h/bld_ironmine.py",
-      "bytes": 2732,
-      "sha256": "a67d9ff53f1d8b280fa648bd0a4bfdba70df1fb9c54937fb4b0be12c5718da7a"
+      "id": "ui_bg_build",
+      "path": "public/proto-h/art/ui/bg/ui_bg_build.webp",
+      "bytes": 88460,
+      "sha256": "22c8a3fde42bdbb01e3e9037e3321a2b6a71bf5b4e518fc97d849e8274be3f35",
+      "batch": "B5"
     },
     {
-      "id": "bld_magic",
-      "path": "art-src/proto-h/bld_magic.py",
-      "bytes": 2440,
-      "sha256": "ba38ec6a9180332135838dba84f070847c67f846c9bf1b537fc8fd9fc76405f2"
+      "id": "ui_bg_dead",
+      "path": "public/proto-h/art/ui/bg/ui_bg_dead.webp",
+      "bytes": 49714,
+      "sha256": "af03f7ba21f747a6639f40d83872c7e6775a37fb3544dc5dbe9fa7e783c7b6ad",
+      "batch": "B5"
     },
     {
-      "id": "bld_main",
-      "path": "art-src/proto-h/bld_main.py",
-      "bytes": 2358,
-      "sha256": "798173fd505b64d71356b8ada7637cc1ba9de4bccdf7d62112e32f380a9fa679"
+      "id": "ui_bg_dungeon",
+      "path": "public/proto-h/art/ui/bg/ui_bg_dungeon.webp",
+      "bytes": 60798,
+      "sha256": "594cc064f03c6c77a124b708d2d501114da932f573f10590a8e1b5196c018e81",
+      "batch": "B5"
     },
     {
-      "id": "boss_mini_lord",
-      "path": "art-src/proto-h/boss_mini_lord.py",
-      "bytes": 5799,
-      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
+      "id": "ui_bg_forge",
+      "path": "public/proto-h/art/ui/bg/ui_bg_forge.webp",
+      "bytes": 72728,
+      "sha256": "7542e52ba7fd8a4796667de504c29ea6d1c23b06b767e430300cfa9ca3cf298d",
+      "batch": "B5"
     },
     {
-      "id": "character_mesh_h",
-      "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9089,
-      "sha256": "4cb202da9d5cba24fa8cdbef8d08d35dce35270213feec509813c4c48318b9a8"
+      "id": "ui_bg_mage",
+      "path": "public/proto-h/art/ui/bg/ui_bg_mage.webp",
+      "bytes": 58550,
+      "sha256": "833da252ea42f0031b7a77d311b8ea6b3813600da6563d21370021821a161c0d",
+      "batch": "B5"
     },
     {
-      "id": "finish_pilot",
-      "path": "art-src/proto-h/finish_pilot.py",
-      "bytes": 7634,
-      "sha256": "80f1310407618beb7614ac919d460ca05286f1e523573152ab0b1b79f591f781"
+      "id": "ui_bg_shop",
+      "path": "public/proto-h/art/ui/bg/ui_bg_shop.webp",
+      "bytes": 88064,
+      "sha256": "b4442c0b0f54b47a39f2e17c66b29677c110aeaf05f9a728b6b5d354afb96234",
+      "batch": "B5"
     },
     {
-      "id": "h_architecture",
-      "path": "art-src/proto-h/h_architecture.py",
-      "bytes": 8071,
-      "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
+      "id": "ui_bg_smith",
+      "path": "public/proto-h/art/ui/bg/ui_bg_smith.webp",
+      "bytes": 77588,
+      "sha256": "668d992794906efd9e8a143ce6f9e5b0746eae898562c51b28569182453eb3fa",
+      "batch": "B5"
     },
     {
-      "id": "mob_slime",
-      "path": "art-src/proto-h/mob_slime.py",
-      "bytes": 2372,
-      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
+      "id": "ui_bg_town",
+      "path": "public/proto-h/art/ui/bg/ui_bg_town.webp",
+      "bytes": 74354,
+      "sha256": "3e554d6cdfc1c2b8304d541574b8c6da651bd7957d52f6f79003102b05071414",
+      "batch": "B5"
     },
     {
-      "id": "motion_envelope_h",
-      "path": "art-src/proto-h/motion_envelope_h.py",
-      "bytes": 3838,
-      "sha256": "119160beedfcdc217c84b5743444be8339b9edd7080fe81bd8e757e18cb1a966"
+      "id": "ui_frame_q0",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q0.webp",
+      "bytes": 1398,
+      "sha256": "6d5880626a656d272c5179d4e4bc0f49a50eb890b9a8490ce6817f0896380c5e",
+      "batch": "B5"
     },
     {
-      "id": "palette_h",
-      "path": "art-src/proto-h/palette_h.py",
-      "bytes": 2902,
-      "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
+      "id": "ui_frame_q1",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q1.webp",
+      "bytes": 1540,
+      "sha256": "b1eb24315b3e84f5e96740e23144b9d03662471143508bc2f5a50942908046bc",
+      "batch": "B5"
     },
     {
-      "id": "render_pilot",
-      "path": "art-src/proto-h/render_pilot.py",
-      "bytes": 7004,
-      "sha256": "285e7fe1c17c5d6687e31426ba4df857552a99113001454817134bb9c7859ff1"
+      "id": "ui_frame_q2",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q2.webp",
+      "bytes": 1512,
+      "sha256": "c5124b17aff3c7b0833e410cb4d0990661565fc2a2dd49056bfe86d7a9a0b4f7",
+      "batch": "B5"
     },
     {
-      "id": "rig_humanoid_h",
-      "path": "art-src/proto-h/rig_humanoid_h.py",
-      "bytes": 6288,
-      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca"
+      "id": "ui_frame_q3",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q3.webp",
+      "bytes": 1608,
+      "sha256": "570eea95ca2f067a21ee708e06e1d7d557c34496ea670e8796fbdbd4540a4f26",
+      "batch": "B5"
     },
     {
-      "id": "unit_shield",
-      "path": "art-src/proto-h/unit_shield.py",
-      "bytes": 4193,
-      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
+      "id": "ui_frame_q4",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q4.webp",
+      "bytes": 1564,
+      "sha256": "dc0c074ba8073fc4da8ec8e83235d55e575dcc0010fe772e36198c3ef1b531a4",
+      "batch": "B5"
     },
     {
-      "id": "batch-1",
-      "path": "docs/proto-h-art/previews/batch-1.png",
-      "bytes": 561542,
-      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
+      "id": "ui_frame_q5",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q5.webp",
+      "bytes": 1534,
+      "sha256": "bad685ff602bb42382e216368bb2238fb4c84ce4c783f858f2ecaa868cba2db8",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_frame_q6",
+      "path": "public/proto-h/art/ui/frames/ui_frame_q6.webp",
+      "bytes": 1454,
+      "sha256": "01a97f236b40b8db51b67eadfd3f08957b3b828337423ccc6e256898148ef24e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_armor",
+      "path": "public/proto-h/art/ui/inv/ic_slot_armor.webp",
+      "bytes": 1932,
+      "sha256": "07f4e926a66b6a1be341678a5361b26aedc45a37e781028f1cc23f772795fabc",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_boots",
+      "path": "public/proto-h/art/ui/inv/ic_slot_boots.webp",
+      "bytes": 1866,
+      "sha256": "b20c51bdd13864ca1b6ba6564849fa8ea7070207954d35768cc79850bf95c3d4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_cloak",
+      "path": "public/proto-h/art/ui/inv/ic_slot_cloak.webp",
+      "bytes": 1524,
+      "sha256": "d3ade668bda39edfc072f5cb004c5479bf56de12bc2d9daf002eb74fac99cf43",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_earring",
+      "path": "public/proto-h/art/ui/inv/ic_slot_earring.webp",
+      "bytes": 2454,
+      "sha256": "50b3273dba011339afd875478aacb57519646aa6ea7792682ed1c39d1598f9c0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_gloves",
+      "path": "public/proto-h/art/ui/inv/ic_slot_gloves.webp",
+      "bytes": 1838,
+      "sha256": "3f7f9acfde10da8bed73db9113fcdfc6f647b62380217553269bf0ee0993b0a2",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_helm",
+      "path": "public/proto-h/art/ui/inv/ic_slot_helm.webp",
+      "bytes": 1922,
+      "sha256": "1a1f9457288686751eb6bd64d80bc5124ecc352db3fd3c07834ed581dcf3f9f8",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_necklace",
+      "path": "public/proto-h/art/ui/inv/ic_slot_necklace.webp",
+      "bytes": 2028,
+      "sha256": "ce4e2e4b6c15174c0136614a77ccd5f07cbd39e16844784593366ce05a76b196",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_pants",
+      "path": "public/proto-h/art/ui/inv/ic_slot_pants.webp",
+      "bytes": 1838,
+      "sha256": "f676a4203fb5d0df84e907f9bc243201628d747e35743579246daaf94fbf18ca",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_ring",
+      "path": "public/proto-h/art/ui/inv/ic_slot_ring.webp",
+      "bytes": 2126,
+      "sha256": "f7356415c509b9d8c617904dbf504d8ee472116b127f9295404b8f488c103d1c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_slot_weapon",
+      "path": "public/proto-h/art/ui/inv/ic_slot_weapon.webp",
+      "bytes": 1472,
+      "sha256": "a881cfc572c103657abb00ac8a1d68f02e99e3075edc0a27a315a0e8f8ad431b",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_atk",
+      "path": "public/proto-h/art/ui/inv/ic_stat_atk.webp",
+      "bytes": 2036,
+      "sha256": "ce14bc73e7c63bc0ae17ceada3ad64a87e4508550375cd18510d4662dd2a5755",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_con",
+      "path": "public/proto-h/art/ui/inv/ic_stat_con.webp",
+      "bytes": 2298,
+      "sha256": "8e3bf125c4742ec724b7fe5272290d8a85c32b96d2b879c03b3d06f4f541224f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_crit",
+      "path": "public/proto-h/art/ui/inv/ic_stat_crit.webp",
+      "bytes": 2690,
+      "sha256": "5e5c74fa7b5a255a451fdfe3b3d1f27f12a553adf7e65c3ebfadc1ea78742c67",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_def",
+      "path": "public/proto-h/art/ui/inv/ic_stat_def.webp",
+      "bytes": 2416,
+      "sha256": "73c15952333bafffcc22d2a7d18ff90579e67ccece0b79d6507805ca62802083",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_dex",
+      "path": "public/proto-h/art/ui/inv/ic_stat_dex.webp",
+      "bytes": 2378,
+      "sha256": "1a6b430b67f493f3c5a0d15ddf3b28b2f1badb8383b9461b19585461a393ecf7",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_hit",
+      "path": "public/proto-h/art/ui/inv/ic_stat_hit.webp",
+      "bytes": 3222,
+      "sha256": "ecab8215adf12c348f2380a7e56fbf337e9c2b195937f4c229f09a93b6b4e50c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_hp",
+      "path": "public/proto-h/art/ui/inv/ic_stat_hp.webp",
+      "bytes": 1984,
+      "sha256": "a8a93faedac7c686f0bb33efa5dd5aa21183d31199a41caad0774918a228935f",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_int",
+      "path": "public/proto-h/art/ui/inv/ic_stat_int.webp",
+      "bytes": 2186,
+      "sha256": "7722dda57b4fc47cac15b44c1aa45d64c61b34dc2928f340a8d9a4311bee57ce",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_mp",
+      "path": "public/proto-h/art/ui/inv/ic_stat_mp.webp",
+      "bytes": 1672,
+      "sha256": "0299b91982bef8c518bb031f2f9ed3593293478fd787f6e39053365e35f14b1c",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_power",
+      "path": "public/proto-h/art/ui/inv/ic_stat_power.webp",
+      "bytes": 2160,
+      "sha256": "bff05d9ef8028ea5fe501eed395aa4bc7858001782c75e489d52c708bdff6be4",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_stat_str",
+      "path": "public/proto-h/art/ui/inv/ic_stat_str.webp",
+      "bytes": 2322,
+      "sha256": "5111b5e734766643fe40ae9737043a65de5404fb4dcc1246bcce5e6941d19360",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_cp_badge",
+      "path": "public/proto-h/art/ui/inv/ui_inv_cp_badge.webp",
+      "bytes": 2360,
+      "sha256": "daf1fa86b74b28a20dd1d1247010b8536bb0aabd9d94e3cea5d4ac5457145467",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_archer",
+      "path": "public/proto-h/art/ui/inv/ui_inv_doll_bg_archer.webp",
+      "bytes": 66226,
+      "sha256": "273aef06d85fa1e64ca0db06873e6c326b2021dba2a2ff9cc3ba1e35547155ad",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_knight",
+      "path": "public/proto-h/art/ui/inv/ui_inv_doll_bg_knight.webp",
+      "bytes": 39432,
+      "sha256": "8f7144ca3c88720786ae3a2fd0b22a47fbe7bc13ad91fdf9e3bb5747cc50e8b9",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_doll_bg_mage",
+      "path": "public/proto-h/art/ui/inv/ui_inv_doll_bg_mage.webp",
+      "bytes": 55668,
+      "sha256": "57ab2d12ae53d93759ace51949588f058fce0d20cf07b38a9c6d113a607bc664",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_panel_bg",
+      "path": "public/proto-h/art/ui/inv/ui_inv_panel_bg.webp",
+      "bytes": 28506,
+      "sha256": "2289fc0cb04aa82723482a6afe36173903aa5d6dab4f5e6c483aa3b23272e9ca",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_slot",
+      "path": "public/proto-h/art/ui/inv/ui_inv_slot.webp",
+      "bytes": 960,
+      "sha256": "d4fdbafa0a598af7ba283af5425b8d33a9bafc0b202f79cc0b34f9f8e32d056f",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_slot_locked",
+      "path": "public/proto-h/art/ui/inv/ui_inv_slot_locked.webp",
+      "bytes": 1648,
+      "sha256": "0acf13bd729f1c2719b63a15b63d05834fe67dc433ce191c448f1f9bcc22ea05",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_inv_slot_sel",
+      "path": "public/proto-h/art/ui/inv/ui_inv_slot_sel.webp",
+      "bytes": 1244,
+      "sha256": "d34bece3268137477331e5889bddab723d527f59e058a5521cc966c10b672360",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_ai_base",
+      "path": "public/proto-h/art/ui/map/ic_map_ai_base.webp",
+      "bytes": 1530,
+      "sha256": "aa4c195120449ab9f94cefa00d8dda30682118ba098d1d11c8ecd6fcb1ffc821",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_ally",
+      "path": "public/proto-h/art/ui/map/ic_map_ally.webp",
+      "bytes": 1554,
+      "sha256": "45156c7bc65a4daf6a498981ad4626659526e9392b8cad40d6a4d417ad834b5a",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_base",
+      "path": "public/proto-h/art/ui/map/ic_map_base.webp",
+      "bytes": 1506,
+      "sha256": "8c4ba3151b3d2ebbae4a94340f7476ad5ff177eaa703c436db2c42717ed44a8e",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_boss",
+      "path": "public/proto-h/art/ui/map/ic_map_boss.webp",
+      "bytes": 1736,
+      "sha256": "5c002211726cf809e9b724b8a90b64ba740feb27769d3a1a13099e8ef1f4ee24",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_flag",
+      "path": "public/proto-h/art/ui/map/ic_map_flag.webp",
+      "bytes": 1274,
+      "sha256": "495f8ea760ea730576facd091ac62e2a6d216d898bfa302a7b32edc2f7cc9273",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_lord",
+      "path": "public/proto-h/art/ui/map/ic_map_lord.webp",
+      "bytes": 1726,
+      "sha256": "70e2ab506c64d9a118395f5033afe123318ff94e2ba4b75832145c86708826aa",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_player",
+      "path": "public/proto-h/art/ui/map/ic_map_player.webp",
+      "bytes": 1542,
+      "sha256": "c4694d446fe9a64a3bf93ecc98d17de3a3ed916a1d690b08b774b461b58dd386",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_quest",
+      "path": "public/proto-h/art/ui/map/ic_map_quest.webp",
+      "bytes": 1604,
+      "sha256": "0aafb2abe42028b121296751d82b835096d50410434cd9d3132f8ed20dc279a0",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_ruin",
+      "path": "public/proto-h/art/ui/map/ic_map_ruin.webp",
+      "bytes": 1562,
+      "sha256": "03336181f5adb7e225d048956c2890cfa1e221ad0389a90e48107bf0e5ddde28",
+      "batch": "B5"
+    },
+    {
+      "id": "ic_map_siege",
+      "path": "public/proto-h/art/ui/map/ic_map_siege.webp",
+      "bytes": 1726,
+      "sha256": "9e276f8ff626158bb34ab2fd13d3108fb47b514acbddd2d8f54620d75714473d",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_compass",
+      "path": "public/proto-h/art/ui/map/ui_map_compass.webp",
+      "bytes": 7504,
+      "sha256": "423e52e6c7cb49760f91d13ecf57716c0b4afabbb9788b4e8ddf866b1efa07da",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_frame_big",
+      "path": "public/proto-h/art/ui/map/ui_map_frame_big.webp",
+      "bytes": 8720,
+      "sha256": "6a63e7b1529566b37f1fa35a552d41f47e057b9a9a5aad82462e1d082fd9039e",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_frame_mini",
+      "path": "public/proto-h/art/ui/map/ui_map_frame_mini.webp",
+      "bytes": 4570,
+      "sha256": "95a43b63049a701d70e69d6ad9da7cd8be0ea51024833fa1bb469e7715506adf",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r1",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r1.webp",
+      "bytes": 1766,
+      "sha256": "2dc6467ecaa25833673de651cb45e3a64525c45a23de1855bf39cc75cdc10de2",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r2",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r2.webp",
+      "bytes": 1360,
+      "sha256": "6e6988de00bfe9810a145bd1beb02e152368975286805beeac4855b645739c31",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r3",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r3.webp",
+      "bytes": 1716,
+      "sha256": "ab64cca9e72c3447812879550d8d5bdc61c2dce173b0c5de09b161208d41c153",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r4",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r4.webp",
+      "bytes": 1798,
+      "sha256": "445fb999c80656fb8ef5cf45946c3dff28b0f4bbf4857bdca78c6178b291eb4a",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r5",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r5.webp",
+      "bytes": 1420,
+      "sha256": "b372583acc200a39f57040ad98f03518d71faa5e9ca68e43f6ebe42dae1c0748",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r6",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r6.webp",
+      "bytes": 1738,
+      "sha256": "76db2acf73ab338d794f744d6709be18b0959eef8a1b9e27f949f8a48d4697f0",
+      "batch": "B5"
+    },
+    {
+      "id": "ui_map_tile_r7",
+      "path": "public/proto-h/art/ui/map/ui_map_tile_r7.webp",
+      "bytes": 2654,
+      "sha256": "07fa8c4c9a6fa96f7ef6d499e0f2efd20bf1bd192b6909db945fd0575f41cd5a",
+      "batch": "B5"
     }
   ]
 }
