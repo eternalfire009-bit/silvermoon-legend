@@ -16,10 +16,17 @@
       "batch": "B2"
     },
     {
+      "id": "actor_lod_bake_h",
+      "path": "art-src/proto-h/actor_lod_bake_h.py",
+      "bytes": 2143,
+      "sha256": "23ea3a77f4304ea40c8e958256db4e74931ddd7023c27f749c2a38f3002ffa97",
+      "batch": "B2"
+    },
+    {
       "id": "actor_lod_h",
       "path": "art-src/proto-h/actor_lod_h.py",
-      "bytes": 2148,
-      "sha256": "5c5b87bcb56b1b6ff910c1ff397f3c4a811e30d9ae80f113ba315019d6faec54",
+      "bytes": 2251,
+      "sha256": "59c54b1fab80710f8bdaebb0eb42a93e033a398a4e926d6ddac55285af3f7116",
       "batch": "B2"
     },
     {
@@ -69,8 +76,8 @@
     {
       "id": "character_mesh_h",
       "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9352,
-      "sha256": "fa410b4dca887662ad3f683ceae51625168d87a180777c5d11aea0c5790229a7",
+      "bytes": 9361,
+      "sha256": "8dd290537df2e6ac0084c57cc3de097a5960eb2aaeb7c6d2bda1f854847da190",
       "batch": "B2"
     },
     {
@@ -146,6 +153,62 @@
       "path": "art-src/proto-h/hero_mage.py",
       "bytes": 274,
       "sha256": "acee1337d4ff04de731acbea5649bf8807a229419d00a304d24973bbbc2fb1be",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_archer",
+      "path": "art-src/proto-h/lods/hero_archer.lod",
+      "bytes": 7890,
+      "sha256": "92d81081aec23da434788f9c73709574068c18ff11f0883d1d32a209fbb5ed4f",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_knight",
+      "path": "art-src/proto-h/lods/hero_knight.lod",
+      "bytes": 7857,
+      "sha256": "c41758e11e417c3a7a449b3bf4d4f399c09805051a79c75f8899476be37be688",
+      "batch": "B2"
+    },
+    {
+      "id": "hero_mage",
+      "path": "art-src/proto-h/lods/hero_mage.lod",
+      "bytes": 7865,
+      "sha256": "4c8a0ee884fe35983d654c5db9aa381482a490e78b6fca3ab0e82a10b363e78d",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_bow",
+      "path": "art-src/proto-h/lods/unit_bow.lod",
+      "bytes": 5657,
+      "sha256": "a2f00076a6be89119baa48e864f5ea4a3b62834d5a0c378289a2208fe4530633",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_healer",
+      "path": "art-src/proto-h/lods/unit_healer.lod",
+      "bytes": 5522,
+      "sha256": "c2290884f9d0e59e4a8e13a857d1ad059615ec7fb9c191d88de3e0d88bf48bea",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_mage",
+      "path": "art-src/proto-h/lods/unit_mage.lod",
+      "bytes": 5628,
+      "sha256": "d3de069954df5fa33940ea65199d3363c9a2d9f9b32812f8f8f00a32f76d588f",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_spear",
+      "path": "art-src/proto-h/lods/unit_spear.lod",
+      "bytes": 5955,
+      "sha256": "84bc961feaf9943d0e42b6a4e3037af40e3a2cac60c154492c8781f2d8b6ff1a",
+      "batch": "B2"
+    },
+    {
+      "id": "unit_villager",
+      "path": "art-src/proto-h/lods/unit_villager.lod",
+      "bytes": 5097,
+      "sha256": "7bfc7086f9851864d280d9acd41e4a0ade453f50b84fe7f0b33824607ae5a146",
       "batch": "B2"
     },
     {
