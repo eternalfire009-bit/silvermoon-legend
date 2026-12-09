@@ -9,10 +9,17 @@
       "batch": "B1"
     },
     {
+      "id": "actor_lod_bake_h",
+      "path": "art-src/proto-h/actor_lod_bake_h.py",
+      "bytes": 2143,
+      "sha256": "23ea3a77f4304ea40c8e958256db4e74931ddd7023c27f749c2a38f3002ffa97",
+      "batch": "B1"
+    },
+    {
       "id": "actor_lod_h",
       "path": "art-src/proto-h/actor_lod_h.py",
-      "bytes": 2148,
-      "sha256": "5c5b87bcb56b1b6ff910c1ff397f3c4a811e30d9ae80f113ba315019d6faec54",
+      "bytes": 2251,
+      "sha256": "59c54b1fab80710f8bdaebb0eb42a93e033a398a4e926d6ddac55285af3f7116",
       "batch": "B1"
     },
     {
@@ -56,8 +63,8 @@
     {
       "id": "character_mesh_h",
       "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9352,
-      "sha256": "fa410b4dca887662ad3f683ceae51625168d87a180777c5d11aea0c5790229a7",
+      "bytes": 9361,
+      "sha256": "8dd290537df2e6ac0084c57cc3de097a5960eb2aaeb7c6d2bda1f854847da190",
       "batch": "B1"
     },
     {
@@ -126,6 +133,27 @@
       "path": "art-src/proto-h/illustrations/ic_res_wood.png",
       "bytes": 89346,
       "sha256": "acb8d588db7d37bb65ba97dec63f6d2ef5a4167cf7bc703399bbaa3af951bb79",
+      "batch": "B1"
+    },
+    {
+      "id": "boss_mini_lord",
+      "path": "art-src/proto-h/lods/boss_mini_lord.lod",
+      "bytes": 7991,
+      "sha256": "90a15b152a45755880a9c72b42c706ffc1b0be054f26bb420db5ac98a14d8768",
+      "batch": "B1"
+    },
+    {
+      "id": "mob_slime",
+      "path": "art-src/proto-h/lods/mob_slime.lod",
+      "bytes": 1811,
+      "sha256": "6944d2353ffa92b85b94f3cafec2cc8fb63848b613dd585d1581da7f193097cf",
+      "batch": "B1"
+    },
+    {
+      "id": "unit_shield",
+      "path": "art-src/proto-h/lods/unit_shield.lod",
+      "bytes": 4938,
+      "sha256": "beaf04001733d815f787ab12c27015a84519ad5f0971d76ac0f1f78ffed4f748",
       "batch": "B1"
     },
     {

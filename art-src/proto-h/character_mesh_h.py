@@ -122,7 +122,7 @@ class Glb:
 def export(asset_id,folder,budget,sculpt,bones,clips,tint,sockets=None):
     groups=rigid_meshes(sculpt,bones)
     from actor_lod_h import build_lod
-    groups["LOD1"]=build_lod(groups)
+    groups["LOD1"]=build_lod(groups,asset_id)
     glb=Glb()
     doc=glb.doc
     doc['nodes'].append({'name':asset_id,'children':[]})
