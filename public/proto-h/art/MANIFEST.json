@@ -4,8 +4,8 @@
     {
       "id": "actor_company_h",
       "path": "art-src/proto-h/actor_company_h.py",
-      "bytes": 12902,
-      "sha256": "2f11f0e21c7aab5821ed91adb6f24560930ab980e02bf6b56d9d395e31865e0b",
+      "bytes": 13716,
+      "sha256": "cd06971f26c3c54e96fc1a3ef3298694868ccd98af12687622ebd694be110b75",
       "batch": "B2"
     },
     {
@@ -516,8 +516,8 @@
     {
       "id": "batch-2",
       "path": "docs/proto-h-art/previews/batch-2.png",
-      "bytes": 515579,
-      "sha256": "74fbe796614c9425e885702fa69553ee66ad3d39600cb3fa0339ac24ff259f72",
+      "bytes": 515823,
+      "sha256": "2f0fcfc11c5760057ef0b5a38010a9b5531c950fe49a2eab6c77594948bb4170",
       "batch": "B2"
     },
     {
@@ -580,7 +580,7 @@
       "id": "validation",
       "path": "docs/proto-h-art/previews/batch-2/validation.json",
       "bytes": 66342,
-      "sha256": "4525d906dd7868c2029cad94a187e896cce5db4f398274624f0b9ebe0fa44cdf",
+      "sha256": "50203d6c3ee5a660352a16eba855a18444659b2f5672d11eab7b498d1bf12572",
       "batch": "B2"
     },
     {
@@ -817,8 +817,8 @@
     {
       "id": "unit_villager_turn",
       "path": "public/proto-h/art/_previews/unit_villager_turn.png",
-      "bytes": 67841,
-      "sha256": "e8848d230a4ecb6b04f15d2cb3b55e86927d16ac2bd81b2e893339f2c46c5614",
+      "bytes": 69099,
+      "sha256": "bd0a33d37f7f492a60df73b7bfdc7c1a5aa271b433523745f7f51be8d9f67af5",
       "batch": "B2"
     },
     {
@@ -1186,8 +1186,8 @@
     {
       "id": "ptr_unit_villager_p",
       "path": "public/proto-h/art/icons/portraits/ptr_unit_villager_p.webp",
-      "bytes": 10806,
-      "sha256": "afeb391fc3a461b51f26df307ae3e9a34be633ea32577d21f59a822bf8257db1",
+      "bytes": 11034,
+      "sha256": "82a4a62a8b49d49102cb8d9fbfc4da2285529e13ed9adcba347e51156e419190",
       "batch": "B2"
     },
     {
@@ -1649,10 +1649,10 @@
     {
       "id": "unit_villager",
       "path": "public/proto-h/art/models/units/unit_villager.glb",
-      "bytes": 97464,
-      "sha256": "641b0b5c13dbcbccff14070c781be9e35ab0ccd1f31278ebb632699227103c5c",
+      "bytes": 102216,
+      "sha256": "e2fc12da1e75cac3fe6c7fc23a63c7c77bf90f2fa5ce69dfa6c204d5506acbb8",
       "batch": "B2",
-      "triangles": 2618,
+      "triangles": 2794,
       "clips": [
         "Idle",
         "Walk",

@@ -139,6 +139,19 @@ def person(role):
                 bulb(m,(xx,1.371,.128),(.033,.041,.027),'UpperArm.'+side,trim,8,3)
             bulb(m,(s*.114,.778,.145),(.068,.077,.038),'Hips',trim,8,3)
     gear(m,role)
+    if village:
+        # Foreman rank: copper-buckled cap, oxblood neckerchief and guild compass badge.
+        m.group='Promoted_Add'
+        ring([(0,1.704,-.014,.252,.204),(.010,1.746,-.021,.249,.195)],'Head',A(4,5),12)
+        m.plaque([(-.078,1.704),(.080,1.704),(.055,1.786),(-.055,1.786)],
+                 .184,.044,'Head',A(4,3),.014)
+        m.plaque([(-.039,1.721),(.039,1.721),(0,1.758)],.204,.017,'Head',A(8,10))
+        ring([(0,1.365,0,.207,.155),(0,1.425,0,.190,.145)],'Neck',A(5,11),10)
+        m.plaque([(-.078,1.382),(.105,1.375),(.086,1.275),(.023,1.182)],
+                 .172,.044,'Chest',A(5,10),.020)
+        emblem(m,-.113,1.198,.201,.056,.078,'Chest',A(4,4))
+        sweep(m,[(-.168,1.745,.036,.023),(-.219,1.822,-.026,.026),
+                 (-.243,1.870,-.068,.009)],'Head',A(4,6),7)
     if role.startswith('unit') and not village:
         m.group='Promoted_Add'
         if hunter or caster:
