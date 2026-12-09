@@ -1,6 +1,677 @@
 {
-  "batch": "B1",
+  "batch": "B4",
   "files": [
+    {
+      "id": "bld_barracks",
+      "path": "art-src/proto-h/bld_barracks.py",
+      "bytes": 2604,
+      "sha256": "0ae316237d9a9da1596b8a9eecc1ad758e0c57be76882230a42f3c0b2d8d2a96"
+    },
+    {
+      "id": "bld_ironmine",
+      "path": "art-src/proto-h/bld_ironmine.py",
+      "bytes": 2732,
+      "sha256": "a67d9ff53f1d8b280fa648bd0a4bfdba70df1fb9c54937fb4b0be12c5718da7a"
+    },
+    {
+      "id": "bld_magic",
+      "path": "art-src/proto-h/bld_magic.py",
+      "bytes": 2440,
+      "sha256": "ba38ec6a9180332135838dba84f070847c67f846c9bf1b537fc8fd9fc76405f2"
+    },
+    {
+      "id": "bld_main",
+      "path": "art-src/proto-h/bld_main.py",
+      "bytes": 2358,
+      "sha256": "798173fd505b64d71356b8ada7637cc1ba9de4bccdf7d62112e32f380a9fa679"
+    },
+    {
+      "id": "bone_pile",
+      "path": "art-src/proto-h/bone_pile.py",
+      "bytes": 275,
+      "sha256": "9f1f13dc6f74719710952c7085c2f869e11c13222f9d33393dac342613248e0a",
+      "batch": "B4"
+    },
+    {
+      "id": "boss_mini_lord",
+      "path": "art-src/proto-h/boss_mini_lord.py",
+      "bytes": 5799,
+      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
+    },
+    {
+      "id": "boulder_big",
+      "path": "art-src/proto-h/boulder_big.py",
+      "bytes": 279,
+      "sha256": "70c6f8e5ed1d029e37252e138b04dc37f331fe262f9edca42e92cd12d3787393",
+      "batch": "B4"
+    },
+    {
+      "id": "bush_a",
+      "path": "art-src/proto-h/bush_a.py",
+      "bytes": 269,
+      "sha256": "a1a2ba579cc88839f2bbc393c4abf212d75d6623e93b8c152ceb7dfe9bde75cb",
+      "batch": "B4"
+    },
+    {
+      "id": "bush_b",
+      "path": "art-src/proto-h/bush_b.py",
+      "bytes": 269,
+      "sha256": "db68bd3adf2b8bfbfbecedbf69b5015c59b6e6d09e1ae0969e9ee3a7cde74b52",
+      "batch": "B4"
+    },
+    {
+      "id": "cactus_a",
+      "path": "art-src/proto-h/cactus_a.py",
+      "bytes": 273,
+      "sha256": "17968edb0bf5f2645b70d7a66fbac8035f7677d2c6b73e1cd1167a905a1356a1",
+      "batch": "B4"
+    },
+    {
+      "id": "cactus_b",
+      "path": "art-src/proto-h/cactus_b.py",
+      "bytes": 273,
+      "sha256": "4395eb97cde362137c98b1d6252e112f587d386fff3b2a4b10d18792eec24d89",
+      "batch": "B4"
+    },
+    {
+      "id": "character_mesh_h",
+      "path": "art-src/proto-h/character_mesh_h.py",
+      "bytes": 9089,
+      "sha256": "4cb202da9d5cba24fa8cdbef8d08d35dce35270213feec509813c4c48318b9a8"
+    },
+    {
+      "id": "chest_dungeon",
+      "path": "art-src/proto-h/chest_dungeon.py",
+      "bytes": 283,
+      "sha256": "14911196642c971de230974e1514129919486dd8840cc4cb7b3b8a9fcc70baad",
+      "batch": "B4"
+    },
+    {
+      "id": "column_a",
+      "path": "art-src/proto-h/column_a.py",
+      "bytes": 273,
+      "sha256": "b443518e5aad88b72c3f80ba7bb1ff3e5cfd745afbdfcd1a8b7e387eaa4cada4",
+      "batch": "B4"
+    },
+    {
+      "id": "column_b",
+      "path": "art-src/proto-h/column_b.py",
+      "bytes": 273,
+      "sha256": "9ceecc500c5bf47f233102183af1fc9c1d1231a366271f8cefa4a2861f40c9e2",
+      "batch": "B4"
+    },
+    {
+      "id": "crystal_deco",
+      "path": "art-src/proto-h/crystal_deco.py",
+      "bytes": 281,
+      "sha256": "56c8ebbdfaee054cbe08adf1f9d1ca2f89de5699cc0fb623e50b59d5d8d875f5",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_coin",
+      "path": "art-src/proto-h/drop_coin.py",
+      "bytes": 275,
+      "sha256": "6123cdba243572acdc28f9a00277316ffa534c74a9c828bd0e295885199ff765",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_gear",
+      "path": "art-src/proto-h/drop_gear.py",
+      "bytes": 275,
+      "sha256": "53996ff9e3909427e32582d02ad0175bc9358c3e474a04c82dea846f63f9e711",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_potion",
+      "path": "art-src/proto-h/drop_potion.py",
+      "bytes": 279,
+      "sha256": "34e78d1e604ae211881a41d8974c294b1645d8c43c91e6751cab07b010f6a898",
+      "batch": "B4"
+    },
+    {
+      "id": "field_workshop_h",
+      "path": "art-src/proto-h/field_workshop_h.py",
+      "bytes": 5084,
+      "sha256": "d1ba8955d3f0e8414fb098d1ffa7b940b9b00353cdfde87b7ccf84d25fcd7cbf",
+      "batch": "B4"
+    },
+    {
+      "id": "finish_pilot",
+      "path": "art-src/proto-h/finish_pilot.py",
+      "bytes": 7634,
+      "sha256": "80f1310407618beb7614ac919d460ca05286f1e523573152ab0b1b79f591f781"
+    },
+    {
+      "id": "flag_territory",
+      "path": "art-src/proto-h/flag_territory.py",
+      "bytes": 285,
+      "sha256": "9eac5b994560b709f418d6eee766cd0ec1be403d6cc95160597cc9fb68faf84d",
+      "batch": "B4"
+    },
+    {
+      "id": "flora_h",
+      "path": "art-src/proto-h/flora_h.py",
+      "bytes": 10309,
+      "sha256": "dfb4c6525ff9b56cbd7c6d052fccc273b8d22f128cb26bafadaa084df5fe61c7",
+      "batch": "B4"
+    },
+    {
+      "id": "flower_patch",
+      "path": "art-src/proto-h/flower_patch.py",
+      "bytes": 281,
+      "sha256": "ae0a1e165f9692db6418d3f043789506a1f51b9db76322c3491b98bc7486b3cb",
+      "batch": "B4"
+    },
+    {
+      "id": "grass_tuft",
+      "path": "art-src/proto-h/grass_tuft.py",
+      "bytes": 277,
+      "sha256": "e4aec3022605db700de12eff6cf4ad67a86719c354f72dacd1a117abf6c95f05",
+      "batch": "B4"
+    },
+    {
+      "id": "ground_paint_h",
+      "path": "art-src/proto-h/ground_paint_h.py",
+      "bytes": 10235,
+      "sha256": "966d6a0e1c36f332e77f557706ae921e158e054ecb9f1f8a5b1e36e7b0440ced",
+      "batch": "B4"
+    },
+    {
+      "id": "h_architecture",
+      "path": "art-src/proto-h/h_architecture.py",
+      "bytes": 8071,
+      "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
+    },
+    {
+      "id": "lair_stones",
+      "path": "art-src/proto-h/lair_stones.py",
+      "bytes": 279,
+      "sha256": "a3525d79c3428c25ec6fd26b127f59fd37123ee5b10287d2a0b044cf47d18b77",
+      "batch": "B4"
+    },
+    {
+      "id": "log_pile",
+      "path": "art-src/proto-h/log_pile.py",
+      "bytes": 273,
+      "sha256": "1e9a9874d1b1d7d6b2ac6463800195156b0ed5203676b15617f965858b16dbda",
+      "batch": "B4"
+    },
+    {
+      "id": "mob_slime",
+      "path": "art-src/proto-h/mob_slime.py",
+      "bytes": 2372,
+      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
+    },
+    {
+      "id": "motion_envelope_h",
+      "path": "art-src/proto-h/motion_envelope_h.py",
+      "bytes": 3838,
+      "sha256": "119160beedfcdc217c84b5743444be8339b9edd7080fe81bd8e757e18cb1a966"
+    },
+    {
+      "id": "mushroom_cluster",
+      "path": "art-src/proto-h/mushroom_cluster.py",
+      "bytes": 289,
+      "sha256": "57fb05213bfb35c03cf6c2158fd80fae48889587a5945555a8585a2643c80c05",
+      "batch": "B4"
+    },
+    {
+      "id": "node_crystal",
+      "path": "art-src/proto-h/node_crystal.py",
+      "bytes": 281,
+      "sha256": "f1adc118962f269abe7d5cd219de84ddf3e9c3145b33f8efb6eb9a307f470019",
+      "batch": "B4"
+    },
+    {
+      "id": "node_iron",
+      "path": "art-src/proto-h/node_iron.py",
+      "bytes": 275,
+      "sha256": "f80b0d2282aa0b677c6cbe629789815b402ba1b6d76891201a05a84d73a8fa4d",
+      "batch": "B4"
+    },
+    {
+      "id": "node_stone",
+      "path": "art-src/proto-h/node_stone.py",
+      "bytes": 277,
+      "sha256": "3fbc149988d566ab755ee395fe62bad0f316152dd1be54d8a1a9471eaf3b10ee",
+      "batch": "B4"
+    },
+    {
+      "id": "node_wood",
+      "path": "art-src/proto-h/node_wood.py",
+      "bytes": 275,
+      "sha256": "e3c1c196dba744579869769f85fa4c420f78f0a3626cadce5eb1edef3791d9e1",
+      "batch": "B4"
+    },
+    {
+      "id": "obsidian_shard",
+      "path": "art-src/proto-h/obsidian_shard.py",
+      "bytes": 285,
+      "sha256": "f359cf287e86d7a3b2fd9ea7f0840ea46d6c2638bd04f725644e46ac4b3c1083",
+      "batch": "B4"
+    },
+    {
+      "id": "palette_h",
+      "path": "art-src/proto-h/palette_h.py",
+      "bytes": 2902,
+      "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
+    },
+    {
+      "id": "pebbles",
+      "path": "art-src/proto-h/pebbles.py",
+      "bytes": 271,
+      "sha256": "74f4a7c4699738e86302834cf6780bbc0c4b1711a6f66a2bc54398f8ac5d76d6",
+      "batch": "B4"
+    },
+    {
+      "id": "proj_arrow",
+      "path": "art-src/proto-h/proj_arrow.py",
+      "bytes": 277,
+      "sha256": "ef2d7838e2da6dc4307b6e1737f89acc9b0f6777a91a699deb3714a1dcc379d5",
+      "batch": "B4"
+    },
+    {
+      "id": "proj_orb",
+      "path": "art-src/proto-h/proj_orb.py",
+      "bytes": 273,
+      "sha256": "c507d6c0ceaebdc631de5d774a27b4ab88b2fa7766be2b7190cedee2f47b5710",
+      "batch": "B4"
+    },
+    {
+      "id": "proof_h",
+      "path": "art-src/proto-h/proof_h.py",
+      "bytes": 11699,
+      "sha256": "be7cb834c6b49e9dfcf092faf57d4830bc0523a678bbfe192e3f16ec8cb1bb77",
+      "batch": "B4"
+    },
+    {
+      "id": "render_pilot",
+      "path": "art-src/proto-h/render_pilot.py",
+      "bytes": 7004,
+      "sha256": "285e7fe1c17c5d6687e31426ba4df857552a99113001454817134bb9c7859ff1"
+    },
+    {
+      "id": "ribcage",
+      "path": "art-src/proto-h/ribcage.py",
+      "bytes": 271,
+      "sha256": "9567401211f982cdee63c17dfdf9a60274940bcce934c4c1261ac3b7f34852c0",
+      "batch": "B4"
+    },
+    {
+      "id": "rig_humanoid_h",
+      "path": "art-src/proto-h/rig_humanoid_h.py",
+      "bytes": 6288,
+      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca"
+    },
+    {
+      "id": "rock_a",
+      "path": "art-src/proto-h/rock_a.py",
+      "bytes": 269,
+      "sha256": "6430b37ba33cd158f512e422dd3b7b43437e0bdb5c50b826dc72d671a01b9bd6",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_b",
+      "path": "art-src/proto-h/rock_b.py",
+      "bytes": 269,
+      "sha256": "d8d598a9a02f265f5ed6a5167c4b30d5d837db079f4fd1812777d78d73d48f3f",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_c",
+      "path": "art-src/proto-h/rock_c.py",
+      "bytes": 269,
+      "sha256": "162166a6e0e4a7f30838773e1ccef0c71f04cbb8675a8b1541e288a8ce5e43d0",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_d",
+      "path": "art-src/proto-h/rock_d.py",
+      "bytes": 269,
+      "sha256": "c349feb42de2257cdf8859670231a65015de563ca6805f94e2b9826fbd936145",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_dark",
+      "path": "art-src/proto-h/rock_dark.py",
+      "bytes": 275,
+      "sha256": "a5994189db6abd37afe4de011f0924447a0b10670efca89457fe8b7cabd0aecc",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_e",
+      "path": "art-src/proto-h/rock_e.py",
+      "bytes": 269,
+      "sha256": "bcba608442165b96023191d59747df86b3139ff0b927de4917b9eb87199c6c3a",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_f",
+      "path": "art-src/proto-h/rock_f.py",
+      "bytes": 269,
+      "sha256": "a13a5daa5dfc022fdc04d26da617180702ecba1233a3ab76e70ab8a890c58c1a",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_sand",
+      "path": "art-src/proto-h/rock_sand.py",
+      "bytes": 275,
+      "sha256": "022695b2d254d2c874824d7e285ccce487e0b4c25d6c8954612fe187cbdc4c6c",
+      "batch": "B4"
+    },
+    {
+      "id": "ruin_arch",
+      "path": "art-src/proto-h/ruin_arch.py",
+      "bytes": 275,
+      "sha256": "464da6a8700763079c125b4f3107dbd7c874434a9a615dcc63269d94c8e60f98",
+      "batch": "B4"
+    },
+    {
+      "id": "ruin_wall",
+      "path": "art-src/proto-h/ruin_wall.py",
+      "bytes": 275,
+      "sha256": "8ab1addb22579ec1d12bef63c8b5228f57c9e906044824226646d19568fd0299",
+      "batch": "B4"
+    },
+    {
+      "id": "signpost",
+      "path": "art-src/proto-h/signpost.py",
+      "bytes": 273,
+      "sha256": "0abb0d5a277791c22af9203ad01565a21f0e7daddcb0ef407eac463152435505",
+      "batch": "B4"
+    },
+    {
+      "id": "spire_a",
+      "path": "art-src/proto-h/spire_a.py",
+      "bytes": 271,
+      "sha256": "e23bc6bb34e6d73085a32f3fe62e4215e13ab7f4be701b821a4004327e5632b8",
+      "batch": "B4"
+    },
+    {
+      "id": "spire_b",
+      "path": "art-src/proto-h/spire_b.py",
+      "bytes": 271,
+      "sha256": "133defaee96260e42e0c83769a1801e63eb7415a7744fa3a834f79c22e804b46",
+      "batch": "B4"
+    },
+    {
+      "id": "stonework_h",
+      "path": "art-src/proto-h/stonework_h.py",
+      "bytes": 8356,
+      "sha256": "16e3257814f45993835b9eb6ae994d9dcb9e0573d43966ea016448c57a0f8721",
+      "batch": "B4"
+    },
+    {
+      "id": "stump",
+      "path": "art-src/proto-h/stump.py",
+      "bytes": 267,
+      "sha256": "320158db29db25c15af291f4aab4b642914045d9bf4b8339ae4bfc76a04d0a2d",
+      "batch": "B4"
+    },
+    {
+      "id": "throne_altar",
+      "path": "art-src/proto-h/throne_altar.py",
+      "bytes": 281,
+      "sha256": "8a95f84cca1aeae08ce3f717160fa4e40ddad1dc2634726f4c7ce10cf175965d",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_owner_overlay",
+      "path": "art-src/proto-h/tile_owner_overlay.py",
+      "bytes": 276,
+      "sha256": "516dede8cb44773ea8dc8234f691f9261629f3cf1243af8750bcb9ffe457d593",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_1",
+      "path": "art-src/proto-h/tile_r1_1.py",
+      "bytes": 258,
+      "sha256": "65b5e108b0851c149ba02cc90bbc8cfb9377866925a54ce73e38d61b7a9745d7",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_2",
+      "path": "art-src/proto-h/tile_r1_2.py",
+      "bytes": 258,
+      "sha256": "ab4d813f500bf0a021828dbd34aa151f81dee7a8b625283b3cd77d1ac2d54c57",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_3",
+      "path": "art-src/proto-h/tile_r1_3.py",
+      "bytes": 258,
+      "sha256": "4ed7ea363c8ded585735a69b25ac34022f146d844cdfc83a8daa4f3e8b9990a3",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_4",
+      "path": "art-src/proto-h/tile_r1_4.py",
+      "bytes": 258,
+      "sha256": "2bc1513ae19668a25a5dddf4cd3083040527c5a6f2ebb5ff43a403b437e3b9fa",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_1",
+      "path": "art-src/proto-h/tile_r2_1.py",
+      "bytes": 258,
+      "sha256": "03c382533d31453fabc9a7dc154478499cd2972609ce6b8fe7ecc6b9095c27a9",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_2",
+      "path": "art-src/proto-h/tile_r2_2.py",
+      "bytes": 258,
+      "sha256": "ac5797f245e661f1c8431bf47a629c6d6492ec7cb510f0e8501f290ddf837372",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_3",
+      "path": "art-src/proto-h/tile_r2_3.py",
+      "bytes": 258,
+      "sha256": "01dc02083b30430d537ffb12a3ea931864e042c378913aa4b452a2b6dfd43539",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_4",
+      "path": "art-src/proto-h/tile_r2_4.py",
+      "bytes": 258,
+      "sha256": "4ad91ff0c93223e960fb0dfa3a50423cf5dee473b1ef5496c6070810bbb99373",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_1",
+      "path": "art-src/proto-h/tile_r3_1.py",
+      "bytes": 258,
+      "sha256": "ef6b8b73bbf9e8746c87576ca578403db68b28d9ae7471e098b7f789923aa0e3",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_2",
+      "path": "art-src/proto-h/tile_r3_2.py",
+      "bytes": 258,
+      "sha256": "51ceceab4c8acfcb9f72d53d143f6c5840131985ce598ac13a0e9e7c76399d13",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_3",
+      "path": "art-src/proto-h/tile_r3_3.py",
+      "bytes": 258,
+      "sha256": "fb1257fa349c1e68c1879eef9a82ac6ec39c463e80dc0388e166a1e16876dd36",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_4",
+      "path": "art-src/proto-h/tile_r3_4.py",
+      "bytes": 258,
+      "sha256": "b531f272c0a922468872214f37797021ab165cfc1193613004d71b54b1606f53",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_1",
+      "path": "art-src/proto-h/tile_r4_1.py",
+      "bytes": 258,
+      "sha256": "211301d168acbecc1e0c1197ec9f57942fe5ef12316fa2938606e883ce37294a",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_2",
+      "path": "art-src/proto-h/tile_r4_2.py",
+      "bytes": 258,
+      "sha256": "0f1cca96d189f7c39143b9fb204435627a9f3d8fbec469c425aa949026999aec",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_3",
+      "path": "art-src/proto-h/tile_r4_3.py",
+      "bytes": 258,
+      "sha256": "d4c68b5586ab03d8c6f5ab5a7445fdea7439f0c7c9a6b829afd15ce80d3355af",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_4",
+      "path": "art-src/proto-h/tile_r4_4.py",
+      "bytes": 258,
+      "sha256": "51a2826f5d792e86c1a5fb628335173aac30d4742583a64bf703680cba16201c",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_1",
+      "path": "art-src/proto-h/tile_r5_1.py",
+      "bytes": 258,
+      "sha256": "9a0e1caa4ffde0a4ec6a39fd3a447a1da21d0c7d2576a5e536d8c55167613cbb",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_2",
+      "path": "art-src/proto-h/tile_r5_2.py",
+      "bytes": 258,
+      "sha256": "24f35a37efed5a75917dfd8ca9789462da916d92b457815c6234d57338b57c9a",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_3",
+      "path": "art-src/proto-h/tile_r5_3.py",
+      "bytes": 258,
+      "sha256": "5cddaf27d69701a7a4ef2143e1950be091b51750e9f88c7cc65a40ee18adbbee",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_4",
+      "path": "art-src/proto-h/tile_r5_4.py",
+      "bytes": 258,
+      "sha256": "83f895b22c180f325e843c5d52f6f82475757efac524e1cf8797e3742849a4fd",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_birch",
+      "path": "art-src/proto-h/tree_birch.py",
+      "bytes": 277,
+      "sha256": "8c85bff39948fcad2b4e7da392e5e4988a1c836eec288ee14acc5fde91e1e1a9",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_dead",
+      "path": "art-src/proto-h/tree_dead.py",
+      "bytes": 275,
+      "sha256": "db2b16e0331894f70da1da4d2ba0a855569351455482df11f64364bb85eeeb0e",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_dead_b",
+      "path": "art-src/proto-h/tree_dead_b.py",
+      "bytes": 279,
+      "sha256": "2e546d79e149d5715d105195c7dccd06120d8b5f085fa58939e7352a4d64ae22",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_oak_a",
+      "path": "art-src/proto-h/tree_oak_a.py",
+      "bytes": 277,
+      "sha256": "16d23a9250db9616ca9ccf5896b49f13a79cbd2ee8c927f7d03f56f9e39ca4d4",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_oak_b",
+      "path": "art-src/proto-h/tree_oak_b.py",
+      "bytes": 277,
+      "sha256": "b9769ebb478349310698ee7a04d10b725e04c5820c3ec219315e2381f6e7147e",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_palm",
+      "path": "art-src/proto-h/tree_palm.py",
+      "bytes": 275,
+      "sha256": "a88595761ab93ea14718b2e16896db6c61c2db6742b85d83ac9438a7c9071a38",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_pine",
+      "path": "art-src/proto-h/tree_pine.py",
+      "bytes": 275,
+      "sha256": "ffe0f480e9ce13042ae9db956201bb3e6be9dd029d1b0bdb93088f9fb8957c4c",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_pine_b",
+      "path": "art-src/proto-h/tree_pine_b.py",
+      "bytes": 279,
+      "sha256": "b301c9609285d47e8e7b1ef7ff18b8252a547656aaf01a09ca33dc829cb49d34",
+      "batch": "B4"
+    },
+    {
+      "id": "unit_shield",
+      "path": "art-src/proto-h/unit_shield.py",
+      "bytes": 4193,
+      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
+    },
+    {
+      "id": "variant_proofs_h",
+      "path": "art-src/proto-h/variant_proofs_h.py",
+      "bytes": 912,
+      "sha256": "158cc4fc3e0b10c687b962ff99e31cbf14b627bd72d3505f2b8eefcc49583bf3",
+      "batch": "B4"
+    },
+    {
+      "id": "world_mesh_h",
+      "path": "art-src/proto-h/world_mesh_h.py",
+      "bytes": 8846,
+      "sha256": "6f3b0c83db57720e6efb484df7b039605dff4f097d05dec6ca03cec79ec8f929",
+      "batch": "B4"
+    },
+    {
+      "id": "batch-1",
+      "path": "docs/proto-h-art/previews/batch-1.png",
+      "bytes": 561542,
+      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
+    },
+    {
+      "id": "batch-4",
+      "path": "docs/proto-h-art/previews/batch-4.png",
+      "bytes": 1051266,
+      "sha256": "c39662b0756a05b2376b8370db19aef8492f2ddae3cc2199262b7169fcd7c906",
+      "batch": "B4"
+    },
+    {
+      "id": "chest_dungeon_opening",
+      "path": "docs/proto-h-art/previews/batch-4/chest_dungeon_opening.png",
+      "bytes": 42655,
+      "sha256": "11095825d27120d193d3489b589435d610df882fd8fd31cd637260219590b6e8",
+      "batch": "B4"
+    },
+    {
+      "id": "terrain-mixed",
+      "path": "docs/proto-h-art/previews/batch-4/terrain-mixed.png",
+      "bytes": 338670,
+      "sha256": "d1aff6e85ed46d48e4a7bbd289a1fc46e844b5767c5bd3f55f95ddc170d16ca6",
+      "batch": "B4"
+    },
+    {
+      "id": "validation",
+      "path": "docs/proto-h-art/previews/batch-4/validation.json",
+      "bytes": 54089,
+      "sha256": "07537df8d45bed7bb796812be5c3036eb6665dd76eadd399669e740537d6769e",
+      "batch": "B4"
+    },
     {
       "id": "bld_barracks_turn",
       "path": "public/proto-h/art/_previews/bld_barracks_turn.png",
@@ -26,16 +697,730 @@
       "sha256": "4943bb72e6a11c69d19c0835ec4cdc2bed6591c20fa0122e2845f5fa424317a8"
     },
     {
+      "id": "bone_pile_game",
+      "path": "public/proto-h/art/_previews/bone_pile_game.png",
+      "bytes": 6005,
+      "sha256": "c4c697039c78f9ee92045d32d6a2bfa0b307c2a94034e3d6c3b313298d34d140",
+      "batch": "B4"
+    },
+    {
+      "id": "bone_pile_turn",
+      "path": "public/proto-h/art/_previews/bone_pile_turn.png",
+      "bytes": 61764,
+      "sha256": "0bb252d3c84927d225dd981a33550a7ca9faa96074caa38efac821b395764000",
+      "batch": "B4"
+    },
+    {
       "id": "boss_mini_lord_turn",
       "path": "public/proto-h/art/_previews/boss_mini_lord_turn.png",
       "bytes": 103371,
       "sha256": "40e45bc69fb69c7db29b7ca2f9f26be32ccd13b85036df23fcac03069fefac1a"
     },
     {
+      "id": "boulder_big_game",
+      "path": "public/proto-h/art/_previews/boulder_big_game.png",
+      "bytes": 13305,
+      "sha256": "d1c8e18ce2de0dd2fc56d0deeb9f93e3cac772b46ef34e0538e7cc6d0191e6ee",
+      "batch": "B4"
+    },
+    {
+      "id": "boulder_big_turn",
+      "path": "public/proto-h/art/_previews/boulder_big_turn.png",
+      "bytes": 46032,
+      "sha256": "e5c087922b0e2d0dcef0c83bcbeef981ed26721727f763a75a79517c9e6b4497",
+      "batch": "B4"
+    },
+    {
+      "id": "bush_a_game",
+      "path": "public/proto-h/art/_previews/bush_a_game.png",
+      "bytes": 7440,
+      "sha256": "394cb9d574b52ac8234b69995e142c4e0135004984d7547c7e0ee306843bd00d",
+      "batch": "B4"
+    },
+    {
+      "id": "bush_a_turn",
+      "path": "public/proto-h/art/_previews/bush_a_turn.png",
+      "bytes": 48726,
+      "sha256": "c16502dbb6849c24230b57b6831e729ed57a59a9e4929964768c5afa35c07a9d",
+      "batch": "B4"
+    },
+    {
+      "id": "bush_b_game",
+      "path": "public/proto-h/art/_previews/bush_b_game.png",
+      "bytes": 7784,
+      "sha256": "a47dbf0a0775dd24af6ba9374591c5565a3ab7907a7ef67937724c3eeb0af9a8",
+      "batch": "B4"
+    },
+    {
+      "id": "bush_b_turn",
+      "path": "public/proto-h/art/_previews/bush_b_turn.png",
+      "bytes": 50089,
+      "sha256": "fb268e3522b6035ea71b36e904e34ace50bd2095d1a5a4615d956e03b4eb6b8e",
+      "batch": "B4"
+    },
+    {
+      "id": "cactus_a_game",
+      "path": "public/proto-h/art/_previews/cactus_a_game.png",
+      "bytes": 6980,
+      "sha256": "c664390f5241506931b9d21b0093b5060e953a384884f1f8b3de52009b62800e",
+      "batch": "B4"
+    },
+    {
+      "id": "cactus_a_turn",
+      "path": "public/proto-h/art/_previews/cactus_a_turn.png",
+      "bytes": 27017,
+      "sha256": "5ae03df38571d70a9ed520b460779683f33ae3a430dc869bf642351fd1878a2f",
+      "batch": "B4"
+    },
+    {
+      "id": "cactus_b_game",
+      "path": "public/proto-h/art/_previews/cactus_b_game.png",
+      "bytes": 6716,
+      "sha256": "57bb9f241da672c8bc0c967aa5b67c16edc3a9fc559b7c00c4d7ff1373b69a3c",
+      "batch": "B4"
+    },
+    {
+      "id": "cactus_b_turn",
+      "path": "public/proto-h/art/_previews/cactus_b_turn.png",
+      "bytes": 51862,
+      "sha256": "d629d8e07c52132e0ac43d6fd12fec4db334143ebf7311b8e4eff14303b00a10",
+      "batch": "B4"
+    },
+    {
+      "id": "chest_dungeon_game",
+      "path": "public/proto-h/art/_previews/chest_dungeon_game.png",
+      "bytes": 5609,
+      "sha256": "fa415daf0d0d92f98a384e041d6af85f94cf8846a0652ad248c3d0c98bf1a069",
+      "batch": "B4"
+    },
+    {
+      "id": "chest_dungeon_turn",
+      "path": "public/proto-h/art/_previews/chest_dungeon_turn.png",
+      "bytes": 57484,
+      "sha256": "92ad4dbb63987d61438270727b46228d2dc12c04f15c76a0d0667e2b6e4daf4a",
+      "batch": "B4"
+    },
+    {
+      "id": "column_a_game",
+      "path": "public/proto-h/art/_previews/column_a_game.png",
+      "bytes": 12783,
+      "sha256": "3ef0d4dd5096cb6bf5bf69d24dec6a31b71a4be731ac41a9c83803799b0f2a7e",
+      "batch": "B4"
+    },
+    {
+      "id": "column_a_turn",
+      "path": "public/proto-h/art/_previews/column_a_turn.png",
+      "bytes": 31828,
+      "sha256": "2cc06a3f85b1b59e099e5cca370ede87aa7016a51e85a843a60580d648452f53",
+      "batch": "B4"
+    },
+    {
+      "id": "column_b_game",
+      "path": "public/proto-h/art/_previews/column_b_game.png",
+      "bytes": 11275,
+      "sha256": "53be8be52ae7a52ccf9bc190d53359326de3c6542be2b8a9d69891d7c3f31a24",
+      "batch": "B4"
+    },
+    {
+      "id": "column_b_turn",
+      "path": "public/proto-h/art/_previews/column_b_turn.png",
+      "bytes": 32142,
+      "sha256": "4344be320882f41d0b9b49c4d400a1d9fa55cb5e20c5d6b43aadc2dfac138971",
+      "batch": "B4"
+    },
+    {
+      "id": "crystal_deco_game",
+      "path": "public/proto-h/art/_previews/crystal_deco_game.png",
+      "bytes": 6178,
+      "sha256": "3d4390d67378ab686b62f22de30bce8c146f262627ffe4adb8fe9f63f3a086b5",
+      "batch": "B4"
+    },
+    {
+      "id": "crystal_deco_turn",
+      "path": "public/proto-h/art/_previews/crystal_deco_turn.png",
+      "bytes": 32556,
+      "sha256": "62dcc11d337433e22992dc20148b8dedb9d294d175d504d8c3325978e1c8526e",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_coin_game",
+      "path": "public/proto-h/art/_previews/drop_coin_game.png",
+      "bytes": 4840,
+      "sha256": "f4ae1e0f514f5533d333a8e4fb655daa23eb4044e982d5563df9dbc15cb6df4e",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_coin_turn",
+      "path": "public/proto-h/art/_previews/drop_coin_turn.png",
+      "bytes": 43027,
+      "sha256": "171f42c006bf89b4b0eaaa8f7d282328b3b9e73d285d946a916fdeafe3a4d7d4",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_gear_game",
+      "path": "public/proto-h/art/_previews/drop_gear_game.png",
+      "bytes": 4811,
+      "sha256": "79594c3f53a59c7affd8b990490898e4a3c7c77f3d8fa5d71d9bfc1f31dcc8f4",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_gear_turn",
+      "path": "public/proto-h/art/_previews/drop_gear_turn.png",
+      "bytes": 52849,
+      "sha256": "87caa7f9aa59cd6a681449aeb44bd1c68794f685bac6d7da4773b5f9cf84eb4e",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_potion_game",
+      "path": "public/proto-h/art/_previews/drop_potion_game.png",
+      "bytes": 3871,
+      "sha256": "38c0da17d8b670d7559ebb5e919495ead5259f5ed2fb9bcff8859631cbd06d6c",
+      "batch": "B4"
+    },
+    {
+      "id": "drop_potion_turn",
+      "path": "public/proto-h/art/_previews/drop_potion_turn.png",
+      "bytes": 34838,
+      "sha256": "09d5d9d0661535077ed8eab642173c7181ac59f214c9135b47695d38847fe302",
+      "batch": "B4"
+    },
+    {
+      "id": "flag_territory_game",
+      "path": "public/proto-h/art/_previews/flag_territory_game.png",
+      "bytes": 7372,
+      "sha256": "03076cbf49be15d3a2e2953a9f31bd99b3f337d1511e61d3139e5ab28c1da9fe",
+      "batch": "B4"
+    },
+    {
+      "id": "flag_territory_turn",
+      "path": "public/proto-h/art/_previews/flag_territory_turn.png",
+      "bytes": 14549,
+      "sha256": "bc19dfb71239b96ebe3a921b5172193d7d26ee64359c59c5e4a4ba702cb2867d",
+      "batch": "B4"
+    },
+    {
+      "id": "flower_patch_game",
+      "path": "public/proto-h/art/_previews/flower_patch_game.png",
+      "bytes": 4792,
+      "sha256": "99de332f39eccceeaab2bb4b962a68c93f88f80bdb179703adcbbcfba84173eb",
+      "batch": "B4"
+    },
+    {
+      "id": "flower_patch_turn",
+      "path": "public/proto-h/art/_previews/flower_patch_turn.png",
+      "bytes": 74025,
+      "sha256": "9b58f5ce2b48742c41d4f0e4f86b7ad3d7687635dd91dc2613792db0886860b7",
+      "batch": "B4"
+    },
+    {
+      "id": "grass_tuft_game",
+      "path": "public/proto-h/art/_previews/grass_tuft_game.png",
+      "bytes": 4405,
+      "sha256": "b6fa4f64f458b86a6b71f0bbb470363f303c6531df6c07e62f7845432b7f5517",
+      "batch": "B4"
+    },
+    {
+      "id": "grass_tuft_turn",
+      "path": "public/proto-h/art/_previews/grass_tuft_turn.png",
+      "bytes": 52690,
+      "sha256": "3bb1981f1cc8e915ace518c29197a41f5483eefc9f28f6e143ea4eee10bb6b67",
+      "batch": "B4"
+    },
+    {
+      "id": "lair_stones_game",
+      "path": "public/proto-h/art/_previews/lair_stones_game.png",
+      "bytes": 12632,
+      "sha256": "92e2aa47c087d74e67322c37f7c11b37820a99013092a4def1c5b1422980a483",
+      "batch": "B4"
+    },
+    {
+      "id": "lair_stones_turn",
+      "path": "public/proto-h/art/_previews/lair_stones_turn.png",
+      "bytes": 24934,
+      "sha256": "4fd61098696aff7131bd7c057015aea68e558f627dc9c11a654db4f55d323c79",
+      "batch": "B4"
+    },
+    {
+      "id": "log_pile_game",
+      "path": "public/proto-h/art/_previews/log_pile_game.png",
+      "bytes": 5423,
+      "sha256": "9433b5805856cb7d32e1b8bc87b219bf2e3d85469b0bad0aa6549726f874ecba",
+      "batch": "B4"
+    },
+    {
+      "id": "log_pile_turn",
+      "path": "public/proto-h/art/_previews/log_pile_turn.png",
+      "bytes": 39398,
+      "sha256": "5df7391aafed0d1c26585223eec4a96e4857251b241ae2f8dff2be02b15f9fa3",
+      "batch": "B4"
+    },
+    {
       "id": "mob_slime_turn",
       "path": "public/proto-h/art/_previews/mob_slime_turn.png",
       "bytes": 76125,
       "sha256": "7ba0099c1a3a92b6bbeb10dfddf466f55931e47a30bddc8e13298db14cebc513"
+    },
+    {
+      "id": "mushroom_cluster_game",
+      "path": "public/proto-h/art/_previews/mushroom_cluster_game.png",
+      "bytes": 4944,
+      "sha256": "34cef01d34eafcf8eb305d3c1cbf6a4cc4817b269f6cc122fcd1fe48e98b456d",
+      "batch": "B4"
+    },
+    {
+      "id": "mushroom_cluster_turn",
+      "path": "public/proto-h/art/_previews/mushroom_cluster_turn.png",
+      "bytes": 48655,
+      "sha256": "92dfdf69275ad6d27b287cf383fdc5d36210de1060b788d04795d47a63dcba88",
+      "batch": "B4"
+    },
+    {
+      "id": "node_crystal_game",
+      "path": "public/proto-h/art/_previews/node_crystal_game.png",
+      "bytes": 8219,
+      "sha256": "45392d9dad4e2488270b4c4267b9e18f606324831e5df00f1ebff63af6c2c6b4",
+      "batch": "B4"
+    },
+    {
+      "id": "node_crystal_turn",
+      "path": "public/proto-h/art/_previews/node_crystal_turn.png",
+      "bytes": 41561,
+      "sha256": "81d158dcb10b45f6c928dc1fb20cfa6848d529bfbbd2b91d73f36106d2c81132",
+      "batch": "B4"
+    },
+    {
+      "id": "node_iron_game",
+      "path": "public/proto-h/art/_previews/node_iron_game.png",
+      "bytes": 8718,
+      "sha256": "e5a9122f25870a6c456e7eaa0d381e1d027394f4126c5a81ac82404a4fd6a285",
+      "batch": "B4"
+    },
+    {
+      "id": "node_iron_turn",
+      "path": "public/proto-h/art/_previews/node_iron_turn.png",
+      "bytes": 48198,
+      "sha256": "5368076da60b77123ef867b5aeed84b05ee620dd46a39011bd11f67ae1a250d2",
+      "batch": "B4"
+    },
+    {
+      "id": "node_stone_game",
+      "path": "public/proto-h/art/_previews/node_stone_game.png",
+      "bytes": 8351,
+      "sha256": "84f7bbb2ea76df8ffc000dff71d880989f5a03c65a50b398ecfae8df7ecddc19",
+      "batch": "B4"
+    },
+    {
+      "id": "node_stone_turn",
+      "path": "public/proto-h/art/_previews/node_stone_turn.png",
+      "bytes": 46064,
+      "sha256": "a6f9ab11bd8ee2a74321490547d8e003c2f1dc000bf05451e2a0b10183c8c81d",
+      "batch": "B4"
+    },
+    {
+      "id": "node_wood_game",
+      "path": "public/proto-h/art/_previews/node_wood_game.png",
+      "bytes": 8229,
+      "sha256": "43384de1d66b59e3b2c8a8a9aa33b6d1f1df5cbb47bff5d47f15b93f64f2b108",
+      "batch": "B4"
+    },
+    {
+      "id": "node_wood_turn",
+      "path": "public/proto-h/art/_previews/node_wood_turn.png",
+      "bytes": 45635,
+      "sha256": "5f3c626cd7f673b905ba9933bec68943a80a7ac61eb11b8ef8c5c76c846bc282",
+      "batch": "B4"
+    },
+    {
+      "id": "obsidian_shard_game",
+      "path": "public/proto-h/art/_previews/obsidian_shard_game.png",
+      "bytes": 6918,
+      "sha256": "bcfc504060b35c18ebc84ce72a7f13c99a0568c67753cdb7edc6d2466d0f2ad6",
+      "batch": "B4"
+    },
+    {
+      "id": "obsidian_shard_turn",
+      "path": "public/proto-h/art/_previews/obsidian_shard_turn.png",
+      "bytes": 32061,
+      "sha256": "2ab1eaa04af2263712b3353a846d5d2e1e5b7b5c4d63b39861e882aad90a7fe8",
+      "batch": "B4"
+    },
+    {
+      "id": "pebbles_game",
+      "path": "public/proto-h/art/_previews/pebbles_game.png",
+      "bytes": 4762,
+      "sha256": "fe6f8970dfe1f1b4eaf3c550c6d5865f9534beef48cd5f99e3d140b044324117",
+      "batch": "B4"
+    },
+    {
+      "id": "pebbles_turn",
+      "path": "public/proto-h/art/_previews/pebbles_turn.png",
+      "bytes": 40764,
+      "sha256": "5b86cb73dac46778974bc5a77f64318d416b05270b68a7d651e43efb4c5d2198",
+      "batch": "B4"
+    },
+    {
+      "id": "proj_arrow_game",
+      "path": "public/proto-h/art/_previews/proj_arrow_game.png",
+      "bytes": 3114,
+      "sha256": "2d50827bb85bb7e496a57ac34fbedf99d815ed1c8f143bc58c73122e32f389a7",
+      "batch": "B4"
+    },
+    {
+      "id": "proj_arrow_turn",
+      "path": "public/proto-h/art/_previews/proj_arrow_turn.png",
+      "bytes": 31196,
+      "sha256": "d85bbfb85a42446fdb225b10965bc1676b3a859baf12856bb0b17f7c984c59ac",
+      "batch": "B4"
+    },
+    {
+      "id": "proj_orb_game",
+      "path": "public/proto-h/art/_previews/proj_orb_game.png",
+      "bytes": 3341,
+      "sha256": "4236312ba571f0e919826b2113bbf56beb835910ce5dffb7e603d5f1de8862e2",
+      "batch": "B4"
+    },
+    {
+      "id": "proj_orb_turn",
+      "path": "public/proto-h/art/_previews/proj_orb_turn.png",
+      "bytes": 24216,
+      "sha256": "af4825e210c1e3d9fa16408ea961a38ded7105c4f96636d9a59c958f7a7cfcdb",
+      "batch": "B4"
+    },
+    {
+      "id": "ribcage_game",
+      "path": "public/proto-h/art/_previews/ribcage_game.png",
+      "bytes": 21007,
+      "sha256": "6ec2dcb0428f3e37bc3004b998f18522c7856d37457065173bb9e9cfb6d7cf85",
+      "batch": "B4"
+    },
+    {
+      "id": "ribcage_turn",
+      "path": "public/proto-h/art/_previews/ribcage_turn.png",
+      "bytes": 84645,
+      "sha256": "4048b4e09a07b0a1b3ed8ef685153e3b9a709f3c99d4cbcbc17a6149051718d9",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_a_game",
+      "path": "public/proto-h/art/_previews/rock_a_game.png",
+      "bytes": 7170,
+      "sha256": "c696899a1f3435803d02c5aebeac5087386e6b926a8f7f171bf9beaebcc46bec",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_a_turn",
+      "path": "public/proto-h/art/_previews/rock_a_turn.png",
+      "bytes": 40271,
+      "sha256": "cb65be0871a5448751b176f0bd7f23a3e9b1a3cc65386f8f8bfa35ffcbe42be3",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_b_game",
+      "path": "public/proto-h/art/_previews/rock_b_game.png",
+      "bytes": 7739,
+      "sha256": "16902482bf0ea1b86c208dd9b10ddefad23ec0de5f1eabb2a7a0a32b221e45f2",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_b_turn",
+      "path": "public/proto-h/art/_previews/rock_b_turn.png",
+      "bytes": 41084,
+      "sha256": "c6e615d56dbd8c695cefb59188257a8aea6b8bb987182bfd66ff65e14ce87a93",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_c_game",
+      "path": "public/proto-h/art/_previews/rock_c_game.png",
+      "bytes": 9262,
+      "sha256": "80b0060607dc0fd601c2502f99a48aa7ec331ecd821a081de9baaed3b03a2896",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_c_turn",
+      "path": "public/proto-h/art/_previews/rock_c_turn.png",
+      "bytes": 48457,
+      "sha256": "cfeaa627aa772f88d87c53ef6cb74118e4f7d152fdf68e05ca084831c1490c55",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_d_game",
+      "path": "public/proto-h/art/_previews/rock_d_game.png",
+      "bytes": 9184,
+      "sha256": "98ffd8a4f5e7d87615a6c2ae38d9d2bb11e2b688e58043842d10a32c09b8e3f7",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_d_turn",
+      "path": "public/proto-h/art/_previews/rock_d_turn.png",
+      "bytes": 48417,
+      "sha256": "9a791699493b56a1e2ab0d83cedf449f2ca215b86dd67d0149312c0520e5026e",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_dark_game",
+      "path": "public/proto-h/art/_previews/rock_dark_game.png",
+      "bytes": 8249,
+      "sha256": "6202b7ef29c2b33f64f55d688cc0b0d0db9ac67db8638c10e4282f10dcaed3c3",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_dark_turn",
+      "path": "public/proto-h/art/_previews/rock_dark_turn.png",
+      "bytes": 35679,
+      "sha256": "7ec9251d6c482133e51f5f08f9174ee3970c0efac65bf78760b99f418a2b3d5c",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_e_game",
+      "path": "public/proto-h/art/_previews/rock_e_game.png",
+      "bytes": 8110,
+      "sha256": "35be7664b7269a2643c9032c7cd1ad5f19a8643044f8a91a43f0f759fc89e8c5",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_e_turn",
+      "path": "public/proto-h/art/_previews/rock_e_turn.png",
+      "bytes": 46581,
+      "sha256": "a5137917c0b538acc2cbf4afb9092e60988a09ac0accec4ec3b5f1ef41144cf5",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_f_game",
+      "path": "public/proto-h/art/_previews/rock_f_game.png",
+      "bytes": 10029,
+      "sha256": "a19537e47dde387c6dad6bdbc0335d11cd12cb8b4a66eb784f8957ffd432e71f",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_f_turn",
+      "path": "public/proto-h/art/_previews/rock_f_turn.png",
+      "bytes": 48284,
+      "sha256": "f45d618bba720501438f4b20e15092ea8b275683dabf6fbe200aed4fc4a92af7",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_sand_game",
+      "path": "public/proto-h/art/_previews/rock_sand_game.png",
+      "bytes": 10203,
+      "sha256": "8b4271c2450c8f346f150752072dd5ef67bd300276782311a114efa5e06f3454",
+      "batch": "B4"
+    },
+    {
+      "id": "rock_sand_turn",
+      "path": "public/proto-h/art/_previews/rock_sand_turn.png",
+      "bytes": 49634,
+      "sha256": "152a66f65e1455d82e7ae304bc733137b0401727bd4b48bd20e6ef10853b014d",
+      "batch": "B4"
+    },
+    {
+      "id": "ruin_arch_game",
+      "path": "public/proto-h/art/_previews/ruin_arch_game.png",
+      "bytes": 17268,
+      "sha256": "feb75c5e552b742cf16a04c05f9bdce5093d5a302f889799a657753862b6c9e5",
+      "batch": "B4"
+    },
+    {
+      "id": "ruin_arch_turn",
+      "path": "public/proto-h/art/_previews/ruin_arch_turn.png",
+      "bytes": 41706,
+      "sha256": "e09a10a31f86295e6cfe093492352e7cf145009891d67177dc218b92d306672a",
+      "batch": "B4"
+    },
+    {
+      "id": "ruin_wall_game",
+      "path": "public/proto-h/art/_previews/ruin_wall_game.png",
+      "bytes": 8622,
+      "sha256": "a739501d41c50f2f403e7c6ee22622de22551ded6ce4c1aaf6110cc9514e0cb2",
+      "batch": "B4"
+    },
+    {
+      "id": "ruin_wall_turn",
+      "path": "public/proto-h/art/_previews/ruin_wall_turn.png",
+      "bytes": 35235,
+      "sha256": "bf5f1619e85e58d380fc3b56673a89322f810cf1d7ec1b7b77c649263cb74ca4",
+      "batch": "B4"
+    },
+    {
+      "id": "signpost_game",
+      "path": "public/proto-h/art/_previews/signpost_game.png",
+      "bytes": 4036,
+      "sha256": "37d0004c0fc062e191da9d65c764a252d175e9a4ac6ecc475e92ea5730db1446",
+      "batch": "B4"
+    },
+    {
+      "id": "signpost_turn",
+      "path": "public/proto-h/art/_previews/signpost_turn.png",
+      "bytes": 19043,
+      "sha256": "b3c73313c1378c4e8a073441e1fe933af402e9f5717c3f91e0bcd71678cfa005",
+      "batch": "B4"
+    },
+    {
+      "id": "spire_a_game",
+      "path": "public/proto-h/art/_previews/spire_a_game.png",
+      "bytes": 9158,
+      "sha256": "4deb4b8b93de394a7674e8d8c49e29d205dd8e9fae896a34197a103820634e06",
+      "batch": "B4"
+    },
+    {
+      "id": "spire_a_turn",
+      "path": "public/proto-h/art/_previews/spire_a_turn.png",
+      "bytes": 22373,
+      "sha256": "ca9dca94d45ed6112217f486e259e2315ae7c59b352e6a1faa15598cfb724224",
+      "batch": "B4"
+    },
+    {
+      "id": "spire_b_game",
+      "path": "public/proto-h/art/_previews/spire_b_game.png",
+      "bytes": 9639,
+      "sha256": "7b50fb8817849ef2154e32477f6b110f18952c2fe71db0413a58f58b17bc3e5f",
+      "batch": "B4"
+    },
+    {
+      "id": "spire_b_turn",
+      "path": "public/proto-h/art/_previews/spire_b_turn.png",
+      "bytes": 22197,
+      "sha256": "235cef6dcfa4cb78cb82c7dd8db48dab45aa65c0f07dec67df07ad8fb3f70d50",
+      "batch": "B4"
+    },
+    {
+      "id": "stump_game",
+      "path": "public/proto-h/art/_previews/stump_game.png",
+      "bytes": 5987,
+      "sha256": "af0506a385eeab6c7d81cc7e8724d880678f6f69964a7fd07bd768a0c90f0353",
+      "batch": "B4"
+    },
+    {
+      "id": "stump_turn",
+      "path": "public/proto-h/art/_previews/stump_turn.png",
+      "bytes": 36213,
+      "sha256": "7136643b3b0cbd372be756dd908b5bfdbf7bd389a29a3eb3f78e6b9b0703a3eb",
+      "batch": "B4"
+    },
+    {
+      "id": "throne_altar_game",
+      "path": "public/proto-h/art/_previews/throne_altar_game.png",
+      "bytes": 73208,
+      "sha256": "53ce6d947cb8348e9cf4b7a44521c23e4e663a7a361031abdfa64fe72f467011",
+      "batch": "B4"
+    },
+    {
+      "id": "throne_altar_turn",
+      "path": "public/proto-h/art/_previews/throne_altar_turn.png",
+      "bytes": 36608,
+      "sha256": "f49fc38829fe0816b0fbe95d6721409d8705459ac9b1c8f14b9e3fb4cdce2fdc",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_birch_game",
+      "path": "public/proto-h/art/_previews/tree_birch_game.png",
+      "bytes": 17116,
+      "sha256": "0e040af292c0a3b1fe84939abb26b016f9821450fbfa7df1509e4b4685e2ece4",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_birch_turn",
+      "path": "public/proto-h/art/_previews/tree_birch_turn.png",
+      "bytes": 42082,
+      "sha256": "d7f3e5391307577a5105365b2d6108a4186a91fba8405df50c4d8885e35571af",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_dead_b_game",
+      "path": "public/proto-h/art/_previews/tree_dead_b_game.png",
+      "bytes": 16586,
+      "sha256": "1084ef5c03d145d4a45184de19fb0a3adc7bf16ed53daa0751595b1d0d7e2f6c",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_dead_b_turn",
+      "path": "public/proto-h/art/_previews/tree_dead_b_turn.png",
+      "bytes": 47921,
+      "sha256": "6c1766a60bbdd957b64cab6a19c85bbfc3d16ec7880008b72893cfa1314d5b12",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_dead_game",
+      "path": "public/proto-h/art/_previews/tree_dead_game.png",
+      "bytes": 14176,
+      "sha256": "b04a469fb0e3d358349202071f375503abd1f55089ce9d0967d02e51d70f8ff3",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_dead_turn",
+      "path": "public/proto-h/art/_previews/tree_dead_turn.png",
+      "bytes": 47947,
+      "sha256": "97e9a4bb152bfce40772af237884f16889eff31b23cddfe98fcff033b17ada0f",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_oak_a_game",
+      "path": "public/proto-h/art/_previews/tree_oak_a_game.png",
+      "bytes": 20700,
+      "sha256": "3e0b22296bcc5657be4e0f27c7799133bfc493b6fe211d20df05224d28e71013",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_oak_a_turn",
+      "path": "public/proto-h/art/_previews/tree_oak_a_turn.png",
+      "bytes": 52142,
+      "sha256": "2306fe808f6f544b4d5c26cbaab64097cb802131822e8114dde4b7bc65730b25",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_oak_b_game",
+      "path": "public/proto-h/art/_previews/tree_oak_b_game.png",
+      "bytes": 25039,
+      "sha256": "967e9859873f9765b0592be901f9e468a47e99211b8138db1c5ebd43f2bc3429",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_oak_b_turn",
+      "path": "public/proto-h/art/_previews/tree_oak_b_turn.png",
+      "bytes": 51203,
+      "sha256": "9b0a1ac1ed056d44263e16507c4b48e35f59c2e557cf6e3e15e4a3195b085d72",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_palm_game",
+      "path": "public/proto-h/art/_previews/tree_palm_game.png",
+      "bytes": 24114,
+      "sha256": "2ac6d5bdcaa32d8f07934090da80e6ccb662484e8664d259f16970438bb20785",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_palm_turn",
+      "path": "public/proto-h/art/_previews/tree_palm_turn.png",
+      "bytes": 53685,
+      "sha256": "657852d3aa97ed83b8b9ff8c082aca16e8444636c3bded5c8407b1df432dcc8d",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_pine_b_game",
+      "path": "public/proto-h/art/_previews/tree_pine_b_game.png",
+      "bytes": 17284,
+      "sha256": "579ea58b2972b6e04baa581aca9c1d72093d46952c90f382899c002c9c783400",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_pine_b_turn",
+      "path": "public/proto-h/art/_previews/tree_pine_b_turn.png",
+      "bytes": 35710,
+      "sha256": "92caf89c2e038f0c800e2f66d6c68c121ec8fbdbf231e887840bc8ac376b472c",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_pine_game",
+      "path": "public/proto-h/art/_previews/tree_pine_game.png",
+      "bytes": 15613,
+      "sha256": "2330e15de805fe9524f8b08c3f7c75cc964cd7f992b37809b227857891ce8a8e",
+      "batch": "B4"
+    },
+    {
+      "id": "tree_pine_turn",
+      "path": "public/proto-h/art/_previews/tree_pine_turn.png",
+      "bytes": 52817,
+      "sha256": "a83fffd3b2dfd7da13b51891ec7d7132d6ccbb8d9309b05d3535c63ca97d6c67",
+      "batch": "B4"
     },
     {
       "id": "unit_shield_turn",
@@ -191,6 +1576,518 @@
       "bones": 3
     },
     {
+      "id": "bone_pile",
+      "path": "public/proto-h/art/models/props/bone_pile.glb",
+      "bytes": 10028,
+      "sha256": "57eae2905b7e9ec4b1d35e6e8e57a3330997210d76bb498e2c2de02242cea820",
+      "batch": "B4",
+      "triangles": 258,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "boulder_big",
+      "path": "public/proto-h/art/models/props/boulder_big.glb",
+      "bytes": 10792,
+      "sha256": "883de0266a6728fb03eccf0ccdef767646949216e639ef971b7741f817734c83",
+      "batch": "B4",
+      "triangles": 204,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "bush_a",
+      "path": "public/proto-h/art/models/props/bush_a.glb",
+      "bytes": 12788,
+      "sha256": "c8df76215c4f86cb024786b4d0a92a015853e8a75ef182557b683dee2e3956d1",
+      "batch": "B4",
+      "triangles": 288,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "bush_b",
+      "path": "public/proto-h/art/models/props/bush_b.glb",
+      "bytes": 13128,
+      "sha256": "d0575fcf316a80d21028be92b057172290984b6a8939b433ef595ddd464dc8db",
+      "batch": "B4",
+      "triangles": 264,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "cactus_a",
+      "path": "public/proto-h/art/models/props/cactus_a.glb",
+      "bytes": 11036,
+      "sha256": "fe2e92da634015b940e9d826fbf601cd9b86ea41c0d5287cf916219e663fbadc",
+      "batch": "B4",
+      "triangles": 254,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "cactus_b",
+      "path": "public/proto-h/art/models/props/cactus_b.glb",
+      "bytes": 13148,
+      "sha256": "0dc3906486851e5c602b841f521f5d52d60ad8263d75345c5b2ebd2fbe843e0c",
+      "batch": "B4",
+      "triangles": 282,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "chest_dungeon",
+      "path": "public/proto-h/art/models/props/chest_dungeon.glb",
+      "bytes": 11892,
+      "sha256": "f243020bef623e770e48201b86079f1d44be0f596a666fad39701f57be59a1eb",
+      "batch": "B4",
+      "triangles": 424,
+      "clips": [
+        "Open"
+      ],
+      "bones": 0
+    },
+    {
+      "id": "column_a",
+      "path": "public/proto-h/art/models/props/column_a.glb",
+      "bytes": 7636,
+      "sha256": "df475e81faa175371c5d0309fe717ee736832e88f71a258eee9516536e5f1aeb",
+      "batch": "B4",
+      "triangles": 250,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "column_b",
+      "path": "public/proto-h/art/models/props/column_b.glb",
+      "bytes": 7512,
+      "sha256": "02577161adc7216ba51735828fd6ecb4d8b050fe5aa46286a69db72768afb592",
+      "batch": "B4",
+      "triangles": 242,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "crystal_deco",
+      "path": "public/proto-h/art/models/props/crystal_deco.glb",
+      "bytes": 9412,
+      "sha256": "c3fd528689991affbde46d7c9825ed1c579e6c62c385a9b8da88dcef44acc1c6",
+      "batch": "B4",
+      "triangles": 176,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "drop_coin",
+      "path": "public/proto-h/art/models/props/drop_coin.glb",
+      "bytes": 7176,
+      "sha256": "60da6e8e5b4428dd6a409c7b9b5468bb67b9cc3a492bc5070fe1c5767ddb8ccd",
+      "batch": "B4",
+      "triangles": 192,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "drop_gear",
+      "path": "public/proto-h/art/models/props/drop_gear.glb",
+      "bytes": 6584,
+      "sha256": "bd6d1420fbc9c1591fed7075db3771067d9f16bc70738132a4c286432692c576",
+      "batch": "B4",
+      "triangles": 144,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "drop_potion",
+      "path": "public/proto-h/art/models/props/drop_potion.glb",
+      "bytes": 6752,
+      "sha256": "aea404f795109b4d613ddeb9656b2453af0aff278172723927562132d456a0ef",
+      "batch": "B4",
+      "triangles": 164,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "flag_territory",
+      "path": "public/proto-h/art/models/props/flag_territory.glb",
+      "bytes": 8068,
+      "sha256": "743dd5325b0ccc3a04edc9a9501e93003b7e2ea596e3433330309fb7288b927b",
+      "batch": "B4",
+      "triangles": 224,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "flower_patch",
+      "path": "public/proto-h/art/models/props/flower_patch.glb",
+      "bytes": 9180,
+      "sha256": "acf93fb362582654d726c04bbcb8011e9bd567c4c27e648116e24629db558c30",
+      "batch": "B4",
+      "triangles": 132,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "grass_tuft",
+      "path": "public/proto-h/art/models/props/grass_tuft.glb",
+      "bytes": 6020,
+      "sha256": "b38f5806468c63f8cb020867df03dc086c0122fb96b8f461860740b2f914e2da",
+      "batch": "B4",
+      "triangles": 48,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "lair_stones",
+      "path": "public/proto-h/art/models/props/lair_stones.glb",
+      "bytes": 10728,
+      "sha256": "5c5e658daef2ef558015d278bb846f9f2c1f6d2f2d4afef16884dc42399fb870",
+      "batch": "B4",
+      "triangles": 220,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "log_pile",
+      "path": "public/proto-h/art/models/props/log_pile.glb",
+      "bytes": 7812,
+      "sha256": "1c2c428002463a3b3387c9474ce70343477e702cf7e5b99e959a668b0f33f76b",
+      "batch": "B4",
+      "triangles": 192,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "mushroom_cluster",
+      "path": "public/proto-h/art/models/props/mushroom_cluster.glb",
+      "bytes": 9688,
+      "sha256": "03fab968e14ef0c57f89236a75729728c736d69b5da819d5c76ed23149450c8b",
+      "batch": "B4",
+      "triangles": 240,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "node_crystal",
+      "path": "public/proto-h/art/models/props/node_crystal.glb",
+      "bytes": 9892,
+      "sha256": "7587396cf9d132064123880b09ec2d7d224e9c8180d0718700f6a04c484db2ca",
+      "batch": "B4",
+      "triangles": 228,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "node_iron",
+      "path": "public/proto-h/art/models/props/node_iron.glb",
+      "bytes": 9148,
+      "sha256": "d8d894b1158668262b57d352c6eebc06c12ddd164a74e1175278c8b9155c065c",
+      "batch": "B4",
+      "triangles": 244,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "node_stone",
+      "path": "public/proto-h/art/models/props/node_stone.glb",
+      "bytes": 11208,
+      "sha256": "4b12e74acee7eed57c179ff8489d0494e14e3612f04804241852354ed3574f6c",
+      "batch": "B4",
+      "triangles": 240,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "node_wood",
+      "path": "public/proto-h/art/models/props/node_wood.glb",
+      "bytes": 9664,
+      "sha256": "56c7158801d46492ad331fb850b9aef007dcd6cde19fa89f1cd35db48d9f5f58",
+      "batch": "B4",
+      "triangles": 282,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "obsidian_shard",
+      "path": "public/proto-h/art/models/props/obsidian_shard.glb",
+      "bytes": 9416,
+      "sha256": "a239e25ad89f37ae0b49f2da8fa225b2401abd348338b2f3da85e27843e0cb99",
+      "batch": "B4",
+      "triangles": 176,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "pebbles",
+      "path": "public/proto-h/art/models/props/pebbles.glb",
+      "bytes": 7912,
+      "sha256": "b9deb9eba3546e326c2f4de1fe1765fcb2ced1f50523938656849e770a055d39",
+      "batch": "B4",
+      "triangles": 182,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "proj_arrow",
+      "path": "public/proto-h/art/models/props/proj_arrow.glb",
+      "bytes": 4556,
+      "sha256": "b618543cefd66b1d8a94551202b84ecef386a310f52911e7310ee142c51f8c19",
+      "batch": "B4",
+      "triangles": 68,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "proj_orb",
+      "path": "public/proto-h/art/models/props/proj_orb.glb",
+      "bytes": 5648,
+      "sha256": "096c87c5daf69d90beefbfee77491e736a1d93ed8068f3240a775760ca41d4bf",
+      "batch": "B4",
+      "triangles": 96,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "ribcage",
+      "path": "public/proto-h/art/models/props/ribcage.glb",
+      "bytes": 15448,
+      "sha256": "1ff9c153f5aae9cab48740099731a21099ab331f0464c1bdb6023186d334599c",
+      "batch": "B4",
+      "triangles": 500,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_a",
+      "path": "public/proto-h/art/models/props/rock_a.glb",
+      "bytes": 8308,
+      "sha256": "34bf2bd5a43425a2236d6776bed3b53993833cf5735586b1200c634d1feefa77",
+      "batch": "B4",
+      "triangles": 120,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_b",
+      "path": "public/proto-h/art/models/props/rock_b.glb",
+      "bytes": 8308,
+      "sha256": "7882500c174dc592c1c4d697a2b978d0bd414b7dd267942aa88e60e2afca3e59",
+      "batch": "B4",
+      "triangles": 120,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_c",
+      "path": "public/proto-h/art/models/props/rock_c.glb",
+      "bytes": 10268,
+      "sha256": "ff0cbd0eeea9fb9e2e60e18d3d41a7428c3b7504089d6ddeb7425ea869a7e63f",
+      "batch": "B4",
+      "triangles": 180,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_d",
+      "path": "public/proto-h/art/models/props/rock_d.glb",
+      "bytes": 8728,
+      "sha256": "45844ca5ef3e75654bc6bff3348c54e27b8fd2d49ff2983b16ea5f9d2ab1d294",
+      "batch": "B4",
+      "triangles": 124,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_dark",
+      "path": "public/proto-h/art/models/props/rock_dark.glb",
+      "bytes": 6768,
+      "sha256": "66cca296195b814be2d909420027e157fa7c06d6ab153eaa5a5c305f87e45124",
+      "batch": "B4",
+      "triangles": 96,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_e",
+      "path": "public/proto-h/art/models/props/rock_e.glb",
+      "bytes": 8368,
+      "sha256": "d1f704f435488dcea42189017ffa7f07592fe4a99dc489dbac6a32bbdab49616",
+      "batch": "B4",
+      "triangles": 164,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_f",
+      "path": "public/proto-h/art/models/props/rock_f.glb",
+      "bytes": 9788,
+      "sha256": "4414b844da66cb5ec85c3f305ad7245b049a2f2c44f79e29640669eb6ed13806",
+      "batch": "B4",
+      "triangles": 156,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "rock_sand",
+      "path": "public/proto-h/art/models/props/rock_sand.glb",
+      "bytes": 8728,
+      "sha256": "4128ae71c46c3885ed12463d076bbc894dfef7e2a08b22bf0eab7eb9d956f619",
+      "batch": "B4",
+      "triangles": 124,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "ruin_arch",
+      "path": "public/proto-h/art/models/props/ruin_arch.glb",
+      "bytes": 14904,
+      "sha256": "9fb05e0113efbed66fa79c67c88d3b609f5fc07feeb513a5ca8321d56ae0f77c",
+      "batch": "B4",
+      "triangles": 456,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "ruin_wall",
+      "path": "public/proto-h/art/models/props/ruin_wall.glb",
+      "bytes": 11700,
+      "sha256": "7e354769712c135c6c7aee0a34fa3161548d72cb2b186319b66e80617081876c",
+      "batch": "B4",
+      "triangles": 312,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "signpost",
+      "path": "public/proto-h/art/models/props/signpost.glb",
+      "bytes": 5720,
+      "sha256": "e50e00306349f169eaf665e742194fc2b1f37e9993bbfcca356f592c82d269c3",
+      "batch": "B4",
+      "triangles": 76,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "spire_a",
+      "path": "public/proto-h/art/models/props/spire_a.glb",
+      "bytes": 4844,
+      "sha256": "7b67a94388034583f29e49fb6a04506ac395d36304556184b7fc724c7a132455",
+      "batch": "B4",
+      "triangles": 88,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "spire_b",
+      "path": "public/proto-h/art/models/props/spire_b.glb",
+      "bytes": 4844,
+      "sha256": "46be5d7e11a5d745a8b39184819f0d8375433d8f4eb43874f12015dcfb06e951",
+      "batch": "B4",
+      "triangles": 88,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "stump",
+      "path": "public/proto-h/art/models/props/stump.glb",
+      "bytes": 8928,
+      "sha256": "fe980e5215d0630df50172e3f76f19a84891e36eecd859475b67723ea244c8ea",
+      "batch": "B4",
+      "triangles": 244,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "throne_altar",
+      "path": "public/proto-h/art/models/props/throne_altar.glb",
+      "bytes": 17792,
+      "sha256": "92bc33a5bf4f8e6a98397f5ef4b017f9635116ad180daefa88e2248b02839d69",
+      "batch": "B4",
+      "triangles": 828,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_birch",
+      "path": "public/proto-h/art/models/props/tree_birch.glb",
+      "bytes": 17940,
+      "sha256": "82ff9e0b4530c2993e47d0beffb2771dc214e508a21ca0eaed6cae445330b8e4",
+      "batch": "B4",
+      "triangles": 448,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_dead",
+      "path": "public/proto-h/art/models/props/tree_dead.glb",
+      "bytes": 12304,
+      "sha256": "00b0b52184d9eaf8df2444f121d3fbfbdfc30dc16a10140cffaf00f6d51199c3",
+      "batch": "B4",
+      "triangles": 352,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_dead_b",
+      "path": "public/proto-h/art/models/props/tree_dead_b.glb",
+      "bytes": 13724,
+      "sha256": "3daa8e163d4dd94549a37ac1fd585e3e7e95613745cc68bc35b3fd14fab2d68d",
+      "batch": "B4",
+      "triangles": 428,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_oak_a",
+      "path": "public/proto-h/art/models/props/tree_oak_a.glb",
+      "bytes": 16796,
+      "sha256": "628991e7f4692692e53d25e32b2c84e8c188bd0ced7da19863c5d257782db8a1",
+      "batch": "B4",
+      "triangles": 384,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_oak_b",
+      "path": "public/proto-h/art/models/props/tree_oak_b.glb",
+      "bytes": 16796,
+      "sha256": "c2af05196f4183a11fbfb4dc4e7f6b78b76c7bc61ff58f3a88185239323641db",
+      "batch": "B4",
+      "triangles": 384,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_palm",
+      "path": "public/proto-h/art/models/props/tree_palm.glb",
+      "bytes": 19016,
+      "sha256": "5a8e9856849143a3a08272976255e6fa24cd73a681a633d8db87cfd8503cf58b",
+      "batch": "B4",
+      "triangles": 508,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_pine",
+      "path": "public/proto-h/art/models/props/tree_pine.glb",
+      "bytes": 20064,
+      "sha256": "80d936c6a33764a798eebd2acaf3cc8ef6b8930650287c3023dce15343e66073",
+      "batch": "B4",
+      "triangles": 454,
+      "clips": [],
+      "bones": 0
+    },
+    {
+      "id": "tree_pine_b",
+      "path": "public/proto-h/art/models/props/tree_pine_b.glb",
+      "bytes": 16524,
+      "sha256": "1550bc23a4bcf9a611f4bc18c64f9f0521eb619faa230b12dfd0e359e0bb297a",
+      "batch": "B4",
+      "triangles": 362,
+      "clips": [],
+      "bones": 0
+    },
+    {
       "id": "unit_shield",
       "path": "public/proto-h/art/models/units/unit_shield.glb",
       "bytes": 46428,
@@ -217,6 +2114,153 @@
       "path": "public/proto-h/art/palette/palette_h.png",
       "bytes": 2177,
       "sha256": "b91a5ca3411c49e1673338eb7d96dde484ecb2f874f21050f834aba022b8e1d6"
+    },
+    {
+      "id": "tile_owner_overlay",
+      "path": "public/proto-h/art/terrain/tile_owner_overlay.webp",
+      "bytes": 564,
+      "sha256": "1f7ad98c64e7adb566aa0cd3220180b97561c7f75d05c1d9e2ac1600a7478be1",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_1",
+      "path": "public/proto-h/art/terrain/tile_r1_1.webp",
+      "bytes": 14062,
+      "sha256": "aadb5ac7abe4f9875783be91c57f68f2fa65f86840352c757c0add5eb4ec4bd0",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_2",
+      "path": "public/proto-h/art/terrain/tile_r1_2.webp",
+      "bytes": 14150,
+      "sha256": "4853b8f7a7e743512fbd1045a675764e5cfd20fcfbb6b6675cbe413342c9aa80",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_3",
+      "path": "public/proto-h/art/terrain/tile_r1_3.webp",
+      "bytes": 13494,
+      "sha256": "4714021952d47ae2f1f898ff0a671e929c83060a78dc3ce02ae4843fbb270e91",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r1_4",
+      "path": "public/proto-h/art/terrain/tile_r1_4.webp",
+      "bytes": 14186,
+      "sha256": "49e9e073f16d952139a1e7533f9e16784134f73e204c191ee3a9834ab02cd0fd",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_1",
+      "path": "public/proto-h/art/terrain/tile_r2_1.webp",
+      "bytes": 17128,
+      "sha256": "348749f972cdd031bd9bf1129c1a8f85867cc18b5b282f3e7ac67b6a998b128c",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_2",
+      "path": "public/proto-h/art/terrain/tile_r2_2.webp",
+      "bytes": 17636,
+      "sha256": "56fb7d01fda849fe99c906d859befa0a5773c10b7921c8d8e6e2f3b0f73531db",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_3",
+      "path": "public/proto-h/art/terrain/tile_r2_3.webp",
+      "bytes": 16902,
+      "sha256": "56e9c86554385069449049a9cebd0d5b726833a5cb93368f9be224898cd25829",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r2_4",
+      "path": "public/proto-h/art/terrain/tile_r2_4.webp",
+      "bytes": 17832,
+      "sha256": "711530b7278105f0952c5c7bf7d9900435b25af80c3be44f384d2199f0b1b0a9",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_1",
+      "path": "public/proto-h/art/terrain/tile_r3_1.webp",
+      "bytes": 10866,
+      "sha256": "adf9f56638ad575fb1935e26a39b1bdcdd54d9f2c0896831b514ae8d1242343f",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_2",
+      "path": "public/proto-h/art/terrain/tile_r3_2.webp",
+      "bytes": 10448,
+      "sha256": "f91eeed761afe4cd1e17b602480a00c1b7914e50ed4694094d8c6c04e19e836c",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_3",
+      "path": "public/proto-h/art/terrain/tile_r3_3.webp",
+      "bytes": 10922,
+      "sha256": "2c1d537c74bf394d619ae19c0082aaa5627fbc03efb4b594c763403aa2908d67",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r3_4",
+      "path": "public/proto-h/art/terrain/tile_r3_4.webp",
+      "bytes": 10522,
+      "sha256": "e42c3813b4bf575e62dbcb45bbf5a0b7fd99b1c4ddd4f59cb0dbd0389b9588af",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_1",
+      "path": "public/proto-h/art/terrain/tile_r4_1.webp",
+      "bytes": 10688,
+      "sha256": "8e4b7b3ba974166ed1c9f042330785303c5a57058fe28a4b482b91cc10dcd3be",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_2",
+      "path": "public/proto-h/art/terrain/tile_r4_2.webp",
+      "bytes": 11290,
+      "sha256": "97de5299e362fef48297344946984b04144e2e7098ca4dd080532e9fb41374cf",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_3",
+      "path": "public/proto-h/art/terrain/tile_r4_3.webp",
+      "bytes": 11500,
+      "sha256": "c14048c61a3b2784f6b80d890568b5cbb53fc1b0ff746bb91dcdace53862429f",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r4_4",
+      "path": "public/proto-h/art/terrain/tile_r4_4.webp",
+      "bytes": 11130,
+      "sha256": "852539c509d8964abf98c1c6ca69b25bdd055d5f818b011d912c2ba28ca5ea76",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_1",
+      "path": "public/proto-h/art/terrain/tile_r5_1.webp",
+      "bytes": 12468,
+      "sha256": "ee40972e116c26fa8d5e714851688faad1aecd4e5e93e1b73611c92b6afd3bd6",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_2",
+      "path": "public/proto-h/art/terrain/tile_r5_2.webp",
+      "bytes": 12500,
+      "sha256": "2c9d3301168485d4fb38cb25c4c73f550b89d81b10f25dfb6751eaba395e8bfe",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_3",
+      "path": "public/proto-h/art/terrain/tile_r5_3.webp",
+      "bytes": 12468,
+      "sha256": "0c1d1b430898979a7a5930f03cf4a1071521e1bca849b29a1324b8610b235a9b",
+      "batch": "B4"
+    },
+    {
+      "id": "tile_r5_4",
+      "path": "public/proto-h/art/terrain/tile_r5_4.webp",
+      "bytes": 12618,
+      "sha256": "ef9494ad26433b96922abb9fd8560565550ce80002c451f0a61b121305726313",
+      "batch": "B4"
     },
     {
       "id": "tile_r6_1",
@@ -265,96 +2309,6 @@
       "path": "public/proto-h/art/terrain/tile_r7_4.webp",
       "bytes": 13858,
       "sha256": "6241304352473112e20a9a9605ff36aea81f36cdbb9a07d7ff72c607fd26d0a4"
-    },
-    {
-      "id": "bld_barracks",
-      "path": "art-src/proto-h/bld_barracks.py",
-      "bytes": 2604,
-      "sha256": "0ae316237d9a9da1596b8a9eecc1ad758e0c57be76882230a42f3c0b2d8d2a96"
-    },
-    {
-      "id": "bld_ironmine",
-      "path": "art-src/proto-h/bld_ironmine.py",
-      "bytes": 2732,
-      "sha256": "a67d9ff53f1d8b280fa648bd0a4bfdba70df1fb9c54937fb4b0be12c5718da7a"
-    },
-    {
-      "id": "bld_magic",
-      "path": "art-src/proto-h/bld_magic.py",
-      "bytes": 2440,
-      "sha256": "ba38ec6a9180332135838dba84f070847c67f846c9bf1b537fc8fd9fc76405f2"
-    },
-    {
-      "id": "bld_main",
-      "path": "art-src/proto-h/bld_main.py",
-      "bytes": 2358,
-      "sha256": "798173fd505b64d71356b8ada7637cc1ba9de4bccdf7d62112e32f380a9fa679"
-    },
-    {
-      "id": "boss_mini_lord",
-      "path": "art-src/proto-h/boss_mini_lord.py",
-      "bytes": 5799,
-      "sha256": "c14298dca8bdab86830839f908146316c43811251b99e02144cd0c02a2078dbb"
-    },
-    {
-      "id": "character_mesh_h",
-      "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9089,
-      "sha256": "4cb202da9d5cba24fa8cdbef8d08d35dce35270213feec509813c4c48318b9a8"
-    },
-    {
-      "id": "finish_pilot",
-      "path": "art-src/proto-h/finish_pilot.py",
-      "bytes": 7634,
-      "sha256": "80f1310407618beb7614ac919d460ca05286f1e523573152ab0b1b79f591f781"
-    },
-    {
-      "id": "h_architecture",
-      "path": "art-src/proto-h/h_architecture.py",
-      "bytes": 8071,
-      "sha256": "8cb18385f687f8f77837626d61301bb295b58ee6e35ed12c8c0c3395feea66d3"
-    },
-    {
-      "id": "mob_slime",
-      "path": "art-src/proto-h/mob_slime.py",
-      "bytes": 2372,
-      "sha256": "6f7177942b34ecfcbdf7e682546533fee5f06d14d9b674ef328ce4c66e666433"
-    },
-    {
-      "id": "motion_envelope_h",
-      "path": "art-src/proto-h/motion_envelope_h.py",
-      "bytes": 3838,
-      "sha256": "119160beedfcdc217c84b5743444be8339b9edd7080fe81bd8e757e18cb1a966"
-    },
-    {
-      "id": "palette_h",
-      "path": "art-src/proto-h/palette_h.py",
-      "bytes": 2902,
-      "sha256": "c132f26e31e534cdf978f3324b067647e6de6a76df301e3c98da72cbd846f5bb"
-    },
-    {
-      "id": "render_pilot",
-      "path": "art-src/proto-h/render_pilot.py",
-      "bytes": 7004,
-      "sha256": "285e7fe1c17c5d6687e31426ba4df857552a99113001454817134bb9c7859ff1"
-    },
-    {
-      "id": "rig_humanoid_h",
-      "path": "art-src/proto-h/rig_humanoid_h.py",
-      "bytes": 6288,
-      "sha256": "5878218b15e4cf9ce7fe59dc93d11c65f318a77c10ce23d6fe3e8092ce28e0ca"
-    },
-    {
-      "id": "unit_shield",
-      "path": "art-src/proto-h/unit_shield.py",
-      "bytes": 4193,
-      "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
-    },
-    {
-      "id": "batch-1",
-      "path": "docs/proto-h-art/previews/batch-1.png",
-      "bytes": 561542,
-      "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
     }
   ]
 }
