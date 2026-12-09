@@ -30,10 +30,17 @@
       "batch": "B3"
     },
     {
+      "id": "actor_lod_bake_h",
+      "path": "art-src/proto-h/actor_lod_bake_h.py",
+      "bytes": 2143,
+      "sha256": "23ea3a77f4304ea40c8e958256db4e74931ddd7023c27f749c2a38f3002ffa97",
+      "batch": "B3"
+    },
+    {
       "id": "actor_lod_h",
       "path": "art-src/proto-h/actor_lod_h.py",
-      "bytes": 2148,
-      "sha256": "5c5b87bcb56b1b6ff910c1ff397f3c4a811e30d9ae80f113ba315019d6faec54",
+      "bytes": 2251,
+      "sha256": "59c54b1fab80710f8bdaebb0eb42a93e033a398a4e926d6ddac55285af3f7116",
       "batch": "B3"
     },
     {
@@ -286,8 +293,8 @@
     {
       "id": "character_mesh_h",
       "path": "art-src/proto-h/character_mesh_h.py",
-      "bytes": 9352,
-      "sha256": "fa410b4dca887662ad3f683ceae51625168d87a180777c5d11aea0c5790229a7",
+      "bytes": 9361,
+      "sha256": "8dd290537df2e6ac0084c57cc3de097a5960eb2aaeb7c6d2bda1f854847da190",
       "batch": "B3"
     },
     {
@@ -328,6 +335,83 @@
       "path": "art-src/proto-h/illustrations/ptr_boss_mini_3_studio.png",
       "bytes": 180457,
       "sha256": "63b2c22e194cae98f213fe23c806c102bdc8ad7575fdc9144f8a7154d3c01582",
+      "batch": "B3"
+    },
+    {
+      "id": "boss_crown_colossus",
+      "path": "art-src/proto-h/lods/boss_crown_colossus.lod",
+      "bytes": 13092,
+      "sha256": "3dfa75150ad1f26d741d04707ddd5bbd8539c49563b32fb5b28e77bccf646577",
+      "batch": "B3"
+    },
+    {
+      "id": "boss_fest_hallow",
+      "path": "art-src/proto-h/lods/boss_fest_hallow.lod",
+      "bytes": 9534,
+      "sha256": "cc794da28c3a4ab4fd487936815faee00c77027e2bbd1c8cc104df66b844d66f",
+      "batch": "B3"
+    },
+    {
+      "id": "boss_fest_moon",
+      "path": "art-src/proto-h/lods/boss_fest_moon.lod",
+      "bytes": 8064,
+      "sha256": "0b782a604f0377d6769f81f88d7d66804126bff2b27252d2fe99acb1019fb224",
+      "batch": "B3"
+    },
+    {
+      "id": "boss_fest_spring",
+      "path": "art-src/proto-h/lods/boss_fest_spring.lod",
+      "bytes": 11348,
+      "sha256": "febb634703dea7a06d8c5b5c1ffb1a30185b74802606beaeaddb8bab0ceed6b3",
+      "batch": "B3"
+    },
+    {
+      "id": "boss_fest_winter",
+      "path": "art-src/proto-h/lods/boss_fest_winter.lod",
+      "bytes": 10310,
+      "sha256": "bde412cb443d366f6d44742557a64d3b2f09a5d0f7a1845ce1c34793bec7a1ff",
+      "batch": "B3"
+    },
+    {
+      "id": "mob_golem",
+      "path": "art-src/proto-h/lods/mob_golem.lod",
+      "bytes": 4280,
+      "sha256": "563c5888704a91569cb26cdde4ee1f9669b57a664a5a3faf6021603959111a32",
+      "batch": "B3"
+    },
+    {
+      "id": "mob_mercenary",
+      "path": "art-src/proto-h/lods/mob_mercenary.lod",
+      "bytes": 4096,
+      "sha256": "f208ec65773c9003fef4342369d473cb66477d775f3546898f7263e819204076",
+      "batch": "B3"
+    },
+    {
+      "id": "mob_obsidian",
+      "path": "art-src/proto-h/lods/mob_obsidian.lod",
+      "bytes": 5451,
+      "sha256": "4df239f2d3b646597529a897bea78feee1439f7ce852fbaabe47b089c6a8179a",
+      "batch": "B3"
+    },
+    {
+      "id": "mob_scorpion",
+      "path": "art-src/proto-h/lods/mob_scorpion.lod",
+      "bytes": 4420,
+      "sha256": "35d54b7e47075c3924031724cfc934a539f5d3ec07953ca5442bc7e995856466",
+      "batch": "B3"
+    },
+    {
+      "id": "mob_skeleton",
+      "path": "art-src/proto-h/lods/mob_skeleton.lod",
+      "bytes": 6177,
+      "sha256": "5bb3c1a133e769506f31c898573b9b03274ffd8a7987216df1da6275e8b0c032",
+      "batch": "B3"
+    },
+    {
+      "id": "mob_wolf",
+      "path": "art-src/proto-h/lods/mob_wolf.lod",
+      "bytes": 4267,
+      "sha256": "0def0b8559c5cda3947eaf1c04b4e6d17191c927746aa405cfe89595c23c000b",
       "batch": "B3"
     },
     {
