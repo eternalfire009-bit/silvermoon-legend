@@ -1,0 +1,1799 @@
+{
+  "size": 256,
+  "cell_size": 16,
+  "origin": "top left",
+  "swatches": [
+    {
+      "row": 0,
+      "column": 0,
+      "name": "Value 00",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#ffffff"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "name": "Value 01",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#f0f0f0"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "name": "Value 02",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#e0e0e1"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "name": "Value 03",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#d1d1d3"
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "name": "Value 04",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#c1c1c4"
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "name": "Value 05",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#b2b2b5"
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "name": "Value 06",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#a3a3a6"
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "name": "Value 07",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#939397"
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "name": "Value 08",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#848489"
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "name": "Value 09",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#74747a"
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "name": "Value 10",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#65656b"
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "name": "Value 11",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#56565c"
+    },
+    {
+      "row": 0,
+      "column": 12,
+      "name": "Value 12",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#46464d"
+    },
+    {
+      "row": 0,
+      "column": 13,
+      "name": "Value 13",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#37373f"
+    },
+    {
+      "row": 0,
+      "column": 14,
+      "name": "Value 14",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#272730"
+    },
+    {
+      "row": 0,
+      "column": 15,
+      "name": "Value 15",
+      "use": "Neutral ink, lettering-free ornaments and white accents",
+      "hex": "#181821"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "name": "Heartwood 00",
+      "use": "Timber, earth and leather",
+      "hex": "#f1c996"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "name": "Heartwood 01",
+      "use": "Timber, earth and leather",
+      "hex": "#e5be8e"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "name": "Heartwood 02",
+      "use": "Timber, earth and leather",
+      "hex": "#d9b386"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "name": "Heartwood 03",
+      "use": "Timber, earth and leather",
+      "hex": "#cca87f"
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "name": "Heartwood 04",
+      "use": "Timber, earth and leather",
+      "hex": "#c09d77"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "name": "Heartwood 05",
+      "use": "Timber, earth and leather",
+      "hex": "#b4926f"
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "name": "Heartwood 06",
+      "use": "Timber, earth and leather",
+      "hex": "#a88767"
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "name": "Heartwood 07",
+      "use": "Timber, earth and leather",
+      "hex": "#9c7c5f"
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "name": "Heartwood 08",
+      "use": "Timber, earth and leather",
+      "hex": "#8f7258"
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "name": "Heartwood 09",
+      "use": "Timber, earth and leather",
+      "hex": "#836750"
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "name": "Heartwood 10",
+      "use": "Timber, earth and leather",
+      "hex": "#775c48"
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "name": "Heartwood 11",
+      "use": "Timber, earth and leather",
+      "hex": "#6b5140"
+    },
+    {
+      "row": 1,
+      "column": 12,
+      "name": "Heartwood 12",
+      "use": "Timber, earth and leather",
+      "hex": "#5f4638"
+    },
+    {
+      "row": 1,
+      "column": 13,
+      "name": "Heartwood 13",
+      "use": "Timber, earth and leather",
+      "hex": "#523b31"
+    },
+    {
+      "row": 1,
+      "column": 14,
+      "name": "Heartwood 14",
+      "use": "Timber, earth and leather",
+      "hex": "#463029"
+    },
+    {
+      "row": 1,
+      "column": 15,
+      "name": "Heartwood 15",
+      "use": "Timber, earth and leather",
+      "hex": "#3a2521"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "name": "Limestone 00",
+      "use": "Warm cut stone and masonry",
+      "hex": "#f4e4c8"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "name": "Limestone 01",
+      "use": "Warm cut stone and masonry",
+      "hex": "#e9d9c0"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "name": "Limestone 02",
+      "use": "Warm cut stone and masonry",
+      "hex": "#ddcfb7"
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "name": "Limestone 03",
+      "use": "Warm cut stone and masonry",
+      "hex": "#d2c4af"
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "name": "Limestone 04",
+      "use": "Warm cut stone and masonry",
+      "hex": "#c6b9a6"
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "name": "Limestone 05",
+      "use": "Warm cut stone and masonry",
+      "hex": "#bbaf9e"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "name": "Limestone 06",
+      "use": "Warm cut stone and masonry",
+      "hex": "#afa496"
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "name": "Limestone 07",
+      "use": "Warm cut stone and masonry",
+      "hex": "#a4998d"
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "name": "Limestone 08",
+      "use": "Warm cut stone and masonry",
+      "hex": "#988f85"
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "name": "Limestone 09",
+      "use": "Warm cut stone and masonry",
+      "hex": "#8d847c"
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "name": "Limestone 10",
+      "use": "Warm cut stone and masonry",
+      "hex": "#817974"
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "name": "Limestone 11",
+      "use": "Warm cut stone and masonry",
+      "hex": "#766f6c"
+    },
+    {
+      "row": 2,
+      "column": 12,
+      "name": "Limestone 12",
+      "use": "Warm cut stone and masonry",
+      "hex": "#6a6463"
+    },
+    {
+      "row": 2,
+      "column": 13,
+      "name": "Limestone 13",
+      "use": "Warm cut stone and masonry",
+      "hex": "#5f595b"
+    },
+    {
+      "row": 2,
+      "column": 14,
+      "name": "Limestone 14",
+      "use": "Warm cut stone and masonry",
+      "hex": "#534f52"
+    },
+    {
+      "row": 2,
+      "column": 15,
+      "name": "Limestone 15",
+      "use": "Warm cut stone and masonry",
+      "hex": "#48444a"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "name": "Meadow 00",
+      "use": "Foliage and moss",
+      "hex": "#e1edaf"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "name": "Meadow 01",
+      "use": "Foliage and moss",
+      "hex": "#d5e2a8"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "name": "Meadow 02",
+      "use": "Foliage and moss",
+      "hex": "#c8d8a1"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "name": "Meadow 03",
+      "use": "Foliage and moss",
+      "hex": "#bccd9a"
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "name": "Meadow 04",
+      "use": "Foliage and moss",
+      "hex": "#b0c293"
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "name": "Meadow 05",
+      "use": "Foliage and moss",
+      "hex": "#a3b88c"
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "name": "Meadow 06",
+      "use": "Foliage and moss",
+      "hex": "#97ad85"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "name": "Meadow 07",
+      "use": "Foliage and moss",
+      "hex": "#8ba27e"
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "name": "Meadow 08",
+      "use": "Foliage and moss",
+      "hex": "#7e9877"
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "name": "Meadow 09",
+      "use": "Foliage and moss",
+      "hex": "#728d70"
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "name": "Meadow 10",
+      "use": "Foliage and moss",
+      "hex": "#668269"
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "name": "Meadow 11",
+      "use": "Foliage and moss",
+      "hex": "#597862"
+    },
+    {
+      "row": 3,
+      "column": 12,
+      "name": "Meadow 12",
+      "use": "Foliage and moss",
+      "hex": "#4d6d5b"
+    },
+    {
+      "row": 3,
+      "column": 13,
+      "name": "Meadow 13",
+      "use": "Foliage and moss",
+      "hex": "#416254"
+    },
+    {
+      "row": 3,
+      "column": 14,
+      "name": "Meadow 14",
+      "use": "Foliage and moss",
+      "hex": "#34584d"
+    },
+    {
+      "row": 3,
+      "column": 15,
+      "name": "Meadow 15",
+      "use": "Foliage and moss",
+      "hex": "#284d46"
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "name": "Bullion 00",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#fff1ac"
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "name": "Bullion 01",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#f7e6a3"
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "name": "Bullion 02",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#eedc9b"
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "name": "Bullion 03",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#e6d192"
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "name": "Bullion 04",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#dec68a"
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "name": "Bullion 05",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#d5bb81"
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "name": "Bullion 06",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#cdb178"
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "name": "Bullion 07",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#c5a670"
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "name": "Bullion 08",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#bc9b67"
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "name": "Bullion 09",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#b4905f"
+    },
+    {
+      "row": 4,
+      "column": 10,
+      "name": "Bullion 10",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#ac8656"
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "name": "Bullion 11",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#a37b4d"
+    },
+    {
+      "row": 4,
+      "column": 12,
+      "name": "Bullion 12",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#9b7045"
+    },
+    {
+      "row": 4,
+      "column": 13,
+      "name": "Bullion 13",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#93653c"
+    },
+    {
+      "row": 4,
+      "column": 14,
+      "name": "Bullion 14",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#8a5b34"
+    },
+    {
+      "row": 4,
+      "column": 15,
+      "name": "Bullion 15",
+      "use": "Sand, gilding and sunlit ochre",
+      "hex": "#82502b"
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "name": "Ember 00",
+      "use": "Rust, red cloth and flame",
+      "hex": "#ffbd78"
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "name": "Ember 01",
+      "use": "Rust, red cloth and flame",
+      "hex": "#f5b374"
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "name": "Ember 02",
+      "use": "Rust, red cloth and flame",
+      "hex": "#eca970"
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "name": "Ember 03",
+      "use": "Rust, red cloth and flame",
+      "hex": "#e29f6c"
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "name": "Ember 04",
+      "use": "Rust, red cloth and flame",
+      "hex": "#d89568"
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "name": "Ember 05",
+      "use": "Rust, red cloth and flame",
+      "hex": "#ce8b64"
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "name": "Ember 06",
+      "use": "Rust, red cloth and flame",
+      "hex": "#c58160"
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "name": "Ember 07",
+      "use": "Rust, red cloth and flame",
+      "hex": "#bb775c"
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "name": "Ember 08",
+      "use": "Rust, red cloth and flame",
+      "hex": "#b16e57"
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "name": "Ember 09",
+      "use": "Rust, red cloth and flame",
+      "hex": "#a76453"
+    },
+    {
+      "row": 5,
+      "column": 10,
+      "name": "Ember 10",
+      "use": "Rust, red cloth and flame",
+      "hex": "#9e5a4f"
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "name": "Ember 11",
+      "use": "Rust, red cloth and flame",
+      "hex": "#94504b"
+    },
+    {
+      "row": 5,
+      "column": 12,
+      "name": "Ember 12",
+      "use": "Rust, red cloth and flame",
+      "hex": "#8a4647"
+    },
+    {
+      "row": 5,
+      "column": 13,
+      "name": "Ember 13",
+      "use": "Rust, red cloth and flame",
+      "hex": "#803c43"
+    },
+    {
+      "row": 5,
+      "column": 14,
+      "name": "Ember 14",
+      "use": "Rust, red cloth and flame",
+      "hex": "#77323f"
+    },
+    {
+      "row": 5,
+      "column": 15,
+      "name": "Ember 15",
+      "use": "Rust, red cloth and flame",
+      "hex": "#6d283b"
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "name": "Lagoon 00",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#c4f3e7"
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "name": "Lagoon 01",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#b9e7de"
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "name": "Lagoon 02",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#aedcd5"
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "name": "Lagoon 03",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#a4d0cc"
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "name": "Lagoon 04",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#99c5c3"
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "name": "Lagoon 05",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#8eb9ba"
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "name": "Lagoon 06",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#83aeb1"
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "name": "Lagoon 07",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#78a2a8"
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "name": "Lagoon 08",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#6e979e"
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "name": "Lagoon 09",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#638b95"
+    },
+    {
+      "row": 6,
+      "column": 10,
+      "name": "Lagoon 10",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#58808c"
+    },
+    {
+      "row": 6,
+      "column": 11,
+      "name": "Lagoon 11",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#4d7483"
+    },
+    {
+      "row": 6,
+      "column": 12,
+      "name": "Lagoon 12",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#42697a"
+    },
+    {
+      "row": 6,
+      "column": 13,
+      "name": "Lagoon 13",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#385d71"
+    },
+    {
+      "row": 6,
+      "column": 14,
+      "name": "Lagoon 14",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#2d5268"
+    },
+    {
+      "row": 6,
+      "column": 15,
+      "name": "Lagoon 15",
+      "use": "Water, blue enamel and crystal",
+      "hex": "#22465f"
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "name": "Amethyst 00",
+      "use": "Sorcery and violet cloth",
+      "hex": "#f1d5f4"
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "name": "Amethyst 01",
+      "use": "Sorcery and violet cloth",
+      "hex": "#e5caea"
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "name": "Amethyst 02",
+      "use": "Sorcery and violet cloth",
+      "hex": "#dabee1"
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "name": "Amethyst 03",
+      "use": "Sorcery and violet cloth",
+      "hex": "#ceb3d7"
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "name": "Amethyst 04",
+      "use": "Sorcery and violet cloth",
+      "hex": "#c3a8ce"
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "name": "Amethyst 05",
+      "use": "Sorcery and violet cloth",
+      "hex": "#b79cc4"
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "name": "Amethyst 06",
+      "use": "Sorcery and violet cloth",
+      "hex": "#ac91ba"
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "name": "Amethyst 07",
+      "use": "Sorcery and violet cloth",
+      "hex": "#a086b1"
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "name": "Amethyst 08",
+      "use": "Sorcery and violet cloth",
+      "hex": "#957aa7"
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "name": "Amethyst 09",
+      "use": "Sorcery and violet cloth",
+      "hex": "#896f9e"
+    },
+    {
+      "row": 7,
+      "column": 10,
+      "name": "Amethyst 10",
+      "use": "Sorcery and violet cloth",
+      "hex": "#7e6494"
+    },
+    {
+      "row": 7,
+      "column": 11,
+      "name": "Amethyst 11",
+      "use": "Sorcery and violet cloth",
+      "hex": "#72588a"
+    },
+    {
+      "row": 7,
+      "column": 12,
+      "name": "Amethyst 12",
+      "use": "Sorcery and violet cloth",
+      "hex": "#674d81"
+    },
+    {
+      "row": 7,
+      "column": 13,
+      "name": "Amethyst 13",
+      "use": "Sorcery and violet cloth",
+      "hex": "#5b4277"
+    },
+    {
+      "row": 7,
+      "column": 14,
+      "name": "Amethyst 14",
+      "use": "Sorcery and violet cloth",
+      "hex": "#50366e"
+    },
+    {
+      "row": 7,
+      "column": 15,
+      "name": "Amethyst 15",
+      "use": "Sorcery and violet cloth",
+      "hex": "#442b64"
+    },
+    {
+      "row": 8,
+      "column": 0,
+      "name": "Forged 00",
+      "use": "Steel, iron and silver",
+      "hex": "#f0f0dc"
+    },
+    {
+      "row": 8,
+      "column": 1,
+      "name": "Forged 01",
+      "use": "Steel, iron and silver",
+      "hex": "#e4e4d3"
+    },
+    {
+      "row": 8,
+      "column": 2,
+      "name": "Forged 02",
+      "use": "Steel, iron and silver",
+      "hex": "#d7d9c9"
+    },
+    {
+      "row": 8,
+      "column": 3,
+      "name": "Forged 03",
+      "use": "Steel, iron and silver",
+      "hex": "#cbcdc0"
+    },
+    {
+      "row": 8,
+      "column": 4,
+      "name": "Forged 04",
+      "use": "Steel, iron and silver",
+      "hex": "#bfc1b7"
+    },
+    {
+      "row": 8,
+      "column": 5,
+      "name": "Forged 05",
+      "use": "Steel, iron and silver",
+      "hex": "#b3b6ae"
+    },
+    {
+      "row": 8,
+      "column": 6,
+      "name": "Forged 06",
+      "use": "Steel, iron and silver",
+      "hex": "#a6aaa4"
+    },
+    {
+      "row": 8,
+      "column": 7,
+      "name": "Forged 07",
+      "use": "Steel, iron and silver",
+      "hex": "#9a9e9b"
+    },
+    {
+      "row": 8,
+      "column": 8,
+      "name": "Forged 08",
+      "use": "Steel, iron and silver",
+      "hex": "#8e9392"
+    },
+    {
+      "row": 8,
+      "column": 9,
+      "name": "Forged 09",
+      "use": "Steel, iron and silver",
+      "hex": "#828789"
+    },
+    {
+      "row": 8,
+      "column": 10,
+      "name": "Forged 10",
+      "use": "Steel, iron and silver",
+      "hex": "#757b7f"
+    },
+    {
+      "row": 8,
+      "column": 11,
+      "name": "Forged 11",
+      "use": "Steel, iron and silver",
+      "hex": "#697076"
+    },
+    {
+      "row": 8,
+      "column": 12,
+      "name": "Forged 12",
+      "use": "Steel, iron and silver",
+      "hex": "#5d646d"
+    },
+    {
+      "row": 8,
+      "column": 13,
+      "name": "Forged 13",
+      "use": "Steel, iron and silver",
+      "hex": "#515864"
+    },
+    {
+      "row": 8,
+      "column": 14,
+      "name": "Forged 14",
+      "use": "Steel, iron and silver",
+      "hex": "#444d5a"
+    },
+    {
+      "row": 8,
+      "column": 15,
+      "name": "Forged 15",
+      "use": "Steel, iron and silver",
+      "hex": "#384151"
+    },
+    {
+      "row": 9,
+      "column": 0,
+      "name": "Linen 00",
+      "use": "Skin and neutral cloth",
+      "hex": "#fbe3c1"
+    },
+    {
+      "row": 9,
+      "column": 1,
+      "name": "Linen 01",
+      "use": "Skin and neutral cloth",
+      "hex": "#f2d9b9"
+    },
+    {
+      "row": 9,
+      "column": 2,
+      "name": "Linen 02",
+      "use": "Skin and neutral cloth",
+      "hex": "#e9d0b2"
+    },
+    {
+      "row": 9,
+      "column": 3,
+      "name": "Linen 03",
+      "use": "Skin and neutral cloth",
+      "hex": "#e1c6aa"
+    },
+    {
+      "row": 9,
+      "column": 4,
+      "name": "Linen 04",
+      "use": "Skin and neutral cloth",
+      "hex": "#d8bda2"
+    },
+    {
+      "row": 9,
+      "column": 5,
+      "name": "Linen 05",
+      "use": "Skin and neutral cloth",
+      "hex": "#cfb39b"
+    },
+    {
+      "row": 9,
+      "column": 6,
+      "name": "Linen 06",
+      "use": "Skin and neutral cloth",
+      "hex": "#c6a993"
+    },
+    {
+      "row": 9,
+      "column": 7,
+      "name": "Linen 07",
+      "use": "Skin and neutral cloth",
+      "hex": "#bda08b"
+    },
+    {
+      "row": 9,
+      "column": 8,
+      "name": "Linen 08",
+      "use": "Skin and neutral cloth",
+      "hex": "#b59684"
+    },
+    {
+      "row": 9,
+      "column": 9,
+      "name": "Linen 09",
+      "use": "Skin and neutral cloth",
+      "hex": "#ac8d7c"
+    },
+    {
+      "row": 9,
+      "column": 10,
+      "name": "Linen 10",
+      "use": "Skin and neutral cloth",
+      "hex": "#a38374"
+    },
+    {
+      "row": 9,
+      "column": 11,
+      "name": "Linen 11",
+      "use": "Skin and neutral cloth",
+      "hex": "#9a796d"
+    },
+    {
+      "row": 9,
+      "column": 12,
+      "name": "Linen 12",
+      "use": "Skin and neutral cloth",
+      "hex": "#917065"
+    },
+    {
+      "row": 9,
+      "column": 13,
+      "name": "Linen 13",
+      "use": "Skin and neutral cloth",
+      "hex": "#89665d"
+    },
+    {
+      "row": 9,
+      "column": 14,
+      "name": "Linen 14",
+      "use": "Skin and neutral cloth",
+      "hex": "#805d56"
+    },
+    {
+      "row": 9,
+      "column": 15,
+      "name": "Linen 15",
+      "use": "Skin and neutral cloth",
+      "hex": "#77534e"
+    },
+    {
+      "row": 10,
+      "column": 0,
+      "name": "Roof 00",
+      "use": "City skin replacement; roofing only",
+      "hex": "#efd58e"
+    },
+    {
+      "row": 10,
+      "column": 1,
+      "name": "Roof 01",
+      "use": "City skin replacement; roofing only",
+      "hex": "#d9b56a"
+    },
+    {
+      "row": 10,
+      "column": 2,
+      "name": "Roof 02",
+      "use": "City skin replacement; roofing only",
+      "hex": "#b88849"
+    },
+    {
+      "row": 10,
+      "column": 3,
+      "name": "Roof 03",
+      "use": "City skin replacement; roofing only",
+      "hex": "#946338"
+    },
+    {
+      "row": 10,
+      "column": 4,
+      "name": "Roof 04",
+      "use": "City skin replacement; roofing only",
+      "hex": "#d78c67"
+    },
+    {
+      "row": 10,
+      "column": 5,
+      "name": "Roof 05",
+      "use": "City skin replacement; roofing only",
+      "hex": "#b95e4e"
+    },
+    {
+      "row": 10,
+      "column": 6,
+      "name": "Roof 06",
+      "use": "City skin replacement; roofing only",
+      "hex": "#95463f"
+    },
+    {
+      "row": 10,
+      "column": 7,
+      "name": "Roof 07",
+      "use": "City skin replacement; roofing only",
+      "hex": "#713943"
+    },
+    {
+      "row": 10,
+      "column": 8,
+      "name": "Roof 08",
+      "use": "City skin replacement; roofing only",
+      "hex": "#c4a5df"
+    },
+    {
+      "row": 10,
+      "column": 9,
+      "name": "Roof 09",
+      "use": "City skin replacement; roofing only",
+      "hex": "#a17cc9"
+    },
+    {
+      "row": 10,
+      "column": 10,
+      "name": "Roof 10",
+      "use": "City skin replacement; roofing only",
+      "hex": "#775da7"
+    },
+    {
+      "row": 10,
+      "column": 11,
+      "name": "Roof 11",
+      "use": "City skin replacement; roofing only",
+      "hex": "#54447e"
+    },
+    {
+      "row": 10,
+      "column": 12,
+      "name": "Roof 12",
+      "use": "City skin replacement; roofing only",
+      "hex": "#91a0af"
+    },
+    {
+      "row": 10,
+      "column": 13,
+      "name": "Roof 13",
+      "use": "City skin replacement; roofing only",
+      "hex": "#677888"
+    },
+    {
+      "row": 10,
+      "column": 14,
+      "name": "Roof 14",
+      "use": "City skin replacement; roofing only",
+      "hex": "#4c5969"
+    },
+    {
+      "row": 10,
+      "column": 15,
+      "name": "Roof 15",
+      "use": "City skin replacement; roofing only",
+      "hex": "#394050"
+    },
+    {
+      "row": 11,
+      "column": 0,
+      "name": "Luminous 00",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#fff2a4"
+    },
+    {
+      "row": 11,
+      "column": 1,
+      "name": "Luminous 01",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#ffd070"
+    },
+    {
+      "row": 11,
+      "column": 2,
+      "name": "Luminous 02",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#ffa648"
+    },
+    {
+      "row": 11,
+      "column": 3,
+      "name": "Luminous 03",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#ff772d"
+    },
+    {
+      "row": 11,
+      "column": 4,
+      "name": "Luminous 04",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#c6fff1"
+    },
+    {
+      "row": 11,
+      "column": 5,
+      "name": "Luminous 05",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#8ff7ec"
+    },
+    {
+      "row": 11,
+      "column": 6,
+      "name": "Luminous 06",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#56d9ec"
+    },
+    {
+      "row": 11,
+      "column": 7,
+      "name": "Luminous 07",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#38bcee"
+    },
+    {
+      "row": 11,
+      "column": 8,
+      "name": "Luminous 08",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#f4d5ff"
+    },
+    {
+      "row": 11,
+      "column": 9,
+      "name": "Luminous 09",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#dcb0ff"
+    },
+    {
+      "row": 11,
+      "column": 10,
+      "name": "Luminous 10",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#c18cff"
+    },
+    {
+      "row": 11,
+      "column": 11,
+      "name": "Luminous 11",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#a375ef"
+    },
+    {
+      "row": 11,
+      "column": 12,
+      "name": "Luminous 12",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#fff8dc"
+    },
+    {
+      "row": 11,
+      "column": 13,
+      "name": "Luminous 13",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#e3f3ff"
+    },
+    {
+      "row": 11,
+      "column": 14,
+      "name": "Luminous 14",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#ddf7ba"
+    },
+    {
+      "row": 11,
+      "column": 15,
+      "name": "Luminous 15",
+      "use": "Glow material; ore, eyes, arcana",
+      "hex": "#bbe97d"
+    },
+    {
+      "row": 12,
+      "column": 0,
+      "name": "Dye ground 00",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#d8d8d6"
+    },
+    {
+      "row": 12,
+      "column": 1,
+      "name": "Dye ground 01",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#d5d5d3"
+    },
+    {
+      "row": 12,
+      "column": 2,
+      "name": "Dye ground 02",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#d1d1d0"
+    },
+    {
+      "row": 12,
+      "column": 3,
+      "name": "Dye ground 03",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#cececd"
+    },
+    {
+      "row": 12,
+      "column": 4,
+      "name": "Dye ground 04",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#cbcbc9"
+    },
+    {
+      "row": 12,
+      "column": 5,
+      "name": "Dye ground 05",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#c8c8c6"
+    },
+    {
+      "row": 12,
+      "column": 6,
+      "name": "Dye ground 06",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#c4c4c3"
+    },
+    {
+      "row": 12,
+      "column": 7,
+      "name": "Dye ground 07",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#c1c1c0"
+    },
+    {
+      "row": 12,
+      "column": 8,
+      "name": "Dye ground 08",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#bebebd"
+    },
+    {
+      "row": 12,
+      "column": 9,
+      "name": "Dye ground 09",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#bbbbba"
+    },
+    {
+      "row": 12,
+      "column": 10,
+      "name": "Dye ground 10",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#b7b7b7"
+    },
+    {
+      "row": 12,
+      "column": 11,
+      "name": "Dye ground 11",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#b4b4b4"
+    },
+    {
+      "row": 12,
+      "column": 12,
+      "name": "Dye ground 12",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#b1b1b0"
+    },
+    {
+      "row": 12,
+      "column": 13,
+      "name": "Dye ground 13",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#aeaead"
+    },
+    {
+      "row": 12,
+      "column": 14,
+      "name": "Dye ground 14",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#aaaaaa"
+    },
+    {
+      "row": 12,
+      "column": 15,
+      "name": "Dye ground 15",
+      "use": "Tint material; neutral ground for runtime colour",
+      "hex": "#a7a7a7"
+    },
+    {
+      "row": 13,
+      "column": 0,
+      "name": "Reserve A 00",
+      "use": "Reserved for future additions",
+      "hex": "#f6ead7"
+    },
+    {
+      "row": 13,
+      "column": 1,
+      "name": "Reserve A 01",
+      "use": "Reserved for future additions",
+      "hex": "#f5e9d6"
+    },
+    {
+      "row": 13,
+      "column": 2,
+      "name": "Reserve A 02",
+      "use": "Reserved for future additions",
+      "hex": "#f4e7d4"
+    },
+    {
+      "row": 13,
+      "column": 3,
+      "name": "Reserve A 03",
+      "use": "Reserved for future additions",
+      "hex": "#f3e6d3"
+    },
+    {
+      "row": 13,
+      "column": 4,
+      "name": "Reserve A 04",
+      "use": "Reserved for future additions",
+      "hex": "#f2e5d1"
+    },
+    {
+      "row": 13,
+      "column": 5,
+      "name": "Reserve A 05",
+      "use": "Reserved for future additions",
+      "hex": "#f1e4d0"
+    },
+    {
+      "row": 13,
+      "column": 6,
+      "name": "Reserve A 06",
+      "use": "Reserved for future additions",
+      "hex": "#f0e2ce"
+    },
+    {
+      "row": 13,
+      "column": 7,
+      "name": "Reserve A 07",
+      "use": "Reserved for future additions",
+      "hex": "#efe1cd"
+    },
+    {
+      "row": 13,
+      "column": 8,
+      "name": "Reserve A 08",
+      "use": "Reserved for future additions",
+      "hex": "#efe0cb"
+    },
+    {
+      "row": 13,
+      "column": 9,
+      "name": "Reserve A 09",
+      "use": "Reserved for future additions",
+      "hex": "#eedfca"
+    },
+    {
+      "row": 13,
+      "column": 10,
+      "name": "Reserve A 10",
+      "use": "Reserved for future additions",
+      "hex": "#edddc8"
+    },
+    {
+      "row": 13,
+      "column": 11,
+      "name": "Reserve A 11",
+      "use": "Reserved for future additions",
+      "hex": "#ecdcc7"
+    },
+    {
+      "row": 13,
+      "column": 12,
+      "name": "Reserve A 12",
+      "use": "Reserved for future additions",
+      "hex": "#ebdbc5"
+    },
+    {
+      "row": 13,
+      "column": 13,
+      "name": "Reserve A 13",
+      "use": "Reserved for future additions",
+      "hex": "#eadac4"
+    },
+    {
+      "row": 13,
+      "column": 14,
+      "name": "Reserve A 14",
+      "use": "Reserved for future additions",
+      "hex": "#e9d8c2"
+    },
+    {
+      "row": 13,
+      "column": 15,
+      "name": "Reserve A 15",
+      "use": "Reserved for future additions",
+      "hex": "#e8d7c1"
+    },
+    {
+      "row": 14,
+      "column": 0,
+      "name": "Reserve B 00",
+      "use": "Reserved for future additions",
+      "hex": "#ebe9f4"
+    },
+    {
+      "row": 14,
+      "column": 1,
+      "name": "Reserve B 01",
+      "use": "Reserved for future additions",
+      "hex": "#e9e6f2"
+    },
+    {
+      "row": 14,
+      "column": 2,
+      "name": "Reserve B 02",
+      "use": "Reserved for future additions",
+      "hex": "#e6e4f0"
+    },
+    {
+      "row": 14,
+      "column": 3,
+      "name": "Reserve B 03",
+      "use": "Reserved for future additions",
+      "hex": "#e4e1ee"
+    },
+    {
+      "row": 14,
+      "column": 4,
+      "name": "Reserve B 04",
+      "use": "Reserved for future additions",
+      "hex": "#e1dfed"
+    },
+    {
+      "row": 14,
+      "column": 5,
+      "name": "Reserve B 05",
+      "use": "Reserved for future additions",
+      "hex": "#dfdceb"
+    },
+    {
+      "row": 14,
+      "column": 6,
+      "name": "Reserve B 06",
+      "use": "Reserved for future additions",
+      "hex": "#dddae9"
+    },
+    {
+      "row": 14,
+      "column": 7,
+      "name": "Reserve B 07",
+      "use": "Reserved for future additions",
+      "hex": "#dad7e7"
+    },
+    {
+      "row": 14,
+      "column": 8,
+      "name": "Reserve B 08",
+      "use": "Reserved for future additions",
+      "hex": "#d8d5e5"
+    },
+    {
+      "row": 14,
+      "column": 9,
+      "name": "Reserve B 09",
+      "use": "Reserved for future additions",
+      "hex": "#d5d2e3"
+    },
+    {
+      "row": 14,
+      "column": 10,
+      "name": "Reserve B 10",
+      "use": "Reserved for future additions",
+      "hex": "#d3d0e1"
+    },
+    {
+      "row": 14,
+      "column": 11,
+      "name": "Reserve B 11",
+      "use": "Reserved for future additions",
+      "hex": "#d1cddf"
+    },
+    {
+      "row": 14,
+      "column": 12,
+      "name": "Reserve B 12",
+      "use": "Reserved for future additions",
+      "hex": "#cecbde"
+    },
+    {
+      "row": 14,
+      "column": 13,
+      "name": "Reserve B 13",
+      "use": "Reserved for future additions",
+      "hex": "#ccc8dc"
+    },
+    {
+      "row": 14,
+      "column": 14,
+      "name": "Reserve B 14",
+      "use": "Reserved for future additions",
+      "hex": "#c9c6da"
+    },
+    {
+      "row": 14,
+      "column": 15,
+      "name": "Reserve B 15",
+      "use": "Reserved for future additions",
+      "hex": "#c7c3d8"
+    },
+    {
+      "row": 15,
+      "column": 0,
+      "name": "Reserve C 00",
+      "use": "Reserved for future additions",
+      "hex": "#e4eddf"
+    },
+    {
+      "row": 15,
+      "column": 1,
+      "name": "Reserve C 01",
+      "use": "Reserved for future additions",
+      "hex": "#e1ebdd"
+    },
+    {
+      "row": 15,
+      "column": 2,
+      "name": "Reserve C 02",
+      "use": "Reserved for future additions",
+      "hex": "#dfe9db"
+    },
+    {
+      "row": 15,
+      "column": 3,
+      "name": "Reserve C 03",
+      "use": "Reserved for future additions",
+      "hex": "#dce7d9"
+    },
+    {
+      "row": 15,
+      "column": 4,
+      "name": "Reserve C 04",
+      "use": "Reserved for future additions",
+      "hex": "#d9e4d6"
+    },
+    {
+      "row": 15,
+      "column": 5,
+      "name": "Reserve C 05",
+      "use": "Reserved for future additions",
+      "hex": "#d6e2d4"
+    },
+    {
+      "row": 15,
+      "column": 6,
+      "name": "Reserve C 06",
+      "use": "Reserved for future additions",
+      "hex": "#d4e0d2"
+    },
+    {
+      "row": 15,
+      "column": 7,
+      "name": "Reserve C 07",
+      "use": "Reserved for future additions",
+      "hex": "#d1ded0"
+    },
+    {
+      "row": 15,
+      "column": 8,
+      "name": "Reserve C 08",
+      "use": "Reserved for future additions",
+      "hex": "#cedcce"
+    },
+    {
+      "row": 15,
+      "column": 9,
+      "name": "Reserve C 09",
+      "use": "Reserved for future additions",
+      "hex": "#cbdacc"
+    },
+    {
+      "row": 15,
+      "column": 10,
+      "name": "Reserve C 10",
+      "use": "Reserved for future additions",
+      "hex": "#c9d8ca"
+    },
+    {
+      "row": 15,
+      "column": 11,
+      "name": "Reserve C 11",
+      "use": "Reserved for future additions",
+      "hex": "#c6d6c8"
+    },
+    {
+      "row": 15,
+      "column": 12,
+      "name": "Reserve C 12",
+      "use": "Reserved for future additions",
+      "hex": "#c3d3c5"
+    },
+    {
+      "row": 15,
+      "column": 13,
+      "name": "Reserve C 13",
+      "use": "Reserved for future additions",
+      "hex": "#c0d1c3"
+    },
+    {
+      "row": 15,
+      "column": 14,
+      "name": "Reserve C 14",
+      "use": "Reserved for future additions",
+      "hex": "#becfc1"
+    },
+    {
+      "row": 15,
+      "column": 15,
+      "name": "Reserve C 15",
+      "use": "Reserved for future additions",
+      "hex": "#bbcdbf"
+    }
+  ]
+}
