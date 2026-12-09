@@ -697,6 +697,13 @@
       "sha256": "450e76ae474601c6f307a0a2f7b4178238efc8ae318f1191e56968007bda7f17"
     },
     {
+      "id": "variant_proofs_h",
+      "path": "art-src/proto-h/variant_proofs_h.py",
+      "bytes": 912,
+      "sha256": "158cc4fc3e0b10c687b962ff99e31cbf14b627bd72d3505f2b8eefcc49583bf3",
+      "batch": "B3"
+    },
+    {
       "id": "world_mesh_h",
       "path": "art-src/proto-h/world_mesh_h.py",
       "bytes": 8846,
@@ -712,8 +719,8 @@
     {
       "id": "batch-3",
       "path": "docs/proto-h-art/previews/batch-3.png",
-      "bytes": 919527,
-      "sha256": "0eae17fae03d0ca8d14ecf5ba28fefb0e76de83f74b5652abe3393249d358cf3",
+      "bytes": 893577,
+      "sha256": "2f5b13ba5a10a7b04f0a95f3d5db92882372035ecdd22a2a07c58540b1f3abd2",
       "batch": "B3"
     },
     {
@@ -728,6 +735,27 @@
       "path": "docs/proto-h-art/previews/batch-3/bld_canteen_tiers.png",
       "bytes": 32026,
       "sha256": "7db812b223c9360a0449253700ee5d176849d874e4bf2f45b07f3fe30548b047",
+      "batch": "B3"
+    },
+    {
+      "id": "bld_con_l_construction",
+      "path": "docs/proto-h-art/previews/batch-3/bld_con_l_construction.png",
+      "bytes": 16260,
+      "sha256": "de63644935601eaa634c28e65291800412eec02bf2d0d80b0f0541bbcc8c05e9",
+      "batch": "B3"
+    },
+    {
+      "id": "bld_con_m_construction",
+      "path": "docs/proto-h-art/previews/batch-3/bld_con_m_construction.png",
+      "bytes": 18553,
+      "sha256": "94f731c8174ac6c0ab09f326c9d5f747f26a630d0d39cad277dc7fb5d068a129",
+      "batch": "B3"
+    },
+    {
+      "id": "bld_con_s_construction",
+      "path": "docs/proto-h-art/previews/batch-3/bld_con_s_construction.png",
+      "bytes": 23315,
+      "sha256": "57afce6cd791eca6f2def5d083cef2b38d56d990477090e195a9b8fb4f63eb5d",
       "batch": "B3"
     },
     {
