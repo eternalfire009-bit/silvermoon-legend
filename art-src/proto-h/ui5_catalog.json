@@ -1,0 +1,1213 @@
+{
+  "ic_eq_dagger": {
+    "path": "icons/items/ic_eq_dagger.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_long": {
+    "path": "icons/items/ic_eq_long.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_broad": {
+    "path": "icons/items/ic_eq_broad.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_katana": {
+    "path": "icons/items/ic_eq_katana.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_moon": {
+    "path": "icons/items/ic_eq_moon.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_wstaff": {
+    "path": "icons/items/ic_eq_wstaff.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_ostaff": {
+    "path": "icons/items/ic_eq_ostaff.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_cstaff": {
+    "path": "icons/items/ic_eq_cstaff.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_astaff": {
+    "path": "icons/items/ic_eq_astaff.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_mstaff": {
+    "path": "icons/items/ic_eq_mstaff.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_sbow": {
+    "path": "icons/items/ic_eq_sbow.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_lbow": {
+    "path": "icons/items/ic_eq_lbow.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_cbow": {
+    "path": "icons/items/ic_eq_cbow.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_ebow": {
+    "path": "icons/items/ic_eq_ebow.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_mbow": {
+    "path": "icons/items/ic_eq_mbow.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_cap": {
+    "path": "icons/items/ic_eq_cap.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_ironhelm": {
+    "path": "icons/items/ic_eq_ironhelm.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_khelm": {
+    "path": "icons/items/ic_eq_khelm.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_cloth": {
+    "path": "icons/items/ic_eq_cloth.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_leather": {
+    "path": "icons/items/ic_eq_leather.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_chain": {
+    "path": "icons/items/ic_eq_chain.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_plate": {
+    "path": "icons/items/ic_eq_plate.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_cpants": {
+    "path": "icons/items/ic_eq_cpants.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_lpants": {
+    "path": "icons/items/ic_eq_lpants.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_ilegs": {
+    "path": "icons/items/ic_eq_ilegs.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_shoes": {
+    "path": "icons/items/ic_eq_shoes.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_lboots": {
+    "path": "icons/items/ic_eq_lboots.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_iboots": {
+    "path": "icons/items/ic_eq_iboots.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_lgloves": {
+    "path": "icons/items/ic_eq_lgloves.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_igloves": {
+    "path": "icons/items/ic_eq_igloves.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_pgloves": {
+    "path": "icons/items/ic_eq_pgloves.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_bring": {
+    "path": "icons/items/ic_eq_bring.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_sring": {
+    "path": "icons/items/ic_eq_sring.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_rring": {
+    "path": "icons/items/ic_eq_rring.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_pear": {
+    "path": "icons/items/ic_eq_pear.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_sear": {
+    "path": "icons/items/ic_eq_sear.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_mear": {
+    "path": "icons/items/ic_eq_mear.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_bneck": {
+    "path": "icons/items/ic_eq_bneck.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_lneck": {
+    "path": "icons/items/ic_eq_lneck.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_dneck": {
+    "path": "icons/items/ic_eq_dneck.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_tcloak": {
+    "path": "icons/items/ic_eq_tcloak.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_eq_ecloak": {
+    "path": "icons/items/ic_eq_ecloak.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_it_red": {
+    "path": "icons/items/ic_it_red.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_it_orange": {
+    "path": "icons/items/ic_it_orange.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_it_blue": {
+    "path": "icons/items/ic_it_blue.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_it_home": {
+    "path": "icons/items/ic_it_home.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_bash": {
+    "path": "icons/skills/ic_sk_k_bash.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_whirl": {
+    "path": "icons/skills/ic_sk_k_whirl.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_power": {
+    "path": "icons/skills/ic_sk_k_power.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_charge": {
+    "path": "icons/skills/ic_sk_k_charge.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_quake": {
+    "path": "icons/skills/ic_sk_k_quake.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_iron": {
+    "path": "icons/skills/ic_sk_k_iron.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_sever": {
+    "path": "icons/skills/ic_sk_k_sever.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_storm": {
+    "path": "icons/skills/ic_sk_k_storm.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_rage": {
+    "path": "icons/skills/ic_sk_k_rage.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_judge": {
+    "path": "icons/skills/ic_sk_k_judge.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_rift": {
+    "path": "icons/skills/ic_sk_k_rift.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_k_undying": {
+    "path": "icons/skills/ic_sk_k_undying.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_heal": {
+    "path": "icons/skills/ic_sk_m_heal.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_fire": {
+    "path": "icons/skills/ic_sk_m_fire.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_bolt": {
+    "path": "icons/skills/ic_sk_m_bolt.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_burst": {
+    "path": "icons/skills/ic_sk_m_burst.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_ice": {
+    "path": "icons/skills/ic_sk_m_ice.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_amp": {
+    "path": "icons/skills/ic_sk_m_amp.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_meteor": {
+    "path": "icons/skills/ic_sk_m_meteor.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_ray": {
+    "path": "icons/skills/ic_sk_m_ray.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_bigheal": {
+    "path": "icons/skills/ic_sk_m_bigheal.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_hell": {
+    "path": "icons/skills/ic_sk_m_hell.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_death": {
+    "path": "icons/skills/ic_sk_m_death.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_m_shield": {
+    "path": "icons/skills/ic_sk_m_shield.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_power": {
+    "path": "icons/skills/ic_sk_a_power.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_multi": {
+    "path": "icons/skills/ic_sk_a_multi.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_eye": {
+    "path": "icons/skills/ic_sk_a_eye.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_pierce": {
+    "path": "icons/skills/ic_sk_a_pierce.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_rain": {
+    "path": "icons/skills/ic_sk_a_rain.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_wind": {
+    "path": "icons/skills/ic_sk_a_wind.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_snipe": {
+    "path": "icons/skills/ic_sk_a_snipe.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_bomb": {
+    "path": "icons/skills/ic_sk_a_bomb.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_evade": {
+    "path": "icons/skills/ic_sk_a_evade.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_fatal": {
+    "path": "icons/skills/ic_sk_a_fatal.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_meteor": {
+    "path": "icons/skills/ic_sk_a_meteor.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_sk_a_bless": {
+    "path": "icons/skills/ic_sk_a_bless.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_gold": {
+    "path": "icons/res/ic_res_gold.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_dia": {
+    "path": "icons/res/ic_res_dia.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_ember": {
+    "path": "icons/res/ic_res_ember.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_soul": {
+    "path": "icons/res/ic_res_soul.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_scale": {
+    "path": "icons/res/ic_res_scale.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_heart": {
+    "path": "icons/res/ic_res_heart.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_badge": {
+    "path": "icons/res/ic_res_badge.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_tome": {
+    "path": "icons/res/ic_res_tome.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_res_token": {
+    "path": "icons/res/ic_res_token.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q0": {
+    "path": "ui/frames/ui_frame_q0.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q1": {
+    "path": "ui/frames/ui_frame_q1.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q2": {
+    "path": "ui/frames/ui_frame_q2.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q3": {
+    "path": "ui/frames/ui_frame_q3.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q4": {
+    "path": "ui/frames/ui_frame_q4.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q5": {
+    "path": "ui/frames/ui_frame_q5.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_frame_q6": {
+    "path": "ui/frames/ui_frame_q6.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_inv_panel_bg": {
+    "path": "ui/inv/ui_inv_panel_bg.webp",
+    "size": [
+      1024,
+      768
+    ]
+  },
+  "ui_inv_doll_bg_knight": {
+    "path": "ui/inv/ui_inv_doll_bg_knight.webp",
+    "size": [
+      384,
+      512
+    ]
+  },
+  "ui_inv_doll_bg_mage": {
+    "path": "ui/inv/ui_inv_doll_bg_mage.webp",
+    "size": [
+      384,
+      512
+    ]
+  },
+  "ui_inv_doll_bg_archer": {
+    "path": "ui/inv/ui_inv_doll_bg_archer.webp",
+    "size": [
+      384,
+      512
+    ]
+  },
+  "ui_inv_slot": {
+    "path": "ui/inv/ui_inv_slot.webp",
+    "size": [
+      96,
+      96
+    ]
+  },
+  "ui_inv_slot_sel": {
+    "path": "ui/inv/ui_inv_slot_sel.webp",
+    "size": [
+      96,
+      96
+    ]
+  },
+  "ic_slot_weapon": {
+    "path": "ui/inv/ic_slot_weapon.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_helm": {
+    "path": "ui/inv/ic_slot_helm.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_armor": {
+    "path": "ui/inv/ic_slot_armor.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_pants": {
+    "path": "ui/inv/ic_slot_pants.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_boots": {
+    "path": "ui/inv/ic_slot_boots.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_gloves": {
+    "path": "ui/inv/ic_slot_gloves.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_ring": {
+    "path": "ui/inv/ic_slot_ring.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_earring": {
+    "path": "ui/inv/ic_slot_earring.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_necklace": {
+    "path": "ui/inv/ic_slot_necklace.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_slot_cloak": {
+    "path": "ui/inv/ic_slot_cloak.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_it_reloc": {
+    "path": "icons/items/ic_it_reloc.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ui_bg_shop": {
+    "path": "ui/bg/ui_bg_shop.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_smith": {
+    "path": "ui/bg/ui_bg_smith.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_forge": {
+    "path": "ui/bg/ui_bg_forge.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_mage": {
+    "path": "ui/bg/ui_bg_mage.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_barracks": {
+    "path": "ui/bg/ui_bg_barracks.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_map_frame_mini": {
+    "path": "ui/map/ui_map_frame_mini.webp",
+    "size": [
+      256,
+      256
+    ]
+  },
+  "ui_map_frame_big": {
+    "path": "ui/map/ui_map_frame_big.webp",
+    "size": [
+      1024,
+      768
+    ]
+  },
+  "ui_map_tile_r7": {
+    "path": "ui/map/ui_map_tile_r7.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_map_tile_r6": {
+    "path": "ui/map/ui_map_tile_r6.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_map_tile_r5": {
+    "path": "ui/map/ui_map_tile_r5.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_map_tile_r4": {
+    "path": "ui/map/ui_map_tile_r4.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_map_tile_r3": {
+    "path": "ui/map/ui_map_tile_r3.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_map_tile_r2": {
+    "path": "ui/map/ui_map_tile_r2.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_map_tile_r1": {
+    "path": "ui/map/ui_map_tile_r1.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_eq_mcloak": {
+    "path": "icons/items/ic_eq_mcloak.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_buff_dmg": {
+    "path": "icons/buffs/ic_buff_dmg.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_buff_def": {
+    "path": "icons/buffs/ic_buff_def.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_buff_aspd": {
+    "path": "icons/buffs/ic_buff_aspd.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_buff_eye": {
+    "path": "icons/buffs/ic_buff_eye.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_buff_evade": {
+    "path": "icons/buffs/ic_buff_evade.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_buff_hp": {
+    "path": "icons/buffs/ic_buff_hp.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_tile_wood": {
+    "path": "icons/tiles/ic_tile_wood.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_stone": {
+    "path": "icons/tiles/ic_tile_stone.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_iron": {
+    "path": "icons/tiles/ic_tile_iron.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_crystal": {
+    "path": "icons/tiles/ic_tile_crystal.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_gold": {
+    "path": "icons/tiles/ic_tile_gold.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_diamond": {
+    "path": "icons/tiles/ic_tile_diamond.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_ruin": {
+    "path": "icons/tiles/ic_tile_ruin.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_tile_throne": {
+    "path": "icons/tiles/ic_tile_throne.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_map_crown": {
+    "path": "icons/tiles/ic_map_crown.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_inv_slot_locked": {
+    "path": "ui/inv/ui_inv_slot_locked.webp",
+    "size": [
+      96,
+      96
+    ]
+  },
+  "ui_inv_cp_badge": {
+    "path": "ui/inv/ui_inv_cp_badge.webp",
+    "size": [
+      256,
+      96
+    ]
+  },
+  "ic_stat_str": {
+    "path": "ui/inv/ic_stat_str.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_dex": {
+    "path": "ui/inv/ic_stat_dex.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_int": {
+    "path": "ui/inv/ic_stat_int.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_con": {
+    "path": "ui/inv/ic_stat_con.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_hp": {
+    "path": "ui/inv/ic_stat_hp.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_mp": {
+    "path": "ui/inv/ic_stat_mp.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_atk": {
+    "path": "ui/inv/ic_stat_atk.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_def": {
+    "path": "ui/inv/ic_stat_def.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_hit": {
+    "path": "ui/inv/ic_stat_hit.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_crit": {
+    "path": "ui/inv/ic_stat_crit.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ic_stat_power": {
+    "path": "ui/inv/ic_stat_power.webp",
+    "size": [
+      64,
+      64
+    ]
+  },
+  "ui_bg_town": {
+    "path": "ui/bg/ui_bg_town.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_build": {
+    "path": "ui/bg/ui_bg_build.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_dungeon": {
+    "path": "ui/bg/ui_bg_dungeon.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_bg_dead": {
+    "path": "ui/bg/ui_bg_dead.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  "ui_map_compass": {
+    "path": "ui/map/ui_map_compass.webp",
+    "size": [
+      128,
+      128
+    ]
+  },
+  "ic_map_player": {
+    "path": "ui/map/ic_map_player.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_base": {
+    "path": "ui/map/ic_map_base.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_ai_base": {
+    "path": "ui/map/ic_map_ai_base.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_boss": {
+    "path": "ui/map/ic_map_boss.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_lord": {
+    "path": "ui/map/ic_map_lord.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_ally": {
+    "path": "ui/map/ic_map_ally.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_flag": {
+    "path": "ui/map/ic_map_flag.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_siege": {
+    "path": "ui/map/ic_map_siege.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_ruin": {
+    "path": "ui/map/ic_map_ruin.webp",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "ic_map_quest": {
+    "path": "ui/map/ic_map_quest.webp",
+    "size": [
+      48,
+      48
+    ]
+  }
+}
