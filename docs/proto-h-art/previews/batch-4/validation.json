@@ -1,0 +1,2986 @@
+[
+ {
+  "file": "models/props/tree_pine.glb",
+  "id": "tree_pine",
+  "cat": "prop",
+  "tris": 454,
+  "size_kb": 19.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 454（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 128 ≤ 35% 主體（158）"
+   ],
+   [
+    "PASS",
+    "檔案大小 19.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.56 × 高 4.06 × 深 2.22 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.06 m 在參考範圍 3.4–4.6 m"
+   ],
+   [
+    "PASS",
+    "腳印 2.6×2.2 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_dead.glb",
+  "id": "tree_dead",
+  "cat": "prop",
+  "tris": 352,
+  "size_kb": 12.0,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 352（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 92 ≤ 35% 主體（123）"
+   ],
+   [
+    "PASS",
+    "檔案大小 12.0 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.01 × 高 3.59 × 深 2.17 m；底 y=-0.019；中心 x=-0.05 z=0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 -0.019）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.05, z=0.03）"
+   ],
+   [
+    "PASS",
+    "高度 3.59 m 在參考範圍 2.8–4.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 2.0×2.2 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_a.glb",
+  "id": "rock_a",
+  "cat": "prop",
+  "tris": 120,
+  "size_kb": 8.1,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 120（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 26 ≤ 35% 主體（42）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.1 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.83 × 高 1.01 × 深 1.45 m；底 y=0.000；中心 x=-0.09 z=-0.14"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.09, z=-0.14）"
+   ],
+   [
+    "PASS",
+    "高度 1.01 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.8×1.4 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_b.glb",
+  "id": "rock_b",
+  "cat": "prop",
+  "tris": 120,
+  "size_kb": 8.1,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 120（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 26 ≤ 35% 主體（42）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.1 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.36 × 高 1.46 × 深 1.55 m；底 y=0.000；中心 x=0.03 z=0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.03, z=0.03）"
+   ],
+   [
+    "PASS",
+    "高度 1.46 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.4×1.6 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_c.glb",
+  "id": "rock_c",
+  "cat": "prop",
+  "tris": 180,
+  "size_kb": 10.0,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 180（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 26 ≤ 35% 主體（62）"
+   ],
+   [
+    "PASS",
+    "檔案大小 10.0 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.74 × 高 1.04 × 深 1.46 m；底 y=0.000；中心 x=0.08 z=-0.10"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.08, z=-0.10）"
+   ],
+   [
+    "PASS",
+    "高度 1.04 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.7×1.5 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/spire_a.glb",
+  "id": "spire_a",
+  "cat": "prop",
+  "tris": 88,
+  "size_kb": 4.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 88（範圍 40–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 4.7 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.38 × 高 3.95 × 深 1.20 m；底 y=0.000；中心 x=0.02 z=-0.01"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.02, z=-0.01）"
+   ],
+   [
+    "PASS",
+    "高度 3.95 m 在參考範圍 3–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.4×1.2 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/spire_b.glb",
+  "id": "spire_b",
+  "cat": "prop",
+  "tris": 88,
+  "size_kb": 4.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 88（範圍 40–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 4.7 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.49 × 高 4.64 × 深 1.20 m；底 y=0.000；中心 x=-0.04 z=-0.01"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.04, z=-0.01）"
+   ],
+   [
+    "PASS",
+    "高度 4.64 m 在參考範圍 3–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.5×1.2 不超過參考 3×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/column_a.glb",
+  "id": "column_a",
+  "cat": "prop",
+  "tris": 250,
+  "size_kb": 7.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 250（範圍 80–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 7.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.77 × 高 4.40 × 深 1.79 m；底 y=0.000；中心 x=-0.03 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.03, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.40 m 在參考範圍 3–5 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.8×1.8 不超過參考 2.2×2.2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/column_b.glb",
+  "id": "column_b",
+  "cat": "prop",
+  "tris": 242,
+  "size_kb": 7.3,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 242（範圍 80–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 7.3 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.77 × 高 3.62 × 深 1.79 m；底 y=0.000；中心 x=-0.03 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.03, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 3.62 m 在參考範圍 3–5 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.8×1.8 不超過參考 2.2×2.2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/throne_altar.glb",
+  "id": "throne_altar",
+  "cat": "prop",
+  "tris": 828,
+  "size_kb": 17.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 828（範圍 500–2200，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 17.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 14.84 × 高 0.48 × 深 14.84 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 0.48 m 在參考範圍 0.2–1.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 14.8×14.8 不超過參考 16×16"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/lair_stones.glb",
+  "id": "lair_stones",
+  "cat": "prop",
+  "tris": 220,
+  "size_kb": 10.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 220（範圍 100–500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 10.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 5.36 × 高 0.62 × 深 5.12 m；底 y=0.000；中心 x=0.01 z=-0.23"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.01, z=-0.23）"
+   ],
+   [
+    "PASS",
+    "高度 0.62 m 在參考範圍 0.2–0.8 m"
+   ],
+   [
+    "PASS",
+    "腳印 5.4×5.1 不超過參考 6.5×6.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/flag_territory.glb",
+  "id": "flag_territory",
+  "cat": "prop",
+  "tris": 224,
+  "size_kb": 7.9,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 224（範圍 80–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 7.9 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.57 × 高 4.76 × 深 0.53 m；底 y=0.000；中心 x=0.18 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.18, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.76 m 在參考範圍 4–5.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.6×0.5 不超過參考 2×2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/node_wood.glb",
+  "id": "node_wood",
+  "cat": "prop",
+  "tris": 282,
+  "size_kb": 9.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 282（範圍 200–700，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.49 × 高 1.48 × 深 1.20 m；底 y=-0.002；中心 x=0.28 z=-0.04"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 -0.002）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.28, z=-0.04）"
+   ],
+   [
+    "PASS",
+    "高度 1.48 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.5×1.2 不超過參考 2.5×2.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/node_stone.glb",
+  "id": "node_stone",
+  "cat": "prop",
+  "tris": 240,
+  "size_kb": 10.9,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 240（範圍 200–700，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 10.9 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.89 × 高 1.19 × 深 1.23 m；底 y=0.000；中心 x=-0.15 z=0.04"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.15, z=0.04）"
+   ],
+   [
+    "PASS",
+    "高度 1.19 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.9×1.2 不超過參考 2.5×2.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/node_iron.glb",
+  "id": "node_iron",
+  "cat": "prop",
+  "tris": 244,
+  "size_kb": 8.9,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 244（範圍 200–700，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.9 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.64 × 高 1.39 × 深 1.40 m；底 y=0.000；中心 x=-0.05 z=-0.12"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.05, z=-0.12）"
+   ],
+   [
+    "PASS",
+    "高度 1.39 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.6×1.4 不超過參考 2.5×2.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/node_crystal.glb",
+  "id": "node_crystal",
+  "cat": "prop",
+  "tris": 228,
+  "size_kb": 9.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 228（範圍 200–700，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.7 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Glow', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.39 × 高 1.75 × 深 1.21 m；底 y=0.000；中心 x=-0.01 z=0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.01, z=0.03）"
+   ],
+   [
+    "PASS",
+    "高度 1.75 m 在參考範圍 0.8–2.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.4×1.2 不超過參考 2.5×2.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/chest_dungeon.glb",
+  "id": "chest_dungeon",
+  "cat": "prop",
+  "tris": 424,
+  "size_kb": 11.6,
+  "clips": [
+   "Open"
+  ],
+  "results": [
+   [
+    "PASS",
+    "三角面 424（範圍 300–900，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 11.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.39 × 高 0.84 × 深 0.99 m；底 y=0.000；中心 x=0.00 z=0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.03）"
+   ],
+   [
+    "PASS",
+    "高度 0.84 m 在參考範圍 0.6–1.3 m"
+   ],
+   [
+    "PASS",
+    "腳印 1.4×1.0 不超過參考 1.6×1.6"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ],
+   [
+    "PASS",
+    "必要剪輯齊全"
+   ],
+   [
+    "PASS",
+    "剪輯名稱皆在規格內"
+   ],
+   [
+    "PASS",
+    "剪輯 Open 長度 1.00s（建議 0.6–1.4s）"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/drop_coin.glb",
+  "id": "drop_coin",
+  "cat": "prop",
+  "tris": 192,
+  "size_kb": 7.0,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 192（範圍 40–200，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 7.0 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.69 × 高 0.20 × 深 0.69 m；底 y=0.000；中心 x=0.01 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.01, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 0.20 m 在參考範圍 0.05–0.4 m"
+   ],
+   [
+    "PASS",
+    "腳印 0.7×0.7 不超過參考 0.9×0.9"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/drop_gear.glb",
+  "id": "drop_gear",
+  "cat": "prop",
+  "tris": 144,
+  "size_kb": 6.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 144（範圍 60–250，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 6.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Tint', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.70 × 高 0.65 × 深 0.55 m；底 y=0.000；中心 x=0.00 z=0.01"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.01）"
+   ],
+   [
+    "PASS",
+    "高度 0.65 m 在參考範圍 0.2–0.8 m"
+   ],
+   [
+    "PASS",
+    "腳印 0.7×0.5 不超過參考 1.2×1.2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/drop_potion.glb",
+  "id": "drop_potion",
+  "cat": "prop",
+  "tris": 164,
+  "size_kb": 6.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 164（範圍 60–250，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 6.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Tint', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.45 × 高 0.57 × 深 0.45 m；底 y=0.000；中心 x=0.01 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.01, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 0.57 m 在參考範圍 0.2–0.7 m"
+   ],
+   [
+    "PASS",
+    "腳印 0.4×0.5 不超過參考 0.8×0.8"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/proj_arrow.glb",
+  "id": "proj_arrow",
+  "cat": "prop",
+  "tris": 68,
+  "size_kb": 4.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 68（範圍 30–150，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 4.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.18 × 高 0.18 × 深 0.90 m；底 y=0.004；中心 x=0.00 z=0.03"
+   ],
+   [
+    "INFO",
+    "武器／披風／頭盔／投射物：原點在握把或掛點，略過底部與腳印中心檢查"
+   ],
+   [
+    "PASS",
+    "高度 0.18 m 在參考範圍 0.0–0.3 m"
+   ],
+   [
+    "PASS",
+    "腳印 0.2×0.9 不超過參考 1.2×1.2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/proj_orb.glb",
+  "id": "proj_orb",
+  "cat": "prop",
+  "tris": 96,
+  "size_kb": 5.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 96（範圍 30–150，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 5.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Glow', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.43 × 高 0.42 × 深 0.63 m；底 y=0.000；中心 x=0.00 z=-0.05"
+   ],
+   [
+    "INFO",
+    "武器／披風／頭盔／投射物：原點在握把或掛點，略過底部與腳印中心檢查"
+   ],
+   [
+    "PASS",
+    "高度 0.42 m 在參考範圍 0.2–0.7 m"
+   ],
+   [
+    "PASS",
+    "腳印 0.4×0.6 不超過參考 0.7×0.7"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_oak_a.glb",
+  "id": "tree_oak_a",
+  "cat": "prop",
+  "tris": 384,
+  "size_kb": 16.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 384（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 88 ≤ 35% 主體（134）"
+   ],
+   [
+    "PASS",
+    "檔案大小 16.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.65 × 高 4.58 × 深 2.95 m；底 y=0.000；中心 x=-0.00 z=0.12"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.00, z=0.12）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 tree_oak_a 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_oak_b.glb",
+  "id": "tree_oak_b",
+  "cat": "prop",
+  "tris": 384,
+  "size_kb": 16.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 384（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 88 ≤ 35% 主體（134）"
+   ],
+   [
+    "PASS",
+    "檔案大小 16.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.80 × 高 5.83 × 深 3.60 m；底 y=0.000；中心 x=0.04 z=0.18"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.04, z=0.18）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 tree_oak_b 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_pine_b.glb",
+  "id": "tree_pine_b",
+  "cat": "prop",
+  "tris": 454,
+  "size_kb": 19.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 454（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 128 ≤ 35% 主體（158）"
+   ],
+   [
+    "PASS",
+    "檔案大小 19.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.24 × 高 5.55 × 深 1.94 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 tree_pine_b 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_birch.glb",
+  "id": "tree_birch",
+  "cat": "prop",
+  "tris": 448,
+  "size_kb": 17.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 448（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 92 ≤ 35% 主體（156）"
+   ],
+   [
+    "PASS",
+    "檔案大小 17.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.47 × 高 4.47 × 深 1.27 m；底 y=0.000；中心 x=0.14 z=0.04"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.14, z=0.04）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 tree_birch 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_palm.glb",
+  "id": "tree_palm",
+  "cat": "prop",
+  "tris": 508,
+  "size_kb": 18.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 508（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 44 ≤ 35% 主體（177）"
+   ],
+   [
+    "PASS",
+    "檔案大小 18.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.14 × 高 4.31 × 深 2.93 m；底 y=0.000；中心 x=0.44 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.44, z=0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 tree_palm 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/tree_dead_b.glb",
+  "id": "tree_dead_b",
+  "cat": "prop",
+  "tris": 428,
+  "size_kb": 13.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 428（範圍 250–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 92 ≤ 35% 主體（149）"
+   ],
+   [
+    "PASS",
+    "檔案大小 13.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.27 × 高 3.95 × 深 2.10 m；底 y=-0.017；中心 x=0.03 z=-0.19"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 -0.017）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.03, z=-0.19）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 tree_dead_b 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/cactus_a.glb",
+  "id": "cactus_a",
+  "cat": "prop",
+  "tris": 254,
+  "size_kb": 10.8,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 254（範圍 100–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 58 ≤ 35% 主體（88）"
+   ],
+   [
+    "PASS",
+    "檔案大小 10.8 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.08 × 高 2.13 × 深 0.62 m；底 y=0.000；中心 x=0.01 z=0.01"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.01, z=0.01）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 cactus_a 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/cactus_b.glb",
+  "id": "cactus_b",
+  "cat": "prop",
+  "tris": 282,
+  "size_kb": 12.8,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 282（範圍 100–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 84 ≤ 35% 主體（98）"
+   ],
+   [
+    "PASS",
+    "檔案大小 12.8 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.17 × 高 0.96 × 深 1.05 m；底 y=0.000；中心 x=-0.02 z=0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.02, z=0.03）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 cactus_b 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/bush_a.glb",
+  "id": "bush_a",
+  "cat": "prop",
+  "tris": 288,
+  "size_kb": 12.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 288（範圍 100–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 60 ≤ 35% 主體（100）"
+   ],
+   [
+    "PASS",
+    "檔案大小 12.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Leaf', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.64 × 高 1.04 × 深 1.03 m；底 y=0.000；中心 x=-0.05 z=-0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.05, z=-0.03）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 bush_a 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/bush_b.glb",
+  "id": "bush_b",
+  "cat": "prop",
+  "tris": 288,
+  "size_kb": 12.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 288（範圍 100–350，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 60 ≤ 35% 主體（100）"
+   ],
+   [
+    "PASS",
+    "檔案大小 12.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Leaf', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.64 × 高 1.04 × 深 1.08 m；底 y=0.000；中心 x=-0.05 z=-0.01"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.05, z=-0.01）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 bush_b 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/grass_tuft.glb",
+  "id": "grass_tuft",
+  "cat": "prop",
+  "tris": 48,
+  "size_kb": 5.9,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 48（範圍 30–150，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 12 ≤ 35% 主體（16）"
+   ],
+   [
+    "PASS",
+    "檔案大小 5.9 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Leaf']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.71 × 高 0.48 × 深 0.68 m；底 y=0.000；中心 x=0.04 z=-0.06"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.04, z=-0.06）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 grass_tuft 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/flower_patch.glb",
+  "id": "flower_patch",
+  "cat": "prop",
+  "tris": 132,
+  "size_kb": 9.0,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 132（範圍 30–150，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 34 ≤ 35% 主體（46）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.0 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Leaf', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.71 × 高 0.56 × 深 0.69 m；底 y=0.000；中心 x=0.04 z=-0.05"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.04, z=-0.05）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 flower_patch 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/mushroom_cluster.glb",
+  "id": "mushroom_cluster",
+  "cat": "prop",
+  "tris": 240,
+  "size_kb": 9.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 240（範圍 50–250，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 80 ≤ 35% 主體（84）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.90 × 高 0.56 × 深 0.65 m；底 y=0.000；中心 x=0.00 z=-0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 mushroom_cluster 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/stump.glb",
+  "id": "stump",
+  "cat": "prop",
+  "tris": 244,
+  "size_kb": 8.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 244（範圍 50–250，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 36 ≤ 35% 主體（85）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.7 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.12 × 高 0.53 × 深 1.13 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 stump 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/log_pile.glb",
+  "id": "log_pile",
+  "cat": "prop",
+  "tris": 192,
+  "size_kb": 7.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 192（範圍 50–250，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 24 ≤ 35% 主體（67）"
+   ],
+   [
+    "PASS",
+    "檔案大小 7.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.79 × 高 0.68 × 深 1.08 m；底 y=-0.002；中心 x=-0.05 z=0.02"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 -0.002）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.05, z=0.02）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 log_pile 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_d.glb",
+  "id": "rock_d",
+  "cat": "prop",
+  "tris": 124,
+  "size_kb": 8.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 124（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 36 ≤ 35% 主體（43）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.00 × 高 0.72 × 深 1.37 m；底 y=0.000；中心 x=0.02 z=-0.04"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.02, z=-0.04）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 rock_d 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_e.glb",
+  "id": "rock_e",
+  "cat": "prop",
+  "tris": 164,
+  "size_kb": 8.2,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 164（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 26 ≤ 35% 主體（57）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.2 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.73 × 高 0.92 × 深 1.29 m；底 y=0.000；中心 x=0.05 z=-0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.05, z=-0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 rock_e 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_f.glb",
+  "id": "rock_f",
+  "cat": "prop",
+  "tris": 156,
+  "size_kb": 9.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 156（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 36 ≤ 35% 主體（54）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.50 × 高 1.17 × 深 1.33 m；底 y=0.000；中心 x=0.05 z=-0.02"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.05, z=-0.02）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 rock_f 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_sand.glb",
+  "id": "rock_sand",
+  "cat": "prop",
+  "tris": 124,
+  "size_kb": 8.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 124（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 36 ≤ 35% 主體（43）"
+   ],
+   [
+    "PASS",
+    "檔案大小 8.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.00 × 高 1.21 × 深 1.37 m；底 y=0.000；中心 x=0.02 z=-0.04"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.02, z=-0.04）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 rock_sand 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/rock_dark.glb",
+  "id": "rock_dark",
+  "cat": "prop",
+  "tris": 96,
+  "size_kb": 6.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 96（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 28 ≤ 35% 主體（33）"
+   ],
+   [
+    "PASS",
+    "檔案大小 6.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.90 × 高 1.22 × 深 1.26 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 rock_dark 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/pebbles.glb",
+  "id": "pebbles",
+  "cat": "prop",
+  "tris": 182,
+  "size_kb": 7.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 182（範圍 40–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 42 ≤ 35% 主體（63）"
+   ],
+   [
+    "PASS",
+    "檔案大小 7.7 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.87 × 高 0.16 × 深 0.64 m；底 y=0.000；中心 x=-0.02 z=-0.03"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.02, z=-0.03）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 pebbles 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/boulder_big.glb",
+  "id": "boulder_big",
+  "cat": "prop",
+  "tris": 204,
+  "size_kb": 10.5,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 204（範圍 150–600，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 26 ≤ 35% 主體（71）"
+   ],
+   [
+    "PASS",
+    "檔案大小 10.5 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.30 × 高 2.94 × 深 2.66 m；底 y=0.000；中心 x=-0.02 z=-0.17"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.02, z=-0.17）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 boulder_big 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/bone_pile.glb",
+  "id": "bone_pile",
+  "cat": "prop",
+  "tris": 258,
+  "size_kb": 9.8,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 258（範圍 80–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 38 ≤ 35% 主體（90）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.8 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.09 × 高 0.46 × 深 0.79 m；底 y=0.000；中心 x=0.07 z=-0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.07, z=-0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 bone_pile 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/ribcage.glb",
+  "id": "ribcage",
+  "cat": "prop",
+  "tris": 500,
+  "size_kb": 15.1,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 500（範圍 100–500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 108 ≤ 35% 主體（175）"
+   ],
+   [
+    "PASS",
+    "檔案大小 15.1 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.58 × 高 2.64 × 深 2.87 m；底 y=-0.008；中心 x=0.01 z=-0.09"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 -0.008）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.01, z=-0.09）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 ribcage 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/crystal_deco.glb",
+  "id": "crystal_deco",
+  "cat": "prop",
+  "tris": 176,
+  "size_kb": 9.2,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 176（範圍 100–500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 40 ≤ 35% 主體（61）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.2 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Glow', 'Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.17 × 高 1.75 × 深 0.93 m；底 y=0.000；中心 x=-0.09 z=-0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.09, z=-0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 crystal_deco 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/ruin_arch.glb",
+  "id": "ruin_arch",
+  "cat": "prop",
+  "tris": 456,
+  "size_kb": 14.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 456（範圍 200–700，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 108 ≤ 35% 主體（159）"
+   ],
+   [
+    "PASS",
+    "檔案大小 14.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.94 × 高 4.50 × 深 0.91 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 ruin_arch 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/ruin_wall.glb",
+  "id": "ruin_wall",
+  "cat": "prop",
+  "tris": 312,
+  "size_kb": 11.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 312（範圍 100–400，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 60 ≤ 35% 主體（109）"
+   ],
+   [
+    "PASS",
+    "檔案大小 11.4 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.39 × 高 1.66 × 深 0.51 m；底 y=0.000；中心 x=0.07 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.07, z=0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 ruin_wall 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/obsidian_shard.glb",
+  "id": "obsidian_shard",
+  "cat": "prop",
+  "tris": 176,
+  "size_kb": 9.2,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 176（範圍 40–300，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 40 ≤ 35% 主體（61）"
+   ],
+   [
+    "PASS",
+    "檔案大小 9.2 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 1.17 × 高 2.03 × 深 0.93 m；底 y=0.000；中心 x=-0.09 z=-0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.09, z=-0.00）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 obsidian_shard 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ },
+ {
+  "file": "models/props/signpost.glb",
+  "id": "signpost",
+  "cat": "prop",
+  "tris": 76,
+  "size_kb": 5.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 76（範圍 40–200，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "LOD1 三角面 20 ≤ 35% 主體（26）"
+   ],
+   [
+    "PASS",
+    "檔案大小 5.6 KB（上限 100 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 0.96 × 高 1.61 × 深 0.33 m；底 y=0.000；中心 x=-0.01 z=-0.02"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.01, z=-0.02）"
+   ],
+   [
+    "WARN",
+    "scale_reference_h.json 沒有 signpost 的參考尺寸（略過尺寸比對）"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ]
+ }
+]
