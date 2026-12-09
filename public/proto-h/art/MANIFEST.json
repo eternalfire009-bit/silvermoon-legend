@@ -172,8 +172,8 @@
     {
       "id": "ground_paint_h",
       "path": "art-src/proto-h/ground_paint_h.py",
-      "bytes": 7827,
-      "sha256": "6a8463e5ded0f463d47d9857595feca4dbfcaf230eae37209e71788e71de9e3a",
+      "bytes": 10235,
+      "sha256": "966d6a0e1c36f332e77f557706ae921e158e054ecb9f1f8a5b1e36e7b0440ced",
       "batch": "B4"
     },
     {
@@ -640,8 +640,15 @@
     {
       "id": "batch-4",
       "path": "docs/proto-h-art/previews/batch-4.png",
-      "bytes": 1042572,
-      "sha256": "4f8d6845033b8acb0e976ba4d2a1cc7e6f9bc8743b080d13377e79a082491250",
+      "bytes": 1051152,
+      "sha256": "571344261493a207a4de7466478789ee2fe06e535e5e83f8dba93e0f5a763757",
+      "batch": "B4"
+    },
+    {
+      "id": "terrain-mixed",
+      "path": "docs/proto-h-art/previews/batch-4/terrain-mixed.png",
+      "bytes": 338670,
+      "sha256": "d1aff6e85ed46d48e4a7bbd289a1fc46e844b5767c5bd3f55f95ddc170d16ca6",
       "batch": "B4"
     },
     {
@@ -2104,141 +2111,141 @@
     {
       "id": "tile_r1_1",
       "path": "public/proto-h/art/terrain/tile_r1_1.webp",
-      "bytes": 12636,
-      "sha256": "2a4cb221d8fb9d20365893c3f65933204e70a76d7bfd7d14dc2bbf95cfae6a32",
+      "bytes": 14062,
+      "sha256": "aadb5ac7abe4f9875783be91c57f68f2fa65f86840352c757c0add5eb4ec4bd0",
       "batch": "B4"
     },
     {
       "id": "tile_r1_2",
       "path": "public/proto-h/art/terrain/tile_r1_2.webp",
-      "bytes": 12596,
-      "sha256": "0b965d3539892a64d05f7c2fddc07a1530fa3fde4eb18dfd801fb6591e24b996",
+      "bytes": 14150,
+      "sha256": "4853b8f7a7e743512fbd1045a675764e5cfd20fcfbb6b6675cbe413342c9aa80",
       "batch": "B4"
     },
     {
       "id": "tile_r1_3",
       "path": "public/proto-h/art/terrain/tile_r1_3.webp",
-      "bytes": 11796,
-      "sha256": "a33093a7e0391cae56c2c5b1663387e77cd701f58b0d254f601ed02e61db0299",
+      "bytes": 13494,
+      "sha256": "4714021952d47ae2f1f898ff0a671e929c83060a78dc3ce02ae4843fbb270e91",
       "batch": "B4"
     },
     {
       "id": "tile_r1_4",
       "path": "public/proto-h/art/terrain/tile_r1_4.webp",
-      "bytes": 12864,
-      "sha256": "8455c0842a6b6f711fe0a537d833c1a2abe49f113f58d3c353fcde6cad7bc551",
+      "bytes": 14186,
+      "sha256": "49e9e073f16d952139a1e7533f9e16784134f73e204c191ee3a9834ab02cd0fd",
       "batch": "B4"
     },
     {
       "id": "tile_r2_1",
       "path": "public/proto-h/art/terrain/tile_r2_1.webp",
-      "bytes": 14770,
-      "sha256": "94d65f3a68dfcfb310a16b1b89fc950b50c742329e0095c96c7e0698ec05411d",
+      "bytes": 17128,
+      "sha256": "348749f972cdd031bd9bf1129c1a8f85867cc18b5b282f3e7ac67b6a998b128c",
       "batch": "B4"
     },
     {
       "id": "tile_r2_2",
       "path": "public/proto-h/art/terrain/tile_r2_2.webp",
-      "bytes": 14666,
-      "sha256": "1249040b4826b1e1d774714fecc3afc214337f27c1404ed886403d4b400bd137",
+      "bytes": 17636,
+      "sha256": "56fb7d01fda849fe99c906d859befa0a5773c10b7921c8d8e6e2f3b0f73531db",
       "batch": "B4"
     },
     {
       "id": "tile_r2_3",
       "path": "public/proto-h/art/terrain/tile_r2_3.webp",
-      "bytes": 14404,
-      "sha256": "182938b9bd1ae6b111c0367ffc785787b500e06cab5bf5406ea1bc503878fb2b",
+      "bytes": 16902,
+      "sha256": "56e9c86554385069449049a9cebd0d5b726833a5cb93368f9be224898cd25829",
       "batch": "B4"
     },
     {
       "id": "tile_r2_4",
       "path": "public/proto-h/art/terrain/tile_r2_4.webp",
-      "bytes": 15688,
-      "sha256": "fe46f09c9ce967cbdcff559a1d218863eef4223120ce7cff0a1a3b48c13e4ae8",
+      "bytes": 17832,
+      "sha256": "711530b7278105f0952c5c7bf7d9900435b25af80c3be44f384d2199f0b1b0a9",
       "batch": "B4"
     },
     {
       "id": "tile_r3_1",
       "path": "public/proto-h/art/terrain/tile_r3_1.webp",
-      "bytes": 9572,
-      "sha256": "6b8f17cbf6524b9f943572ce499e9890c52a4ba5452b1386c41a987a10b712f1",
+      "bytes": 10866,
+      "sha256": "adf9f56638ad575fb1935e26a39b1bdcdd54d9f2c0896831b514ae8d1242343f",
       "batch": "B4"
     },
     {
       "id": "tile_r3_2",
       "path": "public/proto-h/art/terrain/tile_r3_2.webp",
-      "bytes": 9204,
-      "sha256": "3cbd89df14b3d4c0d4446119852230ef71c5cd55677e60942e9fb6436d4d5a33",
+      "bytes": 10448,
+      "sha256": "f91eeed761afe4cd1e17b602480a00c1b7914e50ed4694094d8c6c04e19e836c",
       "batch": "B4"
     },
     {
       "id": "tile_r3_3",
       "path": "public/proto-h/art/terrain/tile_r3_3.webp",
-      "bytes": 9594,
-      "sha256": "d5924b0b5e0aa3a5e36d35134300dd0e37f28feba129f98e88d794fd9e68f86a",
+      "bytes": 10922,
+      "sha256": "2c1d537c74bf394d619ae19c0082aaa5627fbc03efb4b594c763403aa2908d67",
       "batch": "B4"
     },
     {
       "id": "tile_r3_4",
       "path": "public/proto-h/art/terrain/tile_r3_4.webp",
-      "bytes": 9276,
-      "sha256": "68ed6809155cd69b6150389459c383a084572cf187ce231c441fedacbca3b100",
+      "bytes": 10522,
+      "sha256": "e42c3813b4bf575e62dbcb45bbf5a0b7fd99b1c4ddd4f59cb0dbd0389b9588af",
       "batch": "B4"
     },
     {
       "id": "tile_r4_1",
       "path": "public/proto-h/art/terrain/tile_r4_1.webp",
-      "bytes": 9214,
-      "sha256": "84eb27747f14d60a33d339de9d2b8179f7703f1bf1ebc13dfb51976046e04b07",
+      "bytes": 10688,
+      "sha256": "8e4b7b3ba974166ed1c9f042330785303c5a57058fe28a4b482b91cc10dcd3be",
       "batch": "B4"
     },
     {
       "id": "tile_r4_2",
       "path": "public/proto-h/art/terrain/tile_r4_2.webp",
-      "bytes": 9960,
-      "sha256": "69f5288fab42d5733ef32bbd1095c970fb40e19e230f0888a9fd0a04b9b13c53",
+      "bytes": 11290,
+      "sha256": "97de5299e362fef48297344946984b04144e2e7098ca4dd080532e9fb41374cf",
       "batch": "B4"
     },
     {
       "id": "tile_r4_3",
       "path": "public/proto-h/art/terrain/tile_r4_3.webp",
-      "bytes": 8940,
-      "sha256": "a8bbc7f685cace6a6bb262c32a8d588aee1b47b09b7abbb898b35dfc97917fa7",
+      "bytes": 11500,
+      "sha256": "c14048c61a3b2784f6b80d890568b5cbb53fc1b0ff746bb91dcdace53862429f",
       "batch": "B4"
     },
     {
       "id": "tile_r4_4",
       "path": "public/proto-h/art/terrain/tile_r4_4.webp",
-      "bytes": 10190,
-      "sha256": "0c4f39327727f64f737ee5925f5471e785b1213549109c7179dbf7c968640252",
+      "bytes": 11130,
+      "sha256": "852539c509d8964abf98c1c6ca69b25bdd055d5f818b011d912c2ba28ca5ea76",
       "batch": "B4"
     },
     {
       "id": "tile_r5_1",
       "path": "public/proto-h/art/terrain/tile_r5_1.webp",
-      "bytes": 11184,
-      "sha256": "da1bd3939bd6cd0df9b11470cecc5096f34a8c5bb172527eb1b5fdc5c72866ee",
+      "bytes": 12468,
+      "sha256": "ee40972e116c26fa8d5e714851688faad1aecd4e5e93e1b73611c92b6afd3bd6",
       "batch": "B4"
     },
     {
       "id": "tile_r5_2",
       "path": "public/proto-h/art/terrain/tile_r5_2.webp",
-      "bytes": 11036,
-      "sha256": "bd9e09f00495e3ceadd6909108f2c73ff049c5d20d808f7780f05e10418d1361",
+      "bytes": 12500,
+      "sha256": "2c9d3301168485d4fb38cb25c4c73f550b89d81b10f25dfb6751eaba395e8bfe",
       "batch": "B4"
     },
     {
       "id": "tile_r5_3",
       "path": "public/proto-h/art/terrain/tile_r5_3.webp",
-      "bytes": 11016,
-      "sha256": "2f8eda6c0ed33324f9835bc5c0ca86586b480455308cda1c7d692d8b27aa1389",
+      "bytes": 12468,
+      "sha256": "0c1d1b430898979a7a5930f03cf4a1071521e1bca849b29a1324b8610b235a9b",
       "batch": "B4"
     },
     {
       "id": "tile_r5_4",
       "path": "public/proto-h/art/terrain/tile_r5_4.webp",
-      "bytes": 10886,
-      "sha256": "21be7f90005176850390e2b7759763c8c2898b8d5f619f487fd9f86b6c9ea526",
+      "bytes": 12618,
+      "sha256": "ef9494ad26433b96922abb9fd8560565550ce80002c451f0a61b121305726313",
       "batch": "B4"
     },
     {

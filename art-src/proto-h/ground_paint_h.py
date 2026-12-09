@@ -103,6 +103,42 @@ def motifs(image,ring,seed):
                 v=center+rng.uniform(-12,12,2)
                 r=rng.uniform(1,3.5)*k
                 mark([(-r,-r*.2),(-r*.4,-r*.7),(r*.65,-r*.51),(r,.2),(0,r*.72)],v,a,k,k,shade(rng.integers(-14,9)))
+    # The three middle rings use different geological strata. Keep large marks
+    # local to deposits so the troop silhouettes still read against quiet ground.
+    for n in range({1:9,2:17,3:11,4:16,5:15}[ring]):
+        center=rng.uniform(0,SIZE,2);a=rng.uniform(0,tau);k=rng.uniform(.75,1.25)
+        if ring==1:
+            # Gold-metal lozenges set into faint violet marble, beveled at one end.
+            for offset in (-15,0,15):
+                q=np.array(rotate([(offset,0)],a,center,1,1)[0])
+                mark([(-7,0),(0,-4),(7,0),(0,4)],q,a,k,k,shade(-12,(6,-1,3)))
+                mark([(-5,0),(0,-2.7),(5,0),(0,2.7)],q,a,k,k,shade(12,(12,4,-9)))
+            mark([(-23,-4),(-12,-9),(0,-12),(13,-9),(23,-4)],center,a,k,k,shade(8,(7,4,-8)),2)
+        elif ring==2:
+            for j in range(3):
+                tip=rng.uniform(7,17);q=center+rng.uniform(-10,10,2);angle=a+rng.uniform(-.4,.4)
+                mark([(-tip,2),(-2,-4),(tip,-2),(4,4)],q,angle,k,k,shade(-22,(1,-1,6)))
+                mark([(-tip,2),(-2,-4),(tip,-2),(0,.6)],q,angle,k,k,shade(9,(6,0,14)))
+                mark([(-tip,2),(0,.6),(tip,-2)],q,angle,k,k,shade(17,(5,1,9)),1)
+        elif ring==3:
+            # Corners of hand-cut blocks exposed among smaller tessera.
+            for dx,dy in [(-11,0),(11,0),(0,15)]:
+                q=np.array(rotate([(dx,dy)],a,center,k,k)[0])
+                mark([(-9,-5),(7,-5),(10,-2),(9,5),(-8,5),(-10,2)],q,a,k,k,shade(-8,(2,1,-1)))
+                mark([(-10,2),(-9,-4),(7,-4)],q,a,k,k,shade(11,(3,1,-3)),2)
+                mark([(7,-4),(10,-2),(9,5),(-8,5)],q,a,k,k,shade(-17,(3,-1,-2)),1)
+        elif ring==4:
+            # Narrow dark shale lips with a terracotta seam immediately above.
+            pat=[(-22,2),(-11,-3),(7,-4),(20,-2),(8,0),(-5,0),(-14,4)]
+            mark(pat,center,a,k,k,shade(-14,(3,-1,-3)))
+            mark([(-20,2),(-9,-2),(6,-3),(17,-1)],center,a,k,k,shade(15,(3,-1,-5)),2)
+            mark([(-12,6),(-1,3),(9,3)],center,a,k,k,shade(7),2)
+        else:
+            # Flat desiccated blades and split twigs, with no cast shadow.
+            for j in range(4):
+                h=rng.uniform(7,17);xoff=rng.uniform(-10,10)
+                mark([(xoff,5),(xoff-2,0),(xoff-5,-h),(xoff,-4),(xoff+2,4)],center,a+j*.41,k,k,shade(-14,(5,1,-5)))
+                mark([(xoff,3),(xoff-1,-3),(xoff-4,-h+2)],center,a+j*.41,k,k,shade(14,(5,3,-4)),1)
     return image
 
 
@@ -130,7 +166,7 @@ def field(ring,variant):
         # Broad violet tessellated slabs with occasional pale mineral veining.
         bright=np.maximum(.12,np.clip((broad+8)/17,0,1))
         bed=broad*.61+7*tone-15*np.exp(-edge*.65)+12*np.exp(-((edge-1.9)/1.05)**2)*bright
-    variation=bed+mottle
+    variation=bed*1.12+mottle*.83
     rgb=np.array(TARGET[ring])[None,None,:]+variation[:,:,None]+broad[:,:,None]*np.array([.10,-.03,.03 if ring in (1,2) else -.14])[None,None,:]
     image=motifs(Image.fromarray(np.clip(rgb,0,255).astype(np.uint8)),ring,seed+73)
     return np.asarray(image).astype(np.float32)
