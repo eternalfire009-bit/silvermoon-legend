@@ -1,0 +1,80 @@
+[
+  {
+    "id": "boss_crown_colossus",
+    "sha256": "5c83eefab5bd822269f133de2df3d1de5d37aa31efbf93e70a8c7d8373ef2541",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "boss_fest_hallow",
+    "sha256": "59ac5a927635b024f3ea7bbe3d44ddbbca4da3b01b1e0c68b7646865364dc614",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "boss_fest_moon",
+    "sha256": "0ebad4048556aa55b4da86287dad61b8a6a1d7f48e945fc289e9f92a214eed9e",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "boss_fest_spring",
+    "sha256": "1e99e93453310db2df0130769abd14755b34f9f84674540ef389fe9e022ae2ca",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "boss_fest_winter",
+    "sha256": "83bf25d97dfd3311e40f96af46494bb9d8d3e1f535e5316cadbcdb665c4233ea",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "boss_mini_lord",
+    "sha256": "aaf08c003e1d19a28b60e41baf89992310931291c2a47a56c79780c444535556",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_golem",
+    "sha256": "5d0042b2c1316917f4a002cf899a6ddcbcab7731eec2645cff8c4ac08a9c3185",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_mercenary",
+    "sha256": "25c0aafb39d0470ebaa83972efc9a248d304e82a67c8df26e1faa807e1f5a3ee",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_obsidian",
+    "sha256": "423acf5effa7723f73516163a8e46b06cd0d37ada62e725faa492c6a6be917b9",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_scorpion",
+    "sha256": "9f7fef8b90382b3e2c1f2a37fdccf0eaf4ef6d71cddb28452493e208b7ef164e",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_skeleton",
+    "sha256": "6640cbad0f2c153540adc6519bc9c1cc785ace1fd07c1ef2da66779abe2d20a4",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_slime",
+    "sha256": "ada91aaf0f4ded6b441a432f24b553675ca38f08061ab12bb1237ea11fef94b0",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_wolf",
+    "sha256": "f89c779ae25da857adf3363d619ede9d76940379ad744cb63066f30ea93d835e",
+    "identical": true,
+    "exit_code": 0
+  }
+]

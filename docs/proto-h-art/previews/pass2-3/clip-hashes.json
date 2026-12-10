@@ -1,0 +1,2049 @@
+{
+  "hashes": {
+    "boss_crown_colossus": {
+      "Idle": "d051c13809ac8cde0997b725d002052af238624d5a696399399009d28340d834",
+      "Walk": "cc16b2703a5f5ac1a5ea7478362ec9bc7036ba7ec054c7d6fea4031f9c819b13",
+      "Run": "c66d15c03ef9dcd5314e279ef647b17621738271ec07932e2d86b9e91c55db70",
+      "Attack": "7120a136c144e341f519db7f35bbdf9fa52f6aa7e1bf307370fc2e2a2e9cca05",
+      "Slam": "a6e503f4ec0fd64fc09de59552f6f339703d0d5f50b074e1d4f42a640cdccd5e",
+      "Hit": "8d19db8e4e2483352cd209154fca39d9c26f0c41afd7ec89a097a9e2943d60f5",
+      "Death": "73afcf774766c57199175b4f8db4709bddd091880a10c730ee1ecacbd7ac195e"
+    },
+    "boss_fest_hallow": {
+      "Idle": "cfeae2a1b71f458c46f4a4da52181dc11f6aaefcf336cec06e477173a7abd9aa",
+      "Walk": "e06ebd8e43dcf08e7ed1077db7788e13544e946fc07dbe09c61422afbf6d5e30",
+      "Run": "ebcf4da7533385570bc29b913f6db659afc604e4570a0b376d1ba940a0f86d9d",
+      "Attack": "40455a5113c01c31cf231e42d776eb3de39b7621d8bc48569e57ef915f68aa37",
+      "Slam": "f8736ebb4d469356057cc296ea0d5c0c1e83b07736dfbb208f94a7b30f85e881",
+      "Hit": "16a5dd967081a48a7bbcfd0f2dba33b8dc91ae58e8884cf11fd9912c90fe1c90",
+      "Death": "395ebd855ec9d44b811e6c0fa75cdec0e2407cbd6776c0c67b3e7e3b8ae92f2f"
+    },
+    "boss_fest_moon": {
+      "Idle": "3ff053a46c7b2bef116f4b11e5e19132629e2b6e46decafb0fca77548a602b52",
+      "Walk": "5bdb5fb5b35333a751fa396b73b1b46d9cae6a22886a722d0237c2a0ebe52b4b",
+      "Run": "6a62949cad905b077fd70e61f01dd89cb569a154612aa7901de22b6e8b37640b",
+      "Attack": "9114951a58cd7ed6cbb7dc3f4f5ba5066c4d008bfca7f0b0610acc31aebf7edf",
+      "Slam": "a71d4d3499001207f1084527805572e3c20a267cf2a18568b12ccdc9bb42371b",
+      "Hit": "9c6547eb18239e7b0eafd0cac102ecec19e9c8cd9670ba92736a7a3d2b797aea",
+      "Death": "49280985e81da50ad68defe97120758a87af0e03c5ab5aa081e344078075b6c1"
+    },
+    "boss_fest_spring": {
+      "Idle": "4aec7f68c81ab7a23fded1b818a3e7725a911bb7cccdf06decf4e78794c78493",
+      "Walk": "6c7cabe65af9017efcf0ac752a9154cb86e4b806d40a6d88cdf37abc9b662349",
+      "Run": "175d5256d36127d6041a0ee6edf6c10148f229f23b1ec9036302f7691480842f",
+      "Attack": "8379f7eee322aba751e816874d6bb8f62bbdb03c66a836e2580443d4e7938bd4",
+      "Slam": "698330334a5fa4fea715ed7f2a1e02526165d215ff26debd36086b90c82f78ae",
+      "Hit": "ba80428207024141aa202bc35c9910dc7d70a98794d300abf1bc4547e3488825",
+      "Death": "e14c9e84e3909008d26e5b00b6b156694fccf05fedaee1992ac64f53ad45ed93"
+    },
+    "boss_fest_winter": {
+      "Idle": "7aeac05492ba6988f2643b07ec532cf76ecb511cb86ea2b9bce3fd951e545b39",
+      "Walk": "af041f5d08a1c8b52f3a9ade41fafcf1d5e4b2374dde79f99966c0210921ecdf",
+      "Run": "8fdab9128a9a39149b9cf1631e6d6c6dbe80d8d3c60ea28f0e8ffba155147d5d",
+      "Attack": "6457006960b50f3c375fbdc0140ebcf38bcf89fca4ee4d2dc2823413ceab7282",
+      "Slam": "9abf27de577336e215086fc2ae9bfdc20545e4a7a4b31fe510a7206f58a900b7",
+      "Hit": "ffd71634ca92be2d1309ba14a0fb8a31efa1100e4fc1c9224745d4c43dd4cf6b",
+      "Death": "180edc0cf57b1bb2ee53215f3d0612311a02299461caa481b4a3ad69c24c7205"
+    },
+    "boss_mini_lord": {
+      "Idle": "4912f8d15803f9f079f92f46716a01ccad1d8199ecfed8c65b87c7933132fb5b",
+      "Walk": "d303eb532456eda74d7ff1dc8fa8aea3ae4ad0099ae96add2b7d468dc55cdd1a",
+      "Run": "47e12beea7aa9c92dba87912ef57844aa71cd1df745996c554f58eb7b5cc2699",
+      "Attack": "6bdaea5f80a446035919c9d90e142072d25a1f6ef96c75a402e39f9c28cffc19",
+      "Slam": "37feeb9d360f51f54ac2fedf40ba05f9a7fa6afdafe7f87dfe23b3e4c7856be5",
+      "Hit": "abb9ff45875a320c9931119043ac46568a4220af3b51a1ef9c24aa6775457db4",
+      "Death": "078c514d09c654159e8b484190eceb228b288332fdb7069367e09efd2d320967"
+    },
+    "mob_golem": {
+      "Idle": "4ff079fba2ff14097327a2e13daa361069f8850305b5effbefd65377f42d426e",
+      "Walk": "d009d1778abada7c976059debfc073318b78ec7458e3d396383f7f41a67d4503",
+      "Run": "03a1781bf6ad4686cce9d900f77a0326f06737b907e19bb3d1cc2f603cbc8cbb",
+      "Attack": "dd32192bd813fd6dcbbb39ea184bbb08d9fa7e29a7387d34f123e86c0610c037",
+      "Hit": "e13d7d02c94df5a5e3d41a4f16945d78cf469aa0d4a0ccba5a729ce92e44f24d",
+      "Death": "f412fe09f8c08df7ef51fa128404d792f5e580b7f265dfafbb06d47db59e4ec1"
+    },
+    "mob_mercenary": {
+      "Idle": "ec290ea1b6e25ec5e1e9bbfe20f5a742c37aa9263ffe11ae6080c809735ec2f0",
+      "Walk": "f67302d5dcc894b9ce42e5fabfe3a200195ff474d0486e71542a6fab71ba0d5b",
+      "Run": "6a97e307b48369c2fa7579deaf2691fb3032be3057f373652b482e0264768ff2",
+      "Attack": "ea587733595ba4f528842a27d6d9ea2e33f1cf5570955acfea9232c49479720b",
+      "Hit": "ce3a15868760d217768f4e4ac0346e4c3b90426585c87292f873a588daa9248f",
+      "Death": "2951e6619fce376aa8ae8b91c83f60e0965ea7729570ee1a22c4df78a760ebb9"
+    },
+    "mob_obsidian": {
+      "Idle": "933c9afc69a38926503a4864698bfe6c24bd8c8a6aba35e321b4b76faad6a4b8",
+      "Walk": "b4a48c3b062252323411d8076c61675d96326d1c28e195a3ea31a109335ed2c2",
+      "Run": "6c107803f489b971fda5c7c7658a94bd5d22c27bd42d908ea21d954be9eb6f3e",
+      "Attack": "8f884e39bb89b6a91a7d98a3a0ffbac86ed24edcc19bd8928e68657a4f780fba",
+      "Hit": "4b15c265da5111bee0f5aa6dc30685f060617d0d4a982bdbd6c4763397af54b0",
+      "Death": "5edeba9bb8a5142791754292380410458e366103501d0d8b0145240922be9bd6"
+    },
+    "mob_scorpion": {
+      "Idle": "6eeebca3c7664c29b2d4379fc251012688da9de668a8892fa048fae9b888297c",
+      "Walk": "099286a71eab9a6bc785909562205b40165a746e6487f8cedd50a1d23406b7ea",
+      "Run": "ca4ae16d1a41c45da8a4cecb6fc2dcb6a3e87a252ba2976ccd6399853fbd68a2",
+      "Attack": "f60312274c7d056ae7344b9e19c64015f4e19c2c8d3ccf2922c8785daa6898cd",
+      "Hit": "edc81b9fae44bcc4227653b55a3b22b95d04037a2b79d060b236884ebd2bb8a0",
+      "Death": "2ce7d77da3a7a4ebb7e119fd11b5986b7a0b762416807bb7a30af95cbd444295"
+    },
+    "mob_skeleton": {
+      "Idle": "388e122da62011bd98cf4f448c9127704775e8b7cab242847d7ea5da0d74429f",
+      "Walk": "5e31c5d7be967b68b8f913db696948fd6bf7bc1bb10d5625785f2a06bb56f725",
+      "Run": "087d131b97670f8e126feb27548315737c62e25e5742515a8c042d913563ec6b",
+      "Attack": "07cc5ca47d3ee99f662c2b91b5d7f5f3cbea7de25bfb46aa2f1b15d10de27d85",
+      "Hit": "f97a68532a59ac770e101023fcd3b5110595d8ced45393dd6e670d65887693e7",
+      "Death": "c40fc572b72c3cdd4ce14e2cbf025d6f46d435343d946dbaeabd6bfde291cd30"
+    },
+    "mob_slime": {
+      "Idle": "c2b2f559aa11bff9f8d376b4e08d9116638722371feef67c19c0292f962bd4d2",
+      "Walk": "95eab07258e73bb68a9a60da8ff58af1147486f5b72d6a07d5680af655aebb83",
+      "Run": "b53667f0bc2e72506be1a79752d3e1032c6fb71d8a45305e93533338a19e310c",
+      "Attack": "0c5222a0c153b795b83c678630ca1a6f3f77049b10ade7cb4618fde690fbb793",
+      "Hit": "249dd99497af3c5f8d536c9cc3c69a4fcdde2a293612ab5ab55c1403576f029d",
+      "Death": "b12ea10262a4a880fd3756e12106d800665ea86b22209c0b3bc04d18376526dd"
+    },
+    "mob_wolf": {
+      "Idle": "d45e2a3888eab767fe373ddec7de50882c877d20e5077a80e19ff37adf27b261",
+      "Walk": "ed06e7d910c6054256899727748e436066da9b8f227f068531290e2cd9bf88e9",
+      "Run": "2baa3d6899c28e7511d77eef349f1a15271e9698f150d3d34f4908db5f5359ab",
+      "Attack": "a717c91f18db952422c95d09437dd5e7153272388156f664b118e6556389901c",
+      "Hit": "83f8c9a7176597a7e97cd34e9479204e2ac9d8629c5efda5a5db274af69f7c57",
+      "Death": "603189f946a44f6a598bab3d9fdcb95578ecb0ae5c22101bca884c0723f83c1a"
+    }
+  },
+  "pairs": [
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_hallow",
+      "clip": "Attack",
+      "degrees": 18.7571,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_hallow",
+      "clip": "Death",
+      "degrees": 19.6671,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_hallow",
+      "clip": "Hit",
+      "degrees": 24.567,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_hallow",
+      "clip": "Idle",
+      "degrees": 16.0471,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_hallow",
+      "clip": "Run",
+      "degrees": 15.6406,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_hallow",
+      "clip": "Walk",
+      "degrees": 15.4178,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_moon",
+      "clip": "Attack",
+      "degrees": 23.9101,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_moon",
+      "clip": "Death",
+      "degrees": 28.4797,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_moon",
+      "clip": "Hit",
+      "degrees": 26.5809,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_moon",
+      "clip": "Idle",
+      "degrees": 17.5767,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_moon",
+      "clip": "Run",
+      "degrees": 16.5597,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_moon",
+      "clip": "Walk",
+      "degrees": 16.5276,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_spring",
+      "clip": "Attack",
+      "degrees": 11.7384,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_spring",
+      "clip": "Death",
+      "degrees": 36.9751,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_spring",
+      "clip": "Hit",
+      "degrees": 15.3308,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_spring",
+      "clip": "Idle",
+      "degrees": 11.3374,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_spring",
+      "clip": "Run",
+      "degrees": 9.6754,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_spring",
+      "clip": "Walk",
+      "degrees": 9.4826,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_winter",
+      "clip": "Attack",
+      "degrees": 24.5748,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_winter",
+      "clip": "Death",
+      "degrees": 43.0082,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_winter",
+      "clip": "Hit",
+      "degrees": 32.2532,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_winter",
+      "clip": "Idle",
+      "degrees": 18.9744,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_winter",
+      "clip": "Run",
+      "degrees": 16.5365,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_fest_winter",
+      "clip": "Walk",
+      "degrees": 16.534,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_mini_lord",
+      "clip": "Attack",
+      "degrees": 20.5648,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_mini_lord",
+      "clip": "Death",
+      "degrees": 24.314,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_mini_lord",
+      "clip": "Hit",
+      "degrees": 25.2735,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_mini_lord",
+      "clip": "Idle",
+      "degrees": 16.0753,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_mini_lord",
+      "clip": "Run",
+      "degrees": 14.8029,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "boss_mini_lord",
+      "clip": "Walk",
+      "degrees": 14.7364,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_golem",
+      "clip": "Attack",
+      "degrees": 20.1047,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_golem",
+      "clip": "Death",
+      "degrees": 21.49,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_golem",
+      "clip": "Hit",
+      "degrees": 22.8395,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_golem",
+      "clip": "Idle",
+      "degrees": 15.6298,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_golem",
+      "clip": "Run",
+      "degrees": 14.6164,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_golem",
+      "clip": "Walk",
+      "degrees": 14.617,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 27.6677,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 27.4705,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 33.8151,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 27.2753,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 31.3024,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 25.2002,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 16.5684,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 19.1803,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 20.8024,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 17.1615,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 16.1197,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 15.9742,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 21.0143,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 24.9905,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 26.776,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 18.0759,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 17.1424,
+      "identical": false
+    },
+    {
+      "a": "boss_crown_colossus",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 17.031,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_moon",
+      "clip": "Attack",
+      "degrees": 23.6289,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_moon",
+      "clip": "Death",
+      "degrees": 27.6848,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_moon",
+      "clip": "Hit",
+      "degrees": 28.6381,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_moon",
+      "clip": "Idle",
+      "degrees": 18.0581,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_moon",
+      "clip": "Run",
+      "degrees": 17.6604,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_moon",
+      "clip": "Walk",
+      "degrees": 17.5084,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_spring",
+      "clip": "Attack",
+      "degrees": 15.2577,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_spring",
+      "clip": "Death",
+      "degrees": 32.1366,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_spring",
+      "clip": "Hit",
+      "degrees": 19.5342,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_spring",
+      "clip": "Idle",
+      "degrees": 11.9961,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_spring",
+      "clip": "Run",
+      "degrees": 12.9682,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_spring",
+      "clip": "Walk",
+      "degrees": 12.9439,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_winter",
+      "clip": "Attack",
+      "degrees": 17.9161,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_winter",
+      "clip": "Death",
+      "degrees": 33.6086,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_winter",
+      "clip": "Hit",
+      "degrees": 22.127,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_winter",
+      "clip": "Idle",
+      "degrees": 14.9472,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_winter",
+      "clip": "Run",
+      "degrees": 14.7173,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_fest_winter",
+      "clip": "Walk",
+      "degrees": 14.5525,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_mini_lord",
+      "clip": "Attack",
+      "degrees": 19.3357,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_mini_lord",
+      "clip": "Death",
+      "degrees": 19.4207,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_mini_lord",
+      "clip": "Hit",
+      "degrees": 22.6948,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_mini_lord",
+      "clip": "Idle",
+      "degrees": 13.4492,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_mini_lord",
+      "clip": "Run",
+      "degrees": 14.5579,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "boss_mini_lord",
+      "clip": "Walk",
+      "degrees": 14.3998,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_golem",
+      "clip": "Attack",
+      "degrees": 27.8534,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_golem",
+      "clip": "Death",
+      "degrees": 24.4268,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_golem",
+      "clip": "Hit",
+      "degrees": 30.9812,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_golem",
+      "clip": "Idle",
+      "degrees": 20.706,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_golem",
+      "clip": "Run",
+      "degrees": 19.5991,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_golem",
+      "clip": "Walk",
+      "degrees": 19.1933,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 26.9174,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 23.3206,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 33.2971,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 25.0825,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 33.4197,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 26.1333,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 19.9723,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 25.8914,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 30.2541,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 18.2276,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 18.1208,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 18.1523,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 14.8736,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 16.4276,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 19.9708,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 13.5342,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 12.8514,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_hallow",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 12.8503,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_spring",
+      "clip": "Attack",
+      "degrees": 21.4152,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_spring",
+      "clip": "Death",
+      "degrees": 41.873,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_spring",
+      "clip": "Hit",
+      "degrees": 25.2824,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_spring",
+      "clip": "Idle",
+      "degrees": 16.3558,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_spring",
+      "clip": "Run",
+      "degrees": 15.2578,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_spring",
+      "clip": "Walk",
+      "degrees": 15.1389,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_winter",
+      "clip": "Attack",
+      "degrees": 15.4859,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_winter",
+      "clip": "Death",
+      "degrees": 38.6131,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_winter",
+      "clip": "Hit",
+      "degrees": 18.144,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_winter",
+      "clip": "Idle",
+      "degrees": 13.5039,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_winter",
+      "clip": "Run",
+      "degrees": 12.0762,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_fest_winter",
+      "clip": "Walk",
+      "degrees": 12.0706,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_mini_lord",
+      "clip": "Attack",
+      "degrees": 11.3147,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_mini_lord",
+      "clip": "Death",
+      "degrees": 17.6597,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_mini_lord",
+      "clip": "Hit",
+      "degrees": 12.807,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_mini_lord",
+      "clip": "Idle",
+      "degrees": 10.6037,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_mini_lord",
+      "clip": "Run",
+      "degrees": 8.8987,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "boss_mini_lord",
+      "clip": "Walk",
+      "degrees": 8.8542,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_golem",
+      "clip": "Attack",
+      "degrees": 16.8438,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_golem",
+      "clip": "Death",
+      "degrees": 21.5738,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_golem",
+      "clip": "Hit",
+      "degrees": 17.0539,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_golem",
+      "clip": "Idle",
+      "degrees": 17.6796,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_golem",
+      "clip": "Run",
+      "degrees": 17.3126,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_golem",
+      "clip": "Walk",
+      "degrees": 17.2946,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 26.0795,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 25.7407,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 33.0946,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 25.2487,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 31.0602,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 24.6126,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 24.1863,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 36.7528,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 33.1686,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 21.084,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 18.8131,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 18.7115,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 16.4379,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 20.9551,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 22.0276,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 16.3256,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 16.3652,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_moon",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 16.2919,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_fest_winter",
+      "clip": "Attack",
+      "degrees": 15.442,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_fest_winter",
+      "clip": "Death",
+      "degrees": 15.903,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_fest_winter",
+      "clip": "Hit",
+      "degrees": 22.0898,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_fest_winter",
+      "clip": "Idle",
+      "degrees": 12.5643,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_fest_winter",
+      "clip": "Run",
+      "degrees": 11.5687,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_fest_winter",
+      "clip": "Walk",
+      "degrees": 11.4404,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_mini_lord",
+      "clip": "Attack",
+      "degrees": 16.7063,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_mini_lord",
+      "clip": "Death",
+      "degrees": 33.9228,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_mini_lord",
+      "clip": "Hit",
+      "degrees": 18.8905,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_mini_lord",
+      "clip": "Idle",
+      "degrees": 11.1918,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_mini_lord",
+      "clip": "Run",
+      "degrees": 10.7766,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "boss_mini_lord",
+      "clip": "Walk",
+      "degrees": 10.6776,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_golem",
+      "clip": "Attack",
+      "degrees": 23.1469,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_golem",
+      "clip": "Death",
+      "degrees": 40.6278,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_golem",
+      "clip": "Hit",
+      "degrees": 26.4678,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_golem",
+      "clip": "Idle",
+      "degrees": 17.6269,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_golem",
+      "clip": "Run",
+      "degrees": 16.214,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_golem",
+      "clip": "Walk",
+      "degrees": 15.8283,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 22.1438,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 43.7447,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 26.886,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 24.5656,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 30.1522,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 23.529,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 10.826,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 38.9037,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 17.984,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 14.5808,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 11.7386,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 11.7248,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 14.0819,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 33.764,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 19.7383,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 11.9917,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 12.2982,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_spring",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 12.3336,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "boss_mini_lord",
+      "clip": "Attack",
+      "degrees": 12.3986,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "boss_mini_lord",
+      "clip": "Death",
+      "degrees": 32.0494,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "boss_mini_lord",
+      "clip": "Hit",
+      "degrees": 13.163,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "boss_mini_lord",
+      "clip": "Idle",
+      "degrees": 9.5409,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "boss_mini_lord",
+      "clip": "Run",
+      "degrees": 8.5964,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "boss_mini_lord",
+      "clip": "Walk",
+      "degrees": 8.5933,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_golem",
+      "clip": "Attack",
+      "degrees": 23.9331,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_golem",
+      "clip": "Death",
+      "degrees": 40.7417,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_golem",
+      "clip": "Hit",
+      "degrees": 27.0396,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_golem",
+      "clip": "Idle",
+      "degrees": 16.3655,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_golem",
+      "clip": "Run",
+      "degrees": 16.4518,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_golem",
+      "clip": "Walk",
+      "degrees": 16.4001,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 22.8056,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 44.5043,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 26.2179,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 21.0668,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 29.3277,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 22.3791,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 16.5022,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 42.1151,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 24.0698,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 17.6293,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 15.4877,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 15.3488,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 9.9342,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 32.6469,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 15.388,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 11.4039,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 11.515,
+      "identical": false
+    },
+    {
+      "a": "boss_fest_winter",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 11.3773,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_golem",
+      "clip": "Attack",
+      "degrees": 15.1538,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_golem",
+      "clip": "Death",
+      "degrees": 13.0985,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_golem",
+      "clip": "Hit",
+      "degrees": 16.4721,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_golem",
+      "clip": "Idle",
+      "degrees": 13.9243,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_golem",
+      "clip": "Run",
+      "degrees": 14.4247,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_golem",
+      "clip": "Walk",
+      "degrees": 14.3117,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 23.0265,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 25.5324,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 27.3306,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 22.3426,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 29.486,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 22.4259,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 20.1941,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 29.9037,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 26.248,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 17.1093,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 14.8908,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 14.8312,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 17.6096,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 20.7629,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 24.1345,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 15.4569,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 14.6615,
+      "identical": false
+    },
+    {
+      "a": "boss_mini_lord",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 14.5877,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_mercenary",
+      "clip": "Attack",
+      "degrees": 30.548,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_mercenary",
+      "clip": "Death",
+      "degrees": 30.3928,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_mercenary",
+      "clip": "Hit",
+      "degrees": 32.4685,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_mercenary",
+      "clip": "Idle",
+      "degrees": 26.5615,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_mercenary",
+      "clip": "Run",
+      "degrees": 30.6525,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_mercenary",
+      "clip": "Walk",
+      "degrees": 24.5073,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 27.0908,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 33.42,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 34.7203,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 26.5146,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 22.689,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 22.5108,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 26.2529,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 22.136,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 30.0109,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 21.1488,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 18.6673,
+      "identical": false
+    },
+    {
+      "a": "mob_golem",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 18.4373,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_obsidian",
+      "clip": "Attack",
+      "degrees": 24.0625,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_obsidian",
+      "clip": "Death",
+      "degrees": 28.5874,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_obsidian",
+      "clip": "Hit",
+      "degrees": 31.3608,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_obsidian",
+      "clip": "Idle",
+      "degrees": 27.5422,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_obsidian",
+      "clip": "Run",
+      "degrees": 31.3608,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_obsidian",
+      "clip": "Walk",
+      "degrees": 25.041,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 23.4996,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 22.0172,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 34.2718,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 29.1487,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 33.7719,
+      "identical": false
+    },
+    {
+      "a": "mob_mercenary",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 26.8214,
+      "identical": false
+    },
+    {
+      "a": "mob_obsidian",
+      "b": "mob_skeleton",
+      "clip": "Attack",
+      "degrees": 16.1562,
+      "identical": false
+    },
+    {
+      "a": "mob_obsidian",
+      "b": "mob_skeleton",
+      "clip": "Death",
+      "degrees": 26.0213,
+      "identical": false
+    },
+    {
+      "a": "mob_obsidian",
+      "b": "mob_skeleton",
+      "clip": "Hit",
+      "degrees": 26.118,
+      "identical": false
+    },
+    {
+      "a": "mob_obsidian",
+      "b": "mob_skeleton",
+      "clip": "Idle",
+      "degrees": 19.1775,
+      "identical": false
+    },
+    {
+      "a": "mob_obsidian",
+      "b": "mob_skeleton",
+      "clip": "Run",
+      "degrees": 18.2642,
+      "identical": false
+    },
+    {
+      "a": "mob_obsidian",
+      "b": "mob_skeleton",
+      "clip": "Walk",
+      "degrees": 18.3451,
+      "identical": false
+    },
+    {
+      "a": "mob_scorpion",
+      "b": "mob_wolf",
+      "clip": "Attack",
+      "degrees": 19.1881,
+      "identical": false
+    },
+    {
+      "a": "mob_scorpion",
+      "b": "mob_wolf",
+      "clip": "Death",
+      "degrees": 22.2388,
+      "identical": false
+    },
+    {
+      "a": "mob_scorpion",
+      "b": "mob_wolf",
+      "clip": "Hit",
+      "degrees": 16.3158,
+      "identical": false
+    },
+    {
+      "a": "mob_scorpion",
+      "b": "mob_wolf",
+      "clip": "Idle",
+      "degrees": 10.4379,
+      "identical": false
+    },
+    {
+      "a": "mob_scorpion",
+      "b": "mob_wolf",
+      "clip": "Run",
+      "degrees": 19.3524,
+      "identical": false
+    },
+    {
+      "a": "mob_scorpion",
+      "b": "mob_wolf",
+      "clip": "Walk",
+      "degrees": 13.7971,
+      "identical": false
+    }
+  ],
+  "failures": []
+}
