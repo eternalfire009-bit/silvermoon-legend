@@ -165,6 +165,15 @@ def export(asset_id,folder,budget,sculpt,bones,clips,tint,sockets=None,low=None)
         primitives=[]
         for mat,(verts,indices,_) in parts.items():
             pos,uv,joint=zip(*verts)
+            if group == 'LOD1':
+                surviving_indices = []
+                for offset in range(0, len(indices), 3):
+                    face = indices[offset:offset+3]
+                    a, b, c = (Vector(pos[i]) for i in face)
+                    if (b-a).cross(c-a).length >= .00005:
+                        surviving_indices.extend(face)
+                indices = surviving_indices
+
             all_positions.extend(pos)
             if group != "LOD1":
                 for v,j in zip(pos,joint):extent_by_joint[names[j]].add(v)

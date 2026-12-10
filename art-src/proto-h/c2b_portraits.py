@@ -40,4 +40,5 @@ def emit(path):
         border=.07;scene.render.use_border=True;scene.render.use_crop_to_border=False
         scene.render.border_min_x=scene.render.border_min_y=border;scene.render.border_max_x=scene.render.border_max_y=1-border
         scene.render.filepath=str(dest);bpy.ops.render.render(write_still=True)
+        dest.with_stem(dest.stem+'_256').write_bytes(dest.read_bytes())
 for arg in sys.argv[sys.argv.index('--')+1:]:emit(Path(arg).resolve())
