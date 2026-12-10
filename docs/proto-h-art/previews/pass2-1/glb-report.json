@@ -1,8 +1,8 @@
 [
  {
   "bones": 21,
-  "lod_tris": 788,
-  "bytes": 188260,
+  "lod_tris": 787,
+  "bytes": 188256,
   "clip_hashes": {
    "Idle": "2de614f272f168eb1080878f95eed9df9bf51788bd79bae81e191a1be120ed37",
    "Walk": "902958aca1f7f899662c54fc669d3b528a979c5678bac60af97b7aec9066482c",
@@ -35,7 +35,7 @@
    ],
    [
     "PASS",
-    "LOD1 三角面 788 ≤ 30% 主體（1663）"
+    "LOD1 三角面 787 ≤ 30% 主體（1663）"
    ],
    [
     "PASS",
@@ -314,12 +314,12 @@
     "Jump SHA-256 f71c7bae86f7188a1607985caa7a41a62c1d6cdcb72bbdb66a8da408d6e061bb"
    ]
   ],
-  "sha256": "bd09f7ed70c22030737d75d661c25894de66a9cd55a5fd498594c12b2e778c78"
+  "sha256": "5fbadc73ac89d3780874142d21c68cae1eefa327afccdb6bef1909f4463a698a"
  },
  {
   "bones": 21,
-  "lod_tris": 712,
-  "bytes": 180256,
+  "lod_tris": 711,
+  "bytes": 180252,
   "clip_hashes": {
    "Idle": "9a2329c563c62243251a7962128ffb888da825de29002b3210b2cffa95043df8",
    "Walk": "4e156cdecbd43237f5cb68d561a6af8e8bc130b4f4eba0f4555f33057f80af8c",
@@ -352,7 +352,7 @@
    ],
    [
     "PASS",
-    "LOD1 三角面 712 ≤ 30% 主體（1588）"
+    "LOD1 三角面 711 ≤ 30% 主體（1588）"
    ],
    [
     "PASS",
@@ -631,12 +631,12 @@
     "Jump SHA-256 4b7631ad342c38ad36f3283b3c173364b2c43f5f92ba80675f9cfe6a42f62cff"
    ]
   ],
-  "sha256": "5f79fef9bb3f414e60a322a1ab9910ff45ae0b644d4ae5229c773d23b3c7f839"
+  "sha256": "ccb770f05f9a3ebb8610237462b400d48671a83d1298d493ded42bfa4d7ef8c0"
  },
  {
   "bones": 21,
-  "lod_tris": 770,
-  "bytes": 191804,
+  "lod_tris": 769,
+  "bytes": 191800,
   "clip_hashes": {
    "Idle": "08abc38a78c2d37d7195da4c65491b8606a389a690b11547e7d4c9b7c42dcc14",
    "Walk": "c530953728b1933251085c2894f4d46664eb05de17ce0ee07aa7757df3d35bed",
@@ -669,7 +669,7 @@
    ],
    [
     "PASS",
-    "LOD1 三角面 770 ≤ 30% 主體（1675）"
+    "LOD1 三角面 769 ≤ 30% 主體（1675）"
    ],
    [
     "PASS",
@@ -948,7 +948,7 @@
     "Jump SHA-256 a2420a7b27b2a3f978403985e2b94ccfb0b31da2893248e50a4d3adfd2ce8ebd"
    ]
   ],
-  "sha256": "102665d5505dff80278b442d77800010a259929c96d66221e2e1e36ec693f56e"
+  "sha256": "fdc2da5ccdb317ce53fbe7abdf9b64af965d055ffdeb853c565c8ef9ae875778"
  },
  {
   "bones": 19,
