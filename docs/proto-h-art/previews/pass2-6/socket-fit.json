@@ -1,0 +1,128 @@
+{
+  "hero_knight": {
+    "asset_sha256": "5f79fef9bb3f414e60a322a1ab9910ff45ae0b644d4ae5229c773d23b3c7f839",
+    "sockets": {
+      "Socket_Back": [
+        0.0,
+        1.0375,
+        0.0
+      ],
+      "Socket_Head": [
+        0.0,
+        1.2647,
+        0.0098
+      ],
+      "Socket_Weapon_R": [
+        -0.3608,
+        0.7264,
+        0.0683
+      ],
+      "Socket_Offhand_L": [
+        0.3608,
+        0.7264,
+        0.0683
+      ]
+    },
+    "cloaks": {
+      "cloak_tcloak": {
+        "ground_clearance_m": 0.358,
+        "joint_count": 3,
+        "game_view": true
+      },
+      "cloak_ecloak": {
+        "ground_clearance_m": 0.287,
+        "joint_count": 3,
+        "game_view": true
+      },
+      "cloak_mcloak": {
+        "ground_clearance_m": 0.161,
+        "joint_count": 3,
+        "game_view": true
+      }
+    }
+  },
+  "hero_mage": {
+    "asset_sha256": "102665d5505dff80278b442d77800010a259929c96d66221e2e1e36ec693f56e",
+    "sockets": {
+      "Socket_Back": [
+        0.0,
+        1.0375,
+        0.0
+      ],
+      "Socket_Head": [
+        0.0,
+        1.2647,
+        0.0098
+      ],
+      "Socket_Weapon_R": [
+        -0.3608,
+        0.7264,
+        0.0683
+      ],
+      "Socket_Offhand_L": [
+        0.3608,
+        0.7264,
+        0.0683
+      ]
+    },
+    "cloaks": {
+      "cloak_tcloak": {
+        "ground_clearance_m": 0.358,
+        "joint_count": 3,
+        "game_view": true
+      },
+      "cloak_ecloak": {
+        "ground_clearance_m": 0.287,
+        "joint_count": 3,
+        "game_view": true
+      },
+      "cloak_mcloak": {
+        "ground_clearance_m": 0.161,
+        "joint_count": 3,
+        "game_view": true
+      }
+    }
+  },
+  "hero_archer": {
+    "asset_sha256": "bd09f7ed70c22030737d75d661c25894de66a9cd55a5fd498594c12b2e778c78",
+    "sockets": {
+      "Socket_Back": [
+        0.0,
+        1.0375,
+        0.0
+      ],
+      "Socket_Head": [
+        0.0,
+        1.2647,
+        0.0098
+      ],
+      "Socket_Weapon_R": [
+        -0.3608,
+        0.7264,
+        0.0683
+      ],
+      "Socket_Offhand_L": [
+        0.3608,
+        0.7264,
+        0.0683
+      ]
+    },
+    "cloaks": {
+      "cloak_tcloak": {
+        "ground_clearance_m": 0.358,
+        "joint_count": 3,
+        "game_view": true
+      },
+      "cloak_ecloak": {
+        "ground_clearance_m": 0.287,
+        "joint_count": 3,
+        "game_view": true
+      },
+      "cloak_mcloak": {
+        "ground_clearance_m": 0.161,
+        "joint_count": 3,
+        "game_view": true
+      }
+    }
+  }
+}
