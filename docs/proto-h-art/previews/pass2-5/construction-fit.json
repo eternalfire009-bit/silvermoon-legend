@@ -1,0 +1,26 @@
+{
+  "house": {
+    "construction_id": "bld_con_s",
+    "construction_xz_m": [
+      2.53,
+      2.33
+    ],
+    "final_building_xz_m": [
+      2.81,
+      2.82
+    ],
+    "fits": true
+  },
+  "farm": {
+    "construction_id": "bld_con_m",
+    "construction_xz_m": [
+      4.67,
+      4.3
+    ],
+    "final_building_xz_m": [
+      5.0,
+      5.0
+    ],
+    "fits": true
+  }
+}

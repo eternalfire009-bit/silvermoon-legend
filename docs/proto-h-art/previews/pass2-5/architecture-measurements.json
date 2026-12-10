@@ -1,0 +1,189 @@
+{
+  "bld_ai_base": {
+    "ruinHeight": 0.76,
+    "tierSkylineColumnsChanged5px": [
+      0.042,
+      0.066
+    ],
+    "tierProjectedAreaGrowth": [
+      0.035,
+      0.014
+    ]
+  },
+  "bld_barracks": {
+    "ruinHeight": 0.757,
+    "tierSkylineColumnsChanged5px": [
+      0.0,
+      0.283
+    ],
+    "tierProjectedAreaGrowth": [
+      0.0,
+      0.078
+    ]
+  },
+  "bld_canteen": {
+    "ruinHeight": 0.56,
+    "tierSkylineColumnsChanged5px": [
+      0.959,
+      1.0
+    ],
+    "tierProjectedAreaGrowth": [
+      0.318,
+      0.29
+    ]
+  },
+  "bld_crystalw": {
+    "ruinHeight": 0.585,
+    "tierSkylineColumnsChanged5px": [
+      1.0,
+      1.0
+    ],
+    "tierProjectedAreaGrowth": [
+      0.385,
+      0.391
+    ]
+  },
+  "bld_dungeon": {
+    "ruinHeight": 0.63,
+    "tierSkylineColumnsChanged5px": [
+      0.161,
+      0.022
+    ],
+    "tierProjectedAreaGrowth": [
+      0.009,
+      0.001
+    ]
+  },
+  "bld_farm": {
+    "ruinHeight": 0.48,
+    "tierSkylineColumnsChanged5px": [
+      0.338,
+      0.305
+    ],
+    "tierProjectedAreaGrowth": [
+      0.028,
+      0.051
+    ]
+  },
+  "bld_forge": {
+    "ruinHeight": 0.65,
+    "tierSkylineColumnsChanged5px": [
+      0.0,
+      0.162
+    ],
+    "tierProjectedAreaGrowth": [
+      0.0,
+      0.025
+    ]
+  },
+  "bld_gate": {
+    "ruinHeight": 0.585,
+    "tierSkylineColumnsChanged5px": [
+      0.271,
+      0.021
+    ],
+    "tierProjectedAreaGrowth": [
+      0.021,
+      0.002
+    ]
+  },
+  "bld_house": {
+    "ruinHeight": 0.7,
+    "tierSkylineColumnsChanged5px": [
+      1.0,
+      0.814
+    ],
+    "tierProjectedAreaGrowth": [
+      0.328,
+      0.13
+    ]
+  },
+  "bld_ironmine": {
+    "ruinHeight": 0.73,
+    "tierSkylineColumnsChanged5px": [
+      0.359,
+      0.052
+    ],
+    "tierProjectedAreaGrowth": [
+      0.048,
+      0.001
+    ]
+  },
+  "bld_logi": {
+    "ruinHeight": 0.76,
+    "tierSkylineColumnsChanged5px": [
+      0.98,
+      1.0
+    ],
+    "tierProjectedAreaGrowth": [
+      0.256,
+      0.274
+    ]
+  },
+  "bld_lumber": {
+    "ruinHeight": 0.583,
+    "tierSkylineColumnsChanged5px": [
+      0.931,
+      1.0
+    ],
+    "tierProjectedAreaGrowth": [
+      0.265,
+      0.267
+    ]
+  },
+  "bld_magic": {
+    "ruinHeight": 0.585,
+    "tierSkylineColumnsChanged5px": [
+      0.0,
+      0.318
+    ],
+    "tierProjectedAreaGrowth": [
+      0.021,
+      0.024
+    ]
+  },
+  "bld_main": {
+    "ruinHeight": 0.76,
+    "tierSkylineColumnsChanged5px": [
+      0.191,
+      0.849
+    ],
+    "tierProjectedAreaGrowth": [
+      0.059,
+      0.265
+    ]
+  },
+  "bld_quarry": {
+    "ruinHeight": 0.59,
+    "tierSkylineColumnsChanged5px": [
+      0.945,
+      1.0
+    ],
+    "tierProjectedAreaGrowth": [
+      0.263,
+      0.318
+    ]
+  },
+  "bld_shop": {
+    "ruinHeight": 0.589,
+    "tierSkylineColumnsChanged5px": [
+      0.114,
+      0.146
+    ],
+    "tierProjectedAreaGrowth": [
+      0.006,
+      0.012
+    ]
+  },
+  "bld_smith": {
+    "ruinHeight": 0.61,
+    "tierSkylineColumnsChanged5px": [
+      0.973,
+      1.0
+    ],
+    "tierProjectedAreaGrowth": [
+      0.295,
+      0.253
+    ]
+  }
+}
