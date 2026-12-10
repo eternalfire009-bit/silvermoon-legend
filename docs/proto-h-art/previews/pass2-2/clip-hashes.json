@@ -1,0 +1,479 @@
+{
+  "hashes": {
+    "unit_engineer": {
+      "Idle": "8fe976115aca764c24a836b4bd84c5115c353f824189eb349dcf0f223c45ff18",
+      "Walk": "62c6de515a6bf7b937f5b644644c9d6cdabc2ef500217a7b2dc9709d370d2957",
+      "Run": "2cfa58734bc83d9fde770c75549fcd4c9ebebe968a0322d6005ed955bac02b30",
+      "Attack": "65205ed375f307d66f4939678d62c702432903e903ccaefb25302f059b98965f",
+      "Hit": "7cee64efd4fc10dfc73006e9a8e1af2215009a710f63e97b87e1ae1e68960977",
+      "Death": "edbc79f5a9670775445f906421ee48b79e523d7cbd2957d6861a4049977db3dd",
+      "Build": "81c364765c8702e11bb492da2fa5a989529386a37278279b43dab6262a04a23f",
+      "Repair": "e310b0be945b3294470783a6669b85a6c8ea7a60f19cc8262c3835e2472c0301"
+    },
+    "unit_knight": {
+      "Idle": "27f14e8f4d63dd43a0b75f31f3f2c2ee8c9f2320d3bbe7470c4e55d9cc3f6fe0",
+      "Walk": "d87115c4df70468542c6cc1d5d2517aaa128cbd3981fd958b417d8efac661420",
+      "Run": "4c6175e44770adcf254b4349482a06f68ea325433a3b5b3fb4cfe355dc4f2fdd",
+      "Attack": "f2ed45c8caf648517b91ec8b63cbb341269d76c033e70c9b56e2cdb7ab7cdbf5",
+      "Hit": "c8eb41ab665ce2200310d05ac42031ee4d777711302c6cb9541d5e0156ceadec",
+      "Death": "7c4c38b7fb06077dc40ed7c719657217470f86769fa035c5502970d569f3322b"
+    },
+    "unit_militia": {
+      "Idle": "2d07bdc0d43c28e8edb27926c033bcaeaf74e6aa4dc0fcd633dffe6849bddf1c",
+      "Walk": "9f73ce0e71d357741c1d729336a71646f5bb1f22117adee463514d92131b7234",
+      "Run": "a0d12564e647741ea2b8d452215a48b1a9764e8aed877d0b8e552f6694e7217c",
+      "Attack": "1a9036d4fcb3e6ae7dc0118d915c9ba7c2b1586d736ac7c7ebd12029f5c4ab74",
+      "Hit": "f14ebe2f33a1afe62da1a15e7fc123c0dcd8f5f81b81c007c7b3126a237db26f",
+      "Death": "70a5bbdce2ff3765a737b22154f36c9c49341142a3d1fa63422b52a9ef4bde4e"
+    },
+    "unit_villager": {
+      "Idle": "0d49367cc19a4370981fef751585c3ff6f3acf3824e0a4b88015f19610851fba",
+      "Walk": "948aac726d56e4bbe6bc1e484b170b10586fb01dc4db313cc3832f23121090ac",
+      "Run": "1f342b30f1a4457582cb4405bbf98c6668a39f56daf7ba672e7b2e750b40dee9",
+      "Attack": "1b43da74702a3324ff67379b602a8fc6b2286dab9a34393085c5eafff62959d3",
+      "Hit": "f5bd4bdf41f9649e6b729adfb6fde03ee1112f9235f50b94b4eaf8a2d9a1c23c",
+      "Death": "cd4c7c4c0a06c5f0533790452a2b0fd53ee81a8348889a55d6d118fe2380ef56",
+      "Carry": "f343bb786cefd1c3dc1b979a7e7d65438aeabef143167119187dca3c3bb39502",
+      "Chop": "656a279d97ba06891b4f6023f0107e095db322f9cf7f485ee58cc0ec35aca7d8",
+      "Mine": "397b3c9a6499876bb04d149d7ad0d108b9320114444e51081fab5aaaeb7dc462",
+      "Farm": "d99cc11d82743ee044b9d5625d1fdd2121c8147dfc9ef60513d92bfc0a590c9a",
+      "Build": "c5ae2d49266aa0ada3b66f48fdbfa87485e6387ef4550b7e438e92fc3f086f9c"
+    },
+    "unit_villager_f": {
+      "Idle": "b0c2d05efe313bb7503f98ee4125a4f363c938324fcc8f8195ce7862b9ba3090",
+      "Walk": "9c9af4da48013f2b0a51570b7bc4e54f6f975251abea3cba161222bffff2b985",
+      "Run": "b26993852cde3db7799ee73562530ece153b3a660760a3def68a3a287924adbe",
+      "Attack": "2c77cc2bd9ff5ab423de2a7b812325d3b676421c5f77ede9a70eaf338afe2770",
+      "Hit": "8bf18511117ce9f050728b32f4c43fb7bbef59cff8265a649b0cb31b6018ac60",
+      "Death": "99b451f3e0a2dd0a300c80dbe0c289c07958feff450ff4891930d3222d2dfb94",
+      "Carry": "39116f726c38ac0a14a6c4d88c37a493ac4636e13c2a373ad2ceb599dd301509",
+      "Chop": "53f3aabe6505eef47e0eeb09e7ddfce77fee90edaea952177eb252ed4e895424",
+      "Mine": "2e3bc6440c68756f3025ca88a2b5ae03e8ae2e68ed2c0cb0825f0e5217ead632",
+      "Farm": "529116a32ef6f2ece5eaf1daa4fa70d454c70815e8b6c76951880eae289a7ee2",
+      "Build": "7b2e49b3dcfddbfb07f47a8e41814c61877ac4bc6cf8c812a119fd1208435dcc"
+    }
+  },
+  "pairs": [
+    {
+      "a": "unit_engineer",
+      "b": "unit_knight",
+      "clip": "Attack",
+      "degrees": 9.7949,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_knight",
+      "clip": "Death",
+      "degrees": 20.0682,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_knight",
+      "clip": "Hit",
+      "degrees": 16.5648,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_knight",
+      "clip": "Idle",
+      "degrees": 16.6556,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_knight",
+      "clip": "Run",
+      "degrees": 19.0295,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_knight",
+      "clip": "Walk",
+      "degrees": 15.2665,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_militia",
+      "clip": "Attack",
+      "degrees": 7.2648,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_militia",
+      "clip": "Death",
+      "degrees": 19.4596,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_militia",
+      "clip": "Hit",
+      "degrees": 11.9054,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_militia",
+      "clip": "Idle",
+      "degrees": 13.0802,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_militia",
+      "clip": "Run",
+      "degrees": 29.9774,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_militia",
+      "clip": "Walk",
+      "degrees": 22.6803,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager",
+      "clip": "Attack",
+      "degrees": 12.8988,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager",
+      "clip": "Death",
+      "degrees": 16.494,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager",
+      "clip": "Hit",
+      "degrees": 21.1238,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager",
+      "clip": "Idle",
+      "degrees": 21.6274,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager",
+      "clip": "Run",
+      "degrees": 30.8566,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager",
+      "clip": "Walk",
+      "degrees": 24.6126,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager_f",
+      "clip": "Attack",
+      "degrees": 5.605,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager_f",
+      "clip": "Death",
+      "degrees": 11.825,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager_f",
+      "clip": "Hit",
+      "degrees": 11.2385,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager_f",
+      "clip": "Idle",
+      "degrees": 9.4185,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager_f",
+      "clip": "Run",
+      "degrees": 7.0325,
+      "identical": false
+    },
+    {
+      "a": "unit_engineer",
+      "b": "unit_villager_f",
+      "clip": "Walk",
+      "degrees": 6.2829,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_militia",
+      "clip": "Attack",
+      "degrees": 11.2301,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_militia",
+      "clip": "Death",
+      "degrees": 18.3124,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_militia",
+      "clip": "Hit",
+      "degrees": 18.0893,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_militia",
+      "clip": "Idle",
+      "degrees": 18.732,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_militia",
+      "clip": "Run",
+      "degrees": 32.6893,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_militia",
+      "clip": "Walk",
+      "degrees": 25.2478,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager",
+      "clip": "Attack",
+      "degrees": 13.0887,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager",
+      "clip": "Death",
+      "degrees": 26.7484,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager",
+      "clip": "Hit",
+      "degrees": 22.3661,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager",
+      "clip": "Idle",
+      "degrees": 22.0188,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager",
+      "clip": "Run",
+      "degrees": 17.7458,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager",
+      "clip": "Walk",
+      "degrees": 15.0965,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager_f",
+      "clip": "Attack",
+      "degrees": 6.8524,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager_f",
+      "clip": "Death",
+      "degrees": 18.1414,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager_f",
+      "clip": "Hit",
+      "degrees": 9.7568,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager_f",
+      "clip": "Idle",
+      "degrees": 9.6226,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager_f",
+      "clip": "Run",
+      "degrees": 19.8328,
+      "identical": false
+    },
+    {
+      "a": "unit_knight",
+      "b": "unit_villager_f",
+      "clip": "Walk",
+      "degrees": 15.0447,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager",
+      "clip": "Attack",
+      "degrees": 11.3746,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager",
+      "clip": "Death",
+      "degrees": 22.2122,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager",
+      "clip": "Hit",
+      "degrees": 20.434,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager",
+      "clip": "Idle",
+      "degrees": 19.0733,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager",
+      "clip": "Run",
+      "degrees": 31.8259,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager",
+      "clip": "Walk",
+      "degrees": 25.5185,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager_f",
+      "clip": "Attack",
+      "degrees": 5.8177,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager_f",
+      "clip": "Death",
+      "degrees": 13.0515,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager_f",
+      "clip": "Hit",
+      "degrees": 9.4957,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager_f",
+      "clip": "Idle",
+      "degrees": 10.1633,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager_f",
+      "clip": "Run",
+      "degrees": 27.8008,
+      "identical": false
+    },
+    {
+      "a": "unit_militia",
+      "b": "unit_villager_f",
+      "clip": "Walk",
+      "degrees": 21.1014,
+      "identical": false
+    },
+    {
+      "a": "unit_villager",
+      "b": "unit_villager_f",
+      "clip": "Attack",
+      "degrees": 10.8173,
+      "identical": false
+    },
+    {
+      "a": "unit_villager",
+      "b": "unit_villager_f",
+      "clip": "Death",
+      "degrees": 13.5126,
+      "identical": false
+    },
+    {
+      "a": "unit_villager",
+      "b": "unit_villager_f",
+      "clip": "Hit",
+      "degrees": 19.5249,
+      "identical": false
+    },
+    {
+      "a": "unit_villager",
+      "b": "unit_villager_f",
+      "clip": "Idle",
+      "degrees": 18.6539,
+      "identical": false
+    },
+    {
+      "a": "unit_villager",
+      "b": "unit_villager_f",
+      "clip": "Run",
+      "degrees": 31.2815,
+      "identical": false
+    },
+    {
+      "a": "unit_villager",
+      "b": "unit_villager_f",
+      "clip": "Walk",
+      "degrees": 24.5739,
+      "identical": false
+    }
+  ],
+  "failures": []
+}
