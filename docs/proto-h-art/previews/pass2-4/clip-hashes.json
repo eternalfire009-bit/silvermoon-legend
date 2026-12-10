@@ -1,0 +1,705 @@
+{
+  "hashes": {
+    "mob_bomber": {
+      "Idle": "31f0f1ec564fbf5061b9dae8bf3d3e7bdf6635d839ee702c9fba056a506b9b0b",
+      "Walk": "38f2663a35dced3f83cc86ae51843879744c43c06cdda4133a17d5955398add5",
+      "Run": "96271fff5135683c31426dd49930c24e30b4f1ca3c6b6a716dd2969c7c276444",
+      "Attack": "53124a2532e623c17f51dea20bba259f420bdd58448944f8f813bd0e9fdffa22",
+      "Hit": "09e8b47d381a67fe96a11b1af046900953ed708a57d7efc9d1cb0df8b8f36497",
+      "Death": "010cacf78c5adf4391d7c96d6c43690cbb245a038d83c463ec8cd3627e7fa309",
+      "Fuse": "71c9ef0b1af81e7f78e1d19879d9bb2134033238a2341164f1d7ef13f0bfbd27",
+      "Explode": "3b505ab201911edef4c6debf5541375f7c42de1d7b5c9605a83f4620bfc7cd00"
+    },
+    "mob_bonearcher": {
+      "Idle": "36d3e6ccceede791c1a729563d0f9f7d2dc40c0e8ca0b18b65c7cc332c339ae8",
+      "Walk": "ce8aafcd8db4acb87be8cd529551b94845c32f21a3ee1a76dba86fdaedf4bccb",
+      "Run": "b86f1b3091d65627a0254b1dea70ecc2fef880550db5627739ae23cc610ffbd6",
+      "Attack": "002339df8c016af2607845cf9823ae26e44bd5c058e9fcee65176eba31bad11e",
+      "Hit": "2d1170682bc36a0a0ed510959c2916e2a24732d50570c750052f6930685f80e3",
+      "Death": "b7cccfb386458f14a8d3c512ed1ae34ca50d2a45dfc8d9a8c295c2a30aba50db"
+    },
+    "mob_ghoul_shaman": {
+      "Idle": "4d44ca25f027a2b7f73974322988244c70e901e833f51b8e1c0581e550b73e81",
+      "Walk": "5b11cb2601217b24d10fdc81b5928ed100563ff3dcf98a1028e1a6471311d080",
+      "Run": "7bf4715b58065a4b5d63ce87a472d9a4d5dea65405cf2fbf2ad28efa21cf25e0",
+      "Attack": "302bcf1a4291809aefc0b541333d2232604358a6ac81b3a8dc1d6d4702c7acca",
+      "Hit": "1b5b96593ebb7a7a26ee798085e3856ceda733f7608886a58b9dc040c8e98c4f",
+      "Death": "35fcddef891746ba5c7ea9834f72b4626bb0b753670ae6dbac6ff87809dff705",
+      "Cast": "c0a7a27a3626bcdc662cbf18fa351598739675ece8a8aafef0bf81fe00a27f8e"
+    },
+    "mob_ruin_sentinel": {
+      "Idle": "b8a85909b4718d3aff5fd0bb9b77d71c87694ebd769838f3e14ddcfd63a22dfb",
+      "Walk": "3460bb4e318aeeb926a365e1ae0eaded164df16455f05dd8a36c063e4fa50f72",
+      "Run": "50e55f66474a98574ba3e7c45731fd91ee1ce5fbcc56d570d45ade12e6569cfe",
+      "Attack": "02f650cff1de42b394896b43bec1a7693d8dc052ce8b2d459aa98c3e2e3f2afa",
+      "Hit": "6170fee274ff42339c94e72ce3a99fe2679f80c4abbf54393e708cc02a183e20",
+      "Death": "857c1f59ae33a1ce00382015b52b0bacc65047103dfc74f6a2ddf8e1bfde7114"
+    },
+    "mob_shard_stalker": {
+      "Idle": "c4573d41c4adb8665c9771f5dc92118688680d2ed913a4206f6fabd56f2785d6",
+      "Walk": "7b41851fb14891544bde75526c6b88c1948b59c1252a23746c31af4143dc63b1",
+      "Run": "f19792270f80d37d8480f3b5416947685db317532083fe1f10ab7fd160e880b8",
+      "Attack": "89d60f0a6b1f7b03f36bea18e4a34371b0636a8266e92bd15612aed6ac43d7c8",
+      "Hit": "3175bd3a29a7ec238e97671fbf0d710c4d6b1eb8a12229eec319e6f799cc38d7",
+      "Death": "83f684f5ef56cd96ba1e947e62f5e102878f84a18ee141d0d7d553e98c950da4"
+    },
+    "mob_spitter": {
+      "Idle": "cbe46290ebe3ee1f057c15adf266eaf01bd6d8da3e4e66e3d3f908ba4be00236",
+      "Walk": "194964ceae68a9933b85649925c3ee7fff8db6232954ca3f7716078d5d4e405a",
+      "Run": "aca97db00e835fb639e9dc15b144384b7845ba01215b9a9bfb503e066fbb10bc",
+      "Attack": "9dfb68ed0e75ab544c1da016fd6c342efad83cba4aa9ec76dbe3bfc92db9aad0",
+      "Hit": "60771f8afbc5c95f7904c559b3286a5f1ebbbaa63d094faa452bc05658d4e928",
+      "Death": "c55e9e62eb4f7e94aef5757d243e55e41ed57e2b905479ad25eb9f91720c743d"
+    },
+    "mob_sporeling": {
+      "Idle": "a2bc6ac0bfa4c0f7a438ae7a255da070854ff38fec862addcf872464e02e4e1f",
+      "Walk": "f8378aad3d846f787d992a2d5bd397e7ecd10b70604fd1275f06b06742731bd7",
+      "Run": "779bfe171d2bb928a3a249dc4fedcc1429cdacbb3804ed47bbac34a4dc71dc3f",
+      "Attack": "0a2b776da41ec5cd54e6b3140a9b7b35f84483622e668a3e46d30fa93e92143d",
+      "Hit": "7a82e31ba3e5a33ffe34167001d320c6c6a242afdec13b3355e4fd8894d6d416",
+      "Death": "bbb96d59afec756ea1c3cf4a4ffa06988f675464278dbfae9d967c0aa5b071a2",
+      "Cast": "62d820e610486d0db894b92bb09aa22063dfea961b7aca32446d7937c77bf7b4"
+    },
+    "mob_throne_guard": {
+      "Idle": "d5f7c175ac2350012d9777e268b83b43772d0b93d1c1d40f7f6f773ab1b50d4d",
+      "Walk": "e539b68fdab60795928752a3745cf8d4a718d69e1d88f165fd1dfe80293ca1d3",
+      "Run": "23c5eb4783cc461490370f7d00e01100a801c224c836ea07542ea05857420fbb",
+      "Attack": "15f78542ad869ee8a2cb358a722fe0ba9695634e731e7a3a9c61a4be88a236eb",
+      "Hit": "b5a5fbb1a2a2cdb4fe72ad684de9fe921dd4015ee760b23b480226cf32403c5f",
+      "Death": "120b4569957cae561db7d4adfa435d08b9ab30bf682e1f48fb7ae0916748ba54"
+    }
+  },
+  "pairs": [
+    {
+      "a": "mob_bomber",
+      "b": "mob_bonearcher",
+      "clip": "Attack",
+      "degrees": 20.3084,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_bonearcher",
+      "clip": "Death",
+      "degrees": 27.8762,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_bonearcher",
+      "clip": "Hit",
+      "degrees": 26.0723,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_bonearcher",
+      "clip": "Idle",
+      "degrees": 18.2727,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_bonearcher",
+      "clip": "Run",
+      "degrees": 19.8953,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_bonearcher",
+      "clip": "Walk",
+      "degrees": 19.6889,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_ghoul_shaman",
+      "clip": "Attack",
+      "degrees": 20.1672,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_ghoul_shaman",
+      "clip": "Death",
+      "degrees": 32.6102,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_ghoul_shaman",
+      "clip": "Hit",
+      "degrees": 32.4033,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_ghoul_shaman",
+      "clip": "Idle",
+      "degrees": 23.0942,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_ghoul_shaman",
+      "clip": "Run",
+      "degrees": 21.744,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_ghoul_shaman",
+      "clip": "Walk",
+      "degrees": 21.3967,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_spitter",
+      "clip": "Attack",
+      "degrees": 27.5538,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_spitter",
+      "clip": "Death",
+      "degrees": 41.8324,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_spitter",
+      "clip": "Hit",
+      "degrees": 34.9304,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_spitter",
+      "clip": "Idle",
+      "degrees": 23.7348,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_spitter",
+      "clip": "Run",
+      "degrees": 23.3609,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_spitter",
+      "clip": "Walk",
+      "degrees": 23.0418,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_sporeling",
+      "clip": "Attack",
+      "degrees": 15.114,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_sporeling",
+      "clip": "Death",
+      "degrees": 21.8553,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_sporeling",
+      "clip": "Hit",
+      "degrees": 19.6486,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_sporeling",
+      "clip": "Idle",
+      "degrees": 17.9119,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_sporeling",
+      "clip": "Run",
+      "degrees": 14.6922,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_sporeling",
+      "clip": "Walk",
+      "degrees": 14.3957,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_throne_guard",
+      "clip": "Attack",
+      "degrees": 28.7323,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_throne_guard",
+      "clip": "Death",
+      "degrees": 34.7909,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_throne_guard",
+      "clip": "Hit",
+      "degrees": 34.8011,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_throne_guard",
+      "clip": "Idle",
+      "degrees": 22.5979,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_throne_guard",
+      "clip": "Run",
+      "degrees": 21.8936,
+      "identical": false
+    },
+    {
+      "a": "mob_bomber",
+      "b": "mob_throne_guard",
+      "clip": "Walk",
+      "degrees": 21.5562,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_ghoul_shaman",
+      "clip": "Attack",
+      "degrees": 25.6347,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_ghoul_shaman",
+      "clip": "Death",
+      "degrees": 26.2696,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_ghoul_shaman",
+      "clip": "Hit",
+      "degrees": 30.8347,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_ghoul_shaman",
+      "clip": "Idle",
+      "degrees": 23.2125,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_ghoul_shaman",
+      "clip": "Run",
+      "degrees": 20.3473,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_ghoul_shaman",
+      "clip": "Walk",
+      "degrees": 20.3149,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_spitter",
+      "clip": "Attack",
+      "degrees": 27.1462,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_spitter",
+      "clip": "Death",
+      "degrees": 35.3823,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_spitter",
+      "clip": "Hit",
+      "degrees": 33.2623,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_spitter",
+      "clip": "Idle",
+      "degrees": 21.6326,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_spitter",
+      "clip": "Run",
+      "degrees": 19.012,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_spitter",
+      "clip": "Walk",
+      "degrees": 18.8546,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_sporeling",
+      "clip": "Attack",
+      "degrees": 20.1226,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_sporeling",
+      "clip": "Death",
+      "degrees": 20.2627,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_sporeling",
+      "clip": "Hit",
+      "degrees": 18.5248,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_sporeling",
+      "clip": "Idle",
+      "degrees": 20.7107,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_sporeling",
+      "clip": "Run",
+      "degrees": 18.3257,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_sporeling",
+      "clip": "Walk",
+      "degrees": 18.2108,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_throne_guard",
+      "clip": "Attack",
+      "degrees": 24.5551,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_throne_guard",
+      "clip": "Death",
+      "degrees": 19.3259,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_throne_guard",
+      "clip": "Hit",
+      "degrees": 22.9382,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_throne_guard",
+      "clip": "Idle",
+      "degrees": 14.7796,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_throne_guard",
+      "clip": "Run",
+      "degrees": 13.0404,
+      "identical": false
+    },
+    {
+      "a": "mob_bonearcher",
+      "b": "mob_throne_guard",
+      "clip": "Walk",
+      "degrees": 13.0276,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_spitter",
+      "clip": "Attack",
+      "degrees": 22.1716,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_spitter",
+      "clip": "Death",
+      "degrees": 23.3898,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_spitter",
+      "clip": "Hit",
+      "degrees": 25.1992,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_spitter",
+      "clip": "Idle",
+      "degrees": 17.6392,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_spitter",
+      "clip": "Run",
+      "degrees": 16.785,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_spitter",
+      "clip": "Walk",
+      "degrees": 16.7209,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_sporeling",
+      "clip": "Attack",
+      "degrees": 26.1785,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_sporeling",
+      "clip": "Death",
+      "degrees": 35.5612,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_sporeling",
+      "clip": "Hit",
+      "degrees": 35.2359,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_sporeling",
+      "clip": "Idle",
+      "degrees": 20.9404,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_sporeling",
+      "clip": "Run",
+      "degrees": 19.4859,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_sporeling",
+      "clip": "Walk",
+      "degrees": 19.4099,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_throne_guard",
+      "clip": "Attack",
+      "degrees": 25.1735,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_throne_guard",
+      "clip": "Death",
+      "degrees": 22.1143,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_throne_guard",
+      "clip": "Hit",
+      "degrees": 25.0628,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_throne_guard",
+      "clip": "Idle",
+      "degrees": 18.1538,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_throne_guard",
+      "clip": "Run",
+      "degrees": 17.581,
+      "identical": false
+    },
+    {
+      "a": "mob_ghoul_shaman",
+      "b": "mob_throne_guard",
+      "clip": "Walk",
+      "degrees": 17.5727,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_sporeling",
+      "clip": "Attack",
+      "degrees": 31.2714,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_sporeling",
+      "clip": "Death",
+      "degrees": 48.6062,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_sporeling",
+      "clip": "Hit",
+      "degrees": 42.2579,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_sporeling",
+      "clip": "Idle",
+      "degrees": 24.5252,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_sporeling",
+      "clip": "Run",
+      "degrees": 21.7199,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_sporeling",
+      "clip": "Walk",
+      "degrees": 21.5762,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_throne_guard",
+      "clip": "Attack",
+      "degrees": 21.6262,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_throne_guard",
+      "clip": "Death",
+      "degrees": 30.4086,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_throne_guard",
+      "clip": "Hit",
+      "degrees": 27.3633,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_throne_guard",
+      "clip": "Idle",
+      "degrees": 16.7321,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_throne_guard",
+      "clip": "Run",
+      "degrees": 16.1268,
+      "identical": false
+    },
+    {
+      "a": "mob_spitter",
+      "b": "mob_throne_guard",
+      "clip": "Walk",
+      "degrees": 15.9429,
+      "identical": false
+    },
+    {
+      "a": "mob_sporeling",
+      "b": "mob_throne_guard",
+      "clip": "Attack",
+      "degrees": 29.0128,
+      "identical": false
+    },
+    {
+      "a": "mob_sporeling",
+      "b": "mob_throne_guard",
+      "clip": "Death",
+      "degrees": 26.2745,
+      "identical": false
+    },
+    {
+      "a": "mob_sporeling",
+      "b": "mob_throne_guard",
+      "clip": "Hit",
+      "degrees": 25.4799,
+      "identical": false
+    },
+    {
+      "a": "mob_sporeling",
+      "b": "mob_throne_guard",
+      "clip": "Idle",
+      "degrees": 20.2259,
+      "identical": false
+    },
+    {
+      "a": "mob_sporeling",
+      "b": "mob_throne_guard",
+      "clip": "Run",
+      "degrees": 18.3972,
+      "identical": false
+    },
+    {
+      "a": "mob_sporeling",
+      "b": "mob_throne_guard",
+      "clip": "Walk",
+      "degrees": 18.1876,
+      "identical": false
+    }
+  ],
+  "failures": []
+}
