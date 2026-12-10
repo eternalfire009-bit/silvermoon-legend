@@ -1,0 +1,1204 @@
+[
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 35484,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_ai_base.glb",
+  "id": "bld_ai_base",
+  "cat": "building",
+  "tris": 1228,
+  "size_kb": 34.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1228（範圍 700–3500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 292（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 34.7 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 11.80 × 高 7.88 × 深 7.00 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 7.88 m 在參考範圍 5–11 m"
+   ],
+   [
+    "PASS",
+    "腳印 11.8×7.0 不超過參考 14×8"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "a569da764806a6abe75ff07bec0bf633f23ef8dc779f76b460df69cae0673c92"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 94024,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_barracks.glb",
+  "id": "bld_barracks",
+  "cat": "building",
+  "tris": 856,
+  "size_kb": 91.8,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 856（範圍 700–3000，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 284（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 91.8 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 6.22 × 高 5.67 × 深 4.50 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 5.67 m 在參考範圍 2.8–6.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 6.2×4.5 不超過參考 7.5×6"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "e2c26d74b1e0e0e3cc7a7ebfd99b161af67801b39d840b4cde0cfa226d0d831e"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 62612,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_canteen.glb",
+  "id": "bld_canteen",
+  "cat": "building",
+  "tris": 2704,
+  "size_kb": 61.1,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 2704（範圍 700–2800，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 360（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 61.1 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 5.10 × 高 6.37 × 深 4.37 m；底 y=0.000；中心 x=0.00 z=-0.06"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.06）"
+   ],
+   [
+    "PASS",
+    "高度 6.37 m 在參考範圍 3–6.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 5.1×4.4 不超過參考 6.5×5.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "d5ae954a955c3915f3fe4cbf456082eafe2d4522324c8ad5fb64e0e5d02e4390"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 47740,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_crystalw.glb",
+  "id": "bld_crystalw",
+  "cat": "building",
+  "tris": 1932,
+  "size_kb": 46.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1932（範圍 700–2800，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 228（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 46.6 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.77 × 高 6.70 × 深 3.64 m；底 y=0.000；中心 x=0.00 z=-0.07"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.07）"
+   ],
+   [
+    "PASS",
+    "高度 6.70 m 在參考範圍 4.5–7 m"
+   ],
+   [
+    "PASS",
+    "腳印 3.8×3.6 不超過參考 5×4.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "c98e000572bfd37d4014d18b7a10246ce8594c551b95653b7a08ec3ab5a77776"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 38696,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_dungeon.glb",
+  "id": "bld_dungeon",
+  "cat": "building",
+  "tris": 1464,
+  "size_kb": 37.8,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1464（範圍 700–3000，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 228（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 37.8 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 5.96 × 高 4.80 × 深 3.88 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.80 m 在參考範圍 3.6–6 m"
+   ],
+   [
+    "PASS",
+    "腳印 6.0×3.9 不超過參考 7×5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "ed5a316767cad50eeecabaab3c0d11e8a2c2f267b05c203713a197539b069d89"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 48160,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_farm.glb",
+  "id": "bld_farm",
+  "cat": "building",
+  "tris": 1562,
+  "size_kb": 47.0,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1562（範圍 600–2200，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 332（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 47.0 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 5.00 × 高 2.70 × 深 5.00 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 2.70 m 在參考範圍 1–4.2 m"
+   ],
+   [
+    "PASS",
+    "腳印 5.0×5.0 不超過參考 5.8×5.8"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "b109d9929369d5bdd3d7ea2282b403f9cc617fe035dd8b8b52119fb6ec5296bc"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 44460,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_forge.glb",
+  "id": "bld_forge",
+  "cat": "building",
+  "tris": 1768,
+  "size_kb": 43.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1768（範圍 700–3000，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 292（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 43.4 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.67 × 高 4.41 × 深 4.01 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.41 m 在參考範圍 3.5–6.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.7×4.0 不超過參考 6×5.2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "496f244bb4632704da6f22b8a29fb1e5c9f3216b06bb076ebb275aee1f9d8510"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 39508,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_gate.glb",
+  "id": "bld_gate",
+  "cat": "building",
+  "tris": 1412,
+  "size_kb": 38.6,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1412（範圍 700–2000，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 324（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 38.6 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.62 × 高 3.83 × 深 2.58 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 3.83 m 在參考範圍 3–4.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 3.6×2.6 不超過參考 4×3"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "2827333041d4db411611a3a172bb5c77097f5f97cd8afb450d882e9d516d8fcc"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 42364,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_house.glb",
+  "id": "bld_house",
+  "cat": "building",
+  "tris": 1636,
+  "size_kb": 41.4,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1636（範圍 500–1800，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 220（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 41.4 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 2.81 × 高 4.30 × 深 2.83 m；底 y=0.000；中心 x=0.00 z=-0.01"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.01）"
+   ],
+   [
+    "PASS",
+    "高度 4.30 m 在參考範圍 2.2–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 2.8×2.8 不超過參考 3.45×3.45"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "ddfeecf727af3af841482aac9e7c63449c40cd54add986091795788082ddef67"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 98988,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_ironmine.glb",
+  "id": "bld_ironmine",
+  "cat": "building",
+  "tris": 822,
+  "size_kb": 96.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 822（範圍 700–2500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 348（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 96.7 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 3 個（1–3）：['Atlas', 'Tint', 'Glow']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.58 × 高 4.38 × 深 4.18 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.38 m 在參考範圍 2.8–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.6×4.2 不超過參考 5×4.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "a3c04781b871e81f5cd55c8a66f4d09b67d896c4ca06067209fc4afe725a66ad"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 50496,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_logi.glb",
+  "id": "bld_logi",
+  "cat": "building",
+  "tris": 2036,
+  "size_kb": 49.3,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 2036（範圍 700–2500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 316（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 49.3 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.42 × 高 5.48 × 深 3.88 m；底 y=0.000；中心 x=0.00 z=-0.06"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.06）"
+   ],
+   [
+    "PASS",
+    "高度 5.48 m 在參考範圍 2.8–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.4×3.9 不超過參考 5.5×5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "f575ae5dfaadfbfa378e71ebd22b319d663ebf5bf4961a9efd4cb0666aaf215c"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 56988,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_lumber.glb",
+  "id": "bld_lumber",
+  "cat": "building",
+  "tris": 2440,
+  "size_kb": 55.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 2440（範圍 700–2500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 324（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 55.7 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.88 × 高 5.41 × 深 3.71 m；底 y=0.000；中心 x=-0.02 z=-0.06"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=-0.02, z=-0.06）"
+   ],
+   [
+    "PASS",
+    "高度 5.41 m 在參考範圍 2.5–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 3.9×3.7 不超過參考 5×4.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "f61e48ea0d2cd3d5a96db0279bae5c80d78c174c25f1cbf7fb43ec99d0bb2b39"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 128736,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_magic.glb",
+  "id": "bld_magic",
+  "cat": "building",
+  "tris": 1268,
+  "size_kb": 125.7,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1268（範圍 700–3000，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 324（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 125.7 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 3 個（1–3）：['Atlas', 'Glow', 'Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.07 × 高 8.89 × 深 4.07 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 8.89 m 在參考範圍 7–10.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.1×4.1 不超過參考 5.5×5.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "c0c34b2a4cae20ba4c564f0447cc2686ccf91f8eaf6a028fd285bac11feabf44"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 128184,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_main.glb",
+  "id": "bld_main",
+  "cat": "building",
+  "tris": 1380,
+  "size_kb": 125.2,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1380（範圍 1200–6000，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 292（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 125.2 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 2 個（1–3）：['Atlas', 'Tint']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 7.50 × 高 10.67 × 深 7.11 m；底 y=0.000；中心 x=0.00 z=0.10"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.10）"
+   ],
+   [
+    "PASS",
+    "高度 10.67 m 在參考範圍 5–15 m"
+   ],
+   [
+    "PASS",
+    "腳印 7.5×7.1 不超過參考 10.5×10.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "4d673c710eac4ddeee29f243db2c2e31d7fe85347104c338ccb26e99668f1834"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 46080,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_quarry.glb",
+  "id": "bld_quarry",
+  "cat": "building",
+  "tris": 1852,
+  "size_kb": 45.0,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1852（範圍 700–2500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 276（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 45.0 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 3.93 × 高 5.41 × 深 3.70 m；底 y=0.000；中心 x=0.00 z=-0.07"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.07）"
+   ],
+   [
+    "PASS",
+    "高度 5.41 m 在參考範圍 2.5–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 3.9×3.7 不超過參考 5×4.5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "e561a08c9d85c04826c33bf9ce609fb375f9ddd4a23507a83d19c45ec0bb30c0"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 43864,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_shop.glb",
+  "id": "bld_shop",
+  "cat": "building",
+  "tris": 1796,
+  "size_kb": 42.8,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 1796（範圍 700–2500，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 228（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 42.8 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.45 × 高 4.30 × 深 3.75 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 4.30 m 在參考範圍 2.8–5.5 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.5×3.8 不超過參考 5.5×5"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "04cbd0011af4b7d24a5bedf1c31cd3bcfd1917b1900804aa29cd639df0a0e044"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 55208,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_smith.glb",
+  "id": "bld_smith",
+  "cat": "building",
+  "tris": 2412,
+  "size_kb": 53.9,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 2412（範圍 700–2800，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "Ruin 三角面 252（上限 500）"
+   ],
+   [
+    "PASS",
+    "檔案大小 53.9 KB（上限 200 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.67 × 高 5.85 × 深 4.17 m；底 y=0.000；中心 x=0.00 z=-0.06"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.06）"
+   ],
+   [
+    "PASS",
+    "高度 5.85 m 在參考範圍 3–6 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.7×4.2 不超過參考 6.2×5.2"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "ffe6907d15401bcd1d6e397835eebbb05a873ec4347e69082ec5f423f0fe18dc"
+ },
+ {
+  "bones": 0,
+  "lod_tris": 0,
+  "bytes": 7112,
+  "clip_hashes": {},
+  "file": "public/proto-h/art/models/buildings/bld_wall_lv3.glb",
+  "id": "bld_wall_lv3",
+  "cat": "wall",
+  "tris": 200,
+  "size_kb": 6.9,
+  "clips": [],
+  "results": [
+   [
+    "PASS",
+    "三角面 200（範圍 30–250，不含 Ruin/Damaged/LOD1）"
+   ],
+   [
+    "PASS",
+    "檔案大小 6.9 KB（上限 30 KB）"
+   ],
+   [
+    "PASS",
+    "材質 1 個（1–3）：['Atlas']"
+   ],
+   [
+    "PASS",
+    "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+   ],
+   [
+    "PASS",
+    "沒有 morph target"
+   ],
+   [
+    "PASS",
+    "貼圖 256×256（色盤應為 256×256，最大 512）"
+   ],
+   [
+    "INFO",
+    "包圍盒 寬 4.13 × 高 2.08 × 深 0.84 m；底 y=0.000；中心 x=0.00 z=0.00"
+   ],
+   [
+    "PASS",
+    "底部在 y=0（目前 0.000）"
+   ],
+   [
+    "PASS",
+    "XZ 原點接近腳印中心（偏移 x=0.00, z=0.00）"
+   ],
+   [
+    "PASS",
+    "高度 2.08 m 在參考範圍 1.6–2.4 m"
+   ],
+   [
+    "PASS",
+    "腳印 4.1×0.8 不超過參考 4.3×0.9"
+   ],
+   [
+    "PASS",
+    "必要節點齊全"
+   ]
+  ],
+  "sha256": "b9453ae7a4a15c1345f0c98e24be746df2b876384eddfe581acaa0c3064b9a47"
+ }
+]
