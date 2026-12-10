@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mob_bomber",
+    "sha256": "40376efd598df061cc7db3a8dcbda429f39f9fff39aa074127f4c713956e345f",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_bonearcher",
+    "sha256": "c50eaaa151d15ad3ec3c044f0e9748e9ffdb863cb4acaf8e962f0607bd682004",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_ghoul_shaman",
+    "sha256": "91af5da51bbe77005ed5728d2a3653639bfe6e74d39717bfe5b8ec4b39b051d9",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_ruin_sentinel",
+    "sha256": "1220bb9d13ceb8d6ec61c1180ae74798a299f914dd3f2c193d38da9a61618d2b",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_shard_stalker",
+    "sha256": "cbb53c1032c2267485ba23c4f76c4a47360bc5ef10d2510df8da6d0289fc8f62",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_spitter",
+    "sha256": "9dfd3beb8a59e957f5bf927aeec082c59ebcf4721fd41f4793bf94ac3046542c",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_sporeling",
+    "sha256": "823ce6ba5571dd70a04a343cf72f0e3ee7968d19590107bfc158c013497d0256",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "mob_throne_guard",
+    "sha256": "454b2130bad984f195bf314a38be4dfe8b6d266b14913a3ea386bee476ba4e6f",
+    "identical": true,
+    "exit_code": 0
+  },
+  {
+    "id": "proj_spit",
+    "sha256": "12f295861d33ca3cf635954d84080d7e2e32e2d251faf35246b30d38b214628c",
+    "identical": true,
+    "exit_code": 0
+  }
+]
