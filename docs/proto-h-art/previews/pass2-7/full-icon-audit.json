@@ -1,0 +1,477 @@
+{
+  "categories": {
+    "buffs": {
+      "count": 6,
+      "pairs": 15,
+      "highest": {
+        "a": "ic_buff_aspd",
+        "b": "ic_buff_evade",
+        "correlation": 0.652894
+      }
+    },
+    "items": {
+      "count": 48,
+      "pairs": 1128,
+      "highest": {
+        "a": "ic_eq_astaff",
+        "b": "ic_eq_lbow",
+        "correlation": 0.839757
+      }
+    },
+    "res": {
+      "count": 18,
+      "pairs": 153,
+      "highest": {
+        "a": "ic_res_dia",
+        "b": "ic_res_heart",
+        "correlation": 0.599476
+      }
+    },
+    "skills": {
+      "count": 36,
+      "pairs": 630,
+      "highest": {
+        "a": "ic_sk_k_bash",
+        "b": "ic_sk_k_judge",
+        "correlation": 0.521874
+      }
+    },
+    "tiles": {
+      "count": 9,
+      "pairs": 36,
+      "highest": {
+        "a": "ic_tile_crystal",
+        "b": "ic_tile_wood",
+        "correlation": 0.73344
+      }
+    }
+  },
+  "failures": [
+    {
+      "category": "buffs",
+      "asset": "ic_buff_aspd",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "buffs",
+      "asset": "ic_buff_def",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "buffs",
+      "asset": "ic_buff_dmg",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "buffs",
+      "asset": "ic_buff_evade",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "buffs",
+      "asset": "ic_buff_eye",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "buffs",
+      "asset": "ic_buff_hp",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_bneck",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_bring",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_cap",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_chain",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_cloth",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_cpants",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_dneck",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_iboots",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_igloves",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_ilegs",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_ironhelm",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_khelm",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_lboots",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_leather",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_lgloves",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_lneck",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_lpants",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_mear",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_pear",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_pgloves",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_plate",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_rring",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_sear",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_shoes",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_eq_sring",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_it_blue",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_it_home",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_it_orange",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_it_red",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "items",
+      "asset": "ic_it_reloc",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_badge",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_crystal",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_dia",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_ember",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_gold",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_heart",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_iron",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_scale",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_soul",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_stone",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_token",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_tome",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "res",
+      "asset": "ic_res_wood",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_bless",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_bomb",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_evade",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_eye",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_fatal",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_meteor",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_multi",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_pierce",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_power",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_rain",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_snipe",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_a_wind",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_bash",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_charge",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_iron",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_judge",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_power",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_quake",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_rage",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_rift",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_sever",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_storm",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_undying",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_k_whirl",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_amp",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_bigheal",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_bolt",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_burst",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_death",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_fire",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_heal",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_hell",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_ice",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_meteor",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_ray",
+      "reason": "plate alpha"
+    },
+    {
+      "category": "skills",
+      "asset": "ic_sk_m_shield",
+      "reason": "plate alpha"
+    }
+  ],
+  "changed_asset_findings": []
+}

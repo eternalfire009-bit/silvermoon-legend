@@ -1,0 +1,33 @@
+{
+  "categories": {
+    "items": {
+      "count": 18,
+      "pairs": 153,
+      "highest": {
+        "a": "ic_eq_astaff",
+        "b": "ic_eq_lbow",
+        "correlation": 0.839757
+      }
+    },
+    "res": {
+      "count": 5,
+      "pairs": 10,
+      "highest": {
+        "a": "ic_farm",
+        "b": "ic_res_pop",
+        "correlation": 0.402673
+      }
+    },
+    "tiles": {
+      "count": 2,
+      "pairs": 1,
+      "highest": {
+        "a": "ic_tile_iron",
+        "b": "ic_tile_stone",
+        "correlation": 0.297188
+      }
+    }
+  },
+  "failures": [],
+  "changed_asset_findings": []
+}
