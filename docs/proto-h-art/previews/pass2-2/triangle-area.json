@@ -1,0 +1,62 @@
+[
+  {
+    "id": "carry_food",
+    "triangles_including_lod": 148,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "carry_gold",
+    "triangles_including_lod": 144,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "carry_stone",
+    "triangles_including_lod": 88,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "carry_wood",
+    "triangles_including_lod": 144,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "tool_axe",
+    "triangles_including_lod": 128,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "tool_hoe",
+    "triangles_including_lod": 122,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "tool_pick",
+    "triangles_including_lod": 142,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_engineer",
+    "triangles_including_lod": 3862,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_knight",
+    "triangles_including_lod": 3436,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_militia",
+    "triangles_including_lod": 4018,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_villager",
+    "triangles_including_lod": 3318,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_villager_f",
+    "triangles_including_lod": 3424,
+    "below_25_mm2": 0
+  }
+]
