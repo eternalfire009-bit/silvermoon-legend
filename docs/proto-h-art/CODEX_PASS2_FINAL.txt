@@ -1,0 +1,150 @@
+Codex — proto-h (銀月大陸) ART PASS 2 + v10 NEW ART. One task, 8 PRs (pass2-0 … pass2-7). Read everything first.
+
+Repo: eternalfire009-bit/silvermoon-legend ONLY. Spec on main: docs/proto-h-art/ART_SPEC_H.md (v2), art-assets-h.csv, tri_budget_h.json, scale_reference_h.json, tools/validate_glb_h.py.
+Context: PRs #9–#14 (batches B1–B6, 482 assets, 123 GLBs) passed the validator, but when rendered at the game camera (52 px/m) and inspected clip by clip they have the problems listed below. The owner (灰狼) also rejected the humanoid look (blocky; hero looks like the knight; knight / shield soldier / spearman / hero differ only by their weapon) and approved a NEW character style (part A). Game v10 also needs new art (part G). Monsters were judged OK in look; keep their current low-poly style.
+
+====================================================================
+HARD RULES
+====================================================================
+- NEVER modify: src/** (incl. src/game/SilverMoon.tsx), public/legion/**, public/proto-h/index.html, public/proto-h/game.js, public/proto-h/robot.glb, public/assets/**, docs/ART_SPEC.md, docs/CODEX_BRIEF.md. Do not touch other repos (bed-hero, miao-tea-ios-test). No merge. No push to main.
+- Normally you may only add/modify: public/proto-h/art/**, art-src/proto-h/**, docs/proto-h-art/previews/**.
+  EXCEPTION for this task, ONLY in PR pass2-0: art-assets-h.csv, tri_budget_h.json, scale_reference_h.json, tools/validate_glb_h.py (+ new tools/*.py) and a new docs/proto-h-art/ART_SPEC_H_pass2_addendum.md. Only ADD rows/entries/checks; never loosen an existing limit without writing why in the addendum.
+- docs/proto-h-art/concept/ is uploaded by the owner (option_C2b.png, STYLE_NOTES.md). Do NOT create or overwrite those files. If they are missing on main, say so in the PR and continue from the text in this prompt.
+- Fetch and rebase on current main before starting. Branch art-h/pass2-N from main (pass2-1 … pass2-7 branch from pass2-0 until pass2-0 is merged). One PR per batch, do not wait for review between batches.
+- Keep EVERY existing GLB file name/path, node name, clip name, socket name and material name (Atlas/Tint/Glow/Leaf) — the game code loads them. New assets get new ids; never rename old ones. Origin = bottom-centre, +Z forward, 1 unit = 1 m, ≤3 materials, no morph targets (spec §3).
+- PR description (every PR): ids done, deviations, validator output (every GLB: tris / bones / size), contact sheets, clip-hash report, open questions.
+
+====================================================================
+BATCH PLAN (order matters; characters + animation first)
+====================================================================
+pass2-0  Foundation: §0 housekeeping, validator + tool extensions, CSV rows + tri budgets for ALL new items (so later PRs only add files).
+pass2-1  Characters 1/2 + animation: hero_knight, hero_mage, hero_archer, unit_shield, unit_spear, unit_bow, unit_mage, unit_healer (+ their ptr_*, ptr_*_p, _256). Push hero_knight + unit_shield first and put their contact sheet in the PR early so the owner can check the style.
+pass2-2  Characters 2/2 + worker animation: NEW unit_knight, unit_engineer, unit_militia, unit_villager_f; redo unit_villager (male); tool_axe/tool_pick/tool_hoe, carry_* props; Carry/Chop/Mine/Farm/Build clips.
+pass2-3  Existing monsters, bosses, elites: §2 + C (distinct bodies), mob_mercenary / mob_skeleton redo, all their clips, Elite_Add, LOD1, ptr_mob_*, ptr_boss_*.
+pass2-4  NEW monster species (G1) with models, LOD1, clips, portraits, proj_spit.
+pass2-5  Buildings: §3 + D (tier readability, unique ruins) AND NEW bld_house, bld_farm (G2); portraits.
+pass2-6  Props: §4 + E (split duplicates: trees/rocks/spires/crystal/weapons/cloaks), §6 terrain, NEW resource-node props (G3).
+pass2-7  Icons: §5 + F (weapon/cloak repaint) + NEW food/population/villager/house/farm icons (G4).
+
+====================================================================
+A. CHARACTER REDO — style "C2b" (pass2-1, pass2-2)
+====================================================================
+Reference (read BOTH before modelling): docs/proto-h-art/concept/option_C2b.png and docs/proto-h-art/concept/STYLE_NOTES.md (C2 section). This overrides ART_SPEC §2 "no chibi" for HUMANOID characters only (heroes, units, villagers, mob_mercenary). Monsters, bosses, buildings, props keep the current style.
+Style: semi-chibi, halfway between realistic and Q-version; clean mobile-game look.
+- Head-to-total-height ≈ 1:3.5 (head ≈ 28–30 % of height). Big round head, short chunky torso, thick short limbs, big boots/hands/shoulder pads. Rounded, simple, readable volumes; flat-colour blocks from the palette. NO thin fiddly parts (straps, chains, antennae, thin spear tips >0.04 m): merge or omit; anything thinner than ~5 cm is invisible at 52 px/m and breaks skinning.
+- Faces (important, modelled in geometry/palette since we only have Atlas/Tint/Glow): large eyes with white + dark iris + one highlight cell, clearly angled determined eyebrows, small confident smile, defined nose/jaw. Lively, confident, friendly. NOT dumb, silly, vacant, blank, cross-eyed or open-mouthed. Hero = heroic and determined. Each ptr_* portrait is the face check: it must read well at 256 px.
+- Low-poly friendly and easy to animate: clean loops at shoulder/elbow/knee/hip, volumes that survive bending; no geometry crossing at joints; secondary parts (cape, hair, plume, apron, robe hem, backpack) on their own bones.
+- Heights (total, keep colliders): hero 1.8 m, unit_knight 2.0 (broadest, shoulder width ≤0.9), unit_shield 1.55 (shortest fighter, wide), unit_spear 1.85 (+ spear to ~2.8), unit_bow 1.7, unit_mage 1.8 (staff ~2.1), unit_healer 1.7, unit_engineer 1.65, unit_militia 1.65, villager M 1.65, villager F 1.55, mob_mercenary 1.7. Keep the spec colliders (hero r0.45, soldiers r0.4, mercenary r0.45); body stays within ~1.3× collider radius horizontally (weapons/cape excluded).
+- Palette: keep the shared palette_h; add NEW cells only in a new palette_h_v2.png (never edit existing cells). Tint = only what the game recolours (cape, shield face, tabard, AI faction).
+
+The 9 required characters (each head outline must be distinct; only the hero has a cape; only the mage wears a robe; only the shield soldier has a tower shield):
+1) HERO (player; ids hero_knight / hero_mage / hero_archer): clearly a YOUNG MALE hero. Short-to-medium spiky tousled silver-white hair (NOT long/feminine), silver crescent-moon circlet, NO helmet, no plume. Light ornate silver armour + blue-white surcoat, gold trim, crescent emblem, blue scarf. Long flowing royal-blue cape (Cape bones, big secondary motion) = widest silhouette; node Cape_Default so the game can hide it when a cloak_* item is equipped. hero_knight = sword class (concept sheet exactly; slim longsword held point-down at his SIDE along the leg, not across the body); hero_mage = same face/hair/circlet/cape, blue-white short robe-tunic + silver pauldron, staff; hero_archer = same face/hair/circlet/cape, blue-green leather jerkin, bow, quiver at the hip (not on the back, the cape is there). Palette accent royal blue + gold + silver. Must never read as "another knight".
+2) KNIGHT (NEW unit_knight): broadest and heaviest. BIG closed great helm with tall RED plume (plume on bones), very big rounded pauldrons, heavy dark gunmetal plate, red tabard, NO cape, NO shield, big longsword held vertically point-down in front of the body. Accent red.
+3) SHIELD SOLDIER (unit_shield): shortest fighter, squat barrel-shaped; chainmail; kettle helm with wide round brim; BIG RECTANGULAR tower shield from ground to chest (flat rectangular bottom edge; Tint face). REMOVE the beard seen in C2b (clean-shaven or at most a chin strap). Accent green/steel.
+4) SPEARMAN (unit_spear): tallest and slimmest fighter, long legs; leather jerkin + ochre tabard; open-faced nasal helm in STEEL GREY (not brown); very long spear held vertically high above the head; no shield. Accent ochre.
+5) ENGINEER (NEW unit_engineer): sturdy craftsman; brown leather apron with pockets, tool belt, leather cap with goggles on the forehead (beard OK), chunky wooden mallet. No armour. Accent brown.
+6) MAGE (unit_mage): tall pointed purple hood, floor-length purple robe with wide sleeves and bell hem (hem on bones), staff with glowing purple crystal (Glow). Accent purple.
+7) MILITIA (NEW unit_militia): commoner conscript; thick quilted diamond-stitched gambeson with rolled collar, red cloth headband, no helmet; BIG round wooden shield (≈ torso size) + short axe. Accent tan.
+8) VILLAGER MALE (unit_villager, keep id): wide straw hat, linen tunic, trousers, pitchfork + sack on shoulder (node HeldDefault, hidden by the game during work clips).
+9) VILLAGER FEMALE (NEW unit_villager_f): headscarf, long green dress + cream apron, wicker basket of vegetables on the hip (node HeldDefault).
+Also in the same style (not on the concept sheet; derive them, same rules, distinct outlines): unit_bow = green hooded cap with feather, leather vest, short bow, quiver; unit_healer = rounded white cowl with gold trim, white-gold robe, staff topped by a gold sun disc (no pointed hood — that is the mage's); mob_mercenary = white tunic, steel helmet with side wings, longsword + small shield (AI faction Tint). All keep their ids.
+Silhouette test (required in pass2-1/2): a black-silhouette contact sheet of all 12 humanoids side by side at 52 px/m, 1.9 m scale figure. A reviewer must tell them apart without colour.
+Budgets: heroes 3500–7000 tris, units 2000–4000 (villagers 1500–3000), ≤28 bones, LOD1 (skinned to the same skeleton, ≤30 % of LOD0 tris, spec §3.4). Promoted_Add (units) = ≥0.25 m, high contrast (cape, shoulder crest, plume, glowing aura ring), visible at 52 px/m. Keep the 18 shared bone names and Socket_Weapon_R / Socket_Offhand_L / Socket_Back / Socket_Head; extra bones for cape/hair/plume/hem are fine within the cap.
+Portraits: regenerate ALL ptr_hero_*, ptr_unit_* (+ _p promoted versions) and any _256 variants from the new GLBs (256×256, subject fills 80–90 %, bust/close crop, face readable); NEW ptr_unit_knight(_p), ptr_unit_engineer(_p), ptr_unit_militia(_p), ptr_unit_villager_f(_p). Equipment weapons wpn_* and helm_* must still fit the new bigger hands/heads: re-check sockets and rescale the weapons ~1.15–1.3× in pass2-6 so they look chunky next to the new bodies.
+
+====================================================================
+B. PER-CLASS ANIMATION (pass2-1, pass2-2, pass2-3, pass2-4) — replaces old §1
+====================================================================
+Finding: one clip set is copied across almost every humanoid. Idle is bit-identical on 17 rigs (heroes, units, mercenary, obsidian, all 6 bosses); Attack identical across bosses, hero_knight, mercenary, obsidian, unit_shield/spear/villager; Hit identical on 16; Walk/Run identical across all heroes+units; fest bosses share Walk/Run/Slam; hero_archer Attack/Death == unit_bow; hero_mage Attack == unit_healer == unit_mage. Attack moves only 6 bones. Death is a rigid plank fall.
+Required:
+- EVERY rig gets its OWN Idle, Walk, Run, Attack, Hit, Death (no copying between rigs, not even hero↔matching unit). Plus Cast (hero_mage, hero_archer, unit_mage, unit_healer, hero_knight shout/buff pose), Jump (heroes), Slam (bosses). Spec §3.4/§3.5 timing, in-place, 30 fps, hit point at 50 % (Slam 60 %).
+- Character of each class: unit_knight heavy wide stomping walk, overhead two-hand chop with big follow-through; hero_knight confident stride, diagonal slash with a step-in, cape flare on Run; unit_shield braced trudge with the shield forward, shield-bash + short stab, shield-brace flinch, collapses behind the shield; unit_spear long strides, spear at 45°, long lunging thrust; unit_bow/hero_archer draw (Hand.L forward, Hand.R to the cheek) then release; unit_mage/hero_mage staff thrust-cast, Cast = staff overhead + lean back; unit_healer Cast = staff overhead with open palm and a gentle sway; unit_engineer mallet swing + tap-tap idle; unit_militia swaggering walk, axe chop; villagers timid idle, panicked Run (flee), weak flail Attack.
+- Attack must move ≥10 bones: weight shift/step (legs), spine twist, arm follow-through, head follows, anticipation → hit at 50 % → recovery.
+- Death = articulated collapse (knees buckle, torso folds, arms limp, head lolls), ends on the ground with no bbox pop, last 20 % still. Same for golem/skeleton/etc. in §2.
+- VILLAGERS (unit_villager and unit_villager_f) add: Carry (walk holding a log/stone/sack/basket at chest height, loop), Chop (axe, loop), Mine (pickaxe, loop), Farm (hoe/sickle, loop), keep Build (hammer, loop). Provide small props: tool_axe, tool_pick, tool_hoe (models/props/, ≤200 tris, origin at the grip, blade along +Y, attached to Socket_Weapon_R) and carry_wood, carry_stone, carry_gold, carry_food (≤150 tris, origin at bottom centre, carried at Socket_Back/chest). unit_engineer also gets Build (hammering) and Repair (tighten/tap).
+- Golem, skeleton, obsidian and every non-humanoid get species motion (see §2 and G1), not humanoid clips.
+- Evidence: per rig and clip, a contact strip (8 frames at 52 px/m, silhouettes readable) in docs/proto-h-art/previews/pass2-N/anim/. Validator FK amplitude floors (spec §3.5.1) still apply; do not pad.
+
+====================================================================
+§0. HOUSEKEEPING (pass2-0)
+====================================================================
+- Rebase art-h/batch-1 (PR #9) onto main so it stops conflicting on the 12 pilot files; the PR #9 versions win. Do not re-use that branch for anything else.
+- Delete the duplicate .png copies of webp icons (icons/items/*.png, icons/skills/*.png, icons/res/ic_res_dia|gold|scale.png) unless the CSV lists them.
+- Add the 29 missing scale references the validator warns about (B4 props).
+- Clean tiny/sliver triangles (<25 mm²): mob_skeleton 528/3884, mob_slime 128/1018, mob_mercenary 282/2278 and other characters at 6–14 %. Report real tri counts; boss_fest_moon sits at 4504 vs the 4500 minimum — make sure that is real detail, not padding.
+- Extend tools/validate_glb_h.py: (1) FAIL an unskinned LOD1 on a rigged asset; (2) clip identity report: print a hash per clip per rig and FAIL when two rigs share identical Idle/Walk/Run/Attack/Hit/Death data or their mean per-bone rotation difference is <4°; (3) icon check: pairwise luma correlation within each icon category, FAIL ≥0.85; (4) existing 0 FAIL / 0 WARN stays the bar. Add tools/ scripts as needed for silhouette sheets and contact strips.
+- Add to art-assets-h.csv / tri_budget_h.json / scale_reference_h.json ALL new ids from A, G1–G4 (same columns, notes in Chinese or English), with ranges: new humanoid units = same as unit_*; unit_villager_f 1500–3000; tool_* 40–200; carry_* 30–150; new mobs see G1; bld_house 500–1800; bld_farm 600–2200; node_* variants 300–1500; proj_spit 40–150; new icons 128 + _256.
+
+====================================================================
+§2 + C. MOBS, BOSSES, ELITES — DISTINCT BODIES (pass2-3)
+====================================================================
+- Every non-human boss/mob must have its own proportions and silhouette (no shared humanoid body with head swaps): boss_crown_colossus = truly colossal (huge shoulders and fists, arms to the knees, short thick legs, crown/halo, ~5 m); boss_fest_winter = 雪原巨熊 (a snow bear, quadruped/bipedal bear, not a human); boss_fest_spring (年獸), boss_fest_hallow (南瓜魔王), boss_fest_moon (銀月守衛) = distinct festival monsters that match their names; boss_mini_lord bands 1–3 must differ at a glance. Each boss: own Idle/Walk/Run/Attack/Slam/Hit/Death.
+- Promoted_Add (units), Elite_Add (mobs) and Band2_Add/Band3_Add (lord) are invisible at 52 px/m today. Each must be ≥0.25 m and high-contrast (cape, shoulder crest, glowing horns, aura ring).
+- Character LOD1 meshes are NOT skinned, so the game cannot use them. Bind every rigged LOD1 to the same skeleton (≤30 % of LOD0 tris) or remove LOD1 from that rig and say so in the CSV notes.
+- mob_golem = heavy stomp, slow arm swings, ground-slam attack; mob_skeleton = jerky rattling walk, bones that flop on Death; mob_obsidian = crystal-shard lunge, black/purple crystal spikes; mob_slime keeps squash/stretch. mob_mercenary/mob_skeleton are redone as in A (mercenary) / chunky skeleton in the same family as the monsters.
+
+====================================================================
+§3 + D. BUILDINGS (pass2-5)
+====================================================================
+- The T1→T2→T3 change is too small on bld_canteen, bld_crystalw, bld_logi, bld_quarry, bld_smith, bld_lumber. Each tier must change the silhouette by ≥25 % (second storey, a tower, new roof shape, bigger signage or machinery), as bld_shop now does. Keep the T1 base identical across tiers (shop Lv1 is good; do not regress it; same footprint, same door +Z).
+- Ruins are templated. Make each Ruin echo its own building: broken roof of the right colour, a toppled signature prop (anvil, crystal, logs, cart, mill wheel), ≤500 tris, ≤0.8 m, same footprint.
+- bld_con_s/m/l and bld_wall_lv2/lv3 share topology: fine for con sites; give wall lv3 its own detail (buttresses or different coping).
+
+====================================================================
+§4 + E. PROPS, WEAPONS, CLOAKS (pass2-6)
+====================================================================
+- Split these duplicates (same mesh scaled/recoloured): spire_a/spire_b, tree_oak_a/tree_oak_b, rock_a/rock_b, rock_d/rock_sand, crystal_deco/obsidian_shard, cloak_ecloak/cloak_mcloak, wpn_broad/wpn_dagger/wpn_long, wpn_cbow/wpn_ebow, wpn_cstaff/wpn_wstaff, wpn_lbow/wpn_sbow. Each gets its own silhouette (broad = wide blade with fuller; dagger = short + crossguard; long = long grip + pommel; elven bow = recurve with leaf tips; crystal staff = crystal cluster head).
+- Cloaks (cloak_*) are flat planes: add hood/collar, clasp, tapered hem with folds, ≥2 secondary bones; they attach to Socket_Back of the NEW bodies (A) — verify fit on all 3 heroes.
+- Weapons/shield: chunkier proportions to match A (scale 1.15–1.3×), grips still at the origin, blade along +Y.
+
+====================================================================
+§5 + F. ICONS: weapon & cloak repaint (pass2-7)
+====================================================================
+- Weapon icons (ic_eq_dagger/long/broad/katana/moon, 5 staffs, 5 bows) are flat renders of the GLBs and clash with the painted armour/jewelry icons. Repaint them in the same painted style as ic_eq_plate / ic_eq_rring, clearly different silhouettes per tier at 32 px.
+- ic_eq_tcloak/ecloak/mcloak are near-identical flat rectangles (luma corr 0.94–0.96). Repaint as distinct cloaks: traveller's hooded brown cloak, elven leaf-edged green cloak, silver-moon cape with crescent clasp.
+- Separate near-duplicates: ic_tile_stone vs ic_tile_iron (0.996), ic_eq_cstaff vs ic_eq_astaff (0.95), ic_eq_cbow vs ic_eq_ebow (0.91).
+- Keep skill icons, armour/jewelry icons, panel backdrops and the minimap frame as they are (good).
+
+====================================================================
+§6. TERRAIN (pass2-6)
+====================================================================
+The 4 variants per ring (terrain/tile_r{1..7}_{1..4}) are near-identical noise. Keep them tileable/edge-compatible; give each variant sparse features: grass clumps/flowers/pebbles on r7; ripples + scorpion tracks r6; bones + cracks r5; rock seams r4; ruin flagstones r3; obsidian glints r2; rune tiles r1.
+
+====================================================================
+G. NEW FOR v10
+====================================================================
+G1. NEW MONSTER SPECIES (pass2-4). Same low-poly monster style as the existing mobs (NOT chibi). Each: own model, own skeleton ≤24 bones, own clips Idle/Walk/Run/Attack/Hit/Death (+ the extras listed), Elite_Add node (elite = same model ×1.6 + tint), LOD1 (≤30 %, skinned), ptr_mob_<name> portrait (256, 80–90 % fill), 52 px/m _game.png. Ring 7 = outer plains … ring 1 = throne.
+ 1. mob_sporeling — HEALER, rings 7–6, Lv ~5. Chubby mushroom creature, glowing green spore cloud (Glow). Extra clip Cast = heal pulse (arms up, cap opens). 800–1800 tris.
+ 2. mob_spitter — RANGED, ring 6, Lv ~6. Sand toad/lizard with a big throat sac; Attack = inflate + spit. Also NEW proj_spit.glb (green acid glob, ≤150 tris, models/props/). 1500–3200 tris.
+ 3. mob_bonearcher — RANGED, ring 5, Lv ~9. Skeleton archer with a bone bow and ragged cloak; Attack = draw/release (uses existing proj_arrow, bone tint in game). 2000–3800 tris.
+ 4. mob_bomber — SUICIDE BOMBER, rings 5–4, Lv ~10. Small imp/goblin carrying a lit powder barrel on its back. Extra clips: Fuse (loop, panicked sprint with sparking fuse) and Explode (single, ~0.6 s, body bursts/shrinks, ends invisible-small; Death is its own clip). Glow fuse. 800–1800 tris.
+ 5. mob_ghoul_shaman — HEALER/buffer, ring 4, Lv ~13. Hunched ghoul with bone mask and totem staff; Cast = raise totem (heal + buff). 2000–3800 tris.
+ 6. mob_ruin_sentinel — INNER-RING EXCLUSIVE (ring 3 only), Lv ~17, RANGED. Floating stone construct with a glowing eye core and orbiting slabs; Attack = beam/orb (existing proj_orb). 2200–4200 tris.
+ 7. mob_shard_stalker — INNER-RING EXCLUSIVE (ring 2 only), Lv ~22. Fast multi-legged obsidian predator with blade limbs and purple crystal spines; Run is a true predator gallop, Attack = lunge. 2200–4500 tris.
+ 8. mob_throne_guard — INNER-RING EXCLUSIVE (ring 1 only), Lv ~25, tank. Huge royal guardian in ornate gold-trimmed black armour with a halberd and tower-shield arm; slow heavy walk; Attack = overhead halberd slam. 2800–4800 tris. Clearly different from mob_mercenary and the heroes (not chibi).
+ All 8: unique silhouette at 52 px/m, unique colour accent, no shared clip data with any other rig.
+
+G2. NEW BUILDINGS (pass2-5): bld_house and bld_farm, each T1/T2/T3 + Ruin (≤500 tris, ≤0.8 m), door/entrance +Z, same footprint across tiers, T1 a complete nice model, Damaged node optional, FlagCloth not needed. Portraits ptr_bld_house, ptr_bld_farm (256, subject 80–90 %). Also verify bld_con_s/m fit as their construction sites.
+ - bld_house (村民住宅): ~2.8×2.8 m footprint, r≈1.7, small and many will be placed. T1 thatched cottage with a chimney; T2 timber two-storey with a tiled roof and window boxes; T3 stone-and-timber townhouse with dormer, balcony, banner. 500–1800 tris.
+ - bld_farm (稻田/農田): ~5×5 m footprint, r≈2.4, flat low profile. T1 two rice-paddy plots (flooded water cell + green rice rows, palette colours, no transparency) with a scarecrow; T2 four plots, wooden fence and a small tool shed; T3 terraced paddies with a waterwheel or windmill and a granary. Crop rows in node Crop (always shown). 600–2200 tris.
+
+G3. MAP RESOURCE NODE PROPS (pass2-6): these mark the map spots where the matching building may be built. Each has 2–3 variants (_a, _b, _c), LOD1, Instanced-friendly, ≤1500 tris, plus an optional node Marker (4 corner stakes with little cloth flags ≤100 tris, the game shows it while the spot is free). Footprint roughly equals the building footprint so the building can replace it.
+ - node_forest_a/b/c (dense grove of 5–8 trees + stumps, ~6×6 m, different tree mixes)
+ - node_quarry_a/b (exposed rock face with pale stone blocks and a few loose slabs, ~5×5 m)
+ - node_goldmine_a/b (rocky hillside with a timbered mine entrance, gold-glint veins on Glow material, ~5×5 m)
+ - node_farmland_a/b/c (flat fertile soil patch with furrows, sprouts and a few stones, ~6×6 m)
+ Do NOT replace the existing node_wood/stone/iron/crystal (small harvest nodes).
+
+G4. NEW ICONS (pass2-7): ic_res_food, ic_res_pop (population), ic_villager, ic_house, ic_farm, in icons/res/ next to ic_res_*; 128×128 + 256×256 (_256), warm-yellow resource plate (ui_plate), alpha 255, same painted style and light as ic_res_wood/stone, readable at 32 px, no text. Pairwise luma correlation among all ic_res_* < 0.85.
+
+G5. CSV / budgets: done in pass2-0 (see §0). Later PRs may add MANIFEST.json increments but must not edit the CSV again.
+
+====================================================================
+ACCEPTANCE (every PR)
+====================================================================
+- validate_glb_h.py: 0 FAIL / 0 WARN (explain any WARN) — includes the new unskinned-LOD1 check.
+- Animation identity report (pass2-1…4): hash per clip per rig; no two rigs share Idle/Walk/Run/Attack/Hit/Death data (mean per-bone diff ≥4°); FK amplitude floors met; Death ends low and still.
+- Contact sheets at 52 px/m for every changed asset, with a 1.9 m figure for scale; _game.png per asset; buildings T1/T2/T3/Ruin four-up; characters Idle/Walk/Attack/Death four-up; pass2-1/2 also the black-silhouette sheet and the 9-character lineup next to docs/proto-h-art/concept/option_C2b.png (match proportions ~1:3.5, rounded chunky shapes, lively confident faces).
+- Icons: 32/64/128 overview grid; pairwise luma correlation < 0.85 inside each category; alpha 255 plate.
+- Tri budgets met without padding; LOD1 rules (skinned, ≤30 %); ≤3 materials; origin/scale/rotation clean; file sizes per spec §3.8.
+- Nothing outside the allowed paths changed (list "git diff --stat" in the PR). No change to src/game/SilverMoon.tsx or public/legion.
