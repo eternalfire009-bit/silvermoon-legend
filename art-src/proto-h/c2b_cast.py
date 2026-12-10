@@ -107,6 +107,10 @@ def uniform(f):
                 f.rod((s*.042,y,.179),(s*.19,y+.075,.131),.021,.027,'Chest',trim,7)
             f.plate([(s*.03,.70),(s*.18,.70),(s*.201,.50),(s*.11,.412),(s*.047,.472)],.15,.081,'Hips',STEEL,.022)
     if h:
+        if r=='hero_mage':
+            f.ring([(0,.388,-.02,.278,.18),(0,.422,-.018,.271,.178),(0,.72,0,.216,.155)],'Hips',LINEN)
+            for s in (-1,1):
+                f.plate([(s*.081,.686),(s*.188,.704),(s*.266,.419),(s*.152,.341)],.132,.086,'Hips',ROYAL,.028)
         f.band(0,1.195,.002,.209,.169,.087,'Neck',ROYAL)
         f.crescent(0,1.126,.201,.082,'Chest',GOLD)
         f.plate([(-.125,.68),(.127,.68),(.118,.397),(0,.294),(-.116,.398)],.181,.06,'Hips',ROYAL,.019)
@@ -157,7 +161,10 @@ def head(f):
                 f.plate([(x-.014,1.528),(x+.001,1.529),(x-.001,1.541),(x-.015,1.540)],.26,.009,j,WHITE)
             f.plate([(s*.048,1.56),(s*.110,1.577),(s*.169,1.59),(s*.18,1.577),(s*.126,1.559),(s*.052,1.54)],.218,.041,j,A(8,13) if h else EARTH,.006)
         f.bulb((0,1.446,.232),(.037,.042,.031),j,SHADOW,9 if f.detail else 5,3 if f.detail else 1)
-        f.plate([(-.055,1.388),(-.018,1.373),(.026,1.378),(.061,1.395),(.047,1.37),(.016,1.362),(-.022,1.363)],.208,.029,j,A(9,13))
+        smile=.012 if r in HERO else .018 if r in ('unit_militia','unit_villager_f','unit_engineer') else .009
+        f.plate([(-.061,1.39),(-.027,1.379),(.012,1.377),(.047,1.385),(.068,1.385+smile),(.055,1.372),(.026,1.361),(-.015,1.359),(-.047,1.37)],.230,.041,j,A(9,13),.005)
+        if f.detail and r in HERO:
+            f.plate([(-.019,1.378),(.010,1.38),(.045,1.386),(.026,1.377),(-.003,1.374)],.238,.012,j,LINEN)
     if h or r in ('unit_militia','unit_engineer','unit_villager','unit_villager_f','unit_bow'):
         hair=A(0,2) if h else EARTH
         f.ring([(0,1.60,-.035,.254,.176),(0,1.67,-.038,.254,.203),(0,1.744,-.049,.196,.168),(0,1.774,-.053,.107,.089)],j,hair)
@@ -249,7 +256,8 @@ def equipment(f):
                 vs=[rows[i][a],rows[i][a+1],rows[i+1][a+1],rows[i+1][a]]
                 back=[(u,v,w-.021) for u,v,w in vs]
                 f.m.solid(vs+back,[(0,3,2,1),(4,5,6,7),(0,1,5,4),(3,7,6,2)],'Cape' if i<2 else 'CapeHem',T)
-        f.group('Body')
+        f.group('HeldDefault')
+    if r=='unit_knight':f.group('HeldDefault')
     if r in ('hero_knight','unit_knight','unit_shield','mob_mercenary'):
         if r=='unit_knight':x=-.16;z=.245
         y=.73;length=.59 if r in HERO else .42 if r=='unit_shield' else .61
@@ -342,7 +350,13 @@ def assemble(role,low):
     scale=HEIGHT[role]/CROWN.get(role,1.846)
     w=WIDTH.get(role,1.0);sz=lambda pos:(pos[0]*scale*w,pos[1]*scale,pos[2]*scale)
     for key,parts in f.m.parts.items():
-        f.m.parts[key]=[([sz(v) for v in verts],faces,j,c) for verts,faces,j,c in parts]
+        def fitted(v,j):
+            x,y,z=v
+            if role=='unit_knight' and key=='Body':
+                dx,dz={'LowerArm.R':(.095,.059),'Hand.R':(.175,.135),'LowerArm.L':(-.026,.05),'Hand.L':(-.062,.084)}.get(j,(0,0))
+                x+=dx;z+=dz
+            return sz((x,y,z))
+        f.m.parts[key]=[([fitted(v,j) for v in verts],faces,j,c) for verts,faces,j,c in parts]
     return f.m,sz
 
 def build(role):
@@ -359,6 +373,9 @@ def build(role):
         elif name=='Hips':y=.64
         elif 'Arm' in name or 'Hand' in name:y={'UpperArm':1.18,'LowerArm':.944,'Hand':.745}[name.split('.')[0]]
         elif 'Leg' in name or 'Foot' in name:y={'UpperLeg':.635,'LowerLeg':.349,'Foot':.13}[name.split('.')[0]]
+        if role=='unit_knight':
+            dx,dz={'LowerArm.R':(.095,.059),'Hand.R':(.175,.135),'LowerArm.L':(-.026,.05),'Hand.L':(-.062,.084)}.get(name,(0,0))
+            x+=dx;z+=dz
         bones.append((name,par,fit((x,y,z))))
     anchor={'Cape':('Chest',(0,1.24,-.158)),'CapeHem':('Cape',(0,.75,-.24)),'Hair':('Head',(0,1.67,-.045)),
         'Plume':('Head',(0,1.81,-.04)),'Robe':('Hips',(0,.70,0)),'HoodTip':('Head',(0,1.71,-.07)),
