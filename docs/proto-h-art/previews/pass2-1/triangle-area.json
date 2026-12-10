@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hero_archer",
+    "triangles_including_lod": 6333,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "hero_knight",
+    "triangles_including_lod": 6005,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "hero_mage",
+    "triangles_including_lod": 6355,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_bow",
+    "triangles_including_lod": 3886,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_healer",
+    "triangles_including_lod": 3628,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_mage",
+    "triangles_including_lod": 3780,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_shield",
+    "triangles_including_lod": 4418,
+    "below_25_mm2": 0
+  },
+  {
+    "id": "unit_spear",
+    "triangles_including_lod": 3706,
+    "below_25_mm2": 0
+  }
+]

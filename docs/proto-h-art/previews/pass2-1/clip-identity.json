@@ -1,0 +1,1255 @@
+{
+  "hashes": {
+    "hero_archer": {
+      "Idle": "2de614f272f168eb1080878f95eed9df9bf51788bd79bae81e191a1be120ed37",
+      "Walk": "902958aca1f7f899662c54fc669d3b528a979c5678bac60af97b7aec9066482c",
+      "Run": "ddbe290a90779ca69ad9557f230f977caa8933d4d469f4df66c6ed5d3a2a7c13",
+      "Attack": "580ea83b171886a4d4d97dcdc318f24974fa959e5d9b72b96430ef9a9a54ec41",
+      "Hit": "03eb262b3ed2dcb6b96a599aa7c12d1156bbf7f03695e0a3d0d01ac92af52136",
+      "Death": "c520c643b3f77d48b954b0fe7040fd5d4a7ff2a8b5f19b43fbf10314cf3933f3",
+      "Cast": "924821cd505102e04d77afae1bd3c23088cb75e73489bb1d1df37b286ea396fd",
+      "Jump": "f71c7bae86f7188a1607985caa7a41a62c1d6cdcb72bbdb66a8da408d6e061bb"
+    },
+    "hero_knight": {
+      "Idle": "9a2329c563c62243251a7962128ffb888da825de29002b3210b2cffa95043df8",
+      "Walk": "4e156cdecbd43237f5cb68d561a6af8e8bc130b4f4eba0f4555f33057f80af8c",
+      "Run": "6abf5a2d60040c4b6ec76806f512b4ad8b4d333ac6c9f814a44bbb0b86533164",
+      "Attack": "e6bffb0a89e6f6b8915f2a2eda033f59c9e747b5f4860449fe18cbb939eec2c4",
+      "Hit": "a9415b8e4398d693091b47ff233c635d5955815a72574623dea8dfabca078d09",
+      "Death": "d6b0a33f164624c0730f8d891054434a61eea94cde22b27448c9ef4899377162",
+      "Cast": "d3b1790dc549d52993d81950f946da871e1d26844d18f6a219a19b614321be29",
+      "Jump": "4b7631ad342c38ad36f3283b3c173364b2c43f5f92ba80675f9cfe6a42f62cff"
+    },
+    "hero_mage": {
+      "Idle": "08abc38a78c2d37d7195da4c65491b8606a389a690b11547e7d4c9b7c42dcc14",
+      "Walk": "c530953728b1933251085c2894f4d46664eb05de17ce0ee07aa7757df3d35bed",
+      "Run": "716ec84407c3acdf2b8a7709c71e3aa434f4348067b7804c0d9bca00016e3761",
+      "Attack": "e063aebcae190c92f1b14946ba33065b809ae0a37c029931e6d705b9bdc7c389",
+      "Hit": "3c0bb63058ec6de41fd65b04cc8976d2ff2602774de756939de652601d7e32e7",
+      "Death": "e51d2c1b6061fc296cc8d32df02f8778aa3746d8299be4257ad5d7fca363a529",
+      "Cast": "2ae867739e90eb3aa4c20fa1168999b2720daddfa17118bdfdfdc5b8352c600c",
+      "Jump": "a2420a7b27b2a3f978403985e2b94ccfb0b31da2893248e50a4d3adfd2ce8ebd"
+    },
+    "unit_bow": {
+      "Idle": "86ceab0c46aacc285bb33c0e94e30c3c4318c2182c0e8aa61c498d1caab64f29",
+      "Walk": "d0727bc4389b72619334374cbbabc8281da0d872587074ba970d9d3e18af2f5a",
+      "Run": "bebf30fc12411aa7f1117a60ffcf7ca3d6b0b7d3d61d82faa989acfeb324731b",
+      "Attack": "b0b2b187d805c48db524d46592514f22947c401ae5095d3fc13dec756c426eed",
+      "Hit": "60f7f934707eb9212b0db66d3fd895cf32ec8377e6294b0054fa3a4bc9c47b35",
+      "Death": "30a7638867f607c7a4955f7d738ef10b88bbfc6a8f60606b486bcd4cf610ad93"
+    },
+    "unit_healer": {
+      "Idle": "55e0fcc6422f1d9b07a4063079411cbcd13ca859f926e167a551e82a39dce2db",
+      "Walk": "30bcaa5a8b7858f9240079c3b68f6de5cf5be4c5cbf1a19ed6823333f6ae3d1a",
+      "Run": "4249b905509e3ad4f1fd39bb9ff40539bfbf6008bc34645122f336c4fbe83a31",
+      "Attack": "8573e462169c6cc4fde6415888bbb2f5a2184ee139318006b5d3b90587dd6456",
+      "Hit": "58bb68183077b1f8db290e4f062d9bdabb6002f60e79d93874a563d27777fe37",
+      "Death": "e056a036b8c99b973c580acbe735e1d13b13129f73dff0829593e22d89b4f632",
+      "Cast": "e760f4299638614150dc7b8d8af4b3f6fec09eef82e00ec2eb3e735cace897d0"
+    },
+    "unit_mage": {
+      "Idle": "6c7b69d47c02ca170a483dc8869b68b91cce0edbd8299a68414365a08b50e905",
+      "Walk": "0a12d887c3d80521c638da051f6f347898db03b517a9773d49f52a515649ea46",
+      "Run": "36243a2008c364d1a42e351523f2583b706e8faadefa4d11e1e6ebda28b00f2c",
+      "Attack": "94fc9d6c5c224ede6dfcde3e477a0cff7a00bc70ceb7c24ec1c9c00631a9ba62",
+      "Hit": "25d554f32a0bf9e9990c5f0f853d3e7cf5e5a9f58d12b375563217373f9130f0",
+      "Death": "88d8bf1cb4d086c65a5d2bd6a01556439757f0dccad02b2fec6e3ca909a2ceac",
+      "Cast": "c3f5031dab2cd07d03fcedde9af426ca773822220051a12ff93146f9712f48b6"
+    },
+    "unit_shield": {
+      "Idle": "a3a5ba00bc60c20f925afef9be6b13ae55753a2bb61253b5788de431b842a4f4",
+      "Walk": "80c86efa21894f0fd4cb6725fee372de03a1e77e9adb65b95911921e8968e0ba",
+      "Run": "03ee9a9eb97c819f1683fb3df5dc5ae82230f19f15faa632519bc5fe2510fa8a",
+      "Attack": "deaa102e3105c26d38768216b28b5eff5cf9641f54b7d5acc38dfd325195a15e",
+      "Hit": "4af99cc7bdd9cedcc4037019897d8f6e3622b936e6930fc9cd8f058f098031f6",
+      "Death": "492af1bfe6ae1fef3cb9c6f46ad5709e6f74e67f92634475c52a449fa878578f"
+    },
+    "unit_spear": {
+      "Idle": "7774364beaa6108ffdaeaa4be810c6adf58cc37ca52f6ec63a3288951eee7812",
+      "Walk": "ef4f56caa8c304a7d874832c837c2a60360f980e73f473ee59c01a90a1b81e59",
+      "Run": "43ecb39888d3367b9c76a1ead527857113c445999385c36a4b98c7dd29ee4760",
+      "Attack": "ce63fded033d87e3946b98819e12f34d2d8711f6add24bb4cae2b5f29a6357b5",
+      "Hit": "88175b5e533cf40e160842a9b85105038f6eba0e896280a60f155d857472fee5",
+      "Death": "0f832d74ed240fc729dbc5f255b4953d476fa5c36a8a9f233fffe4b586d8d6bb"
+    }
+  },
+  "pairs": [
+    {
+      "a": "hero_archer",
+      "b": "hero_knight",
+      "clip": "Attack",
+      "degrees": 12.8943,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_knight",
+      "clip": "Death",
+      "degrees": 18.9349,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_knight",
+      "clip": "Hit",
+      "degrees": 17.62,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_knight",
+      "clip": "Idle",
+      "degrees": 14.6195,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_knight",
+      "clip": "Run",
+      "degrees": 32.0058,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_knight",
+      "clip": "Walk",
+      "degrees": 23.9472,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_mage",
+      "clip": "Attack",
+      "degrees": 13.6398,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_mage",
+      "clip": "Death",
+      "degrees": 22.2759,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_mage",
+      "clip": "Hit",
+      "degrees": 11.812,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_mage",
+      "clip": "Idle",
+      "degrees": 9.9505,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_mage",
+      "clip": "Run",
+      "degrees": 16.8183,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "hero_mage",
+      "clip": "Walk",
+      "degrees": 12.703,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_bow",
+      "clip": "Attack",
+      "degrees": 10.1684,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_bow",
+      "clip": "Death",
+      "degrees": 20.4566,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_bow",
+      "clip": "Hit",
+      "degrees": 19.0872,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_bow",
+      "clip": "Idle",
+      "degrees": 17.9923,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_bow",
+      "clip": "Run",
+      "degrees": 37.6602,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_bow",
+      "clip": "Walk",
+      "degrees": 29.793,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_healer",
+      "clip": "Attack",
+      "degrees": 13.4682,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_healer",
+      "clip": "Death",
+      "degrees": 11.5928,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_healer",
+      "clip": "Hit",
+      "degrees": 14.5447,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_healer",
+      "clip": "Idle",
+      "degrees": 16.333,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_healer",
+      "clip": "Run",
+      "degrees": 11.5228,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_healer",
+      "clip": "Walk",
+      "degrees": 9.9382,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_mage",
+      "clip": "Attack",
+      "degrees": 17.1957,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_mage",
+      "clip": "Death",
+      "degrees": 15.5142,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_mage",
+      "clip": "Hit",
+      "degrees": 20.0493,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_mage",
+      "clip": "Idle",
+      "degrees": 21.7366,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_mage",
+      "clip": "Run",
+      "degrees": 29.0546,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_mage",
+      "clip": "Walk",
+      "degrees": 23.2227,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_shield",
+      "clip": "Attack",
+      "degrees": 15.1522,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_shield",
+      "clip": "Death",
+      "degrees": 14.2739,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_shield",
+      "clip": "Hit",
+      "degrees": 19.748,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_shield",
+      "clip": "Idle",
+      "degrees": 19.8787,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_shield",
+      "clip": "Run",
+      "degrees": 22.2433,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_shield",
+      "clip": "Walk",
+      "degrees": 18.7673,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 15.9761,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 22.2136,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 14.4921,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 16.7137,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 31.8725,
+      "identical": false
+    },
+    {
+      "a": "hero_archer",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 24.5524,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "hero_mage",
+      "clip": "Attack",
+      "degrees": 11.559,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "hero_mage",
+      "clip": "Death",
+      "degrees": 9.7208,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "hero_mage",
+      "clip": "Hit",
+      "degrees": 12.9683,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "hero_mage",
+      "clip": "Idle",
+      "degrees": 9.0304,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "hero_mage",
+      "clip": "Run",
+      "degrees": 20.3808,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "hero_mage",
+      "clip": "Walk",
+      "degrees": 14.9178,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_bow",
+      "clip": "Attack",
+      "degrees": 11.4352,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_bow",
+      "clip": "Death",
+      "degrees": 13.6868,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_bow",
+      "clip": "Hit",
+      "degrees": 12.955,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_bow",
+      "clip": "Idle",
+      "degrees": 12.7394,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_bow",
+      "clip": "Run",
+      "degrees": 13.6189,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_bow",
+      "clip": "Walk",
+      "degrees": 11.123,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_healer",
+      "clip": "Attack",
+      "degrees": 12.1922,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_healer",
+      "clip": "Death",
+      "degrees": 14.3094,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_healer",
+      "clip": "Hit",
+      "degrees": 16.6018,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_healer",
+      "clip": "Idle",
+      "degrees": 15.8231,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_healer",
+      "clip": "Run",
+      "degrees": 30.2485,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_healer",
+      "clip": "Walk",
+      "degrees": 23.505,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_mage",
+      "clip": "Attack",
+      "degrees": 9.4881,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_mage",
+      "clip": "Death",
+      "degrees": 19.2055,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_mage",
+      "clip": "Hit",
+      "degrees": 8.6378,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_mage",
+      "clip": "Idle",
+      "degrees": 9.3102,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_mage",
+      "clip": "Run",
+      "degrees": 13.1492,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_mage",
+      "clip": "Walk",
+      "degrees": 10.4992,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_shield",
+      "clip": "Attack",
+      "degrees": 6.0572,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_shield",
+      "clip": "Death",
+      "degrees": 22.906,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_shield",
+      "clip": "Hit",
+      "degrees": 10.9665,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_shield",
+      "clip": "Idle",
+      "degrees": 10.995,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_shield",
+      "clip": "Run",
+      "degrees": 29.8454,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_shield",
+      "clip": "Walk",
+      "degrees": 22.2169,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 8.4549,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 9.292,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 7.4556,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 7.6094,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 25.8224,
+      "identical": false
+    },
+    {
+      "a": "hero_knight",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 19.5355,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_bow",
+      "clip": "Attack",
+      "degrees": 16.2237,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_bow",
+      "clip": "Death",
+      "degrees": 14.4497,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_bow",
+      "clip": "Hit",
+      "degrees": 13.12,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_bow",
+      "clip": "Idle",
+      "degrees": 13.4575,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_bow",
+      "clip": "Run",
+      "degrees": 29.5867,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_bow",
+      "clip": "Walk",
+      "degrees": 22.8916,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_healer",
+      "clip": "Attack",
+      "degrees": 12.3781,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_healer",
+      "clip": "Death",
+      "degrees": 19.0082,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_healer",
+      "clip": "Hit",
+      "degrees": 18.6965,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_healer",
+      "clip": "Idle",
+      "degrees": 19.7547,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_healer",
+      "clip": "Run",
+      "degrees": 14.2153,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_healer",
+      "clip": "Walk",
+      "degrees": 12.296,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_mage",
+      "clip": "Attack",
+      "degrees": 13.5907,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_mage",
+      "clip": "Death",
+      "degrees": 23.2527,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_mage",
+      "clip": "Hit",
+      "degrees": 22.4625,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_mage",
+      "clip": "Idle",
+      "degrees": 21.9927,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_mage",
+      "clip": "Run",
+      "degrees": 15.0824,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_mage",
+      "clip": "Walk",
+      "degrees": 13.0476,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_shield",
+      "clip": "Attack",
+      "degrees": 17.0136,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_shield",
+      "clip": "Death",
+      "degrees": 20.9417,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_shield",
+      "clip": "Hit",
+      "degrees": 19.4707,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_shield",
+      "clip": "Idle",
+      "degrees": 19.5333,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_shield",
+      "clip": "Run",
+      "degrees": 28.3232,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_shield",
+      "clip": "Walk",
+      "degrees": 21.9614,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 11.4267,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 16.8541,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 12.8848,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 13.3939,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 32.2533,
+      "identical": false
+    },
+    {
+      "a": "hero_mage",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 23.909,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_healer",
+      "clip": "Attack",
+      "degrees": 15.8258,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_healer",
+      "clip": "Death",
+      "degrees": 15.0415,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_healer",
+      "clip": "Hit",
+      "degrees": 23.008,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_healer",
+      "clip": "Idle",
+      "degrees": 23.761,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_healer",
+      "clip": "Run",
+      "degrees": 36.2844,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_healer",
+      "clip": "Walk",
+      "degrees": 28.7702,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_mage",
+      "clip": "Attack",
+      "degrees": 11.5175,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_mage",
+      "clip": "Death",
+      "degrees": 27.0964,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_mage",
+      "clip": "Hit",
+      "degrees": 15.0856,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_mage",
+      "clip": "Idle",
+      "degrees": 15.9976,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_mage",
+      "clip": "Run",
+      "degrees": 22.3226,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_mage",
+      "clip": "Walk",
+      "degrees": 17.5747,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_shield",
+      "clip": "Attack",
+      "degrees": 9.8474,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_shield",
+      "clip": "Death",
+      "degrees": 19.5677,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_shield",
+      "clip": "Hit",
+      "degrees": 12.6139,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_shield",
+      "clip": "Idle",
+      "degrees": 15.1864,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_shield",
+      "clip": "Run",
+      "degrees": 28.2824,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_shield",
+      "clip": "Walk",
+      "degrees": 21.5957,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 15.4688,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 20.7726,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 17.8057,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 17.5606,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 21.289,
+      "identical": false
+    },
+    {
+      "a": "unit_bow",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 17.4855,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_mage",
+      "clip": "Attack",
+      "degrees": 6.3742,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_mage",
+      "clip": "Death",
+      "degrees": 22.7175,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_mage",
+      "clip": "Hit",
+      "degrees": 11.7881,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_mage",
+      "clip": "Idle",
+      "degrees": 9.5383,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_mage",
+      "clip": "Run",
+      "degrees": 20.3664,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_mage",
+      "clip": "Walk",
+      "degrees": 15.4442,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_shield",
+      "clip": "Attack",
+      "degrees": 11.6204,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_shield",
+      "clip": "Death",
+      "degrees": 15.2466,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_shield",
+      "clip": "Hit",
+      "degrees": 16.808,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_shield",
+      "clip": "Idle",
+      "degrees": 15.884,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_shield",
+      "clip": "Run",
+      "degrees": 23.5952,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_shield",
+      "clip": "Walk",
+      "degrees": 18.7753,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 11.6042,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 20.7168,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 13.3845,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 13.3106,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 32.4596,
+      "identical": false
+    },
+    {
+      "a": "unit_healer",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 24.3979,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_shield",
+      "clip": "Attack",
+      "degrees": 7.1899,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_shield",
+      "clip": "Death",
+      "degrees": 13.3959,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_shield",
+      "clip": "Hit",
+      "degrees": 7.3156,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_shield",
+      "clip": "Idle",
+      "degrees": 7.0942,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_shield",
+      "clip": "Run",
+      "degrees": 26.6955,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_shield",
+      "clip": "Walk",
+      "degrees": 19.5676,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 12.7143,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 16.5271,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 12.9699,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 13.4795,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 31.677,
+      "identical": false
+    },
+    {
+      "a": "unit_mage",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 23.8908,
+      "identical": false
+    },
+    {
+      "a": "unit_shield",
+      "b": "unit_spear",
+      "clip": "Attack",
+      "degrees": 12.5266,
+      "identical": false
+    },
+    {
+      "a": "unit_shield",
+      "b": "unit_spear",
+      "clip": "Death",
+      "degrees": 25.4335,
+      "identical": false
+    },
+    {
+      "a": "unit_shield",
+      "b": "unit_spear",
+      "clip": "Hit",
+      "degrees": 17.5432,
+      "identical": false
+    },
+    {
+      "a": "unit_shield",
+      "b": "unit_spear",
+      "clip": "Idle",
+      "degrees": 16.4456,
+      "identical": false
+    },
+    {
+      "a": "unit_shield",
+      "b": "unit_spear",
+      "clip": "Run",
+      "degrees": 21.205,
+      "identical": false
+    },
+    {
+      "a": "unit_shield",
+      "b": "unit_spear",
+      "clip": "Walk",
+      "degrees": 16.7165,
+      "identical": false
+    }
+  ],
+  "failures": []
+}
