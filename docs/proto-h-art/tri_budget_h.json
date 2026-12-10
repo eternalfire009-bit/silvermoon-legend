@@ -498,6 +498,134 @@
   "signpost": [
    40,
    200
+  ],
+  "unit_knight": [
+   2000,
+   4000
+  ],
+  "unit_engineer": [
+   2000,
+   4000
+  ],
+  "unit_militia": [
+   2000,
+   4000
+  ],
+  "unit_villager_f": [
+   1500,
+   3000
+  ],
+  "tool_axe": [
+   40,
+   200
+  ],
+  "tool_pick": [
+   40,
+   200
+  ],
+  "tool_hoe": [
+   40,
+   200
+  ],
+  "carry_wood": [
+   30,
+   150
+  ],
+  "carry_stone": [
+   30,
+   150
+  ],
+  "carry_gold": [
+   30,
+   150
+  ],
+  "carry_food": [
+   30,
+   150
+  ],
+  "mob_sporeling": [
+   800,
+   1800
+  ],
+  "mob_spitter": [
+   1500,
+   3200
+  ],
+  "mob_bonearcher": [
+   2000,
+   3800
+  ],
+  "mob_bomber": [
+   800,
+   1800
+  ],
+  "mob_ghoul_shaman": [
+   2000,
+   3800
+  ],
+  "mob_ruin_sentinel": [
+   2200,
+   4200
+  ],
+  "mob_shard_stalker": [
+   2200,
+   4500
+  ],
+  "mob_throne_guard": [
+   2800,
+   4800
+  ],
+  "proj_spit": [
+   40,
+   150
+  ],
+  "bld_house": [
+   500,
+   1800
+  ],
+  "bld_farm": [
+   600,
+   2200
+  ],
+  "node_forest_a": [
+   300,
+   1500
+  ],
+  "node_forest_b": [
+   300,
+   1500
+  ],
+  "node_forest_c": [
+   300,
+   1500
+  ],
+  "node_quarry_a": [
+   300,
+   1500
+  ],
+  "node_quarry_b": [
+   300,
+   1500
+  ],
+  "node_goldmine_a": [
+   300,
+   1500
+  ],
+  "node_goldmine_b": [
+   300,
+   1500
+  ],
+  "node_farmland_a": [
+   300,
+   1500
+  ],
+  "node_farmland_b": [
+   300,
+   1500
+  ],
+  "node_farmland_c": [
+   300,
+   1500
   ]
  }
 }
