@@ -43,3 +43,65 @@ ic_ui_critical,2D 介面,重傷,ic_ui_critical,2D,P1,v11-p1,128×128 + 256×256,
 ic_ui_hospital,2D 介面,治療,ic_ui_hospital,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_hospital.webp,Includes _256
 ic_ui_house_pop,2D 介面,民房人口,ic_ui_house_pop,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_house_pop.webp,Includes _256
 ui_quest_bar,2D 介面,主線任務條,ui_quest_bar,2D,P1,v11-p1,512×128 9-slice,新畫,ui/hud/ui_quest_bar.webp,
+hero_paladin,3D 英雄,聖騎士,hero_paladin,3D,P2,v11-p2,3500–7000 tris,新畫,models/heroes/hero_paladin.glb,LOD1 + 4 sockets
+ptr_hero_paladin,2D 頭像,頭像・聖騎士,ptr_hero_paladin,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_paladin.webp,Includes _256
+ic_sk_h_paladin_a,2D 技能,聖光打擊,ic_sk_h_paladin_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_paladin_a.webp,Includes _256
+ic_sk_h_paladin_p,2D 技能,聖盾守護,ic_sk_h_paladin_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_paladin_p.webp,Includes _256
+fx_h_paladin,2D 特效,聖光打擊光效,fx_h_paladin,2D,P2,v11-p2,256×256,新畫,fx/fx_h_paladin.webp,
+hero_rogue,3D 英雄,影刃刺客,hero_rogue,3D,P2,v11-p2,3500–7000 tris,新畫,models/heroes/hero_rogue.glb,LOD1 + 4 sockets
+ptr_hero_rogue,2D 頭像,頭像・影刃刺客,ptr_hero_rogue,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_rogue.webp,Includes _256
+ic_sk_h_rogue_a,2D 技能,影襲,ic_sk_h_rogue_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_rogue_a.webp,Includes _256
+ic_sk_h_rogue_p,2D 技能,致命弱點,ic_sk_h_rogue_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_rogue_p.webp,Includes _256
+fx_h_rogue,2D 特效,影襲光效,fx_h_rogue,2D,P2,v11-p2,256×256,新畫,fx/fx_h_rogue.webp,
+hero_priest,3D 英雄,牧師,hero_priest,3D,P2,v11-p2,3500–7000 tris,新畫,models/heroes/hero_priest.glb,LOD1 + 4 sockets
+ptr_hero_priest,2D 頭像,頭像・牧師,ptr_hero_priest,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_priest.webp,Includes _256
+ic_sk_h_priest_a,2D 技能,治癒之光,ic_sk_h_priest_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_priest_a.webp,Includes _256
+ic_sk_h_priest_p,2D 技能,祝福光環,ic_sk_h_priest_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_priest_p.webp,Includes _256
+fx_h_priest,2D 特效,治癒之光光效,fx_h_priest,2D,P2,v11-p2,256×256,新畫,fx/fx_h_priest.webp,
+hero_berserker,3D 英雄,狂戰士,hero_berserker,3D,P2,v11-p2,3500–7000 tris,新畫,models/heroes/hero_berserker.glb,LOD1 + 4 sockets
+ptr_hero_berserker,2D 頭像,頭像・狂戰士,ptr_hero_berserker,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_berserker.webp,Includes _256
+ic_sk_h_berserker_a,2D 技能,旋風巨斧,ic_sk_h_berserker_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_berserker_a.webp,Includes _256
+ic_sk_h_berserker_p,2D 技能,嗜血,ic_sk_h_berserker_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_berserker_p.webp,Includes _256
+fx_h_berserker,2D 特效,旋風巨斧光效,fx_h_berserker,2D,P2,v11-p2,256×256,新畫,fx/fx_h_berserker.webp,
+hero_lancer,3D 英雄,槍騎士,hero_lancer,3D,P2,v11-p2,4500–8000 tris,新畫,models/heroes/hero_lancer.glb,LOD1 + 4 sockets
+ptr_hero_lancer,2D 頭像,頭像・槍騎士,ptr_hero_lancer,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_lancer.webp,Includes _256
+ic_sk_h_lancer_a,2D 技能,騎槍衝鋒,ic_sk_h_lancer_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_lancer_a.webp,Includes _256
+ic_sk_h_lancer_p,2D 技能,鐵騎之軀,ic_sk_h_lancer_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_lancer_p.webp,Includes _256
+fx_h_lancer,2D 特效,騎槍衝鋒光效,fx_h_lancer,2D,P2,v11-p2,256×256,新畫,fx/fx_h_lancer.webp,
+hero_ranger,3D 英雄,遊俠,hero_ranger,3D,P2,v11-p2,3500–7000 tris,新畫,models/heroes/hero_ranger.glb,LOD1 + 4 sockets
+ptr_hero_ranger,2D 頭像,頭像・遊俠,ptr_hero_ranger,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_ranger.webp,Includes _256
+ic_sk_h_ranger_a,2D 技能,連射,ic_sk_h_ranger_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_ranger_a.webp,Includes _256
+ic_sk_h_ranger_p,2D 技能,野性直覺,ic_sk_h_ranger_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_ranger_p.webp,Includes _256
+fx_h_ranger,2D 特效,連射光效,fx_h_ranger,2D,P2,v11-p2,256×256,新畫,fx/fx_h_ranger.webp,
+hero_summoner,3D 英雄,召喚師,hero_summoner,3D,P2,v11-p2,3500–7000 tris,新畫,models/heroes/hero_summoner.glb,LOD1 + 4 sockets
+ptr_hero_summoner,2D 頭像,頭像・召喚師,ptr_hero_summoner,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_hero_summoner.webp,Includes _256
+ic_sk_h_summoner_a,2D 技能,召喚靈獸,ic_sk_h_summoner_a,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_summoner_a.webp,Includes _256
+ic_sk_h_summoner_p,2D 技能,靈魂連結,ic_sk_h_summoner_p,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/skills/ic_sk_h_summoner_p.webp,Includes _256
+fx_h_summoner,2D 特效,召喚靈獸光效,fx_h_summoner,2D,P2,v11-p2,256×256,新畫,fx/fx_h_summoner.webp,
+ic_shard_hero,2D 道具,英雄碎片,ic_shard_hero,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_shard_hero.webp,Includes _256
+ic_shard_frame,2D 道具,碎片外框,ic_shard_frame,2D,P2,v11-p2,128×128,新畫,icons/items/ic_shard_frame.webp,
+ic_eq11_helm,2D 道具,頭盔,ic_eq11_helm,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_eq11_helm.webp,Includes _256
+ic_eq11_armor,2D 道具,盔甲,ic_eq11_armor,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_eq11_armor.webp,Includes _256
+ic_eq11_boots,2D 道具,鞋子,ic_eq11_boots,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_eq11_boots.webp,Includes _256
+ic_eq11_weapon,2D 道具,武器,ic_eq11_weapon,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_eq11_weapon.webp,Includes _256
+ic_it_enhstone,2D 道具,強化石,ic_it_enhstone,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_it_enhstone.webp,Includes _256
+ic_it_material,2D 道具,素材,ic_it_material,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/items/ic_it_material.webp,Includes _256
+ui_enh_badge,2D 介面,強化徽章,ui_enh_badge,2D,P2,v11-p2,64×64,新畫,ui/inv/ui_enh_badge.webp,
+bld_mtown_hall,3D 建築,怪物大廳,bld_mtown_hall,3D,P2,v11-p2,1200–5000 tris,新畫,models/buildings/bld_mtown_hall.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_mtown_hall,2D 頭像,頭像・怪物大廳,ptr_bld_mtown_hall,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_bld_mtown_hall.webp,
+bld_mtown_barracks,3D 建築,怪物兵營,bld_mtown_barracks,3D,P2,v11-p2,700–3000 tris,新畫,models/buildings/bld_mtown_barracks.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_mtown_barracks,2D 頭像,頭像・怪物兵營,ptr_bld_mtown_barracks,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_bld_mtown_barracks.webp,
+bld_mtown_tower,3D 建築,怪物哨塔,bld_mtown_tower,3D,P2,v11-p2,300–1200 tris,新畫,models/buildings/bld_mtown_tower.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_mtown_tower,2D 頭像,頭像・怪物哨塔,ptr_bld_mtown_tower,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_bld_mtown_tower.webp,
+bld_mtown_forge,3D 建築,怪物熔爐,bld_mtown_forge,3D,P2,v11-p2,700–2500 tris,新畫,models/buildings/bld_mtown_forge.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_mtown_forge,2D 頭像,頭像・怪物熔爐,ptr_bld_mtown_forge,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_bld_mtown_forge.webp,
+bld_mtown_wall,3D 建築,怪物柵牆,bld_mtown_wall,3D,P2,v11-p2,60–300 tris,新畫,models/buildings/bld_mtown_wall.glb,Base / T2_Add / T3_Add / Ruin
+mhero_orc_warlord,3D 怪物英雄,獸人督軍,mhero_orc_warlord,3D,P2,v11-p2,4500–9000 tris,新畫,models/bosses/mhero_orc_warlord.glb,LOD1 + 4 sockets
+ptr_mhero_orc_warlord,2D 頭像,頭像・獸人督軍,ptr_mhero_orc_warlord,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_mhero_orc_warlord.webp,Includes _256
+mhero_lich,3D 怪物英雄,巫妖,mhero_lich,3D,P2,v11-p2,4500–9000 tris,新畫,models/bosses/mhero_lich.glb,LOD1 + 4 sockets
+ptr_mhero_lich,2D 頭像,頭像・巫妖,ptr_mhero_lich,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_mhero_lich.webp,Includes _256
+mhero_spider_queen,3D 怪物英雄,蜘蛛女王,mhero_spider_queen,3D,P2,v11-p2,4500–9000 tris,新畫,models/bosses/mhero_spider_queen.glb,LOD1 + 4 sockets
+ptr_mhero_spider_queen,2D 頭像,頭像・蜘蛛女王,ptr_mhero_spider_queen,2D,P2,v11-p2,256×256,新畫,icons/portraits/ptr_mhero_spider_queen.webp,Includes _256
+ic_ui_raid_warn,2D 介面,怪物來襲,ic_ui_raid_warn,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/ui/ic_ui_raid_warn.webp,Includes _256
+ic_map_mtown,2D 地圖,怪物城鎮,ic_map_mtown,2D,P2,v11-p2,48×48,新畫,ui/map/ic_map_mtown.webp,
+ic_map_raid,2D 地圖,來襲路線,ic_map_raid,2D,P2,v11-p2,48×48,新畫,ui/map/ic_map_raid.webp,
