@@ -1,0 +1,185 @@
+You are Codex. Repo: eternalfire009-bit/silvermoon-legend. Job: produce the NEW art for the v11 redesign of the 3D game "銀月大陸" (proto-h). Existing art stays as-is; make only the assets listed below, in the same style and format as the art already on main.
+
+READ FIRST (all on main under docs/proto-h-art/):
+1. ART_SPEC_H.md (v2, 2026-12-10): section 2 style, 3.2-3.3 shared palette + materials, 3.4 tri RANGES (min and max), 3.5 + 3.5.1 rig + animation amplitude minimums, 3.6 buildings (T1/T2/T3 + Ruin on every building), 3.7 naming, 5.1-5.2 2D sizes, 5.5 icon rules (shared opaque plate), 5.6 UI/backdrop rules.
+2. concept/option_C2b.png + concept/STYLE_NOTES.md (FINAL character style).
+3. tools/validate_glb_h.py (checks tri min/max, LOD1, animation amplitude, Death collapse, Run != Walk, bbox rules), tools/contact_sheet_h.py, tools/h_common.py. Run the validator on EVERY GLB; a PR with any FAIL is rejected.
+4. Existing art on main: public/proto-h/art/** (about 440 files: 127 GLB, icons, portraits, UI). Open the existing files and match them. Do not redo, rename or replace any existing asset.
+
+GAME CHANGES IN v11 (so you understand what each asset is for):
+- Units: 兵營 trains 民兵 (tier 1) from 1 villager. A 民兵 that reaches Lv3 is promoted at the new 公會 into one of 4 lines, each with 3 tiers. Tier-3 units get 1 class skill with a long cooldown.
+- A unit knocked down may be wounded or die. It can be knocked down at most 2 times; the 3rd knockdown is always death. Wounded units recover in the new 醫院. If the 醫院 is destroyed, wounded units stay 重傷 until it is rebuilt, and die if not healed within 1 real day.
+- Territories have 5 levels (5 = lowest, outer; 1 = highest, centre). Every tile has a base yield. About 30% are special resource tiles (林地, 石場, 鐵礦, 金礦, 農地). 農田, 伐木場, 採石場, 鐵礦場 and 金礦場 can ONLY be built on the matching special tile. One tile allows 1-3 special buildings depending on 主城 level; they can go anywhere inside that tile. When a tile is lost, its buildings are destroyed.
+- Heroes: 10 heroes, 1 controlled at a time. Each has 1 active + 1 passive skill, present from the start. Heroes level up, wear 4 equipment slots (頭盔, 盔甲, 鞋子, 武器) with ONE quality (no rarity colours), enhanced with 強化石 up to +10. Equipment is crafted at 鐵匠鋪 from materials dropped by monsters.
+- Monsters have their own towns. Raids come every 3 and 5 game days; every 10 game days a monster hero leads troops out of a monster town. Monster towns can be captured and drop materials, 強化石 and 英雄碎片.
+- Onboarding: systems unlock step by step, and a main-quest bar always shows the "下一步".
+
+STYLE (unchanged): stylized low-poly, C2b semi-chibi, head-to-body about 1:3.5 (range 1:3-1:3.5). ROUNDED forms (sphere/capsule heads, tapered limbs, smooth normals on organic parts, flat shading only on armour plates/weapons), lively confident faces, per-character faces (not one shared face). Readability over fidelity: at the game camera (51 deg pitch, 52 px/m) each unit/building/tile type must be identifiable by silhouette alone; important details >= 0.12 m. Same shared 256x256 palette_h.png, same icon plate, same outline and lighting as the existing icons. No text or numbers in any image.
+
+TIER READABILITY FOR UNIT LINES: within a line the 3 tiers must share the line's signature colour and weapon family (so you can tell the line), while each tier is visibly stronger: more/heavier armour, bigger weapon, a helmet or plume upgrade, a banner or trim. Tier 3 is the most ornate. Across lines, the signature colours are: 民兵 tan/khaki (existing), 弓兵 green, 盾兵 brown-ochre (rattan) -> steel -> white/gold, 騎兵 royal blue, 盜賊 dark purple/black with a hood.
+
+CAVALRY RIG: rider + horse in ONE GLB, origin at the ground between the horse's hooves. Humanoid 18-bone rig on the rider plus horse bones (Horse_Root, Horse_Spine, Neck, Head, Tail, 4 legs x 2-3), total <= 28 bones + 4 Sockets. Same clip names (Idle Walk Run Attack Cast Hit Death); horse legs move in all locomotion clips, Death = horse and rider collapse. Budget 3000-6000 tris incl. LOD1.
+
+TECH RULES (same as before): glTF 2.0 .glb, 1 unit = 1 m, +Y up, front +Z, origin bottom centre, transforms applied. Materials only Atlas/Tint/Glow/Leaf (max 3). Humanoids use the shared 18-bone rig + 4 Socket nodes; fixed clip names, 30 fps, in-place. Characters and mobs need a LOD1 node (<= 30% tris). Buildings: Base/T2_Add/T3_Add/Ruin (+ optional Damaged) nodes, roof only palette row 10, door +Z, footprint unchanged between tiers; every Ruin must keep recognisable pieces of ITS building (pass-3 rule), not the shared dark slab. Triangle ranges below are MIN and MAX. Effects (fx_*) are transparent WebP, white/light so the game can tint them.
+2D: transparent WebP; icons 128x128 + 256x256 _256 variant, on the shared opaque plate (alpha 255 body; only rounded corners/AA edge transparent), readable at 32 px; tile/minimap badges 64x64 or 48x48 transparent, readable at 24 px; portraits 256x256 rendered from the GLBs, subject 80-90% of the frame; backdrops 960x540 with a low-contrast right/centre 60% but real depth and warm light.
+
+======================================================================
+REUSED - DO NOT MAKE (already on main):
+- 民兵 tier 1: unit_militia.glb, ptr_unit_militia(.webp, _256)
+- 弓箭手 (弓兵 tier 2): unit_bow.glb, ptr_unit_bow, ptr_unit_bow_p
+- 重盾兵 (盾兵 tier 3): unit_shield.glb, ptr_unit_shield, ptr_unit_shield_p
+- Villagers: unit_villager, unit_villager_f + portraits
+- Heroes 1-3: hero_knight, hero_mage, hero_archer + ptr_hero_knight/mage/archer (+_256); their 6 skills reuse existing icons:
+  騎士 active ic_sk_k_charge 衝鋒斬 / passive ic_sk_k_iron 鋼鐵意志; 法師 active ic_sk_m_fire 火球術 / passive ic_sk_m_amp 魔力增幅; 弓箭手 active ic_sk_a_multi 多重箭 / passive ic_sk_a_eye 鷹眼.
+- Buildings: bld_farm 農田, bld_lumber 伐木場, bld_quarry 採石場, bld_ironmine 鐵礦場, bld_house 民房, bld_barracks, bld_forge 鐵匠鋪, bld_shop, bld_smith + their ptr_bld_* portraits. (金礦場 has no building model yet -> new, see P1.)
+- Territory props: node_forest_a/b/c 林地, node_quarry_a/b 石場, node_iron 鐵礦, node_goldmine_a/b 金礦, node_farmland_a/b/c 農地, flag_territory, lair_stones.
+- Minimap badges: ic_tile_iron, ic_tile_stone; map frame ui_map_frame_mini, ui_map_tile_r1..r7, ic_map_base, ic_map_player.
+- Equipment UI: empty-slot silhouettes ic_slot_helm, ic_slot_armor, ic_slot_boots, ic_slot_weapon; hero gear GLBs wpn_*, helm_* stay available as optional looks.
+- Resources/UI: ic_res_food, ic_res_pop, ic_house, ic_villager, ic_farm.
+- Small raid monsters: mob_slime, mob_wolf, mob_scorpion, mob_skeleton, mob_mercenary, mob_bonearcher, mob_sporeling, mob_spitter and the other mob_* / boss_* (existing).
+Existing units NOT used by the v11 lines (unit_spear, unit_knight, unit_mage, unit_healer, unit_engineer): leave them untouched; do not delete.
+
+======================================================================
+P1 - NEEDED FOR THE FIRST PLAYABLE v11 SLICE (民兵 promotion into the first two units of each line, 公會, 醫院, territory levels, resource tiles, 農田 territory, 金礦場)
+
+A. UNITS (GLB in public/proto-h/art/models/units/, portrait in icons/portraits/)
+ id | name | type | budget / spec | path | notes
+ unit_xbow        | 弓弩手 (弓兵線第 2 個) | 3D | 2000-4000 tris, shared rig, LOD1, all humanoid clips + Cast | models/units/unit_xbow.glb | 木製弩＋弩匣，綠披肩/綠帽，比弓箭手裝甲多
+ unit_rattan      | 藤甲兵 (盾兵線第 1 個) | 3D | 2000-4000 tris, shared rig, LOD1 | models/units/unit_rattan.glb | 藤編圓盾＋短刀，藤甲背心，斗笠或藤盔；比民兵整齊、比重盾兵輕
+ unit_lcav        | 輕騎兵 (騎兵線第 1 個晉升，騎兵線只有 2 階) | 3D | 3000-6000 tris, cavalry rig, LOD1 | models/units/unit_lcav.glb | 無甲或皮甲馬，騎手短矛＋小圓盾，藍色披肩
+ unit_scout      | 斥候 (盜賊線第 1 個晉升) | 3D | 2000-4000 tris, shared rig, LOD1 | models/units/unit_scout.glb | 輕皮甲、短兜帽、單匕＋短弓，暗紫
+ unit_rogue       | 盜賊 (盜賊線第 2 個) | 3D | 2000-4000 tris, shared rig, LOD1 | models/units/unit_rogue.glb | 兜帽＋皮甲，雙手短匕，暗紫，比斥候裝甲多
+ ptr_unit_xbow (+_256)     | 頭像・弓弩手 | 2D | 256x256, from GLB | icons/portraits/ptr_unit_xbow.webp
+ ptr_unit_rattan (+_256)   | 頭像・藤甲兵 | 2D | 256x256, from GLB | icons/portraits/ptr_unit_rattan.webp
+ ptr_unit_lcav (+_256)     | 頭像・輕騎兵 | 2D | 256x256, from GLB (rider + horse head) | icons/portraits/ptr_unit_lcav.webp
+ ptr_unit_scout (+_256)    | 頭像・斥候 | 2D | 256x256, from GLB | icons/portraits/ptr_unit_scout.webp
+ ptr_unit_rogue (+_256)    | 頭像・盜賊 | 2D | 256x256, from GLB | icons/portraits/ptr_unit_rogue.webp
+ (Line layout, proposed names for the 騎兵/盜賊 lines marked *: 弓兵線 弓箭手[unit_bow, reused] -> 弓弩手[unit_xbow] -> 連弩兵[P3]; 盾兵線 藤甲兵[unit_rattan] -> 重盾兵[unit_shield, reused] -> 聖騎士[P3]; 騎兵線 (2 tiers only) 輕騎兵[unit_lcav] -> 重騎兵[P3]; 盜賊線 斥候*[unit_scout] -> 盜賊*[unit_rogue] -> 刺客*[P3]. The final unit of each line and its skill are P3.)
+
+B. BUILDINGS (GLB in models/buildings/, Base/T2_Add/T3_Add/Ruin, optional Damaged; portrait in icons/portraits/)
+ bld_guild     | 公會 (unit promotion) | 3D | 700-3000 tris + Ruin | models/buildings/bld_guild.glb | 大廳＋大門前武器架（劍、弓、盾、長矛），旗幟，門口石階；一眼看得出「練兵晉升的地方」；主城內
+ bld_hospital  | 醫院 (heals wounded) | 3D | 700-3000 tris + Ruin | models/buildings/bld_hospital.glb | 白牆＋紅/綠屋頂，門口掛布旗或大帳篷，門前擔架/藥草籃；不要畫紅十字文字
+ bld_goldmine  | 金礦場 (built on 金礦 tile) | 3D | 700-2500 tris + Ruin | models/buildings/bld_goldmine.glb | 木支架礦坑入口＋礦車裝金色礦石（Glow 可少量），與 bld_ironmine 明顯不同
+ ptr_bld_guild    | 頭像・公會 | 2D | 256x256 | icons/portraits/ptr_bld_guild.webp
+ ptr_bld_hospital | 頭像・醫院 | 2D | 256x256 | icons/portraits/ptr_bld_hospital.webp
+ ptr_bld_goldmine | 頭像・金礦場 | 2D | 256x256 | icons/portraits/ptr_bld_goldmine.webp
+ ui_bg_guild      | 公會面板背景 | 2D | 960x540 | ui/bg/ui_bg_guild.webp | 公會大廳，武器架、旗幟、登記桌；右側 60% 低對比
+ ui_bg_hospital   | 醫院面板背景 | 2D | 960x540 | ui/bg/ui_bg_hospital.webp | 病床、藥草架、暖光；右側 60% 低對比
+
+C. TERRITORY (5 levels + 5 special resource tile types)
+ terr_lv5 | 領地等級標記・5級 (lowest) | 3D | 60-250 tris | models/props/terr_lv5.glb | 小木樁/小石碑，最樸素
+ terr_lv4 | 領地等級標記・4級 | 3D | 60-250 tris | models/props/terr_lv4.glb | 石碑，略高
+ terr_lv3 | 領地等級標記・3級 | 3D | 80-300 tris | models/props/terr_lv3.glb | 石碑＋銅飾
+ terr_lv2 | 領地等級標記・2級 | 3D | 80-300 tris | models/props/terr_lv2.glb | 石碑＋銀飾＋小旗
+ terr_lv1 | 領地等級標記・1級 (highest) | 3D | 100-350 tris | models/props/terr_lv1.glb | 石碑＋金飾＋大旗，最華麗
+   (Markers sit at a tile corner, height 1.2-2.5 m growing with value. Level is shown by shape/ornament, NOT by digits - no numbers in art.)
+ tile_res_forest  | 林地 地表格 | 2D | 512x512 seamless decal/overlay, alpha edges soft | terrain/tile_res_forest.webp | 落葉、樹根、綠蔭地面，疊在原地形上
+ tile_res_stone   | 石場 地表格 | 2D | 512x512 | terrain/tile_res_stone.webp | 裸露岩盤、碎石
+ tile_res_iron    | 鐵礦 地表格 | 2D | 512x512 | terrain/tile_res_iron.webp | 深灰岩＋橘褐鐵礦紋
+ tile_res_gold    | 金礦 地表格 | 2D | 512x512 | terrain/tile_res_gold.webp | 岩地＋金色礦脈紋
+ tile_res_farm    | 農地 地表格 | 2D | 512x512 | terrain/tile_res_farm.webp | 肥沃深褐土、淺溝
+ ic_tile_lv5 .. ic_tile_lv1 | 小地圖・領地等級 5~1 | 2D x5 | 48x48 transparent | ui/map/ic_tile_lv5.webp ... ic_tile_lv1.webp | 小徽章，形狀隨等級變化（與 terr_lv* 一致），不畫數字
+ ic_tile_wood  | 小地圖・林地 | 2D | 64x64 transparent | icons/tiles/ic_tile_wood.webp
+ ic_tile_gold  | 小地圖・金礦 | 2D | 64x64 transparent | icons/tiles/ic_tile_gold.webp
+ ic_tile_farm  | 小地圖・農地 | 2D | 64x64 transparent | icons/tiles/ic_tile_farm.webp
+ (ic_tile_stone, ic_tile_iron exist.)
+
+D. UI (P1)
+ ic_ui_promote    | 晉升箭頭 | 2D | 128x128 + _256, opaque plate | icons/ui/ic_ui_promote.webp | 向上雙箭頭＋小星光，金色
+ ic_ui_quest_next | 主線任務「下一步」橫幅圖示 | 2D | 128x128 + _256, opaque plate | icons/ui/ic_ui_quest_next.webp | 捲軸＋指向右的箭頭
+ ui_quest_bar     | 主線任務條底框 | 2D | 512x128, 9-slice, transparent | ui/hud/ui_quest_bar.webp | 羊皮紙/木框，中央留空給文字
+ ic_ui_wound      | 傷痕 (injury count dot, filled) | 2D | 64x64 transparent | icons/ui/ic_ui_wound.webp | 紅色傷痕/繃帶點；遊戲排成 ●●○，所以另需空心版
+ ic_ui_wound_empty| 傷痕 (empty dot) | 2D | 64x64 transparent | icons/ui/ic_ui_wound_empty.webp | 同形狀的灰色空心
+ ic_ui_critical   | 重傷 狀態 | 2D | 128x128 + _256, opaque plate | icons/ui/ic_ui_critical.webp | 倒地士兵＋繃帶，暗紅
+ ic_ui_hospital   | 醫院/治療 圖示 | 2D | 128x128 + _256, opaque plate | icons/ui/ic_ui_hospital.webp | 藥瓶＋繃帶或帳篷，綠白
+ ic_ui_house_pop  | 民房 +2 村民 提示 | 2D | 128x128 + _256, opaque plate | icons/ui/ic_ui_house_pop.webp | 小屋＋兩個村民剪影
+
+======================================================================
+P2 - HEROES, EQUIPMENT, MONSTER TOWN
+
+E. HEROES (7 new; models/heroes/, shared 18-bone rig, 3500-7000 tris, LOD1, clips Idle Walk Run Attack Cast Hit Death Jump)
+ hero_paladin   | 聖騎士 | 3D | hero spec | models/heroes/hero_paladin.glb | 白金板甲、 kite 盾、戰錘，金色光環飾；與騎士(紅羽大盔)剪影不同：無羽、白披肩
+ hero_rogue     | 影刃刺客 | 3D | hero spec | models/heroes/hero_rogue.glb | 兜帽、雙匕、短披風，暗紫
+ hero_priest    | 牧師 | 3D | hero spec | models/heroes/hero_priest.glb | 白綠長袍、權杖/聖典，治療型
+ hero_berserker | 狂戰士 | 3D | hero spec | models/heroes/hero_berserker.glb | 赤膊/皮甲、獸皮肩、雙手巨斧，紅色
+ hero_lancer    | 槍騎士 (騎馬) | 3D | 4500-8000 tris, cavalry rig | models/heroes/hero_lancer.glb | 騎白馬、長槍、藍銀甲
+ hero_ranger    | 遊俠 | 3D | hero spec | models/heroes/hero_ranger.glb | 綠斗篷連帽、長弓、箭袋；與弓箭手區分：連帽＋獸皮
+ hero_summoner  | 召喚師 | 3D | hero spec | models/heroes/hero_summoner.glb | 青色長袍、浮游水晶/法球，召喚陣
+ ptr_hero_paladin / ptr_hero_rogue / ptr_hero_priest / ptr_hero_berserker / ptr_hero_lancer / ptr_hero_ranger / ptr_hero_summoner (+_256 each) | 英雄頭像 x7 | 2D | 256x256 from GLB | icons/portraits/ptr_hero_<id>.webp
+ ic_shard_hero  | 英雄碎片 (generic) | 2D | 128x128 + _256, opaque plate | icons/items/ic_shard_hero.webp | 發光水晶碎片，遊戲疊上英雄頭像
+ ic_shard_frame | 英雄碎片外框 (overlay) | 2D | 128x128 transparent, hollow centre | icons/items/ic_shard_frame.webp | 疊在 ptr_hero_* 上表示「這是碎片」：裂紋邊＋碎片角
+ Hero skills (1 active + 1 passive each), icons/skills/, 128x128 + _256, skill-plate:
+  ic_sk_h_paladin_a 聖光打擊 (active) / ic_sk_h_paladin_p 聖盾守護 (passive)
+  ic_sk_h_rogue_a 影襲 / ic_sk_h_rogue_p 致命弱點
+  ic_sk_h_priest_a 治癒之光 / ic_sk_h_priest_p 祝福光環
+  ic_sk_h_berserker_a 旋風巨斧 / ic_sk_h_berserker_p 嗜血
+  ic_sk_h_lancer_a 騎槍衝鋒 / ic_sk_h_lancer_p 鐵騎之軀
+  ic_sk_h_ranger_a 連射 / ic_sk_h_ranger_p 野性直覺
+  ic_sk_h_summoner_a 召喚靈獸 / ic_sk_h_summoner_p 靈魂連結
+  (14 icons. Existing 3 heroes reuse the 6 existing skill icons listed under REUSED.)
+ fx_h_paladin / fx_h_rogue / fx_h_priest / fx_h_berserker / fx_h_lancer / fx_h_ranger / fx_h_summoner | 英雄主動技特效 x7 | 2D | 256x256 transparent, tintable | fx/fx_h_<id>.webp | simple sprite effect per active skill
+
+F. EQUIPMENT (single quality, no rarity colours; icons/items/)
+ ic_eq11_helm   | 頭盔 | 2D | 128x128 + _256, opaque plate | icons/items/ic_eq11_helm.webp
+ ic_eq11_armor  | 盔甲 | 2D | 128x128 + _256 | icons/items/ic_eq11_armor.webp
+ ic_eq11_boots  | 鞋子 | 2D | 128x128 + _256 | icons/items/ic_eq11_boots.webp
+ ic_eq11_weapon | 武器 (sword) | 2D | 128x128 + _256 | icons/items/ic_eq11_weapon.webp
+ ic_it_enhstone | 強化石 | 2D | 128x128 + _256 | icons/items/ic_it_enhstone.webp | 藍白晶石帶金屬紋
+ ic_it_material | 素材 (generic crafting material) | 2D | 128x128 + _256 | icons/items/ic_it_material.webp | 獸皮/礦塊/骨頭捆成一包
+ ui_enh_badge   | 強化等級徽章底 | 2D | 64x64 transparent | ui/inv/ui_enh_badge.webp | 小圓徽章底板，遊戲疊 +N 數字（圖上不畫數字）
+ (Empty slots reuse ic_slot_helm/armor/boots/weapon.)
+
+G. MONSTER TOWN + MONSTER HEROES
+ bld_mtown_hall     | 怪物城鎮・大廳 | 3D | 1200-5000 tris + Ruin, FlagCloth (Tint) | models/buildings/bld_mtown_hall.glb | 黑色尖頂、骨/角裝飾、紅色旗，與玩家主城明顯不同陣營
+ bld_mtown_barracks | 怪物城鎮・兵營 | 3D | 700-3000 + Ruin | models/buildings/bld_mtown_barracks.glb | 獸皮帳篷＋骨柵欄
+ bld_mtown_tower    | 怪物城鎮・哨塔 | 3D | 300-1200 + Ruin | models/buildings/bld_mtown_tower.glb | 尖刺木塔＋紅旗
+ bld_mtown_forge    | 怪物城鎮・鍛造/生產 | 3D | 700-2500 + Ruin | models/buildings/bld_mtown_forge.glb | 露天熔爐、骷髏堆
+ bld_mtown_wall     | 怪物城鎮・柵牆 | 3D | 60-300 | models/buildings/bld_mtown_wall.glb | 尖木樁牆一段 4 m
+ ptr_bld_mtown_hall / ptr_bld_mtown_barracks / ptr_bld_mtown_tower / ptr_bld_mtown_forge | 頭像 x4 | 2D | 256x256 | icons/portraits/ptr_bld_mtown_*.webp
+ mhero_orc_warlord  | 怪物英雄・獸人督軍 | 3D | 4500-9000 tris, <=32 bones, LOD1, clips incl. Slam | models/bosses/mhero_orc_warlord.glb | 高大獸人、巨斧、骨甲，帶領每 10 天攻城
+ mhero_lich         | 怪物英雄・巫妖 | 3D | 4500-9000 | models/bosses/mhero_lich.glb | 骷髏法師、破袍、法杖、綠火
+ mhero_spider_queen | 怪物英雄・蜘蛛女王 | 3D | 4500-9000, non-humanoid rig | models/bosses/mhero_spider_queen.glb | 大型蜘蛛＋人形上身，紫黑
+ ptr_mhero_orc_warlord / ptr_mhero_lich / ptr_mhero_spider_queen (+_256) | 怪物英雄頭像 x3 | 2D | 256x256 | icons/portraits/ptr_mhero_*.webp
+ ic_ui_raid_warn    | 怪物來襲警示 | 2D | 128x128 + _256, opaque plate | icons/ui/ic_ui_raid_warn.webp | 紅色號角/骷髏警示
+ ic_map_mtown       | 小地圖・怪物城鎮 | 2D | 48x48 transparent | ui/map/ic_map_mtown.webp | 黑色尖塔＋紅旗
+ ic_map_raid        | 小地圖・來襲路線/警示 | 2D | 48x48 transparent | ui/map/ic_map_raid.webp | 紅色箭頭＋骷髏
+
+======================================================================
+P3 - REST (tier-3 units, tier-3 skills, extras)
+
+H. FINAL UNIT OF EACH LINE (+ its skill)
+ unit_repeater   | 連弩兵 (弓兵線最後一個) | 3D | 2000-4000 | models/units/unit_repeater.glb | 大型連弩＋弩匣，綠＋金屬，最華麗弓兵
+ unit_paladin    | 聖騎士 (盾兵線最後一個) | 3D | 2000-4000 | models/units/unit_paladin.glb | 白金板甲＋大盾＋長劍，白/金；是士兵不是英雄，比 hero_paladin 樸素
+ unit_hcav       | 重騎兵 (騎兵線最後一個) | 3D | 3000-6000, cavalry rig | models/units/unit_hcav.glb | 馬披鎧甲、騎手板甲＋長騎槍，藍色馬衣
+ unit_assassin   | 刺客 (盜賊線最後一個) | 3D | 2000-4000 | models/units/unit_assassin.glb | 面罩＋深色兜帽，雙彎刀或長匕，暗紫/黑，肩部尖角剪影
+ ptr_unit_repeater / ptr_unit_paladin / ptr_unit_hcav / ptr_unit_assassin (+_256) | 頭像 x4 | 2D | 256x256 | icons/portraits/ptr_unit_*.webp
+ Tier-3 unit skills (one per final unit of each line), icons/skills/ 128x128 + _256:
+  ic_sk_u_repeater 連弩齊射
+  ic_sk_u_paladin  聖光壁壘
+  ic_sk_u_hcav     騎兵衝鋒
+  ic_sk_u_assassin 背刺
+ fx_u_repeater / fx_u_paladin / fx_u_hcav / fx_u_assassin | 兵種技能特效 x4 | 2D | 256x256 transparent, tintable | fx/fx_u_*.webp
+ (Assumption: "第 3 階" = the final unit of each line, because each line lists 3 named units. If 民兵 counts as tier 1 and the 2nd promotion is tier 3, tell me and I will move the skills to 弓弩手/重盾兵/輕騎兵/盜賊.) NOTE: 騎兵線 has only 2 tiers (輕騎兵 -> 重騎兵); 重騎兵 keeps the cavalry skill.
+
+I. EXTRAS
+ fx_promote      | 晉升光效 | 2D | 256x256 transparent | fx/fx_promote.webp | 金色光柱＋上升粒子
+ fx_heal         | 醫院治療光效 | 2D | 256x256 transparent | fx/fx_heal.webp | 綠色十字光點上升（不畫文字）
+ ic_ui_territory_lost | 領地被奪・建築摧毀 提示 | 2D | 128x128 + _256 | icons/ui/ic_ui_territory_lost.webp | 斷裂旗幟＋碎石
+ drop_material   | 素材掉落物 | 3D | 30-250 tris | models/props/drop_material.glb | 小布袋/礦塊
+ drop_shard      | 英雄碎片掉落物 | 3D | 30-250 tris | models/props/drop_shard.glb | 發光水晶碎片 (Glow)
+ drop_enhstone   | 強化石掉落物 | 3D | 30-250 tris | models/props/drop_enhstone.glb | 藍白晶石
+
+======================================================================
+COUNTS (asset ids; each icon id also ships its _256 file where the size rule says so)
+ P1: 44 ids  (units 5 GLB + 5 portraits; buildings 3 GLB + 3 portraits + 2 backdrops; territory 5 markers + 5 ground overlays + 5 level badges + 3 tile badges; UI 8)
+ P2: 62 ids  (heroes 7 GLB + 7 portraits + 2 shard + 14 skill icons + 7 FX; equipment 7; monster town 5 GLB + 4 portraits + 3 monster heroes + 3 portraits + 3 icons)
+ P3: 22 ids  (units 4 GLB + 4 portraits; 4 skill icons + 4 FX; extras 6)
+ TOTAL: 128 new asset ids.
+
+ORDER OF WORK: one branch and ONE PR per priority: art-h/v11-p1, art-h/v11-p2, art-h/v11-p3. Open each PR, NEVER merge, do not wait for review between PRs. Inside a PR finish every row.
+
+DELIVERABLES PER PR: GLB/WebP files at the exact paths above under public/proto-h/art/**, generator scripts art-src/proto-h/<id>.py (re-runnable), _previews/<id>_turn.png and _previews/<id>_game.png (game camera, 52 px/m, 1.9 m human silhouette scale bar), contact sheet docs/proto-h-art/previews/v11-pN.png (units: lineup of each line's tiers incl. the reused ones, Idle/Walk/Attack/Death frames; buildings: T1/T2/T3/Ruin; icons: 32/64/128 px overview), MANIFEST.json update, and docs/proto-h-art/art-assets-v11.csv (same columns as art-assets-h.csv: id,category,name_zh,game_name,type,priority,batch,budget,reuse_sm,path,notes). PR description: IDs done, validator output for every GLB (0 FAIL), deviations, open questions.
+
+GIT RULES: branches art-h/v11-pN, open a PR for each, NEVER merge, never push main. Only add public/proto-h/art/** (new files only), art-src/proto-h/**, docs/proto-h-art/previews/**, docs/proto-h-art/art-assets-v11.csv. Do not modify or delete existing art files. NEVER touch src/**, src/game/SilverMoon.tsx, public/legion/**, public/proto-h/index.html, public/proto-h/game.js, public/proto-h/robot.glb, public/assets/**, docs/ART_SPEC.md, docs/CODEX_BRIEF.md, or the spec/tool files in docs/proto-h-art/. Do not touch other repos (bed-hero, miao-tea-ios-test). Do not wire art into the game.
+
+IF YOU CANNOT MEET A RULE (no Blender, a validator FAIL you cannot fix, an ambiguous row): still open the PR, list the exact asset and reason in the description, and continue. Never silently skip, never fake a metric.
