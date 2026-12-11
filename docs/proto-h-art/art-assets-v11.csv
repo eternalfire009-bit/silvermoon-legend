@@ -105,3 +105,25 @@ ptr_mhero_spider_queen,2D 頭像,頭像・蜘蛛女王,ptr_mhero_spider_queen,2D
 ic_ui_raid_warn,2D 介面,怪物來襲,ic_ui_raid_warn,2D,P2,v11-p2,128×128 + 256×256,新畫,icons/ui/ic_ui_raid_warn.webp,Includes _256
 ic_map_mtown,2D 地圖,怪物城鎮,ic_map_mtown,2D,P2,v11-p2,48×48,新畫,ui/map/ic_map_mtown.webp,
 ic_map_raid,2D 地圖,來襲路線,ic_map_raid,2D,P2,v11-p2,48×48,新畫,ui/map/ic_map_raid.webp,
+unit_repeater,3D 士兵,連弩兵,unit_repeater,3D,P3,v11-p3,2000–4000 tris,新畫,models/units/unit_repeater.glb,LOD1 + 4 sockets
+ptr_unit_repeater,2D 頭像,頭像・連弩兵,ptr_unit_repeater,2D,P3,v11-p3,256×256,新畫,icons/portraits/ptr_unit_repeater.webp,Includes _256
+ic_sk_u_repeater,2D 技能,連弩齊射,ic_sk_u_repeater,2D,P3,v11-p3,128×128 + 256×256,新畫,icons/skills/ic_sk_u_repeater.webp,Includes _256
+fx_u_repeater,2D 特效,連弩齊射光效,fx_u_repeater,2D,P3,v11-p3,256×256,新畫,fx/fx_u_repeater.webp,
+unit_paladin,3D 士兵,聖騎士,unit_paladin,3D,P3,v11-p3,2000–4000 tris,新畫,models/units/unit_paladin.glb,LOD1 + 4 sockets
+ptr_unit_paladin,2D 頭像,頭像・聖騎士,ptr_unit_paladin,2D,P3,v11-p3,256×256,新畫,icons/portraits/ptr_unit_paladin.webp,Includes _256
+ic_sk_u_paladin,2D 技能,聖光壁壘,ic_sk_u_paladin,2D,P3,v11-p3,128×128 + 256×256,新畫,icons/skills/ic_sk_u_paladin.webp,Includes _256
+fx_u_paladin,2D 特效,聖光壁壘光效,fx_u_paladin,2D,P3,v11-p3,256×256,新畫,fx/fx_u_paladin.webp,
+unit_hcav,3D 士兵,重騎兵,unit_hcav,3D,P3,v11-p3,3000–6000 tris,新畫,models/units/unit_hcav.glb,LOD1 + 4 sockets
+ptr_unit_hcav,2D 頭像,頭像・重騎兵,ptr_unit_hcav,2D,P3,v11-p3,256×256,新畫,icons/portraits/ptr_unit_hcav.webp,Includes _256
+ic_sk_u_hcav,2D 技能,騎兵衝鋒,ic_sk_u_hcav,2D,P3,v11-p3,128×128 + 256×256,新畫,icons/skills/ic_sk_u_hcav.webp,Includes _256
+fx_u_hcav,2D 特效,騎兵衝鋒光效,fx_u_hcav,2D,P3,v11-p3,256×256,新畫,fx/fx_u_hcav.webp,
+unit_assassin,3D 士兵,刺客,unit_assassin,3D,P3,v11-p3,2000–4000 tris,新畫,models/units/unit_assassin.glb,LOD1 + 4 sockets
+ptr_unit_assassin,2D 頭像,頭像・刺客,ptr_unit_assassin,2D,P3,v11-p3,256×256,新畫,icons/portraits/ptr_unit_assassin.webp,Includes _256
+ic_sk_u_assassin,2D 技能,背刺,ic_sk_u_assassin,2D,P3,v11-p3,128×128 + 256×256,新畫,icons/skills/ic_sk_u_assassin.webp,Includes _256
+fx_u_assassin,2D 特效,背刺光效,fx_u_assassin,2D,P3,v11-p3,256×256,新畫,fx/fx_u_assassin.webp,
+fx_promote,2D 特效,晉升光柱,fx_promote,2D,P3,v11-p3,256×256,新畫,fx/fx_promote.webp,
+fx_heal,2D 特效,治療光點,fx_heal,2D,P3,v11-p3,256×256,新畫,fx/fx_heal.webp,
+ic_ui_territory_lost,2D 介面,領地被奪,ic_ui_territory_lost,2D,P3,v11-p3,128×128 + 256×256,新畫,icons/ui/ic_ui_territory_lost.webp,Includes _256
+drop_material,3D 道具,素材袋,drop_material,3D,P3,v11-p3,30–250 tris,新畫,models/props/drop_material.glb,
+drop_shard,3D 道具,碎片,drop_shard,3D,P3,v11-p3,30–250 tris,新畫,models/props/drop_shard.glb,
+drop_enhstone,3D 道具,強化石,drop_enhstone,3D,P3,v11-p3,30–250 tris,新畫,models/props/drop_enhstone.glb,

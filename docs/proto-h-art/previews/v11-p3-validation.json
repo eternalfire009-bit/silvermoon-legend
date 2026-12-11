@@ -1,0 +1,1391 @@
+{
+  "batch": "v11-p3",
+  "validator": "docs/proto-h-art/tools/validate_glb_h.py",
+  "models": [
+    {
+      "file": "public/proto-h/art/models/units/unit_repeater.glb",
+      "id": "unit_repeater",
+      "cat": "unit",
+      "tris": 3680,
+      "size_kb": 158.3,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast"
+      ],
+      "results": [
+        [
+          "PASS",
+          "三角面 3680（範圍 0–4000，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "LOD1 三角面 664 ≤ 35% 主體（1288）"
+        ],
+        [
+          "PASS",
+          "檔案大小 158.3 KB（上限 200 KB）"
+        ],
+        [
+          "PASS",
+          "材質 2 個（1–3）：['Atlas', 'Tint']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 1.24 × 高 1.99 × 深 0.89 m；底 y=0.000；中心 x=-0.16 z=0.18"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=-0.16, z=0.18）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 unit_repeater 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ],
+        [
+          "PASS",
+          "骨頭 18 根（上限 28）"
+        ],
+        [
+          "PASS",
+          "人形共用骨名齊全"
+        ],
+        [
+          "PASS",
+          "必要剪輯齊全"
+        ],
+        [
+          "PASS",
+          "剪輯名稱皆在規格內"
+        ],
+        [
+          "PASS",
+          "剪輯 Idle 長度 2.00s（建議 1.0–3.0s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Walk 長度 0.93s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Run 長度 0.63s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Attack 長度 0.67s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Hit 長度 0.33s（建議 0.15–0.45s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Death 長度 1.00s（建議 0.6–1.4s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Cast 長度 0.93s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／大腿擺動（峰對峰，約 ±30°）：61°（下限 56°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／手臂反向擺動：53°（下限 36°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／膝蓋彎曲：38°（下限 18°）"
+        ],
+        [
+          "PASS",
+          "Walk 左右腳前後位置反相（相關係數 -0.98，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "Walk 同側手與腳反相（手臂反向擺動；相關係數 -0.99，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／大腿擺動：86°（下限 70°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／手臂擺動：76°（下限 50°）"
+        ],
+        [
+          "PASS",
+          "Run 腿部幅度比 Walk 大 ≥15%（Run 必須是獨立剪輯，不是 Walk 加速）"
+        ],
+        [
+          "PASS",
+          "Run 長度 0.63s ≤ Walk 0.93s × 0.85"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Idle／呼吸／微晃：11°（下限 2°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／攻擊手臂揮動：82°（下限 75°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／軀幹／髖部參與（全身攻擊）：52°（下限 12°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／頭部跟隨：22°（下限 5°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Cast／施法手臂：115°（下限 60°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Hit／受擊後仰：25°（下限 10°）"
+        ],
+        [
+          "PASS",
+          "Death 結束時頭部高度 0.43 m ≤ 40% × 待機 1.30 m（必須倒地／癱倒，不是原地站著）"
+        ],
+        [
+          "PASS",
+          "Death 最後 20% 時間骨頭位移 0.000 m < 0.05（停在最後一格，不再動作）"
+        ],
+        [
+          "INFO",
+          "Idle 蒙皮包圍盒 高 1.97 m、水平最大 1.35 m、底 y=0.00"
+        ],
+        [
+          "PASS",
+          "Idle 腳底 y=0.000（應在 0 ± 0.05）"
+        ],
+        [
+          "PASS",
+          "Walk 高度變化 ≤±12%（最大 3%）"
+        ],
+        [
+          "PASS",
+          "Walk 水平範圍 1.48 m ≤ Idle 1.35×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Walk 全程不陷入地面（最低 y=-0.001，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Run 高度變化 ≤±12%（最大 5%）"
+        ],
+        [
+          "PASS",
+          "Run 水平範圍 1.49 m ≤ Idle 1.35×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Run 全程不陷入地面（最低 y=-0.005，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Attack：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Attack 全程不陷入地面（最低 y=-0.001，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Hit 高度變化 ≤±12%（最大 9%）"
+        ],
+        [
+          "PASS",
+          "Hit 水平範圍 1.34 m ≤ Idle 1.35×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Hit 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Death：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Death 全程不陷入地面（最低 y=-0.001，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Cast：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 0.00 m"
+        ],
+        [
+          "PASS",
+          "Cast 全程不陷入地面（最低 y=0.000，下限 -0.08）"
+        ]
+      ],
+      "sha256": "76dd73c13c755778cd85005b32f49752353de8b451165a86aa62bab11d8a28bd",
+      "bones": 18,
+      "lod": 664
+    },
+    {
+      "file": "public/proto-h/art/models/units/unit_paladin.glb",
+      "id": "unit_paladin",
+      "cat": "unit",
+      "tris": 3236,
+      "size_kb": 142.1,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast"
+      ],
+      "results": [
+        [
+          "PASS",
+          "三角面 3236（範圍 0–4000，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "LOD1 三角面 560 ≤ 35% 主體（1132）"
+        ],
+        [
+          "PASS",
+          "檔案大小 142.1 KB（上限 200 KB）"
+        ],
+        [
+          "PASS",
+          "材質 2 個（1–3）：['Atlas', 'Tint']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 1.15 × 高 1.85 × 深 0.69 m；底 y=0.000；中心 x=0.11 z=0.08"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=0.11, z=0.08）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 unit_paladin 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ],
+        [
+          "PASS",
+          "骨頭 18 根（上限 28）"
+        ],
+        [
+          "PASS",
+          "人形共用骨名齊全"
+        ],
+        [
+          "PASS",
+          "必要剪輯齊全"
+        ],
+        [
+          "PASS",
+          "剪輯名稱皆在規格內"
+        ],
+        [
+          "PASS",
+          "剪輯 Idle 長度 2.00s（建議 1.0–3.0s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Walk 長度 1.00s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Run 長度 0.57s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Attack 長度 0.67s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Hit 長度 0.33s（建議 0.15–0.45s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Death 長度 1.00s（建議 0.6–1.4s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Cast 長度 0.93s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／大腿擺動（峰對峰，約 ±30°）：64°（下限 56°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／手臂反向擺動：44°（下限 36°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／膝蓋彎曲：21°（下限 18°）"
+        ],
+        [
+          "PASS",
+          "Walk 左右腳前後位置反相（相關係數 -0.99，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "Walk 同側手與腳反相（手臂反向擺動；相關係數 -1.00，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／大腿擺動：85°（下限 70°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／手臂擺動：64°（下限 50°）"
+        ],
+        [
+          "PASS",
+          "Run 腿部幅度比 Walk 大 ≥15%（Run 必須是獨立剪輯，不是 Walk 加速）"
+        ],
+        [
+          "PASS",
+          "Run 長度 0.57s ≤ Walk 1.00s × 0.85"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Idle／呼吸／微晃：11°（下限 2°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／攻擊手臂揮動：109°（下限 75°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／軀幹／髖部參與（全身攻擊）：48°（下限 12°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／頭部跟隨：22°（下限 5°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Cast／施法手臂：115°（下限 60°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Hit／受擊後仰：25°（下限 10°）"
+        ],
+        [
+          "PASS",
+          "Death 結束時頭部高度 0.51 m ≤ 40% × 待機 1.30 m（必須倒地／癱倒，不是原地站著）"
+        ],
+        [
+          "PASS",
+          "Death 最後 20% 時間骨頭位移 0.000 m < 0.05（停在最後一格，不再動作）"
+        ],
+        [
+          "INFO",
+          "Idle 蒙皮包圍盒 高 1.85 m、水平最大 1.24 m、底 y=0.00"
+        ],
+        [
+          "PASS",
+          "Idle 腳底 y=0.000（應在 0 ± 0.05）"
+        ],
+        [
+          "PASS",
+          "Walk 高度變化 ≤±12%（最大 3%）"
+        ],
+        [
+          "PASS",
+          "Walk 水平範圍 1.37 m ≤ Idle 1.24×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Walk 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Run 高度變化 ≤±12%（最大 6%）"
+        ],
+        [
+          "PASS",
+          "Run 水平範圍 1.42 m ≤ Idle 1.24×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Run 全程不陷入地面（最低 y=-0.003，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Attack：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 0.00 m"
+        ],
+        [
+          "PASS",
+          "Attack 全程不陷入地面（最低 y=0.000，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Hit 高度變化 ≤±12%（最大 3%）"
+        ],
+        [
+          "PASS",
+          "Hit 水平範圍 1.34 m ≤ Idle 1.24×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Hit 全程不陷入地面（最低 y=0.000，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Death：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Death 全程不陷入地面（最低 y=-0.001，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Cast：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 0.00 m"
+        ],
+        [
+          "PASS",
+          "Cast 全程不陷入地面（最低 y=0.000，下限 -0.08）"
+        ]
+      ],
+      "sha256": "792732fb4dfb3e7c4906c806ffa0c6b0c0caaaa0438a11313493ba8e09884265",
+      "bones": 18,
+      "lod": 560
+    },
+    {
+      "file": "public/proto-h/art/models/units/unit_hcav.glb",
+      "id": "unit_hcav",
+      "cat": "unit",
+      "tris": 3736,
+      "size_kb": 194.8,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast"
+      ],
+      "results": [
+        [
+          "PASS",
+          "三角面 3736（範圍 0–4000，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "LOD1 三角面 884 ≤ 35% 主體（1307）"
+        ],
+        [
+          "PASS",
+          "檔案大小 194.8 KB（上限 200 KB）"
+        ],
+        [
+          "PASS",
+          "材質 2 個（1–3）：['Atlas', 'Tint']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 1.20 × 高 3.02 × 深 2.33 m；底 y=0.000；中心 x=-0.09 z=0.07"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=-0.09, z=0.07）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 unit_hcav 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ],
+        [
+          "PASS",
+          "骨頭 28 根（上限 28）"
+        ],
+        [
+          "PASS",
+          "人形共用骨名齊全"
+        ],
+        [
+          "PASS",
+          "必要剪輯齊全"
+        ],
+        [
+          "PASS",
+          "剪輯名稱皆在規格內"
+        ],
+        [
+          "PASS",
+          "剪輯 Idle 長度 2.00s（建議 1.0–3.0s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Walk 長度 0.90s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Run 長度 0.60s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Attack 長度 0.67s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Hit 長度 0.33s（建議 0.15–0.45s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Death 長度 1.00s（建議 0.6–1.4s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Cast 長度 0.93s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／大腿擺動（峰對峰，約 ±30°）：72°（下限 56°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／手臂反向擺動：45°（下限 36°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／膝蓋彎曲：32°（下限 18°）"
+        ],
+        [
+          "PASS",
+          "Walk 左右腳前後位置反相（相關係數 -0.99，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "Walk 同側手與腳反相（手臂反向擺動；相關係數 -1.00，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／大腿擺動：99°（下限 70°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／手臂擺動：66°（下限 50°）"
+        ],
+        [
+          "PASS",
+          "Run 腿部幅度比 Walk 大 ≥15%（Run 必須是獨立剪輯，不是 Walk 加速）"
+        ],
+        [
+          "PASS",
+          "Run 長度 0.60s ≤ Walk 0.90s × 0.85"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Idle／呼吸／微晃：12°（下限 2°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／攻擊手臂揮動：111°（下限 75°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／軀幹／髖部參與（全身攻擊）：50°（下限 12°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／頭部跟隨：22°（下限 5°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Cast／施法手臂：115°（下限 60°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Hit／受擊後仰：20°（下限 10°）"
+        ],
+        [
+          "PASS",
+          "Death 結束時頭部高度 0.57 m ≤ 40% × 待機 1.94 m（必須倒地／癱倒，不是原地站著）"
+        ],
+        [
+          "PASS",
+          "Death 最後 20% 時間骨頭位移 0.000 m < 0.05（停在最後一格，不再動作）"
+        ],
+        [
+          "INFO",
+          "Idle 蒙皮包圍盒 高 3.06 m、水平最大 2.33 m、底 y=0.00"
+        ],
+        [
+          "PASS",
+          "Idle 腳底 y=0.000（應在 0 ± 0.05）"
+        ],
+        [
+          "PASS",
+          "Walk 高度變化 ≤±12%（最大 2%）"
+        ],
+        [
+          "PASS",
+          "Walk 水平範圍 2.39 m ≤ Idle 2.33×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Walk 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Run 高度變化 ≤±12%（最大 4%）"
+        ],
+        [
+          "PASS",
+          "Run 水平範圍 2.41 m ≤ Idle 2.33×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Run 全程不陷入地面（最低 y=-0.005，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Attack：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Attack 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Hit 高度變化 ≤±12%（最大 1%）"
+        ],
+        [
+          "PASS",
+          "Hit 水平範圍 2.37 m ≤ Idle 2.33×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Hit 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Death：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Death 全程不陷入地面（最低 y=-0.002，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Cast：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Cast 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ]
+      ],
+      "sha256": "5324c444e5db93ce267bde8d4cac3c0124535ea707dc43bd0d5e538fe73ed092",
+      "bones": 28,
+      "lod": 884
+    },
+    {
+      "file": "public/proto-h/art/models/units/unit_assassin.glb",
+      "id": "unit_assassin",
+      "cat": "unit",
+      "tris": 3344,
+      "size_kb": 144.4,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hit",
+        "Death",
+        "Cast"
+      ],
+      "results": [
+        [
+          "PASS",
+          "三角面 3344（範圍 0–4000，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "LOD1 三角面 606 ≤ 35% 主體（1170）"
+        ],
+        [
+          "PASS",
+          "檔案大小 144.4 KB（上限 200 KB）"
+        ],
+        [
+          "PASS",
+          "材質 1 個（1–3）：['Atlas']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 1.02 × 高 1.84 × 深 0.55 m；底 y=0.000；中心 x=0.00 z=-0.01"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=0.00, z=-0.01）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 unit_assassin 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ],
+        [
+          "PASS",
+          "骨頭 18 根（上限 28）"
+        ],
+        [
+          "PASS",
+          "人形共用骨名齊全"
+        ],
+        [
+          "PASS",
+          "必要剪輯齊全"
+        ],
+        [
+          "PASS",
+          "剪輯名稱皆在規格內"
+        ],
+        [
+          "PASS",
+          "剪輯 Idle 長度 2.00s（建議 1.0–3.0s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Walk 長度 0.93s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Run 長度 0.60s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Attack 長度 0.67s（建議 0.4–0.8s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Hit 長度 0.33s（建議 0.15–0.45s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Death 長度 1.00s（建議 0.6–1.4s）"
+        ],
+        [
+          "PASS",
+          "剪輯 Cast 長度 0.93s（建議 0.6–1.2s）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／大腿擺動（峰對峰，約 ±30°）：73°（下限 56°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／手臂反向擺動：59°（下限 36°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Walk／膝蓋彎曲：44°（下限 18°）"
+        ],
+        [
+          "PASS",
+          "Walk 左右腳前後位置反相（相關係數 -0.98，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "Walk 同側手與腳反相（手臂反向擺動；相關係數 -0.99，應 < -0.3）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／大腿擺動：100°（下限 70°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Run／手臂擺動：81°（下限 50°）"
+        ],
+        [
+          "PASS",
+          "Run 腿部幅度比 Walk 大 ≥15%（Run 必須是獨立剪輯，不是 Walk 加速）"
+        ],
+        [
+          "PASS",
+          "Run 長度 0.60s ≤ Walk 0.93s × 0.85"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Idle／呼吸／微晃：10°（下限 2°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／攻擊手臂揮動：105°（下限 75°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／軀幹／髖部參與（全身攻擊）：47°（下限 12°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Attack／頭部跟隨：22°（下限 5°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Cast／施法手臂：115°（下限 60°）"
+        ],
+        [
+          "PASS",
+          "動畫幅度 Hit／受擊後仰：33°（下限 10°）"
+        ],
+        [
+          "PASS",
+          "Death 結束時頭部高度 0.37 m ≤ 40% × 待機 1.26 m（必須倒地／癱倒，不是原地站著）"
+        ],
+        [
+          "PASS",
+          "Death 最後 20% 時間骨頭位移 0.000 m < 0.05（停在最後一格，不再動作）"
+        ],
+        [
+          "INFO",
+          "Idle 蒙皮包圍盒 高 1.85 m、水平最大 1.02 m、底 y=0.00"
+        ],
+        [
+          "PASS",
+          "Idle 腳底 y=0.000（應在 0 ± 0.05）"
+        ],
+        [
+          "PASS",
+          "Walk 高度變化 ≤±12%（最大 5%）"
+        ],
+        [
+          "PASS",
+          "Walk 水平範圍 1.07 m ≤ Idle 1.02×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Walk 全程不陷入地面（最低 y=-0.002，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Run 高度變化 ≤±12%（最大 9%）"
+        ],
+        [
+          "PASS",
+          "Run 水平範圍 1.15 m ≤ Idle 1.02×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Run 全程不陷入地面（最低 y=-0.006，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Attack：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Attack 全程不陷入地面（最低 y=-0.001，下限 -0.08）"
+        ],
+        [
+          "PASS",
+          "Hit 高度變化 ≤±12%（最大 1%）"
+        ],
+        [
+          "PASS",
+          "Hit 水平範圍 1.25 m ≤ Idle 1.02×1.5+0.4（步幅可以大，但不能整個人膨脹）"
+        ],
+        [
+          "PASS",
+          "Hit 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Death：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 -0.00 m"
+        ],
+        [
+          "PASS",
+          "Death 全程不陷入地面（最低 y=-0.000，下限 -0.08）"
+        ],
+        [
+          "INFO",
+          "Cast：免包圍盒 ±12% 檢查（規格明訂 Death／Attack 免；Cast／Slam／Jump／Build／Open 為動作本質）；最低點 0.00 m"
+        ],
+        [
+          "PASS",
+          "Cast 全程不陷入地面（最低 y=0.000，下限 -0.08）"
+        ]
+      ],
+      "sha256": "954c39f1a6079dbbe3cedabbdc9667e283a73e9b0c388269a77ca8a8814e7140",
+      "bones": 18,
+      "lod": 606
+    },
+    {
+      "file": "public/proto-h/art/models/props/drop_material.glb",
+      "id": "drop_material",
+      "cat": "prop",
+      "tris": 116,
+      "size_kb": 5.2,
+      "clips": [],
+      "results": [
+        [
+          "PASS",
+          "三角面 116（範圍 0–700，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "檔案大小 5.2 KB（上限 100 KB）"
+        ],
+        [
+          "PASS",
+          "材質 1 個（1–3）：['Atlas']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 0.43 × 高 0.44 × 深 0.40 m；底 y=0.000；中心 x=0.04 z=0.03"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=0.04, z=0.03）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 drop_material 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ]
+      ],
+      "sha256": "75b337ef1503c647f138325a70a895aac7469de708d7dc33aa6fd0ac78397b88",
+      "bones": 0,
+      "lod": 0
+    },
+    {
+      "file": "public/proto-h/art/models/props/drop_shard.glb",
+      "id": "drop_shard",
+      "cat": "prop",
+      "tris": 147,
+      "size_kb": 6.4,
+      "clips": [],
+      "results": [
+        [
+          "PASS",
+          "三角面 147（範圍 0–700，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "檔案大小 6.4 KB（上限 100 KB）"
+        ],
+        [
+          "PASS",
+          "材質 2 個（1–3）：['Atlas', 'Glow']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 0.47 × 高 0.38 × 深 0.22 m；底 y=0.000；中心 x=0.00 z=0.02"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=0.00, z=0.02）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 drop_shard 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ]
+      ],
+      "sha256": "e0888754032f6799f250cb1c2511a7fdecde2277484313b84e2207eb7f2bb209",
+      "bones": 0,
+      "lod": 0
+    },
+    {
+      "file": "public/proto-h/art/models/props/drop_enhstone.glb",
+      "id": "drop_enhstone",
+      "cat": "prop",
+      "tris": 135,
+      "size_kb": 5.7,
+      "clips": [],
+      "results": [
+        [
+          "PASS",
+          "三角面 135（範圍 0–700，不含 Ruin/Damaged/LOD1）"
+        ],
+        [
+          "PASS",
+          "檔案大小 5.7 KB（上限 100 KB）"
+        ],
+        [
+          "PASS",
+          "材質 1 個（1–3）：['Atlas']"
+        ],
+        [
+          "PASS",
+          "材質名稱皆為 Atlas/Tint/Glow/Leaf"
+        ],
+        [
+          "PASS",
+          "沒有 morph target"
+        ],
+        [
+          "PASS",
+          "貼圖 256×256（色盤應為 256×256，最大 512）"
+        ],
+        [
+          "INFO",
+          "包圍盒 寬 0.47 × 高 0.38 × 深 0.23 m；底 y=0.000；中心 x=0.00 z=0.01"
+        ],
+        [
+          "PASS",
+          "底部在 y=0（目前 0.000）"
+        ],
+        [
+          "PASS",
+          "XZ 原點接近腳印中心（偏移 x=0.00, z=0.01）"
+        ],
+        [
+          "WARN",
+          "scale_reference_h.json 沒有 drop_enhstone 的參考尺寸（略過尺寸比對）"
+        ],
+        [
+          "PASS",
+          "必要節點齊全"
+        ]
+      ],
+      "sha256": "1bb5e519813c052a2f06ce5829cdbeb9f77402e03c2b190ccd7eff40e161d372",
+      "bones": 0,
+      "lod": 0
+    }
+  ],
+  "webp": [
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_repeater.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 40802,
+      "sha256": "f677515b953eb0b67f7f05690cadbe6287a6152d0284f241285fe2827fc583db"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_repeater_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 41218,
+      "sha256": "8d3e45cea54442fa73663ecfdc6af522c4a68033b297b8c15045e7a658cab9dc"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_repeater.webp",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 14230,
+      "sha256": "e1c637969a18c3c44d9ce38d4f226ac604e60d788cc0c3c0e65a52a8ea663b12"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_repeater_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 38740,
+      "sha256": "0fc4f779230dac6fa09f7253f223ca302131139e2c62284c60c8273c5e3cc338"
+    },
+    {
+      "path": "public/proto-h/art/fx/fx_u_repeater.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 24312,
+      "sha256": "6eb14cca3ac63a9946f8dbea7d1d73927cc2c46d1b590858a63cd87a8324191e"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_paladin.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 46656,
+      "sha256": "aab759d123751d5d95df81f9c6d87d8764e2f3d56fc098bb48487b2c12d20790"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_paladin_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 46660,
+      "sha256": "d314d60b572abe33d57fd6478eddc3573a47722777ada5aac60d914781639258"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_paladin.webp",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 19400,
+      "sha256": "8245a5eb69f53f0bbfc4c95ea8ca65a4f8623f515d9f6684d406de7bc0305d15"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_paladin_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 52802,
+      "sha256": "c54f3bd5800b2687552c05104e32c549ae54d51d296abfdaeb7bd1f1c19f4709"
+    },
+    {
+      "path": "public/proto-h/art/fx/fx_u_paladin.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 38322,
+      "sha256": "9c66ab8963d9671b614d9254d4199ef5dacf069495aa35ffabac1e231ecc8494"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_hcav.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 34776,
+      "sha256": "10e50739717b5b2ef42abd3bf924ce9679cc8ff508be3ea08c407978011b432a"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_hcav_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 34826,
+      "sha256": "7b533841a6b7061b201cc23d2097cecc399e4622baabd92ed757afb37d888e74"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_hcav.webp",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 17888,
+      "sha256": "8fbb506630c7c5ac987a406d40ac1654b8b941cc99a2b9170a60ede9978577e6"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_hcav_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 50930,
+      "sha256": "0cacab7e2aaf4417ebb9af5d27505085439d107d17905f83c83bc2bf53c06608"
+    },
+    {
+      "path": "public/proto-h/art/fx/fx_u_hcav.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 19850,
+      "sha256": "e19e112a8793c13674c7dd87aa40f4b71703217921070980c4a8a4dd18aaf89c"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_assassin.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 39744,
+      "sha256": "eb627ec7fa7aa1f71f8f039ff1d27d04dea75772485d6d79a6957b31d4295681"
+    },
+    {
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_assassin_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 39744,
+      "sha256": "a6b515eba21d973069daeca863937f920ef6985ddccebb65a457bb9cfaeb4785"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_assassin.webp",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 15034,
+      "sha256": "32a91e95142330ed23ac63e4ca48de48aa872fdd707335ce4f8bb13277375b23"
+    },
+    {
+      "path": "public/proto-h/art/icons/skills/ic_sk_u_assassin_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 40644,
+      "sha256": "714f75399a14f944e43b28b82476a44f680937af05d8fdb93e6198efa954f31b"
+    },
+    {
+      "path": "public/proto-h/art/fx/fx_u_assassin.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 21298,
+      "sha256": "83d26633ca80c1b41792c3b27b59f8c51a32d65bb76df79ff89716010a05d47f"
+    },
+    {
+      "path": "public/proto-h/art/fx/fx_promote.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 27730,
+      "sha256": "943587dabf467caa055c83c2818e308db6250661b25c888a77f25480f401c959"
+    },
+    {
+      "path": "public/proto-h/art/fx/fx_heal.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 28178,
+      "sha256": "a2da62969c576dc9a42f9904d2997ee514da535292c23f4ebc4cb878cfb312d7"
+    },
+    {
+      "path": "public/proto-h/art/icons/ui/ic_ui_territory_lost.webp",
+      "size": [
+        128,
+        128
+      ],
+      "bytes": 12566,
+      "sha256": "fe189a1b2e6cb013e159a79e31c4adf8ea89b82d5c0bf042b14588ee74bc4053"
+    },
+    {
+      "path": "public/proto-h/art/icons/ui/ic_ui_territory_lost_256.webp",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 34560,
+      "sha256": "dba65fcac823a8fc2268e7187008ef4dcc08e6ce43054539d7cb6d260dfe400f"
+    }
+  ]
+}
