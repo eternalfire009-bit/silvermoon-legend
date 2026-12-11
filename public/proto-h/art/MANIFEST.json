@@ -1617,10 +1617,1852 @@
       "sha256": "c64b221ce9cff779eb92185fe031b1a3e173b64410cce68f6287e09b105fe17d"
     },
     {
+      "id": "bld_mtown_barracks",
+      "path": "art-src/proto-h/bld_mtown_barracks.py",
+      "bytes": 266,
+      "sha256": "62969491a4828a95b33a25a34ee77c226af8fa3376cfbbe4c9131e3fde41d9c3"
+    },
+    {
+      "id": "bld_mtown_forge",
+      "path": "art-src/proto-h/bld_mtown_forge.py",
+      "bytes": 260,
+      "sha256": "05466217067289391ae50f9b053b3b19e9b9b7c4cad9b1a3a4ea8562eca70dc1"
+    },
+    {
+      "id": "bld_mtown_hall",
+      "path": "art-src/proto-h/bld_mtown_hall.py",
+      "bytes": 258,
+      "sha256": "ff863438910636f7c3058a20be450abffb52c2c29adb7a375986a1e0b6b83ec1"
+    },
+    {
+      "id": "bld_mtown_tower",
+      "path": "art-src/proto-h/bld_mtown_tower.py",
+      "bytes": 260,
+      "sha256": "a3f77497a9773fa7412510df8796d3b84f7ccaff8d44bda6c75d3c976203e01d"
+    },
+    {
+      "id": "bld_mtown_wall",
+      "path": "art-src/proto-h/bld_mtown_wall.py",
+      "bytes": 258,
+      "sha256": "27fc426d4ddcae44a5c33b38bdfb5df6ac62e72518bc18c9977141570e2bea19"
+    },
+    {
+      "id": "fx_h_berserker",
+      "path": "art-src/proto-h/fx_h_berserker.py",
+      "bytes": 276,
+      "sha256": "42cc0268a15c27a590624eebf983beb40f4f2f4712c2c59fb4b1fb7837ee374d"
+    },
+    {
+      "id": "fx_h_lancer",
+      "path": "art-src/proto-h/fx_h_lancer.py",
+      "bytes": 270,
+      "sha256": "f3fa810fa63b8b0a416f796d1567bab75a1907d747df67477becbe32168be4ef"
+    },
+    {
+      "id": "fx_h_paladin",
+      "path": "art-src/proto-h/fx_h_paladin.py",
+      "bytes": 272,
+      "sha256": "dda89940ce1a7f79c1fb10d6b8bad68e658a6f1f7921c460f80795f02ffc6ed2"
+    },
+    {
+      "id": "fx_h_priest",
+      "path": "art-src/proto-h/fx_h_priest.py",
+      "bytes": 270,
+      "sha256": "1376004d27dd57b277070a74fee88bb99ffef0201b644929ceb5c8cc123a1d32"
+    },
+    {
+      "id": "fx_h_ranger",
+      "path": "art-src/proto-h/fx_h_ranger.py",
+      "bytes": 270,
+      "sha256": "3442f3c13d1e0feb432d208a5d44afa09dc3eba333784c2e6a0a81d67f470424"
+    },
+    {
+      "id": "fx_h_rogue",
+      "path": "art-src/proto-h/fx_h_rogue.py",
+      "bytes": 268,
+      "sha256": "678bd71905e79976673989f3b5758046c3b540ab163a36bb8bb692216fdecc60"
+    },
+    {
+      "id": "fx_h_summoner",
+      "path": "art-src/proto-h/fx_h_summoner.py",
+      "bytes": 274,
+      "sha256": "7a347d8dbb087f1a4b8ea7744c6977815d3a11b1bc67e1d4b35565fe002f87bb"
+    },
+    {
+      "id": "hero_berserker",
+      "path": "art-src/proto-h/hero_berserker.py",
+      "bytes": 261,
+      "sha256": "8369fed3f6f7bda73ab8e60afd04901e4c61e14d15774b49170392204ffddb19"
+    },
+    {
+      "id": "hero_lancer",
+      "path": "art-src/proto-h/hero_lancer.py",
+      "bytes": 255,
+      "sha256": "923e2a36ea21837e704cf7b9552770b2657b1804dfabf79f29a8badc0f9c7ae3"
+    },
+    {
+      "id": "hero_paladin",
+      "path": "art-src/proto-h/hero_paladin.py",
+      "bytes": 257,
+      "sha256": "364599dcb7ef4ff892b4fb7d84448f27fbcc40fc1cf06602eff4978db4fad891"
+    },
+    {
+      "id": "hero_priest",
+      "path": "art-src/proto-h/hero_priest.py",
+      "bytes": 255,
+      "sha256": "37c39bbd1a5d1273dfcde553bd6e4e28b4a514400005357389e692f0e5cadc60"
+    },
+    {
+      "id": "hero_ranger",
+      "path": "art-src/proto-h/hero_ranger.py",
+      "bytes": 255,
+      "sha256": "342930a93a732f3ae14361590c039def346af19065fc4617264b5d83d64c28b5"
+    },
+    {
+      "id": "hero_rogue",
+      "path": "art-src/proto-h/hero_rogue.py",
+      "bytes": 253,
+      "sha256": "564ec87b4babe2693269fff51314e33c05d1a5ab8c5e03a81edc87fb58bee6f8"
+    },
+    {
+      "id": "hero_summoner",
+      "path": "art-src/proto-h/hero_summoner.py",
+      "bytes": 259,
+      "sha256": "abb4b8cb2a2561899ae25bd4ffa73e250afe700b13c6a0670bd694759c01219a"
+    },
+    {
+      "id": "ic_eq11_armor",
+      "path": "art-src/proto-h/ic_eq11_armor.py",
+      "bytes": 274,
+      "sha256": "83a9748f554ce941bbb60513078035b3a3774d0e997a6dd2ea16cc56166f810b"
+    },
+    {
+      "id": "ic_eq11_boots",
+      "path": "art-src/proto-h/ic_eq11_boots.py",
+      "bytes": 274,
+      "sha256": "2c0439c78121296254f4197e9807465498941a0779edcac7118dc6253d598a6a"
+    },
+    {
+      "id": "ic_eq11_helm",
+      "path": "art-src/proto-h/ic_eq11_helm.py",
+      "bytes": 272,
+      "sha256": "2935a95a7df31d9e62bed18a7365b755ff98e1f7f3c5e4680cfbf5d6f1cccae5"
+    },
+    {
+      "id": "ic_eq11_weapon",
+      "path": "art-src/proto-h/ic_eq11_weapon.py",
+      "bytes": 276,
+      "sha256": "db3d2e8e1cb5dae3faffaaf91e8675608c343082e645bdd8923194b873b594b2"
+    },
+    {
+      "id": "ic_it_enhstone",
+      "path": "art-src/proto-h/ic_it_enhstone.py",
+      "bytes": 276,
+      "sha256": "7c791c854e3f3c8cf0f2be11f57434708c6e128e78afaa8dce039b537b1827ba"
+    },
+    {
+      "id": "ic_it_material",
+      "path": "art-src/proto-h/ic_it_material.py",
+      "bytes": 276,
+      "sha256": "6faa8266df6f8cfcc79e0c70fe025ba6386dfab70d24700fee71b22107d6cdda"
+    },
+    {
+      "id": "ic_map_mtown",
+      "path": "art-src/proto-h/ic_map_mtown.py",
+      "bytes": 272,
+      "sha256": "e84a4c2db4be7fd2f178396746265c4a5a6a574adf24b3947baebb88629a64b0"
+    },
+    {
+      "id": "ic_map_raid",
+      "path": "art-src/proto-h/ic_map_raid.py",
+      "bytes": 270,
+      "sha256": "f8a578b848cca7be464ffc53021220ca87ca969e95ced54c3184bf69035115fa"
+    },
+    {
+      "id": "ic_shard_frame",
+      "path": "art-src/proto-h/ic_shard_frame.py",
+      "bytes": 276,
+      "sha256": "6e77da1480fdc77f1fcf07a4d8ba37947129088458ea82146b9240663ada9d59"
+    },
+    {
+      "id": "ic_shard_hero",
+      "path": "art-src/proto-h/ic_shard_hero.py",
+      "bytes": 274,
+      "sha256": "7e3e707e26b791f5d10b7887a3fa542d9cfb851746acea7c8487e786be34aaf2"
+    },
+    {
+      "id": "ic_sk_h_berserker_a",
+      "path": "art-src/proto-h/ic_sk_h_berserker_a.py",
+      "bytes": 286,
+      "sha256": "c5e4f88fd9040cee2403379513cd774014ceaaaa37522a5629c38045da2e9b63"
+    },
+    {
+      "id": "ic_sk_h_berserker_p",
+      "path": "art-src/proto-h/ic_sk_h_berserker_p.py",
+      "bytes": 286,
+      "sha256": "af9f514d0ca83df4d1f1487f8aa34a507640925b25343d66a0a7cd90c65a98c1"
+    },
+    {
+      "id": "ic_sk_h_lancer_a",
+      "path": "art-src/proto-h/ic_sk_h_lancer_a.py",
+      "bytes": 280,
+      "sha256": "14c354afbac22e94e30d683073fc30f597f3fa5680c9c1f469ce88cf56e255f8"
+    },
+    {
+      "id": "ic_sk_h_lancer_p",
+      "path": "art-src/proto-h/ic_sk_h_lancer_p.py",
+      "bytes": 280,
+      "sha256": "04ede082b40c47f8c8e15cec69063f54e4d116b46603a8184e1fa8f2cb9c2428"
+    },
+    {
+      "id": "ic_sk_h_paladin_a",
+      "path": "art-src/proto-h/ic_sk_h_paladin_a.py",
+      "bytes": 282,
+      "sha256": "1528739785feda2e9cdbfc6e3cb39187709e1a34468d68fcfb620da2a03dad9e"
+    },
+    {
+      "id": "ic_sk_h_paladin_p",
+      "path": "art-src/proto-h/ic_sk_h_paladin_p.py",
+      "bytes": 282,
+      "sha256": "ea4321466725d572e16673d1322d36b58076dc7afd85330c244cf136fb340dfb"
+    },
+    {
+      "id": "ic_sk_h_priest_a",
+      "path": "art-src/proto-h/ic_sk_h_priest_a.py",
+      "bytes": 280,
+      "sha256": "4bb4a9cc756f8024636c7b40b6829319ff0de86c461f449fdf70bcd993bbab49"
+    },
+    {
+      "id": "ic_sk_h_priest_p",
+      "path": "art-src/proto-h/ic_sk_h_priest_p.py",
+      "bytes": 280,
+      "sha256": "3118ab2be671644852ebed14ac7f4a7490a6a3db94a3d18f06e12e46a8b01f59"
+    },
+    {
+      "id": "ic_sk_h_ranger_a",
+      "path": "art-src/proto-h/ic_sk_h_ranger_a.py",
+      "bytes": 280,
+      "sha256": "d9bf6eab11671db891e549d45fe4c0e68fca22a3d9551cb2e4249c1439a4b4e5"
+    },
+    {
+      "id": "ic_sk_h_ranger_p",
+      "path": "art-src/proto-h/ic_sk_h_ranger_p.py",
+      "bytes": 280,
+      "sha256": "c19abce3eebdf1b95b3f69457a2f9971765367bef018a7394f97600cde1be630"
+    },
+    {
+      "id": "ic_sk_h_rogue_a",
+      "path": "art-src/proto-h/ic_sk_h_rogue_a.py",
+      "bytes": 278,
+      "sha256": "836a48e66457f3ebfed5cfd2b8e72d440631e445fa213e1d49c6d5ab0ebfee7a"
+    },
+    {
+      "id": "ic_sk_h_rogue_p",
+      "path": "art-src/proto-h/ic_sk_h_rogue_p.py",
+      "bytes": 278,
+      "sha256": "48c661538391a0e93edbaec6f17043f85124ba522d09281b4c99b519fe648de3"
+    },
+    {
+      "id": "ic_sk_h_summoner_a",
+      "path": "art-src/proto-h/ic_sk_h_summoner_a.py",
+      "bytes": 284,
+      "sha256": "b53fc9701e9015d9b965388cd87a87a49db1e6a485c389508058af806cf53dc3"
+    },
+    {
+      "id": "ic_sk_h_summoner_p",
+      "path": "art-src/proto-h/ic_sk_h_summoner_p.py",
+      "bytes": 284,
+      "sha256": "87998dce1f1293f47e3f8f7d71444b3f702b37ddd2bb74a7b93c868ae71f927e"
+    },
+    {
+      "id": "ic_ui_raid_warn",
+      "path": "art-src/proto-h/ic_ui_raid_warn.py",
+      "bytes": 278,
+      "sha256": "7f363fc9d85292d6921d2e33d6a474de989f66e96b2c9c49d2fd7324d9c80994"
+    },
+    {
+      "id": "mhero_lich",
+      "path": "art-src/proto-h/mhero_lich.py",
+      "bytes": 253,
+      "sha256": "ecb6b243c789abe8337bf1c11a18aa8f253715eafd8ca5136e181e5b92fe9270"
+    },
+    {
+      "id": "mhero_orc_warlord",
+      "path": "art-src/proto-h/mhero_orc_warlord.py",
+      "bytes": 267,
+      "sha256": "26800bc892b964ef39436aaf2ada47809d13f0eeef7c29da3387822c4cd1996a"
+    },
+    {
+      "id": "mhero_spider_queen",
+      "path": "art-src/proto-h/mhero_spider_queen.py",
+      "bytes": 269,
+      "sha256": "0da8b36c70ef626dbec51aaa4cb35cdc4e1b9a7abf5a0dcad535a70697f34601"
+    },
+    {
+      "id": "ptr_bld_mtown_barracks",
+      "path": "art-src/proto-h/ptr_bld_mtown_barracks.py",
+      "bytes": 292,
+      "sha256": "120639fd24fa16caba7dcc51b43026e9f1eabe1e3e95af0bdb9ec39e35445676"
+    },
+    {
+      "id": "ptr_bld_mtown_forge",
+      "path": "art-src/proto-h/ptr_bld_mtown_forge.py",
+      "bytes": 286,
+      "sha256": "e828bd18020a90b46d6848557ec9211e6c73bb4a5816693d533d11fd3df33723"
+    },
+    {
+      "id": "ptr_bld_mtown_hall",
+      "path": "art-src/proto-h/ptr_bld_mtown_hall.py",
+      "bytes": 284,
+      "sha256": "61e8aec6bb476665b31b78549a9b560f675bb680cdb6d94b2ae881fec33ccdbc"
+    },
+    {
+      "id": "ptr_bld_mtown_tower",
+      "path": "art-src/proto-h/ptr_bld_mtown_tower.py",
+      "bytes": 286,
+      "sha256": "d3bb2a27288e2d1f36b02f0056c5e1533f05adbe7cb1bc55eabe78fc124280f7"
+    },
+    {
+      "id": "ptr_hero_berserker",
+      "path": "art-src/proto-h/ptr_hero_berserker.py",
+      "bytes": 284,
+      "sha256": "8c4ec80255b27e9794f5e260c94d46afb66350b996fb8e57fb26c810d3523544"
+    },
+    {
+      "id": "ptr_hero_lancer",
+      "path": "art-src/proto-h/ptr_hero_lancer.py",
+      "bytes": 278,
+      "sha256": "ad255fdcdeaf80f3f271f52c6e5f92386d1a98e5e7b53be84be4d44645593406"
+    },
+    {
+      "id": "ptr_hero_paladin",
+      "path": "art-src/proto-h/ptr_hero_paladin.py",
+      "bytes": 280,
+      "sha256": "ee0bfa6ffb5e86e4b9ba1ef2e0bd67702ac771575b5c968888026ba48d8d6b40"
+    },
+    {
+      "id": "ptr_hero_priest",
+      "path": "art-src/proto-h/ptr_hero_priest.py",
+      "bytes": 278,
+      "sha256": "c7586af44a465932278be2c88b1b4e109ff8a3ac9920bb3c30674fc7f4385933"
+    },
+    {
+      "id": "ptr_hero_ranger",
+      "path": "art-src/proto-h/ptr_hero_ranger.py",
+      "bytes": 278,
+      "sha256": "d35751f9d40716d34882791335111d20a49588c9835b71d83354fa75437e8497"
+    },
+    {
+      "id": "ptr_hero_rogue",
+      "path": "art-src/proto-h/ptr_hero_rogue.py",
+      "bytes": 276,
+      "sha256": "f1f0c60bf30631c711dc5ca1a3bb8ea470db7fccbeb29f863087b1ece83759cc"
+    },
+    {
+      "id": "ptr_hero_summoner",
+      "path": "art-src/proto-h/ptr_hero_summoner.py",
+      "bytes": 282,
+      "sha256": "d4399c4110761c90c1f00f86cb157a05a62d857265afcaa933c79665460eba36"
+    },
+    {
+      "id": "ptr_mhero_lich",
+      "path": "art-src/proto-h/ptr_mhero_lich.py",
+      "bytes": 276,
+      "sha256": "25ccda4152a4265f70fb39e92bf65aaf17c53c020f22706dd18cab51460a3153"
+    },
+    {
+      "id": "ptr_mhero_orc_warlord",
+      "path": "art-src/proto-h/ptr_mhero_orc_warlord.py",
+      "bytes": 290,
+      "sha256": "d5314b625dbd602c08e87b4b8842c795b66ec575dff891beea323eb3cdd12c84"
+    },
+    {
+      "id": "ptr_mhero_spider_queen",
+      "path": "art-src/proto-h/ptr_mhero_spider_queen.py",
+      "bytes": 292,
+      "sha256": "e77b99b26086c0d7bb3652f6daf5716740c7dbd0a22b2241f0405b4c4d4eba88"
+    },
+    {
+      "id": "ui_enh_badge",
+      "path": "art-src/proto-h/ui_enh_badge.py",
+      "bytes": 272,
+      "sha256": "e159735b2a536b5b28d42950b898147f1fda1a110e5d28fc12312f30d029b5d0"
+    },
+    {
+      "id": "inventory2",
+      "path": "art-src/proto-h/v11/inventory2.json",
+      "bytes": 22512,
+      "sha256": "c962201339abd9d74d33c3ea14db43d7021a9ec725f0ea5fde5b651cbc29a154"
+    },
+    {
+      "id": "ic_eq11_armor",
+      "path": "art-src/proto-h/v11/painted/ic_eq11_armor.png",
+      "bytes": 250208,
+      "sha256": "2396819b3b2e6bca3bf351b1824a18412a4a1db9d3d90f5faab43a917748695d"
+    },
+    {
+      "id": "ic_eq11_boots",
+      "path": "art-src/proto-h/v11/painted/ic_eq11_boots.png",
+      "bytes": 254302,
+      "sha256": "793b2a1922dc94511532313a5e2ed9dd858a70ed8f85450b6d3afee5fb694d05"
+    },
+    {
+      "id": "ic_eq11_helm",
+      "path": "art-src/proto-h/v11/painted/ic_eq11_helm.png",
+      "bytes": 221247,
+      "sha256": "fbc669e0ca2b89fcd726a9ca2644a36ab54569a596022248d50289be418786a7"
+    },
+    {
+      "id": "ic_eq11_weapon",
+      "path": "art-src/proto-h/v11/painted/ic_eq11_weapon.png",
+      "bytes": 145165,
+      "sha256": "edac1f62d5857c14abafaf82c530a5ca883bfb54e796476f872f94312cc4ec91"
+    },
+    {
+      "id": "ic_it_enhstone",
+      "path": "art-src/proto-h/v11/painted/ic_it_enhstone.png",
+      "bytes": 195405,
+      "sha256": "c2c8fc7195945aa2e503075d7754cf3a3e08839417b224f15f476eb4bd006ee3"
+    },
+    {
+      "id": "ic_it_material",
+      "path": "art-src/proto-h/v11/painted/ic_it_material.png",
+      "bytes": 267440,
+      "sha256": "06370ea599779c2242d18608c7c33adea803b55bce33e389ccc17c1047415fd6"
+    },
+    {
+      "id": "ic_map_mtown",
+      "path": "art-src/proto-h/v11/painted/ic_map_mtown.png",
+      "bytes": 150536,
+      "sha256": "547655726b7a41557bd6b14e45e57e38dad9155056125ebe980a5650db6521d3"
+    },
+    {
+      "id": "ic_map_raid",
+      "path": "art-src/proto-h/v11/painted/ic_map_raid.png",
+      "bytes": 174621,
+      "sha256": "21e3cf58e5953ca159c2d9eb609395fe60f584a29aaacfe097c2c87b9eaff734"
+    },
+    {
+      "id": "ic_shard_hero",
+      "path": "art-src/proto-h/v11/painted/ic_shard_hero.png",
+      "bytes": 180594,
+      "sha256": "f39fa68269984786f9f8da9831da64331cebb9017c1b1297568a96f9795048d9"
+    },
+    {
+      "id": "ic_sk_h_berserker_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_berserker_a.png",
+      "bytes": 244141,
+      "sha256": "3a5e7070c54dfa86243f3436b6760fb165f1c168220fb74173f7f21d72c8869b"
+    },
+    {
+      "id": "ic_sk_h_berserker_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_berserker_p.png",
+      "bytes": 212088,
+      "sha256": "be91b2dbc030b8850f413fd6ccc3b2f9c81f4ec28082f0eda38033336690782f"
+    },
+    {
+      "id": "ic_sk_h_lancer_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_lancer_a.png",
+      "bytes": 268162,
+      "sha256": "dd75e745d60d1bb77c18dca1975e482a806afce30f8c0c671a9f86bc40ca74dc"
+    },
+    {
+      "id": "ic_sk_h_lancer_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_lancer_p.png",
+      "bytes": 297092,
+      "sha256": "cbb04af0cba32a5496230b89883d3fd2fc1b7d55830aab02572cd78ef83adeee"
+    },
+    {
+      "id": "ic_sk_h_paladin_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_paladin_a.png",
+      "bytes": 241516,
+      "sha256": "bb313c31ff9545245e29a67b8656778f99516459fdb2904fc9ade22106241dff"
+    },
+    {
+      "id": "ic_sk_h_paladin_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_paladin_p.png",
+      "bytes": 250793,
+      "sha256": "356f7eb548452a1e71f638e59d013d781f286f89cecdfa308e01448ff9fd42a4"
+    },
+    {
+      "id": "ic_sk_h_priest_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_priest_a.png",
+      "bytes": 250077,
+      "sha256": "997571bfccc457bd07791019f736248b29ef639a46e67772e2980be5055af0ed"
+    },
+    {
+      "id": "ic_sk_h_priest_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_priest_p.png",
+      "bytes": 187100,
+      "sha256": "77c33b034bc517b802fc25006e544cb0fadf8c1a90f56ef429e1610612efefcd"
+    },
+    {
+      "id": "ic_sk_h_ranger_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_ranger_a.png",
+      "bytes": 217059,
+      "sha256": "2e4cdc5408a90632a390f7d8ad3c823f56aba05fa76f01e1c3d2a8d81f1b9299"
+    },
+    {
+      "id": "ic_sk_h_ranger_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_ranger_p.png",
+      "bytes": 250361,
+      "sha256": "0754dab8fcce67352b6a43c7722cff62e052d1bf227091913662d2d6699e9bed"
+    },
+    {
+      "id": "ic_sk_h_rogue_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_rogue_a.png",
+      "bytes": 251455,
+      "sha256": "1416944f655b17b2393c971d2cf40044ba3dfc6a3c21641fbb4e7c2f5be3015f"
+    },
+    {
+      "id": "ic_sk_h_rogue_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_rogue_p.png",
+      "bytes": 189429,
+      "sha256": "c361749e145438131b2dc68268cbcc748033b3cac265acbfa7f382bdab002033"
+    },
+    {
+      "id": "ic_sk_h_summoner_a",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_summoner_a.png",
+      "bytes": 272247,
+      "sha256": "61782a300d2bab4113f7fd1e835f377cb8876d0ad990e309a1d87b568742d5c9"
+    },
+    {
+      "id": "ic_sk_h_summoner_p",
+      "path": "art-src/proto-h/v11/painted/ic_sk_h_summoner_p.png",
+      "bytes": 186889,
+      "sha256": "53affad55273cccc5ed0e4bcadbc6a0066dda3834adc5d9734005dd060b2d5e6"
+    },
+    {
+      "id": "ic_ui_raid_warn",
+      "path": "art-src/proto-h/v11/painted/ic_ui_raid_warn.png",
+      "bytes": 171659,
+      "sha256": "64faa67defb7faf434a16a374a897c037441e42440dfd80f3d5f0343bd37079e"
+    },
+    {
+      "id": "v11-p2-validation",
+      "path": "docs/proto-h-art/previews/v11-p2-validation.json",
+      "bytes": 104724,
+      "sha256": "5f54c4d17cb76459178e56cde53b4ccc639d19a29094bd88869fc241da86c1cc"
+    },
+    {
+      "id": "v11-p2",
+      "path": "docs/proto-h-art/previews/v11-p2.png",
+      "bytes": 2218191,
+      "sha256": "94d22602d21b76ec97fc3c780cc62dd0578ceceb01b9bb7754d7b410eef1efaa"
+    },
+    {
+      "id": "bld_mtown_barracks_game",
+      "path": "public/proto-h/art/_previews/bld_mtown_barracks_game.png",
+      "bytes": 23137,
+      "sha256": "3fabff63c0c50a3a12dd85b728e555e7f9bda85fea2f3f6e7af52d0fc9583a9f"
+    },
+    {
+      "id": "bld_mtown_barracks_turn",
+      "path": "public/proto-h/art/_previews/bld_mtown_barracks_turn.png",
+      "bytes": 79600,
+      "sha256": "02ec76889555d817583349ba9b8d557217f557e43eec5ae969ac2475947da28f"
+    },
+    {
+      "id": "bld_mtown_forge_game",
+      "path": "public/proto-h/art/_previews/bld_mtown_forge_game.png",
+      "bytes": 20359,
+      "sha256": "6e037a65af8d2948473b942da2c48f1095e80585e12301e19d27dc1ab0e17fe9"
+    },
+    {
+      "id": "bld_mtown_forge_turn",
+      "path": "public/proto-h/art/_previews/bld_mtown_forge_turn.png",
+      "bytes": 77874,
+      "sha256": "c785253590f0b242a4fb62968864a20f7c597cb7da8af6fb84b1304b42e0467b"
+    },
+    {
+      "id": "bld_mtown_hall_game",
+      "path": "public/proto-h/art/_previews/bld_mtown_hall_game.png",
+      "bytes": 27948,
+      "sha256": "eebb6910da9c57137026ffde30425ff006715156b62acf1e2736ed0dfefa3b48"
+    },
+    {
+      "id": "bld_mtown_hall_turn",
+      "path": "public/proto-h/art/_previews/bld_mtown_hall_turn.png",
+      "bytes": 63513,
+      "sha256": "25c43bb5e9cff55f485039290d666c4053f81251fa10975aadcbbcf54670a2e0"
+    },
+    {
+      "id": "bld_mtown_tower_game",
+      "path": "public/proto-h/art/_previews/bld_mtown_tower_game.png",
+      "bytes": 12617,
+      "sha256": "4b6bfda61c3c3dd0228da839ddeac44395a20818d9f6a2f65733043cb6f02aad"
+    },
+    {
+      "id": "bld_mtown_tower_turn",
+      "path": "public/proto-h/art/_previews/bld_mtown_tower_turn.png",
+      "bytes": 40889,
+      "sha256": "a5550856abc730f3fcdfb56505d6408a28200d1fa67598073c7cb6b546ac6a6a"
+    },
+    {
+      "id": "bld_mtown_wall_game",
+      "path": "public/proto-h/art/_previews/bld_mtown_wall_game.png",
+      "bytes": 13792,
+      "sha256": "d6cfe44317d11686df81903ffca08a1c3135c212c2417c5bdf75e11544be53eb"
+    },
+    {
+      "id": "bld_mtown_wall_turn",
+      "path": "public/proto-h/art/_previews/bld_mtown_wall_turn.png",
+      "bytes": 41926,
+      "sha256": "083264835539b005ee4bbe30d35d935756e1d88898d293aab5f437d75e01686d"
+    },
+    {
+      "id": "fx_h_berserker_game",
+      "path": "public/proto-h/art/_previews/fx_h_berserker_game.png",
+      "bytes": 18841,
+      "sha256": "4ab7cc8e5d365be05c2cf922678629119a86528bbaffef653c777036655d6948"
+    },
+    {
+      "id": "fx_h_berserker_turn",
+      "path": "public/proto-h/art/_previews/fx_h_berserker_turn.png",
+      "bytes": 57151,
+      "sha256": "3cc673ac8de22013ac154195e8921f3e46834f8ac938a55b902f994f78363676"
+    },
+    {
+      "id": "fx_h_lancer_game",
+      "path": "public/proto-h/art/_previews/fx_h_lancer_game.png",
+      "bytes": 15678,
+      "sha256": "94d409b78db849086c9e498a9ea1632b5d8d7561034fd5b625fdc5c95333daf5"
+    },
+    {
+      "id": "fx_h_lancer_turn",
+      "path": "public/proto-h/art/_previews/fx_h_lancer_turn.png",
+      "bytes": 50738,
+      "sha256": "96947b44efe5808a552b31870213c558487ddd4d938d48246b0deff88ed5fe04"
+    },
+    {
+      "id": "fx_h_paladin_game",
+      "path": "public/proto-h/art/_previews/fx_h_paladin_game.png",
+      "bytes": 30364,
+      "sha256": "abcde64eee7f9177ebd0753598d51aeae7500d64e7feb2d223d6b3b8092d51ff"
+    },
+    {
+      "id": "fx_h_paladin_turn",
+      "path": "public/proto-h/art/_previews/fx_h_paladin_turn.png",
+      "bytes": 107988,
+      "sha256": "8c2576776e0e69dcc2d5502f88dcd3c74419b723095f8cbad6e754cca0508def"
+    },
+    {
+      "id": "fx_h_priest_game",
+      "path": "public/proto-h/art/_previews/fx_h_priest_game.png",
+      "bytes": 28844,
+      "sha256": "90285634e12308dc3cbbee8921ada74a577efc8ea4ca21f54bf937bcb2591580"
+    },
+    {
+      "id": "fx_h_priest_turn",
+      "path": "public/proto-h/art/_previews/fx_h_priest_turn.png",
+      "bytes": 103143,
+      "sha256": "a1bb645938daed410e5a4e42a9fe84f91f81a07290ec253bd3e1d8a575b68f87"
+    },
+    {
+      "id": "fx_h_ranger_game",
+      "path": "public/proto-h/art/_previews/fx_h_ranger_game.png",
+      "bytes": 15231,
+      "sha256": "6a5d344d4158e3472f4c7f8febe36f68b2e16fdd2b584ea8c05e22523193fd0c"
+    },
+    {
+      "id": "fx_h_ranger_turn",
+      "path": "public/proto-h/art/_previews/fx_h_ranger_turn.png",
+      "bytes": 49171,
+      "sha256": "06fef8121eb2c7317e58037b9313ca106d39a7e2f6a659c7d0e07ab5e8cae75f"
+    },
+    {
+      "id": "fx_h_rogue_game",
+      "path": "public/proto-h/art/_previews/fx_h_rogue_game.png",
+      "bytes": 16252,
+      "sha256": "d2f668ca2cf27c6eaf11f4d68205cbae2e1f955bafc2b1899db60fad098dd719"
+    },
+    {
+      "id": "fx_h_rogue_turn",
+      "path": "public/proto-h/art/_previews/fx_h_rogue_turn.png",
+      "bytes": 48650,
+      "sha256": "f4f1e4babdc44b5f4cf02f55d308cc123100882500f23028a494e07c363b1575"
+    },
+    {
+      "id": "fx_h_summoner_game",
+      "path": "public/proto-h/art/_previews/fx_h_summoner_game.png",
+      "bytes": 29736,
+      "sha256": "4435c9f28c80af46390ba478f5589655333158b67ad8da21b958140cde6e5697"
+    },
+    {
+      "id": "fx_h_summoner_turn",
+      "path": "public/proto-h/art/_previews/fx_h_summoner_turn.png",
+      "bytes": 107120,
+      "sha256": "b817b905d7022eb2b2620aae63d684d5a8b49cbe7b60078d046b7c7f7c7b20b6"
+    },
+    {
+      "id": "hero_berserker_game",
+      "path": "public/proto-h/art/_previews/hero_berserker_game.png",
+      "bytes": 14583,
+      "sha256": "25d0896d3c8dfe2db80ac4fdefb880551988ecccfbc314662307d32962b2cff9"
+    },
+    {
+      "id": "hero_berserker_turn",
+      "path": "public/proto-h/art/_previews/hero_berserker_turn.png",
+      "bytes": 79413,
+      "sha256": "09caacffd3d051b7d6b0fb0c9fa3b1f56a45a6d7cae0174db27ae0e20b45a3c4"
+    },
+    {
+      "id": "hero_lancer_game",
+      "path": "public/proto-h/art/_previews/hero_lancer_game.png",
+      "bytes": 14575,
+      "sha256": "a91c81c2bd43ee5cb09c38a2af072042dc5446f36b85070f6f4791fb3b7b5caa"
+    },
+    {
+      "id": "hero_lancer_turn",
+      "path": "public/proto-h/art/_previews/hero_lancer_turn.png",
+      "bytes": 73646,
+      "sha256": "a3ee7189148b79098f0d2a5b1dceda90d8ab84e1dedeb2901238ee7c76034669"
+    },
+    {
+      "id": "hero_paladin_game",
+      "path": "public/proto-h/art/_previews/hero_paladin_game.png",
+      "bytes": 13051,
+      "sha256": "dc7ec120fafd4f21616d174ed990525f016452107163df9cdc3d7b9e9e7d0011"
+    },
+    {
+      "id": "hero_paladin_turn",
+      "path": "public/proto-h/art/_previews/hero_paladin_turn.png",
+      "bytes": 82918,
+      "sha256": "b41f4cb3e2ec23de8b2eeed62b73286c102cdd0c004fe63877f8e4851d8d6005"
+    },
+    {
+      "id": "hero_priest_game",
+      "path": "public/proto-h/art/_previews/hero_priest_game.png",
+      "bytes": 9216,
+      "sha256": "3b40f13b65326dbca40ce8053879b12992eeea8d5c023ecb778fcf764b68c436"
+    },
+    {
+      "id": "hero_priest_turn",
+      "path": "public/proto-h/art/_previews/hero_priest_turn.png",
+      "bytes": 67353,
+      "sha256": "80508f7da4b4c09a82aee6ced6cf494dc103c0ec766d59c4d795c01d74991135"
+    },
+    {
+      "id": "hero_ranger_game",
+      "path": "public/proto-h/art/_previews/hero_ranger_game.png",
+      "bytes": 8807,
+      "sha256": "2214096cfaef9adb97174cd7cdc7bd4cd08cf5e3d1b3df2e631717fa4de37a9c"
+    },
+    {
+      "id": "hero_ranger_turn",
+      "path": "public/proto-h/art/_previews/hero_ranger_turn.png",
+      "bytes": 64438,
+      "sha256": "282bf0c7de95e0ea3989da0fe77e1c9c77f25f7a5a3ce1731f200df04ed5ecad"
+    },
+    {
+      "id": "hero_rogue_game",
+      "path": "public/proto-h/art/_previews/hero_rogue_game.png",
+      "bytes": 9502,
+      "sha256": "f0b9a7d86a67fad50d652a90e889ed343fc79e3a26765d4c4c06a10113d6a5e5"
+    },
+    {
+      "id": "hero_rogue_turn",
+      "path": "public/proto-h/art/_previews/hero_rogue_turn.png",
+      "bytes": 66025,
+      "sha256": "3a6e84f07c067f6cffa0e4ca71ea72696def888477abe8ba1465e746b006194f"
+    },
+    {
+      "id": "hero_summoner_game",
+      "path": "public/proto-h/art/_previews/hero_summoner_game.png",
+      "bytes": 9939,
+      "sha256": "fd8cccc51039abb1281c48d0c84caa0ca16db03988e31d00f574745d80ca7b83"
+    },
+    {
+      "id": "hero_summoner_turn",
+      "path": "public/proto-h/art/_previews/hero_summoner_turn.png",
+      "bytes": 68177,
+      "sha256": "8417d0e949be4f48a0e540c75b1419a4b28fc30df43c1292fb6f9e0ed3fb6c24"
+    },
+    {
+      "id": "ic_eq11_armor_game",
+      "path": "public/proto-h/art/_previews/ic_eq11_armor_game.png",
+      "bytes": 30409,
+      "sha256": "65f642a20c50558c7ff6c3cfbf3eed4f313b7a0945c68dc4d7d8fdb446d5ba7f"
+    },
+    {
+      "id": "ic_eq11_armor_turn",
+      "path": "public/proto-h/art/_previews/ic_eq11_armor_turn.png",
+      "bytes": 75566,
+      "sha256": "31a36ae7d2cd4defde21c693ba289cc9283a680e4170e710db6df0f4b4edf99c"
+    },
+    {
+      "id": "ic_eq11_boots_game",
+      "path": "public/proto-h/art/_previews/ic_eq11_boots_game.png",
+      "bytes": 31285,
+      "sha256": "16b943e32ac5d3412dcbd20525176111ab4cf92add592e15f82f6bcaca8afb53"
+    },
+    {
+      "id": "ic_eq11_boots_turn",
+      "path": "public/proto-h/art/_previews/ic_eq11_boots_turn.png",
+      "bytes": 77305,
+      "sha256": "9c1a9e57c266e98f77a77fc433116172add3caa062ffdadcc822615803d82acf"
+    },
+    {
+      "id": "ic_eq11_helm_game",
+      "path": "public/proto-h/art/_previews/ic_eq11_helm_game.png",
+      "bytes": 27765,
+      "sha256": "a2e8a7782763d75351bd8459c9a9e70fb1f60eaa0934101ff1fb93d292e9def0"
+    },
+    {
+      "id": "ic_eq11_helm_turn",
+      "path": "public/proto-h/art/_previews/ic_eq11_helm_turn.png",
+      "bytes": 68408,
+      "sha256": "a55a26988c13d72e71db650512f5fbb2e88a727fd653d1f2d88ca255e2acecd6"
+    },
+    {
+      "id": "ic_eq11_weapon_game",
+      "path": "public/proto-h/art/_previews/ic_eq11_weapon_game.png",
+      "bytes": 19772,
+      "sha256": "4db7a7cf589dea4ff274053b71375b67a6162255cc26c69b70b805dfedf72ade"
+    },
+    {
+      "id": "ic_eq11_weapon_turn",
+      "path": "public/proto-h/art/_previews/ic_eq11_weapon_turn.png",
+      "bytes": 51249,
+      "sha256": "a80d8955df4b3ef8928c5f9510bd3d76ad4cfc7302f56cb3932e58f2a76b731f"
+    },
+    {
+      "id": "ic_it_enhstone_game",
+      "path": "public/proto-h/art/_previews/ic_it_enhstone_game.png",
+      "bytes": 25504,
+      "sha256": "f1d5ce969a17e3e5efe2d65982772af498b44b23bb56666f7d226367e4821932"
+    },
+    {
+      "id": "ic_it_enhstone_turn",
+      "path": "public/proto-h/art/_previews/ic_it_enhstone_turn.png",
+      "bytes": 64502,
+      "sha256": "01dda7348a8346bcdf227b48d8068db252283b564c030572fe998e0469600f0a"
+    },
+    {
+      "id": "ic_it_material_game",
+      "path": "public/proto-h/art/_previews/ic_it_material_game.png",
+      "bytes": 31344,
+      "sha256": "c2f9cfdf04f7188d968932a53822824259399a415cc8cfd700e1a229178c5683"
+    },
+    {
+      "id": "ic_it_material_turn",
+      "path": "public/proto-h/art/_previews/ic_it_material_turn.png",
+      "bytes": 77611,
+      "sha256": "3abd08d212a3f7145c0737dab24f28134de0d60ffe5aaa5bccabd016912327c9"
+    },
+    {
+      "id": "ic_map_mtown_game",
+      "path": "public/proto-h/art/_previews/ic_map_mtown_game.png",
+      "bytes": 19180,
+      "sha256": "5ff83ce996391dd96f9071a993c9ea6d710cfef51658fe3a31648278ff5e31e1"
+    },
+    {
+      "id": "ic_map_mtown_turn",
+      "path": "public/proto-h/art/_previews/ic_map_mtown_turn.png",
+      "bytes": 73579,
+      "sha256": "0511f7c96903b42df4513228729026df5a18fec785401b3d9dc159a4517bb2ec"
+    },
+    {
+      "id": "ic_map_raid_game",
+      "path": "public/proto-h/art/_previews/ic_map_raid_game.png",
+      "bytes": 25716,
+      "sha256": "75f277e6949b86c3fb84158ef2e97ff9a676c338b027b30469265704211a0657"
+    },
+    {
+      "id": "ic_map_raid_turn",
+      "path": "public/proto-h/art/_previews/ic_map_raid_turn.png",
+      "bytes": 99480,
+      "sha256": "fc908301d666faa537d4ac40ed54b068d7368cf9f247eb8656d67dfda716ffaf"
+    },
+    {
+      "id": "ic_shard_frame_game",
+      "path": "public/proto-h/art/_previews/ic_shard_frame_game.png",
+      "bytes": 18309,
+      "sha256": "02bd735adc1cc744a46494d3971420ad8128d6863abf393ef1a4020d6ec9207f"
+    },
+    {
+      "id": "ic_shard_frame_turn",
+      "path": "public/proto-h/art/_previews/ic_shard_frame_turn.png",
+      "bytes": 72960,
+      "sha256": "3a8e78ed089a09bbf9ec065515f5ffaa70a8ac617dae06c0a45b7239c9c9056b"
+    },
+    {
+      "id": "ic_shard_hero_game",
+      "path": "public/proto-h/art/_previews/ic_shard_hero_game.png",
+      "bytes": 24232,
+      "sha256": "eb11ff9cb5000f39f0c5e01afe9145638304d84db336f5b94556753d06661e5d"
+    },
+    {
+      "id": "ic_shard_hero_turn",
+      "path": "public/proto-h/art/_previews/ic_shard_hero_turn.png",
+      "bytes": 60962,
+      "sha256": "8fa6b8bfad4c196637a8de25ac49f99629bf64d974aeb1a7d8a5ffeb817115a2"
+    },
+    {
+      "id": "ic_sk_h_berserker_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_berserker_a_game.png",
+      "bytes": 31299,
+      "sha256": "09d1efc7457c90561b862dc82944faee1dc1c50f889e8c67117ccb776a5d9538"
+    },
+    {
+      "id": "ic_sk_h_berserker_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_berserker_a_turn.png",
+      "bytes": 78354,
+      "sha256": "ad398d8ced0d0826eb52067e0d42c7b8717865f9b6cd0e6da808cab19df53eda"
+    },
+    {
+      "id": "ic_sk_h_berserker_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_berserker_p_game.png",
+      "bytes": 31283,
+      "sha256": "8b060929c0bbb6a06d4176bb177523bcd14d7cc2ae9d4a56c4480b13762dcadc"
+    },
+    {
+      "id": "ic_sk_h_berserker_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_berserker_p_turn.png",
+      "bytes": 75111,
+      "sha256": "fd72e11cab78771f9292fb0c2b80a8d94ea8ed7b1c5fc96e67e0ac5bf441379a"
+    },
+    {
+      "id": "ic_sk_h_lancer_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_lancer_a_game.png",
+      "bytes": 32151,
+      "sha256": "dd477689c5870429d04d12b372febd9fd2a671b5769b4348c0d8a16566bf7053"
+    },
+    {
+      "id": "ic_sk_h_lancer_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_lancer_a_turn.png",
+      "bytes": 81760,
+      "sha256": "b6a40782a86ec82de6a3ddc8b81dcd54c6fa6a92259fb8ec061de6bd2a4a8141"
+    },
+    {
+      "id": "ic_sk_h_lancer_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_lancer_p_game.png",
+      "bytes": 35398,
+      "sha256": "1a24f59d86d7a8a598471d59ab03287fe2bcf4ff3823d5d52cdb5a03eca2d3ea"
+    },
+    {
+      "id": "ic_sk_h_lancer_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_lancer_p_turn.png",
+      "bytes": 88919,
+      "sha256": "f6e73dac787e2ad9b85946bfa396c8e04a7d787eb2c800e97f86f70eeface8c6"
+    },
+    {
+      "id": "ic_sk_h_paladin_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_paladin_a_game.png",
+      "bytes": 28277,
+      "sha256": "9aae0eb4b37723cab29b4a7fc9d3ef9f632dec84ffc91ef1e9fe887c9807e7bc"
+    },
+    {
+      "id": "ic_sk_h_paladin_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_paladin_a_turn.png",
+      "bytes": 70987,
+      "sha256": "e3078d4fe7113351507a3937ce89803dfcac06dd5f84ab211955a46d7e91ecd6"
+    },
+    {
+      "id": "ic_sk_h_paladin_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_paladin_p_game.png",
+      "bytes": 31305,
+      "sha256": "ae60c20e77dcced9d5e8698705b7d1e1385c770fe9da9c771927e34661b2951e"
+    },
+    {
+      "id": "ic_sk_h_paladin_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_paladin_p_turn.png",
+      "bytes": 78543,
+      "sha256": "5bba5a8bbafce5f6016165ab03d44e92b965eda08c10e3aaa72a06ee59977bce"
+    },
+    {
+      "id": "ic_sk_h_priest_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_priest_a_game.png",
+      "bytes": 32380,
+      "sha256": "df676bfdcaad5c3f555d11202a06b1d1e876d7480d98e51bade72cff814abb78"
+    },
+    {
+      "id": "ic_sk_h_priest_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_priest_a_turn.png",
+      "bytes": 80205,
+      "sha256": "b0c5a8845ea41906bc7df0c53c23f36371b3180ae22e67a56f85f8146557350e"
+    },
+    {
+      "id": "ic_sk_h_priest_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_priest_p_game.png",
+      "bytes": 26737,
+      "sha256": "0b6c237bb5845c685c991ab237c9546cd633f11867d1b90df6578135da42a8cd"
+    },
+    {
+      "id": "ic_sk_h_priest_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_priest_p_turn.png",
+      "bytes": 65657,
+      "sha256": "b91336b17e8a6451caf6aa444928ab0d769c0d2585929a3d32dfbd3626d6af38"
+    },
+    {
+      "id": "ic_sk_h_ranger_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_ranger_a_game.png",
+      "bytes": 28375,
+      "sha256": "84ad913b879e7ed83949e4a21e426eb0db6e12e32150d46500c19638b631976e"
+    },
+    {
+      "id": "ic_sk_h_ranger_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_ranger_a_turn.png",
+      "bytes": 72755,
+      "sha256": "a0f6d15af558212c8f6dc77f77f91b01a0e387a85dc65bd8c36642929a288714"
+    },
+    {
+      "id": "ic_sk_h_ranger_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_ranger_p_game.png",
+      "bytes": 31102,
+      "sha256": "aab54f4294a4d1f295e5c351a6ff06c7553c336952f6f50f83bc6ea8dda1ef54"
+    },
+    {
+      "id": "ic_sk_h_ranger_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_ranger_p_turn.png",
+      "bytes": 78014,
+      "sha256": "c040fdfc314d2f640e31eaa6014c435338f50d0e174c4fed73c0c67e8c47caf5"
+    },
+    {
+      "id": "ic_sk_h_rogue_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_rogue_a_game.png",
+      "bytes": 32409,
+      "sha256": "58a52c46782019310ed2c0b38a63cf4722293ab4ca39df358e5c9675ff6eccee"
+    },
+    {
+      "id": "ic_sk_h_rogue_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_rogue_a_turn.png",
+      "bytes": 81082,
+      "sha256": "fe511fd9ada310509fa09bbf767be9c4de936d467f461ad62602ad2a85303ab5"
+    },
+    {
+      "id": "ic_sk_h_rogue_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_rogue_p_game.png",
+      "bytes": 27797,
+      "sha256": "f60a0aacc36047855297594379f4841b170c68ac560033269cbfe77f8b9fc077"
+    },
+    {
+      "id": "ic_sk_h_rogue_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_rogue_p_turn.png",
+      "bytes": 67795,
+      "sha256": "bcbc4d5525307d5c63f21880ddea00a89846cdbe979cb99c644d99a83f588ad6"
+    },
+    {
+      "id": "ic_sk_h_summoner_a_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_summoner_a_game.png",
+      "bytes": 31473,
+      "sha256": "f37a604fd8f55f6cf1daf40a57ee03f23b8f4cd58ef5cd38194f5277bc1cec76"
+    },
+    {
+      "id": "ic_sk_h_summoner_a_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_summoner_a_turn.png",
+      "bytes": 79460,
+      "sha256": "d4f2734fb447c2e1334bd9921213f8a95604e2a94113987a40ff11c53054f780"
+    },
+    {
+      "id": "ic_sk_h_summoner_p_game",
+      "path": "public/proto-h/art/_previews/ic_sk_h_summoner_p_game.png",
+      "bytes": 25604,
+      "sha256": "0743549b3c0d478a9f3e11023a1dd12580c7d7f2b2a5f47e61d5e7e1d958e7e2"
+    },
+    {
+      "id": "ic_sk_h_summoner_p_turn",
+      "path": "public/proto-h/art/_previews/ic_sk_h_summoner_p_turn.png",
+      "bytes": 64125,
+      "sha256": "19286195944bdf4d1e18d233a68a58c21f0c75b05d5d4147057b1b47a54d4d2e"
+    },
+    {
+      "id": "ic_ui_raid_warn_game",
+      "path": "public/proto-h/art/_previews/ic_ui_raid_warn_game.png",
+      "bytes": 23112,
+      "sha256": "db86d50f7770bb6c9c2bb51af6043b55ae2bc39dc1a39824d43d19ffad57cd3a"
+    },
+    {
+      "id": "ic_ui_raid_warn_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_raid_warn_turn.png",
+      "bytes": 58861,
+      "sha256": "de67e8f60354489399a5d2e7e39202dd7e89c0a284c24f25b55ab03102b7dd83"
+    },
+    {
+      "id": "mhero_lich_game",
+      "path": "public/proto-h/art/_previews/mhero_lich_game.png",
+      "bytes": 19797,
+      "sha256": "5de069148aedd8a04a87d6737a9a1ba7293667ef84a34a7e046d6ca23561dfb6"
+    },
+    {
+      "id": "mhero_lich_turn",
+      "path": "public/proto-h/art/_previews/mhero_lich_turn.png",
+      "bytes": 70523,
+      "sha256": "270d8818c6d6023dadbcb1db0bd60146643810a232a35844fd0568edcf0797d1"
+    },
+    {
+      "id": "mhero_orc_warlord_game",
+      "path": "public/proto-h/art/_previews/mhero_orc_warlord_game.png",
+      "bytes": 27638,
+      "sha256": "0c14fb63c5291998c0e70c12b2ba6d046822e7e5343f118e606f0c57ddd9194a"
+    },
+    {
+      "id": "mhero_orc_warlord_turn",
+      "path": "public/proto-h/art/_previews/mhero_orc_warlord_turn.png",
+      "bytes": 82444,
+      "sha256": "b723438941d40dba4580a12ebe72a329016134adaf32eb5209f937a79ae600fd"
+    },
+    {
+      "id": "mhero_spider_queen_game",
+      "path": "public/proto-h/art/_previews/mhero_spider_queen_game.png",
+      "bytes": 29128,
+      "sha256": "392061e82679ea38293bccc411d0a7ed999b54781d247de212b7d607945f5981"
+    },
+    {
+      "id": "mhero_spider_queen_turn",
+      "path": "public/proto-h/art/_previews/mhero_spider_queen_turn.png",
+      "bytes": 84900,
+      "sha256": "d7419b499166ffa78fe94526caf64c2142f275308144d3e87f7915cae819584e"
+    },
+    {
+      "id": "ptr_bld_mtown_barracks_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_barracks_game.png",
+      "bytes": 15507,
+      "sha256": "004e5c66b3c4bda47f9aa402891d88cc2299d2d63462d07b630d7a34f8b36c9d"
+    },
+    {
+      "id": "ptr_bld_mtown_barracks_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_barracks_turn.png",
+      "bytes": 44729,
+      "sha256": "097ecf08b62374bd7510d37a95fed5d6b33e381f3a593b70df49579763ca1485"
+    },
+    {
+      "id": "ptr_bld_mtown_forge_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_forge_game.png",
+      "bytes": 13696,
+      "sha256": "decd547c909293a4cbd9dad4b975659fffefbaeb3f1ab1d7043038a0240fb8e6"
+    },
+    {
+      "id": "ptr_bld_mtown_forge_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_forge_turn.png",
+      "bytes": 41143,
+      "sha256": "1cde97481e6c6e65366b0ffdd7e97935789c825af078a8eefd2559de2c437de5"
+    },
+    {
+      "id": "ptr_bld_mtown_hall_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_hall_game.png",
+      "bytes": 20169,
+      "sha256": "a8b8a43721a5c8eca6c714da7e0640721d30a40330e71744577c80953e3f9c46"
+    },
+    {
+      "id": "ptr_bld_mtown_hall_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_hall_turn.png",
+      "bytes": 59480,
+      "sha256": "beb49437543232d04a8c11a7f6a3ea11fecce4c4cce32dc898038160aa7fb671"
+    },
+    {
+      "id": "ptr_bld_mtown_tower_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_tower_game.png",
+      "bytes": 14531,
+      "sha256": "8a8ecbc3d69855f7429a3fd6215c399c2a86dbe997fc56c19b9e22a293533d13"
+    },
+    {
+      "id": "ptr_bld_mtown_tower_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_mtown_tower_turn.png",
+      "bytes": 44610,
+      "sha256": "1cb115bfb8956ab35ed3ff3e896bf5dc2d1a62dcb2ca6c1448675becedd2c748"
+    },
+    {
+      "id": "ptr_hero_berserker_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_berserker_game.png",
+      "bytes": 28496,
+      "sha256": "a2a4a7d7c0a41bad9b3783223e285ffa73bd7580e86c55175fea3af1da708e61"
+    },
+    {
+      "id": "ptr_hero_berserker_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_berserker_turn.png",
+      "bytes": 81602,
+      "sha256": "e5cfdcd29c5b5d2a0ccde205d23c6c804b51ed6515d2d04b1709b2f9ae4cfe5f"
+    },
+    {
+      "id": "ptr_hero_lancer_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_lancer_game.png",
+      "bytes": 19484,
+      "sha256": "05157870c13e97aa60ba7ce9c9ff5c0b40e58f237f192d0f308264e28abbcd69"
+    },
+    {
+      "id": "ptr_hero_lancer_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_lancer_turn.png",
+      "bytes": 56557,
+      "sha256": "6a512b999d31f28c0d7c79154a3fbfc0875e20fa1c45cf93918f5b7c89be35e1"
+    },
+    {
+      "id": "ptr_hero_paladin_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_paladin_game.png",
+      "bytes": 26533,
+      "sha256": "246fab4d8a09fc7d9ca71804bd5ca99978f40ef24b06df1d70e2a1467d7efd33"
+    },
+    {
+      "id": "ptr_hero_paladin_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_paladin_turn.png",
+      "bytes": 77115,
+      "sha256": "3dfe5857d9143c4c3d1217f20b14fabb638c7695f02b4009d90717fda74dd4a8"
+    },
+    {
+      "id": "ptr_hero_priest_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_priest_game.png",
+      "bytes": 21877,
+      "sha256": "4684676d0d717b8680d543642d2faa3489e89c30e0ea889919508658fdc88dc9"
+    },
+    {
+      "id": "ptr_hero_priest_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_priest_turn.png",
+      "bytes": 64886,
+      "sha256": "f9ebc65b4f4a39a1e248e2e919eb6a4ff5c87f864627cb233b7634a171918853"
+    },
+    {
+      "id": "ptr_hero_ranger_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_ranger_game.png",
+      "bytes": 19649,
+      "sha256": "e8a90e378ff83e5f9510bc16c5e4bb46455605733f1a6738b55a9074b1c78404"
+    },
+    {
+      "id": "ptr_hero_ranger_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_ranger_turn.png",
+      "bytes": 57450,
+      "sha256": "09ebcdd15f8872f3e9396bf0f23fe5467b9c22e6bacfaec88cc8eb9ab9a50d44"
+    },
+    {
+      "id": "ptr_hero_rogue_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_rogue_game.png",
+      "bytes": 23159,
+      "sha256": "45f7369ce84c3ffb1ea65629f54b0187fc594519f046cc470c2f478bee2e0471"
+    },
+    {
+      "id": "ptr_hero_rogue_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_rogue_turn.png",
+      "bytes": 65550,
+      "sha256": "afe4c26da645ae059f94e346db228128a9e59b3c44a100782a073ff5e1899beb"
+    },
+    {
+      "id": "ptr_hero_summoner_game",
+      "path": "public/proto-h/art/_previews/ptr_hero_summoner_game.png",
+      "bytes": 22088,
+      "sha256": "15f3e48c7fcbbc8b6c166a6c820e5e5892eb5a551afee42dafb3cb0cb46aafe5"
+    },
+    {
+      "id": "ptr_hero_summoner_turn",
+      "path": "public/proto-h/art/_previews/ptr_hero_summoner_turn.png",
+      "bytes": 64761,
+      "sha256": "b56238e9e4852078e4b443399bc7935692a7311f0b6fa11894da7a4a70da06e7"
+    },
+    {
+      "id": "ptr_mhero_lich_game",
+      "path": "public/proto-h/art/_previews/ptr_mhero_lich_game.png",
+      "bytes": 24621,
+      "sha256": "12f64951de681a681d656ee236427fc4fa07ec1abef392c2fe217d2c138dc208"
+    },
+    {
+      "id": "ptr_mhero_lich_turn",
+      "path": "public/proto-h/art/_previews/ptr_mhero_lich_turn.png",
+      "bytes": 71312,
+      "sha256": "ef6026dbe82abdf63cc0890d441be9547a27f68524d208f5035563c42b749e52"
+    },
+    {
+      "id": "ptr_mhero_orc_warlord_game",
+      "path": "public/proto-h/art/_previews/ptr_mhero_orc_warlord_game.png",
+      "bytes": 26771,
+      "sha256": "2b5ca4aa08cf9882b32c7b12f730b6307d9e1aae3a3c4af3e2f8aad7b1d50bbb"
+    },
+    {
+      "id": "ptr_mhero_orc_warlord_turn",
+      "path": "public/proto-h/art/_previews/ptr_mhero_orc_warlord_turn.png",
+      "bytes": 75806,
+      "sha256": "298dc634a93ae3459009736a56cfd97889322295cb36260f37e73bd1c06802ef"
+    },
+    {
+      "id": "ptr_mhero_spider_queen_game",
+      "path": "public/proto-h/art/_previews/ptr_mhero_spider_queen_game.png",
+      "bytes": 23369,
+      "sha256": "b6c8e9538c4a3dabb77f61218a91d7e445bcfbe5bb8c06515e4d6675e07d7753"
+    },
+    {
+      "id": "ptr_mhero_spider_queen_turn",
+      "path": "public/proto-h/art/_previews/ptr_mhero_spider_queen_turn.png",
+      "bytes": 68706,
+      "sha256": "53306c357c301c83419095b2cd497310aae477dadf6d488552f4fcc8af6002fb"
+    },
+    {
+      "id": "ui_enh_badge_game",
+      "path": "public/proto-h/art/_previews/ui_enh_badge_game.png",
+      "bytes": 24056,
+      "sha256": "536b09df626aeb858f6927810ae2bbecebf4ce9e857de622c76f94d8c6313ebd"
+    },
+    {
+      "id": "ui_enh_badge_turn",
+      "path": "public/proto-h/art/_previews/ui_enh_badge_turn.png",
+      "bytes": 71336,
+      "sha256": "7c9a8b2a63a7df3a1d4a54c605d947f73d763c802c11e552fcb8e45fa51f86b7"
+    },
+    {
+      "id": "fx_h_berserker",
+      "path": "public/proto-h/art/fx/fx_h_berserker.webp",
+      "bytes": 19368,
+      "sha256": "4a0b74b0cd28133d5200b1a3554d05938fb8ee192cfd9d473d7ca60c4fbd3c9a"
+    },
+    {
+      "id": "fx_h_lancer",
+      "path": "public/proto-h/art/fx/fx_h_lancer.webp",
+      "bytes": 18476,
+      "sha256": "9f2d87b45773d9bc3de988268e0d2cc60fa1b80cda4bddb791bde44597913d15"
+    },
+    {
+      "id": "fx_h_paladin",
+      "path": "public/proto-h/art/fx/fx_h_paladin.webp",
+      "bytes": 36446,
+      "sha256": "50be13bdd80ed4117e42ec5af14f93b863254549cc1b60440f94d770ba828c6c"
+    },
+    {
+      "id": "fx_h_priest",
+      "path": "public/proto-h/art/fx/fx_h_priest.webp",
+      "bytes": 34198,
+      "sha256": "9cf132f1b6e6fe42f3f89bdfe14200146bcea9dbc1499c21b433fb0bbe43f896"
+    },
+    {
+      "id": "fx_h_ranger",
+      "path": "public/proto-h/art/fx/fx_h_ranger.webp",
+      "bytes": 17260,
+      "sha256": "dd4f3f571e0aff6542866b05a2f3089803540677b1314b1fa4606a7ff0cca187"
+    },
+    {
+      "id": "fx_h_rogue",
+      "path": "public/proto-h/art/fx/fx_h_rogue.webp",
+      "bytes": 16592,
+      "sha256": "cc134d6cf3eb6b3a9ac97baf65ac063dbce7f8704fb90518f39e5ee49f33df4d"
+    },
+    {
+      "id": "fx_h_summoner",
+      "path": "public/proto-h/art/fx/fx_h_summoner.webp",
+      "bytes": 35144,
+      "sha256": "bbeebd01a9179ea3372fdec60d8ee2339d65e773b98bf83feeb82ea416a720d3"
+    },
+    {
+      "id": "ic_eq11_armor",
+      "path": "public/proto-h/art/icons/items/ic_eq11_armor.webp",
+      "bytes": 17108,
+      "sha256": "ec499b61d3f7a01097acf2952163f3c90372c3445e8e7622d5b12ee04eaf7729"
+    },
+    {
+      "id": "ic_eq11_armor_256",
+      "path": "public/proto-h/art/icons/items/ic_eq11_armor_256.webp",
+      "bytes": 49014,
+      "sha256": "2737d31050c4a1dca8f80f733543b5ed6020906e1f728b450358af96aac68b59"
+    },
+    {
+      "id": "ic_eq11_boots",
+      "path": "public/proto-h/art/icons/items/ic_eq11_boots.webp",
+      "bytes": 16602,
+      "sha256": "3fab423aaf47a2f15407f4fc287292925e323ff0ef2baf738aee5cd63c2b91f1"
+    },
+    {
+      "id": "ic_eq11_boots_256",
+      "path": "public/proto-h/art/icons/items/ic_eq11_boots_256.webp",
+      "bytes": 47728,
+      "sha256": "2f3734cc12d2f33869d7398220551dd3ab3e7ed167c350ecb9c2832019684d3d"
+    },
+    {
+      "id": "ic_eq11_helm",
+      "path": "public/proto-h/art/icons/items/ic_eq11_helm.webp",
+      "bytes": 15096,
+      "sha256": "4a115c2c8316f457f975aa230d0bab68ec432b72ba7468b8e25b20f8eb24f401"
+    },
+    {
+      "id": "ic_eq11_helm_256",
+      "path": "public/proto-h/art/icons/items/ic_eq11_helm_256.webp",
+      "bytes": 41426,
+      "sha256": "b338d7e87bcc546bb38a9258956be66e44c8074ce28def4c0094c27908ff6682"
+    },
+    {
+      "id": "ic_eq11_weapon",
+      "path": "public/proto-h/art/icons/items/ic_eq11_weapon.webp",
+      "bytes": 10100,
+      "sha256": "b181576fd39d3f8588c9f0347ffa7479d79aa0bc7d6f0526ad35a98782871a4b"
+    },
+    {
+      "id": "ic_eq11_weapon_256",
+      "path": "public/proto-h/art/icons/items/ic_eq11_weapon_256.webp",
+      "bytes": 27628,
+      "sha256": "2b34c92ce433e50e246abb2561f754d236a2d7c8e73283910b1d8ac90c1c1a63"
+    },
+    {
+      "id": "ic_it_enhstone",
+      "path": "public/proto-h/art/icons/items/ic_it_enhstone.webp",
+      "bytes": 13896,
+      "sha256": "f8502640e29f4c5f6739d9d3bf9c82bfe0871b01a8583604ec2d237c4f32b229"
+    },
+    {
+      "id": "ic_it_enhstone_256",
+      "path": "public/proto-h/art/icons/items/ic_it_enhstone_256.webp",
+      "bytes": 39444,
+      "sha256": "269516a94936941f1a4a8d70b7383c7a42584016737bc55eda76d9ed72aee7f3"
+    },
+    {
+      "id": "ic_it_material",
+      "path": "public/proto-h/art/icons/items/ic_it_material.webp",
+      "bytes": 17152,
+      "sha256": "82b44878f5a4ddabaf7e7594c8bb88420525204f8eaeac4be62c46ee67c0ca18"
+    },
+    {
+      "id": "ic_it_material_256",
+      "path": "public/proto-h/art/icons/items/ic_it_material_256.webp",
+      "bytes": 48244,
+      "sha256": "fddedf5445eeebc42bcf2e6e9fd4cf85663168537cdac4c29fb5c2b2efdefc73"
+    },
+    {
+      "id": "ic_shard_frame",
+      "path": "public/proto-h/art/icons/items/ic_shard_frame.webp",
+      "bytes": 11012,
+      "sha256": "03fac5bf9fd260cd78da2384dcb3cdebcfdf0652d91db4271a7f6a655cf24330"
+    },
+    {
+      "id": "ic_shard_hero",
+      "path": "public/proto-h/art/icons/items/ic_shard_hero.webp",
+      "bytes": 13370,
+      "sha256": "b2fe3b806ff7ca688ff8ef5046458f3db20e6f9a2bd5f0e7b9fc2a8fa5dd0a45"
+    },
+    {
+      "id": "ic_shard_hero_256",
+      "path": "public/proto-h/art/icons/items/ic_shard_hero_256.webp",
+      "bytes": 38246,
+      "sha256": "c05852a27fbaae7d4a2cc9753908246793e6817f558e337254011bc74a7b083b"
+    },
+    {
+      "id": "ptr_bld_mtown_barracks",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_mtown_barracks.webp",
+      "bytes": 26408,
+      "sha256": "cbdd61f993fc48357b1364e06e1d8ffcef7c8c21565c2fd2a5f38f880093d372"
+    },
+    {
+      "id": "ptr_bld_mtown_forge",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_mtown_forge.webp",
+      "bytes": 24954,
+      "sha256": "af8e1b73ecd24d01bfa5830582538b65c6ff698f9c6458ecfa6937122808fcb7"
+    },
+    {
+      "id": "ptr_bld_mtown_hall",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_mtown_hall.webp",
+      "bytes": 36684,
+      "sha256": "7f9cd4834c608eafc8d09247ca657a25d65cf75dc202b34c52d1c1c6f3b150cd"
+    },
+    {
+      "id": "ptr_bld_mtown_tower",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_mtown_tower.webp",
+      "bytes": 24956,
+      "sha256": "20d0b82532c4c9ecb6ced0b890bfd4765a43a5fbfa661ea3973c9b81feabfbe0"
+    },
+    {
+      "id": "ptr_hero_berserker",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_berserker.webp",
+      "bytes": 52768,
+      "sha256": "fc56a35ad51483bd0bbcb72a3f7eed89dc3d44080b5b0af51ec3e2eff88e08de"
+    },
+    {
+      "id": "ptr_hero_berserker_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_berserker_256.webp",
+      "bytes": 52756,
+      "sha256": "a57993007d948f0f1d4f5812eb84f02e81fadb0a1e90e33e0549ff3526977e03"
+    },
+    {
+      "id": "ptr_hero_lancer",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_lancer.webp",
+      "bytes": 36024,
+      "sha256": "fec782d25e85085d8b8c9d593b51c2742d636a5c2f95524610639b7bfaebb5ec"
+    },
+    {
+      "id": "ptr_hero_lancer_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_lancer_256.webp",
+      "bytes": 35924,
+      "sha256": "1eefd9659a8e22cddaeefa9fc16868739cc3a07a52ce789d01d603cfff1d0b75"
+    },
+    {
+      "id": "ptr_hero_paladin",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_paladin.webp",
+      "bytes": 48384,
+      "sha256": "c30ae14e1bfeb80a80b367ac6a40b64839b03e2d289296336573df066691de27"
+    },
+    {
+      "id": "ptr_hero_paladin_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_paladin_256.webp",
+      "bytes": 48384,
+      "sha256": "c30ae14e1bfeb80a80b367ac6a40b64839b03e2d289296336573df066691de27"
+    },
+    {
+      "id": "ptr_hero_priest",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_priest.webp",
+      "bytes": 43420,
+      "sha256": "456e4d2625b1999e49c893c881c20ce03fb8dae7840361322f4926ed26c9e2c3"
+    },
+    {
+      "id": "ptr_hero_priest_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_priest_256.webp",
+      "bytes": 43418,
+      "sha256": "be0c2c8aa01f9e0b3cb149b6b78a1a079cb37f91fb60d2d6c669c6d893d4e6cd"
+    },
+    {
+      "id": "ptr_hero_ranger",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_ranger.webp",
+      "bytes": 37800,
+      "sha256": "6fac2d2cda9ce0d23aa303c26d80e905d89909783b90ff5d1f1fa525d0fb9f7c"
+    },
+    {
+      "id": "ptr_hero_ranger_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_ranger_256.webp",
+      "bytes": 37814,
+      "sha256": "4ef28b2ee9104c9ef25b1fb876fbfa460ca5015435334e2085541a49db0329d7"
+    },
+    {
+      "id": "ptr_hero_rogue",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_rogue.webp",
+      "bytes": 41142,
+      "sha256": "79081934eb2613935c35d3bde1af53d80bd0519884a339dd5c80498a4f309453"
+    },
+    {
+      "id": "ptr_hero_rogue_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_rogue_256.webp",
+      "bytes": 41266,
+      "sha256": "0ab9c5c43ea6c5f5531bc62f2a9db2d7a2f16e084db5e5f64ab92a9fb7f5f418"
+    },
+    {
+      "id": "ptr_hero_summoner",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_summoner.webp",
+      "bytes": 43770,
+      "sha256": "abed5896a0a9062d32f595a13ec864efacfced8dc5257f488e695a38a6250f5a"
+    },
+    {
+      "id": "ptr_hero_summoner_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_hero_summoner_256.webp",
+      "bytes": 43772,
+      "sha256": "1d66ef9558fa6eb0724cfabf7f55ce8356927089fd760186100c78bf46067ff9"
+    },
+    {
+      "id": "ptr_mhero_lich",
+      "path": "public/proto-h/art/icons/portraits/ptr_mhero_lich.webp",
+      "bytes": 47454,
+      "sha256": "98e86ffc4de56de033d96c3c556e782d7736692fa35020738164499bc3c1286d"
+    },
+    {
+      "id": "ptr_mhero_lich_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_mhero_lich_256.webp",
+      "bytes": 47448,
+      "sha256": "c1f4e920c645ae78fcda5d4c8fdb54b0894ad179ae3600f524af60a21260de0b"
+    },
+    {
+      "id": "ptr_mhero_orc_warlord",
+      "path": "public/proto-h/art/icons/portraits/ptr_mhero_orc_warlord.webp",
+      "bytes": 48504,
+      "sha256": "a2888c10f5a028395807da8adef2d896438f13449c00011710497ea41fb3db6e"
+    },
+    {
+      "id": "ptr_mhero_orc_warlord_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_mhero_orc_warlord_256.webp",
+      "bytes": 48502,
+      "sha256": "7fb1d552488d48c671c1c259b4a0e3d8c5d752183c83b21e2e08adc5ceeb2ba1"
+    },
+    {
+      "id": "ptr_mhero_spider_queen",
+      "path": "public/proto-h/art/icons/portraits/ptr_mhero_spider_queen.webp",
+      "bytes": 44950,
+      "sha256": "6bbafdc77e865f18029bbc9ee7242ff2dafcd5bb29d88dd909ae7dfeb27cae7f"
+    },
+    {
+      "id": "ptr_mhero_spider_queen_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_mhero_spider_queen_256.webp",
+      "bytes": 44950,
+      "sha256": "2c2638836b09d4e517a3bbdb076ec02ad893253b21c071d9afa1149c670829ad"
+    },
+    {
+      "id": "ic_sk_h_berserker_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_berserker_a.webp",
+      "bytes": 17618,
+      "sha256": "c171867dcc208c37f8658f7bd959d004cc0648f89a68b845dbeacfca1fcfa296"
+    },
+    {
+      "id": "ic_sk_h_berserker_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_berserker_a_256.webp",
+      "bytes": 48064,
+      "sha256": "42459810a7722d99dee35c63160c4f84ad9318ae893c9d504160efac9d479bf1"
+    },
+    {
+      "id": "ic_sk_h_berserker_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_berserker_p.webp",
+      "bytes": 15938,
+      "sha256": "6db778f6eccdbcdf871d363ab1227d2b81a01e1bfd3828c40c640cfe98c2dfca"
+    },
+    {
+      "id": "ic_sk_h_berserker_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_berserker_p_256.webp",
+      "bytes": 43074,
+      "sha256": "5144274b647edf4d03697936d813fc99740fa7c56188ec7772d92c9facf19a43"
+    },
+    {
+      "id": "ic_sk_h_lancer_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_lancer_a.webp",
+      "bytes": 18966,
+      "sha256": "1f1f4ee48df4d66daf3be49f0a8ca615328bc0f2db55b6509392542b41b5c142"
+    },
+    {
+      "id": "ic_sk_h_lancer_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_lancer_a_256.webp",
+      "bytes": 53648,
+      "sha256": "e92505569b8fa6e681a7ea38115a52b140575702fb43e858d67b4352287314c4"
+    },
+    {
+      "id": "ic_sk_h_lancer_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_lancer_p.webp",
+      "bytes": 20312,
+      "sha256": "54cf34950ef4de8e7bff718030f2437910b90e91399b101b2195e5099280c149"
+    },
+    {
+      "id": "ic_sk_h_lancer_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_lancer_p_256.webp",
+      "bytes": 57648,
+      "sha256": "0695f449890b57295ff20547574931a92c74e5e4b08210abefde6b60aabf7250"
+    },
+    {
+      "id": "ic_sk_h_paladin_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_paladin_a.webp",
+      "bytes": 16480,
+      "sha256": "2cd6585aaa5faa0f32405a7b6961fc3e13c74f16e3437f8b58b50c35892ed8bc"
+    },
+    {
+      "id": "ic_sk_h_paladin_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_paladin_a_256.webp",
+      "bytes": 46054,
+      "sha256": "cdda4cd7ce41bba0247317e3ad1ee5f5975287bb233fbfa7353b874f0f8628d5"
+    },
+    {
+      "id": "ic_sk_h_paladin_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_paladin_p.webp",
+      "bytes": 17410,
+      "sha256": "b676c491ae8e5573d52503d604a560fabb9f0001f098daf53a7c79a577de261b"
+    },
+    {
+      "id": "ic_sk_h_paladin_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_paladin_p_256.webp",
+      "bytes": 48540,
+      "sha256": "ab48ba60ccceec534aec53dbc0d26702f9d443563b67c86b768b6b082ce6e379"
+    },
+    {
+      "id": "ic_sk_h_priest_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_priest_a.webp",
+      "bytes": 18386,
+      "sha256": "a553cfac1730d8d3371b5b544f41f29f241849db0ab9bb6dae3ec979c6b5f767"
+    },
+    {
+      "id": "ic_sk_h_priest_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_priest_a_256.webp",
+      "bytes": 49602,
+      "sha256": "5d63ce576f54c778b63c6d302c6fba369a616712f5edb1f551e7a60c2b789760"
+    },
+    {
+      "id": "ic_sk_h_priest_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_priest_p.webp",
+      "bytes": 14240,
+      "sha256": "e3773b383859e7236228c1f116812b71af98435af3bdf3c0e8230f9203e500c8"
+    },
+    {
+      "id": "ic_sk_h_priest_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_priest_p_256.webp",
+      "bytes": 38328,
+      "sha256": "c15bb468f4777876f2612d5bd5bded31e2884530cf5931ab5e0b5a66b728a88e"
+    },
+    {
+      "id": "ic_sk_h_ranger_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_ranger_a.webp",
+      "bytes": 16450,
+      "sha256": "72e52066c3d6994e2c8acc9d4a4b293bf81e5014749e06604b42a54cc89352be"
+    },
+    {
+      "id": "ic_sk_h_ranger_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_ranger_a_256.webp",
+      "bytes": 43810,
+      "sha256": "f239820e857a8cfc2e8f8512fdd73145c417b9309d8c8c06d093f85ba97f1cd0"
+    },
+    {
+      "id": "ic_sk_h_ranger_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_ranger_p.webp",
+      "bytes": 17682,
+      "sha256": "ea523de2802652d95c97a629f179c01315597bd041e5cc090efbf3624eb7cc52"
+    },
+    {
+      "id": "ic_sk_h_ranger_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_ranger_p_256.webp",
+      "bytes": 48968,
+      "sha256": "3e2e91c653343615f987b5c2a58e090beae90968d298e5eeee4f5d6083be564a"
+    },
+    {
+      "id": "ic_sk_h_rogue_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_rogue_a.webp",
+      "bytes": 18234,
+      "sha256": "a9fb06ad4b00f21634222d1a1cd5110f6b7094bf5d3e7ffbd66d40f6aef8dd58"
+    },
+    {
+      "id": "ic_sk_h_rogue_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_rogue_a_256.webp",
+      "bytes": 49750,
+      "sha256": "6d10934cb730e4dd2eb5098d599dbb7b12ae23045ccb4309755ba64a435dcb13"
+    },
+    {
+      "id": "ic_sk_h_rogue_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_rogue_p.webp",
+      "bytes": 14656,
+      "sha256": "d062ba99a5dcce51063c914a6d56b858369bb39307e698c8c95de4407dd7a071"
+    },
+    {
+      "id": "ic_sk_h_rogue_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_rogue_p_256.webp",
+      "bytes": 38556,
+      "sha256": "07795c00f69957add10960e801c179a76055f813062dcb5a48c63b2c20253c4f"
+    },
+    {
+      "id": "ic_sk_h_summoner_a",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_summoner_a.webp",
+      "bytes": 18358,
+      "sha256": "f84a39032134c7c97067cc91db5897010462c4d85dc2e86d2abb5f98eca170d7"
+    },
+    {
+      "id": "ic_sk_h_summoner_a_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_summoner_a_256.webp",
+      "bytes": 53288,
+      "sha256": "f3c14d3c9e84477f1ca72b534c31b26a08940f44035f8ca4bf9b53596429be3b"
+    },
+    {
+      "id": "ic_sk_h_summoner_p",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_summoner_p.webp",
+      "bytes": 14668,
+      "sha256": "a0d59009ca6203261f5cdd38f0258629ced01ba15e87426c9f852d7008e31441"
+    },
+    {
+      "id": "ic_sk_h_summoner_p_256",
+      "path": "public/proto-h/art/icons/skills/ic_sk_h_summoner_p_256.webp",
+      "bytes": 40230,
+      "sha256": "cb5af26fdf6877de085261f03cf68de974b4d8a636cd2aad0c94e11548fad8d4"
+    },
+    {
+      "id": "ic_ui_raid_warn",
+      "path": "public/proto-h/art/icons/ui/ic_ui_raid_warn.webp",
+      "bytes": 13024,
+      "sha256": "513264b72e88e4ab052b85ddcaef397155b5e71b41226c1bc89e25015e7c076c"
+    },
+    {
+      "id": "ic_ui_raid_warn_256",
+      "path": "public/proto-h/art/icons/ui/ic_ui_raid_warn_256.webp",
+      "bytes": 35702,
+      "sha256": "5e680f294ae703f62f68ca2e7c3b1bbfbbfd09fda5362c50f21e0a638f8a2f79"
+    },
+    {
+      "id": "mhero_lich",
+      "path": "public/proto-h/art/models/bosses/mhero_lich.glb",
+      "bytes": 207680,
+      "sha256": "5211239cb914657a891e6b9bc75210238ea8521d2dd0716a1ca6c262c39b40d8"
+    },
+    {
+      "id": "mhero_orc_warlord",
+      "path": "public/proto-h/art/models/bosses/mhero_orc_warlord.glb",
+      "bytes": 207532,
+      "sha256": "9ced72501c337187ea5e6e9bc12dd155edfaa13981cddd3dd0c41107aff5b6ed"
+    },
+    {
+      "id": "mhero_spider_queen",
+      "path": "public/proto-h/art/models/bosses/mhero_spider_queen.glb",
+      "bytes": 246052,
+      "sha256": "44151dd6e08c6aef38c52fdc7b132c90b3da19b5bf0500aba5312aae3e9cd99f"
+    },
+    {
+      "id": "bld_mtown_barracks",
+      "path": "public/proto-h/art/models/buildings/bld_mtown_barracks.glb",
+      "bytes": 33760,
+      "sha256": "09df6ce13046b8d568bd68ded2f217bd867a8a12d13351bb935c1919c81a559f"
+    },
+    {
+      "id": "bld_mtown_forge",
+      "path": "public/proto-h/art/models/buildings/bld_mtown_forge.glb",
+      "bytes": 33560,
+      "sha256": "46a311e104a9b591756b4f96c19d53c453fd20c9e8f29372c0f358039372ca89"
+    },
+    {
+      "id": "bld_mtown_hall",
+      "path": "public/proto-h/art/models/buildings/bld_mtown_hall.glb",
+      "bytes": 38176,
+      "sha256": "4c4b443a1d3fcec225ceac529d094bec00637097b63c217b71603e1d4aa78435"
+    },
+    {
+      "id": "bld_mtown_tower",
+      "path": "public/proto-h/art/models/buildings/bld_mtown_tower.glb",
+      "bytes": 25704,
+      "sha256": "8366e6e5ec7b3509541afca49c4a1a37969feff3012e610842f84dd6cdbec810"
+    },
+    {
+      "id": "bld_mtown_wall",
+      "path": "public/proto-h/art/models/buildings/bld_mtown_wall.glb",
+      "bytes": 10764,
+      "sha256": "070a39cf0d81676019b399ec7efa8de5edca39b7ae91fe43486f2723056b3ca5"
+    },
+    {
+      "id": "hero_berserker",
+      "path": "public/proto-h/art/models/heroes/hero_berserker.glb",
+      "bytes": 190836,
+      "sha256": "f99b0bf0a5cbd48734a9c6b46e8493a036c2380387ea5558fc3a471e07ab224f"
+    },
+    {
+      "id": "hero_lancer",
+      "path": "public/proto-h/art/models/heroes/hero_lancer.glb",
+      "bytes": 254296,
+      "sha256": "8f2e942fbc6325149c014b5a67d14d74d9d4a6e01e64266ed6b8f9a668489423"
+    },
+    {
+      "id": "hero_paladin",
+      "path": "public/proto-h/art/models/heroes/hero_paladin.glb",
+      "bytes": 200892,
+      "sha256": "292f954802dff8f986c5ba0e96778aa7e0c8896bab0e08e959158064e5a4ba08"
+    },
+    {
+      "id": "hero_priest",
+      "path": "public/proto-h/art/models/heroes/hero_priest.glb",
+      "bytes": 175156,
+      "sha256": "de278ee78e58989e37d3baff3a6a97803b7b03ea4f03e60944efcc0d59156de1"
+    },
+    {
+      "id": "hero_ranger",
+      "path": "public/proto-h/art/models/heroes/hero_ranger.glb",
+      "bytes": 179576,
+      "sha256": "7d7d1e00a96b7c832052efd8d22aa27af69d7ae01dfe0176a49a96bf5b553bc9"
+    },
+    {
+      "id": "hero_rogue",
+      "path": "public/proto-h/art/models/heroes/hero_rogue.glb",
+      "bytes": 192596,
+      "sha256": "9784b252da233602cf5b33a695bbe44b293c06fb5b417a2bb2f73eb29c885e99"
+    },
+    {
+      "id": "hero_summoner",
+      "path": "public/proto-h/art/models/heroes/hero_summoner.glb",
+      "bytes": 176728,
+      "sha256": "f797fc23853a1b0d28e015e9810dd9bcf449d8a74057cea7cbf532c1f3e6307d"
+    },
+    {
+      "id": "ui_enh_badge",
+      "path": "public/proto-h/art/ui/inv/ui_enh_badge.webp",
+      "bytes": 4652,
+      "sha256": "0721124ccf6c454dd4280d6bef1a356048a1634c34dd75cc4f9ab87128a4c57c"
+    },
+    {
+      "id": "ic_map_mtown",
+      "path": "public/proto-h/art/ui/map/ic_map_mtown.webp",
+      "bytes": 2856,
+      "sha256": "e35b76d6d623858bc8d45c785b6fe5aa6fbdb2f7a98cb5f4bdc4df57847a0c7f"
+    },
+    {
+      "id": "ic_map_raid",
+      "path": "public/proto-h/art/ui/map/ic_map_raid.webp",
+      "bytes": 3734,
+      "sha256": "fd0eb47f373dfe0bf4c72d3a52ff36aeca4f78cb412cc25b4d1872450d99debc"
+    },
+    {
       "id": "art-assets-v11",
       "path": "docs/proto-h-art/art-assets-v11.csv",
-      "bytes": 5263,
-      "sha256": "edd1902728b2f02bc8b4ab921e7e2dbaa88bc7ad45aae2b4284c56a5a1cdecf5"
+      "bytes": 13705,
+      "sha256": "ead1fd7d5a37d84cdb6b46ce2d0ca406952ab858f781f6f863ba0bca2045b967"
     }
   ]
 }
