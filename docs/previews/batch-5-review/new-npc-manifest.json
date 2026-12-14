@@ -1,0 +1,98 @@
+[
+    {
+        "id":  "npc_town_guard",
+        "name":  "城鎮守衛",
+        "file":  "npcs/combat/town_guard.png",
+        "size":  [
+                     2048,
+                     2560
+                 ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "columns":  8,
+        "frames":  80,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "sha256":  "a935d0f7e3d4f30d4d939d2827b0d7b9f5e12e2fd22a9e3b6f5c8a32e54e6d25"
+    },
+    {
+        "id":  "npc_arena_healer",
+        "name":  "競技場補師",
+        "file":  "npcs/combat/arena_healer.png",
+        "size":  [
+                     2048,
+                     2560
+                 ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "columns":  8,
+        "frames":  80,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "sha256":  "5a2b1c274c514c672de37e24a3454d9a911a0470c787b408be08a30b30581e7c"
+    }
+]

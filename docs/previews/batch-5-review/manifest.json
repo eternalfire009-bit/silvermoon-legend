@@ -1,0 +1,2558 @@
+[
+    {
+        "sha256":  "0cb01b4fd607c8b77122a9ce47ec3f187380dcd78ede111ae612002c0ab8717f",
+        "id":  "boss_flame_lord",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "炎魔王",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "bosses/flame_lord.png"
+    },
+    {
+        "sha256":  "829f99a390a1a37b7c48248c9d68a9119ccc4391d4c88740f762c930fcc949fe",
+        "id":  "boss_valakas",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "火龍 巴拉卡斯",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "bosses/valakas.png"
+    },
+    {
+        "sha256":  "14d8f1ff2c290b71869c1bd22e5e826c4949e90dbd2f67d25b6e4ddeb2e68088",
+        "id":  "boss_graken",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "死亡騎士 格蘭肯",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "bosses/graken.png"
+    },
+    {
+        "sha256":  "c454cbdfa5bd0d65bbc6163e07bd1536ec3d28cd30971ae3bff6f66560349728",
+        "id":  "mon_gargoyle",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "石像鬼",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/gargoyle.png"
+    },
+    {
+        "sha256":  "5cdd821322b28a7a2344d493256b9b40558ae8306c1c745497ee49dc82103eff",
+        "id":  "mon_frost_knight",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "冰霜騎士",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/frost_knight.png"
+    },
+    {
+        "sha256":  "2d7e24d53e3588d955659c65a9847d76ce3e17575e74f32893f0dc19bde2b78f",
+        "id":  "mon_cave_spider",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "洞窟蜘蛛",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/cave_spider.png"
+    },
+    {
+        "sha256":  "029ca6e4827afef853940527f3eae1f35698f581ba77e4ff0eaf5ee416401c83",
+        "id":  "skill_01_tough_armor",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "堅韌護甲",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/tough_armor.png"
+    },
+    {
+        "sha256":  "edd328f672da03e9fe80584cce52fab7b3b0024f8f4072798bf6f9d4d0dfd94c",
+        "id":  "skill_02_berserk",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "狂暴",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/berserk.png"
+    },
+    {
+        "sha256":  "ef7926d5618323ca4ab55f7b63adac2f6eb3f0ba5cf0a1f7ba26e263ac4c0226",
+        "id":  "skill_03_stun_smash",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "衝擊之暈",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/stun_smash.png"
+    },
+    {
+        "sha256":  "89dac0b4f52f68d7c119d28705ad29aa34f3706c361b5fa8e1b211ab8e2808c3",
+        "id":  "skill_04_whirlwind",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "旋風斬",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/whirlwind.png"
+    },
+    {
+        "sha256":  "8cb34b8853e8a61f85d976e047107bbb2c3472a9cb14440acca8c9e498c1818c",
+        "id":  "skill_05_stand_fast",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "堅守",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/stand_fast.png"
+    },
+    {
+        "sha256":  "697731801a33a0bf15f1660d5a18d729ecaa3567d9f00f9ae07d00e56245c3d2",
+        "id":  "skill_06_triple_arrow",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "三連箭",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/triple_arrow.png"
+    },
+    {
+        "sha256":  "4be6943ae8d3c566ff38d6a9fee7f94ccd44f8c8d1b2a09f2ce581510f76d208",
+        "id":  "skill_08_fire_arrow",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "火焰箭",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/fire_arrow.png"
+    },
+    {
+        "sha256":  "95affdb74ef1dc029a3e3fd4c8feb7761dc558eae8bdde3269c1948fc6df026d",
+        "id":  "skill_09_earth_barrier",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "大地屏障",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/earth_barrier.png"
+    },
+    {
+        "sha256":  "e5964d3a89785010d95e2d5bed3eed1f0b80d860cbc44ad53d1491905fb3b2e7",
+        "id":  "skill_10_frost_arrow",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "冰霜之箭",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/frost_arrow.png"
+    },
+    {
+        "sha256":  "279a106a2119852306e51fe502f67ede7659423cbf1bdef09cb9e9c19d7db2fb",
+        "id":  "skill_12_life_spring",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "生命之泉",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/life_spring.png"
+    },
+    {
+        "sha256":  "959e73aa2b675a50698307631825ae0f7c07ec211092ea137ad611168bafc6b8",
+        "id":  "skill_15_daylight",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "日光術",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/daylight.png"
+    },
+    {
+        "sha256":  "7db01a8eb2e77d814c945b8fa58922aeeb011b6dbf233c785abd7ee436fd165d",
+        "id":  "skill_16_shield",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "保護罩",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/shield.png"
+    },
+    {
+        "sha256":  "7a114f08b9cfe9f7ecac29dae1ec7350c20abe19eb680bef4f9bf17647c91268",
+        "id":  "skill_18_haste",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "加速術",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/haste.png"
+    },
+    {
+        "sha256":  "347802282d9bad875c50b460d09497a656e892f65238d8e968fbc7cc3002b0b1",
+        "id":  "skill_20_teleport",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "瞬間移動",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/teleport.png"
+    },
+    {
+        "sha256":  "f14a1862056cc481ddc2e4c2662301eacb646291026b82f00683adbf4d3acff8",
+        "id":  "skill_21_lightning",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "落雷",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/lightning.png"
+    },
+    {
+        "sha256":  "48918707e4bf54057cbc44ae7b1d91178c32709b8884944054769c25eeeb0100",
+        "id":  "skill_23_counter_barrier",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "反擊屏障",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/counter_barrier.png"
+    },
+    {
+        "sha256":  "8ef219696f73846e9a9929923b00d45ca624b2e8145ba8b13ce3f86c64d65a2a",
+        "id":  "skill_24_heavy_guard",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "增幅防禦",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/heavy_guard.png"
+    },
+    {
+        "sha256":  "993e3d25a3bab8876c2c0ba5386cee053d5983fbdb778a6c385544e2f89dbd77",
+        "id":  "skill_25_wind_shot",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "風之神射",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/wind_shot.png"
+    },
+    {
+        "sha256":  "20c582ee13a19c9f1d5acf2727b9f6c34642dac6447eca6e188084ec696b500f",
+        "id":  "skill_26_flame_weapon",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "火焰武器",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/flame_weapon.png"
+    },
+    {
+        "sha256":  "5c11cbb6a9c8448d05c8a4e74f3ca415d566a386c2fb92cb34783912d65372cf",
+        "id":  "skill_28_summon_spirit",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "召喚屬性精靈",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/summon_spirit.png"
+    },
+    {
+        "sha256":  "91b58c459b91f12bace025cfbe038fd792ecc8d4fe9e37757891f35492aa5def",
+        "id":  "skill_29_magic_barrier",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "魔法屏障",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/magic_barrier.png"
+    },
+    {
+        "sha256":  "61fb58902e18f223b3cdc4fd4243c6dc08271b82aa422d25319587df7d79f6b8",
+        "id":  "skill_30_ice_lance",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "冰矛",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/ice_lance.png"
+    },
+    {
+        "sha256":  "447759a020d0fcae1ed81aa5772c2c833bbde24c3f648746dbbed761a8fd7b73",
+        "id":  "skill_32_holy_ward",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "聖結界",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/holy_ward.png"
+    },
+    {
+        "sha256":  "e2258c9bfd641cd8ab043d2ae3ebe7f2b3ed7bdf6a9090d4a7b43306f297f062",
+        "id":  "skill_33_meteor",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "隕石",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/meteor.png"
+    },
+    {
+        "sha256":  "4df37b96f101273c994101603107d449912de8a2c9c70c9bf7deb652defd8093",
+        "id":  "skill_34_battle_will",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "戰鬥意志",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/battle_will.png"
+    },
+    {
+        "sha256":  "4b73e7f22af304b03edc4f0d250a1cb256c55b44e94bbaaa7e02df3c8d58824c",
+        "id":  "skill_37_bow_mastery",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "弓術精通",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/bow_mastery.png"
+    },
+    {
+        "sha256":  "6afe00bebba6b3aca99a168c9965d5c596ed09226e2ac26dc494a95c31748497",
+        "id":  "skill_39_mana_mastery",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "魔力精通",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/mana_mastery.png"
+    },
+    {
+        "sha256":  "013d5352f699e6cdf36fca9fdb9807b7cbfc2178e38104f6834fa75a702f1ec0",
+        "id":  "skill_40_judgment_sword",
+        "anchor":  null,
+        "size":  [
+                     96,
+                     96
+                 ],
+        "columns":  1,
+        "directions":  {
+
+                       },
+        "name":  "審判之劍",
+        "frames":  1,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     96,
+                     96
+                 ],
+        "file":  "skills/judgment_sword.png"
+    },
+    {
+        "sha256":  "ddcc35d16f8c86d53211182e2534fc816e576c092742e69e3ab1c75e291531d9",
+        "id":  "tile_grass_treebase",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "樹下草地",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_grass_treebase.png"
+    },
+    {
+        "sha256":  "5408d3d1dd17cf39c3435999d49396762ee255fadba0767b1581e703bdb9ec37",
+        "id":  "tile_water",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "水面",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_water.png"
+    },
+    {
+        "sha256":  "2cdaa01233458efa68931ff66d0ba84fd7493699d9027b69919fb6c267187170",
+        "id":  "tile_ruin_stone",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "遺跡地面",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_ruin_stone.png"
+    },
+    {
+        "sha256":  "5ff9ba3b2b5d56b7d16ddb75cb3a971930daedb271d0f7cedd3d44154411e644",
+        "id":  "tile_ruin_block",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "遺跡阻隔",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_ruin_block.png"
+    },
+    {
+        "sha256":  "07e7341223d2addd82fcf73ddb48872482bce9f10b6a0e4d76bfbd4c2190be03",
+        "id":  "tile_building_footprint",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "建築佔格",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_building_footprint.png"
+    },
+    {
+        "sha256":  "672d821a21defbf3e7fe3bba6c78b297a25dc6b36b05e48eff9029819a5ea546",
+        "id":  "tile_marble_floor",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "大理石地板",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_marble_floor.png"
+    },
+    {
+        "sha256":  "543ce47d6d238323c25a3a00c3515ffb1288dda5b003c4d4675b017b4dfc78a6",
+        "id":  "tile_tower_wall",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "塔壁",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_tower_wall.png"
+    },
+    {
+        "sha256":  "217932dbb5f0844b55a39996b36223f003601912e215f68c408a90ddc3f08001",
+        "id":  "fx_arrow_rain",
+        "anchor":  null,
+        "size":  [
+                     512,
+                     128
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "箭雨／龍捲風",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     128,
+                     128
+                 ],
+        "file":  "effects/arrow_rain.png"
+    },
+    {
+        "sha256":  "8dd8fc980a91426ddf393f44fd5791739f8fd6fd9be9b9df68667c50d411d0cb",
+        "id":  "pet_shiba",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1536
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "柴犬",
+        "frames":  48,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "pets/shiba.png"
+    },
+    {
+        "sha256":  "67996fea9257c14157eab80e443d3940cef5bfb00d7d8f53d8f5a4b763ae339f",
+        "id":  "pet_baby_dragon",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1536
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "幼龍",
+        "frames":  48,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "pets/baby_dragon.png"
+    },
+    {
+        "sha256":  "8f62872589ec9d17479f115cb784f258f6e6190eca154a726e4751ec9cac6e14",
+        "id":  "pet_black_panther",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1536
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "黑豹",
+        "frames":  48,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "pets/black_panther.png"
+    },
+    {
+        "sha256":  "aa7f51205925367c990c3c4064aef39602acc8290b50c64997a1cf94703e5d8e",
+        "id":  "pet_snow_bear",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1536
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "雪原熊",
+        "frames":  48,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "pets/snow_bear.png"
+    },
+    {
+        "sha256":  "8e7360b0756ffed3bff07546faf6c8cc6027292f3de334c76c6e72757cd60b36",
+        "id":  "pet_fire_fox",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1536
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "火狐",
+        "frames":  48,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "pets/fire_fox.png"
+    },
+    {
+        "sha256":  "fe14dbf9311520f83f47276ee6656537c62b6050dde526e80392b44a00eb2f55",
+        "id":  "boss_snowfield_king",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "雪原之王",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "bosses/snowfield_king.png"
+    },
+    {
+        "sha256":  "61c78317c12939246da3354112151a4dd2042d94def9a90f4f79a3dd75e4dfca",
+        "id":  "mon_swamp_slime",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "沼澤史萊姆",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/swamp_slime.png"
+    },
+    {
+        "sha256":  "aa9d3da325aafb178348fe92773d6f2a88ae9f0b3833593cc13e31288c812721",
+        "id":  "boss_ice_dragon_queen",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "冰龍女王",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "bosses/ice_dragon_queen.png"
+    },
+    {
+        "sha256":  "44fe44277695a77b9ec61132f5169a32b524efc0e50ac626f1d6c1b565a984be",
+        "id":  "mon_flamescale_dragonkin",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "炎鱗龍人",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/flamescale_dragonkin.png"
+    },
+    {
+        "sha256":  "8d31cc990740d93e4c9c8a06998d0c10e8195ecc48a8683d7143371183cc50af",
+        "id":  "mon_living_armor",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "活鎧甲",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/living_armor.png"
+    },
+    {
+        "sha256":  "12bc63c115b57b4bc4369a5a3493c82994e50c86e9903a5125be37640adeb6aa",
+        "id":  "mon_void_golem",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "虛空魔像",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/void_golem.png"
+    },
+    {
+        "sha256":  "1cdb55d66566fe096b64946d6a1365509bb62375a1a44640ef34e0145caa6c80",
+        "id":  "poly_yeti",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "變身·雪怪",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/polymorph/poly_yeti.png"
+    },
+    {
+        "sha256":  "4c6a054c546c1b85d2bf18e755073e1fab2decd5a76f42d40a926318e611f1e4",
+        "id":  "mon_ice_golem",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "冰晶魔像",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/ice_golem.png"
+    },
+    {
+        "sha256":  "608de5be33eafce6a5aa3aa0a344764ff0845348eda14f31c606c0e09b7b5ba5",
+        "id":  "boss_fafurion",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "水龍 法利昂",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "bosses/fafurion.png"
+    },
+    {
+        "sha256":  "aeaa03cff234ee1bcc3bcd92becf05bd8f209b1aae8db0ee62ea1b714a0ba4b9",
+        "id":  "mon_ice_colossus",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "冰晶巨像",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/ice_colossus.png"
+    },
+    {
+        "sha256":  "961941c11edfbb6f9cfe7e834b9a23547ccbc91e4c780eefa51463390f641674",
+        "id":  "mon_werewolf",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     3328
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "狼人",
+        "frames":  104,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        },
+                        {
+                            "offset":  80,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "monsters/werewolf.png"
+    },
+    {
+        "sha256":  "05fba26c74317e8cf2574f6764cef77794b1ff0edfd8468b8f79aded39ee05e7",
+        "id":  "char_knight_idle",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1024,
+                     1024
+                 ],
+        "columns":  4,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "騎士·待機",
+        "frames":  16,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/knight/knight_idle.png"
+    },
+    {
+        "sha256":  "7064064cb3f0615165f132d9826f56e67a33eec13f039006409499bcfc65540f",
+        "id":  "char_knight_walk",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1024
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "騎士·走路",
+        "frames":  32,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/knight/knight_walk.png"
+    },
+    {
+        "sha256":  "eda4833ec66b58105053c93610fd040167743ec11ccc9a009c55156b640eae9d",
+        "id":  "char_knight_attack",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1536,
+                     1024
+                 ],
+        "columns":  6,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "騎士·攻擊",
+        "frames":  24,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/knight/knight_attack.png"
+    },
+    {
+        "sha256":  "a25f885a4bbb55f4ab6b2a87fb70156fe3d3e8355a14427fe1a1fb783d0da2b8",
+        "id":  "char_knight_hit",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     512,
+                     1024
+                 ],
+        "columns":  2,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "騎士·受傷",
+        "frames":  8,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/knight/knight_hit.png"
+    },
+    {
+        "sha256":  "4ba09d62ca4c30d84f78dfb43dbb37b84edf3069cab63513a4e3d88a206bf9ad",
+        "id":  "char_knight_death",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1536,
+                     1024
+                 ],
+        "columns":  6,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "騎士·倒地",
+        "frames":  24,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/knight/knight_death.png"
+    },
+    {
+        "sha256":  "9090b182d94c6d1fc7ffba0585385bdf1e1a3acdbae33f7c250df34b2b283eed",
+        "id":  "char_elf_idle",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1024,
+                     1024
+                 ],
+        "columns":  4,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "妖精·待機",
+        "frames":  16,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/elf/elf_idle.png"
+    },
+    {
+        "sha256":  "5a07838ee9d6f5b4c6225c61c10b5d4045e809b6eaaa8713b0337d1f9ad5a715",
+        "id":  "char_elf_walk",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1024
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "妖精·走路",
+        "frames":  32,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/elf/elf_walk.png"
+    },
+    {
+        "sha256":  "caff1a93cd90f6936109984c413ac06f6eebb64ca1f5f891d1a5de7356482f4f",
+        "id":  "char_elf_attack",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1536,
+                     1024
+                 ],
+        "columns":  6,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "妖精·攻擊",
+        "frames":  24,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/elf/elf_attack.png"
+    },
+    {
+        "sha256":  "5a205fcc5561b29a3cd5a8e546fac92e4d41551ad462c6a89b4de3dae092bcc5",
+        "id":  "char_elf_hit",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     512,
+                     1024
+                 ],
+        "columns":  2,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "妖精·受傷",
+        "frames":  8,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/elf/elf_hit.png"
+    },
+    {
+        "sha256":  "b2ee8670c9db35ca6020d64ebb7dbd2cb2432fb2b40a1b5bdaede4cb917bf6a1",
+        "id":  "char_elf_death",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1536,
+                     1024
+                 ],
+        "columns":  6,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "妖精·倒地",
+        "frames":  24,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/elf/elf_death.png"
+    },
+    {
+        "sha256":  "a2fe9164e5da42bf7d90dca880bd218a277b69156f0d1a7c0ae064e1c82b8e7e",
+        "id":  "char_mage_idle",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1024,
+                     1024
+                 ],
+        "columns":  4,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "法師·待機",
+        "frames":  16,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/mage/mage_idle.png"
+    },
+    {
+        "sha256":  "7b2b7bbb2a90955af2d40b233e8a137324eb245fccb9592c8235858ce05dc3f2",
+        "id":  "char_mage_walk",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     2048,
+                     1024
+                 ],
+        "columns":  8,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "法師·走路",
+        "frames":  32,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/mage/mage_walk.png"
+    },
+    {
+        "sha256":  "3eead495f834e99dccfe082877408a8e1fad3a1025a4306a14e6d8d560bd0e85",
+        "id":  "char_mage_attack",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1536,
+                     1024
+                 ],
+        "columns":  6,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "法師·攻擊",
+        "frames":  24,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/mage/mage_attack.png"
+    },
+    {
+        "sha256":  "cea55682036f6be3c4ea69b792dab57c38d409f125f8b2661fba1badb9e7d092",
+        "id":  "char_mage_hit",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     512,
+                     1024
+                 ],
+        "columns":  2,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "法師·受傷",
+        "frames":  8,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/mage/mage_hit.png"
+    },
+    {
+        "sha256":  "675e68dcc0e061cdae092f952eb04dff47c2f332a7cae4ed2102eeec104b015b",
+        "id":  "char_mage_death",
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "size":  [
+                     1536,
+                     1024
+                 ],
+        "columns":  6,
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "name":  "法師·倒地",
+        "frames":  24,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  6,
+                            "name":  "death"
+                        }
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "characters/mage/mage_death.png"
+    },
+    {
+        "sha256":  "6a1f07e2fc661a6283e92ad8833614f70842eaaaadf66260729405d3a490e159",
+        "id":  "tile_cobble",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "石板路",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_cobble.png"
+    },
+    {
+        "sha256":  "7f6cb29ca445f84295252dede5da47a3aa16e8f0064806b3db6bd3e4bd985db2",
+        "id":  "tile_town_wall",
+        "anchor":  null,
+        "size":  [
+                     1024,
+                     256
+                 ],
+        "columns":  4,
+        "directions":  {
+
+                       },
+        "name":  "城鎮圍牆地面",
+        "frames":  4,
+        "actions":  [
+
+                    ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "file":  "terrain/tiles/tile_town_wall.png"
+    },
+    {
+        "id":  "npc_town_guard",
+        "name":  "城鎮守衛",
+        "file":  "npcs/combat/town_guard.png",
+        "size":  [
+                     2048,
+                     2560
+                 ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "columns":  8,
+        "frames":  80,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "sha256":  "a935d0f7e3d4f30d4d939d2827b0d7b9f5e12e2fd22a9e3b6f5c8a32e54e6d25"
+    },
+    {
+        "id":  "npc_arena_healer",
+        "name":  "競技場補師",
+        "file":  "npcs/combat/arena_healer.png",
+        "size":  [
+                     2048,
+                     2560
+                 ],
+        "cell":  [
+                     256,
+                     256
+                 ],
+        "columns":  8,
+        "frames":  80,
+        "actions":  [
+                        {
+                            "offset":  0,
+                            "framesPerDirection":  4,
+                            "name":  "idle"
+                        },
+                        {
+                            "offset":  16,
+                            "framesPerDirection":  8,
+                            "name":  "walk"
+                        },
+                        {
+                            "offset":  48,
+                            "framesPerDirection":  6,
+                            "name":  "attack"
+                        },
+                        {
+                            "offset":  72,
+                            "framesPerDirection":  2,
+                            "name":  "hit"
+                        }
+                    ],
+        "directions":  [
+                           "S",
+                           "E",
+                           "N",
+                           "W"
+                       ],
+        "anchor":  [
+                       128,
+                       216
+                   ],
+        "sha256":  "5a2b1c274c514c672de37e24a3454d9a911a0470c787b408be08a30b30581e7c"
+    }
+]

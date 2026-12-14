@@ -1,0 +1,226 @@
+[
+    {
+        "id":  "npc_town_guard",
+        "action":  "idle",
+        "direction":  "S",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "idle",
+        "direction":  "E",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "idle",
+        "direction":  "N",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "idle",
+        "direction":  "W",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "walk",
+        "direction":  "S",
+        "appliedScale":  1.0058139534883721,
+        "beforeNeutralHeightRatio":  0.9942196531791907
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "walk",
+        "direction":  "E",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "walk",
+        "direction":  "N",
+        "appliedScale":  0.99425287356321834,
+        "beforeNeutralHeightRatio":  1.0057803468208093
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "walk",
+        "direction":  "W",
+        "appliedScale":  1.0116279069767442,
+        "beforeNeutralHeightRatio":  0.9885057471264368
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "attack",
+        "direction":  "S",
+        "appliedScale":  1.08125,
+        "beforeNeutralHeightRatio":  0.92485549132947975
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "attack",
+        "direction":  "E",
+        "appliedScale":  1.075,
+        "beforeNeutralHeightRatio":  0.93023255813953487
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "attack",
+        "direction":  "N",
+        "appliedScale":  1.0745341614906831,
+        "beforeNeutralHeightRatio":  0.930635838150289
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "attack",
+        "direction":  "W",
+        "appliedScale":  1.0943396226415094,
+        "beforeNeutralHeightRatio":  0.91379310344827591
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "hit",
+        "direction":  "S",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "hit",
+        "direction":  "E",
+        "appliedScale":  0.9885057471264368,
+        "beforeNeutralHeightRatio":  1.0116279069767442
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "hit",
+        "direction":  "N",
+        "appliedScale":  1.0058139534883721,
+        "beforeNeutralHeightRatio":  0.9942196531791907
+    },
+    {
+        "id":  "npc_town_guard",
+        "action":  "hit",
+        "direction":  "W",
+        "appliedScale":  1.0057803468208093,
+        "beforeNeutralHeightRatio":  0.99425287356321834
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "idle",
+        "direction":  "S",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "idle",
+        "direction":  "E",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "idle",
+        "direction":  "N",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "idle",
+        "direction":  "W",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "walk",
+        "direction":  "S",
+        "appliedScale":  0.97109826589595372,
+        "beforeNeutralHeightRatio":  1.0297619047619047
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "walk",
+        "direction":  "E",
+        "appliedScale":  0.98843930635838151,
+        "beforeNeutralHeightRatio":  1.0116959064327486
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "walk",
+        "direction":  "N",
+        "appliedScale":  0.97109826589595372,
+        "beforeNeutralHeightRatio":  1.0297619047619047
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "walk",
+        "direction":  "W",
+        "appliedScale":  0.9885057471264368,
+        "beforeNeutralHeightRatio":  1.0116279069767442
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "attack",
+        "direction":  "S",
+        "appliedScale":  0.9882352941176471,
+        "beforeNeutralHeightRatio":  1.0119047619047619
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "attack",
+        "direction":  "E",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "attack",
+        "direction":  "N",
+        "appliedScale":  1,
+        "beforeNeutralHeightRatio":  1
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "attack",
+        "direction":  "W",
+        "appliedScale":  0.9942196531791907,
+        "beforeNeutralHeightRatio":  1.0058139534883721
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "hit",
+        "direction":  "S",
+        "appliedScale":  0.97674418604651159,
+        "beforeNeutralHeightRatio":  1.0238095238095237
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "hit",
+        "direction":  "E",
+        "appliedScale":  0.98843930635838151,
+        "beforeNeutralHeightRatio":  1.0116959064327486
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "hit",
+        "direction":  "N",
+        "appliedScale":  0.96551724137931039,
+        "beforeNeutralHeightRatio":  1.0357142857142858
+    },
+    {
+        "id":  "npc_arena_healer",
+        "action":  "hit",
+        "direction":  "W",
+        "appliedScale":  0.9885057471264368,
+        "beforeNeutralHeightRatio":  1.0116279069767442
+    }
+]
