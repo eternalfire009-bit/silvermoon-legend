@@ -1,0 +1,1399 @@
+[
+  {
+    "id": "char_elf_attack",
+    "file": "characters/elf/elf_attack.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1254471,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a89f3b020602f11960d9abcbb16fd7119858a1a8acb8535cb3c81e1a7174b16f"
+  },
+  {
+    "id": "char_elf_death",
+    "file": "characters/elf/elf_death.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1367985,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 34,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "322858711f24d726ac9904bec2fcf667569eb759697418eb3e0f53af282bb42b"
+  },
+  {
+    "id": "char_elf_hit",
+    "file": "characters/elf/elf_hit.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 443196,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "15990105f82cbebdaade99dee282c8225ec96572bc645752fdd473183ebc64c7"
+  },
+  {
+    "id": "char_elf_idle",
+    "file": "characters/elf/elf_idle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 919485,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1ae203183e9311ba17f3d1b48355465a92ba5b064d0e8a55fe058738c93ce892"
+  },
+  {
+    "id": "char_elf_walk",
+    "file": "characters/elf/elf_walk.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1834763,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "13f134bb4a91aef2d3f708534a8a678ea8c893cbcc2d6b9a6240dce77a38fced"
+  },
+  {
+    "id": "char_knight_attack",
+    "file": "characters/knight/knight_attack.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1187468,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 38,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1e076f3c6bf5a5d371b0e12578d44476adaa5566c057d84d4b34b23b9bb2cfff"
+  },
+  {
+    "id": "char_knight_death",
+    "file": "characters/knight/knight_death.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1237564,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 35,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "209e0b5d32191371ad76b045c8c60e21a413095cee3378e6b70d5685050ed942"
+  },
+  {
+    "id": "char_knight_hit",
+    "file": "characters/knight/knight_hit.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 440937,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e26d5a969ccdd65617c41d8ef7e46177b5f62bdc461f3f757fbb600a1fbc67a0"
+  },
+  {
+    "id": "char_knight_idle",
+    "file": "characters/knight/knight_idle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 817774,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a3bfc9b18de216aeeab6c222da79d4ffc1b50c5197758d222078f0eb46e1a12f"
+  },
+  {
+    "id": "char_knight_walk",
+    "file": "characters/knight/knight_walk.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1671037,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3ba23cb9c9da6a97ef627dd78e49ec2f82bbf29c3c780e60885a28f1d8449797"
+  },
+  {
+    "id": "char_mage_attack",
+    "file": "characters/mage/mage_attack.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1343486,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "49ddee0c35ebff6742b3f7ede357e7e33f2659c0a07ffa849748e448d0a047e3"
+  },
+  {
+    "id": "char_mage_death",
+    "file": "characters/mage/mage_death.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1322044,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 39,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "261ae1a92cb9ae051ac01c555571f24a45b894d438b533267cd9f6f8795db6e1"
+  },
+  {
+    "id": "char_mage_hit",
+    "file": "characters/mage/mage_hit.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 443242,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7406d34b35bdbb74d7b1f66261e70cad40c3a018a9af5feee8197644a34052ab"
+  },
+  {
+    "id": "char_mage_idle",
+    "file": "characters/mage/mage_idle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 905177,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "760ebea109cceff3e04ec7d28b3bf0b8f3bd5b131675d4fe9a2cdf6f760f243d"
+  },
+  {
+    "id": "char_mage_walk",
+    "file": "characters/mage/mage_walk.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1760327,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "d0cec1874cd5bc32441413c6d109450f59afc2e2ac4eddc33b6bcd6e77e58abf"
+  },
+  {
+    "id": "npc_silvermoon_bald",
+    "file": "npcs/silvermoon/bald.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 289956,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "85047107eab7b5590d7cb3375384a90ef5e1f7e73bf0d0278aa9401a70efc375"
+  },
+  {
+    "id": "npc_silvermoon_elisa",
+    "file": "npcs/silvermoon/elisa.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 314630,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a9cc1a5829645215b4c75797e2a6b92bf308b6bd879b26e4cb52972f300bb927"
+  },
+  {
+    "id": "npc_silvermoon_hardin",
+    "file": "npcs/silvermoon/hardin.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 306408,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9b78ff1d8d359c0ab46e04dcd499ce97d7a8b66b41d0e84bba9a8f157fecc5f2"
+  },
+  {
+    "id": "npc_silvermoon_torey",
+    "file": "npcs/silvermoon/torey.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 311097,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b96faab7f542ca138250dbaeb814c5e4ac943a35bf457823e1ae7b33e180b22a"
+  },
+  {
+    "id": "mon_green_slime_idle",
+    "file": "monsters/green_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 682061,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 24,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_green_slime_walk",
+    "file": "monsters/green_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1424903,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 24,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_green_slime_attack",
+    "file": "monsters/green_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1202927,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 24,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_green_slime_hit",
+    "file": "monsters/green_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 363888,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 24,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_green_slime_death",
+    "file": "monsters/green_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1191260,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 24,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hare_idle",
+    "file": "monsters/hare.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 798723,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hare_walk",
+    "file": "monsters/hare.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1732066,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hare_attack",
+    "file": "monsters/hare.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1316343,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hare_hit",
+    "file": "monsters/hare.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 439706,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hare_death",
+    "file": "monsters/hare.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1365805,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_goblin_idle",
+    "file": "monsters/goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 835194,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_goblin_walk",
+    "file": "monsters/goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1599368,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_goblin_attack",
+    "file": "monsters/goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1294561,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_goblin_hit",
+    "file": "monsters/goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 426341,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_goblin_death",
+    "file": "monsters/goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1288513,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 35,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_grey_wolf_idle",
+    "file": "monsters/grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 840009,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 32,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_grey_wolf_walk",
+    "file": "monsters/grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1564299,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 31,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_grey_wolf_attack",
+    "file": "monsters/grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1281388,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 26,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_grey_wolf_hit",
+    "file": "monsters/grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 418088,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 27,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_grey_wolf_death",
+    "file": "monsters/grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1157957,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 25,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_redcap_goblin_idle",
+    "file": "monsters/redcap_goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 848914,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_redcap_goblin_walk",
+    "file": "monsters/redcap_goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1588818,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_redcap_goblin_attack",
+    "file": "monsters/redcap_goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1246869,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 38,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_redcap_goblin_hit",
+    "file": "monsters/redcap_goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 425584,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_redcap_goblin_death",
+    "file": "monsters/redcap_goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1247955,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 33,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_warrior_idle",
+    "file": "monsters/orc_warrior.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 831790,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_warrior_walk",
+    "file": "monsters/orc_warrior.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1615158,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_warrior_attack",
+    "file": "monsters/orc_warrior.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1243361,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 37,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_warrior_hit",
+    "file": "monsters/orc_warrior.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 421187,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_warrior_death",
+    "file": "monsters/orc_warrior.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1259824,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 35,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_yeti_idle",
+    "file": "monsters/yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 747985,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 39,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_yeti_walk",
+    "file": "monsters/yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1406397,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 33,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_yeti_attack",
+    "file": "monsters/yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1005439,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 31,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_yeti_hit",
+    "file": "monsters/yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 386858,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_yeti_death",
+    "file": "monsters/yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1196985,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 34,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_skeleton_idle",
+    "file": "monsters/skeleton.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 855695,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_skeleton_walk",
+    "file": "monsters/skeleton.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1712467,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_skeleton_attack",
+    "file": "monsters/skeleton.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1282319,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_skeleton_hit",
+    "file": "monsters/skeleton.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 432930,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_skeleton_death",
+    "file": "monsters/skeleton.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1309681,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 29,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  }
+]

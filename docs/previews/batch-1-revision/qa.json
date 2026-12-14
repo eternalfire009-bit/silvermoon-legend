@@ -1,0 +1,4650 @@
+{
+  "scope": "Technical PNG/atlas/GIF checks; not mobile art acceptance",
+  "alphaVisibilityThreshold": 8,
+  "assets": 238,
+  "passed": 238,
+  "animationPreviews": 59,
+  "errors": [],
+  "results": [
+    {
+      "id": "char_knight_idle",
+      "size": [
+        1024,
+        1024
+      ],
+      "framesScanned": 16,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 817774,
+      "sha256": "a3bfc9b18de216aeeab6c222da79d4ffc1b50c5197758d222078f0eb46e1a12f",
+      "pass": true
+    },
+    {
+      "id": "char_knight_walk",
+      "size": [
+        2048,
+        1024
+      ],
+      "framesScanned": 32,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1671037,
+      "sha256": "3ba23cb9c9da6a97ef627dd78e49ec2f82bbf29c3c780e60885a28f1d8449797",
+      "pass": true
+    },
+    {
+      "id": "char_knight_attack",
+      "size": [
+        1536,
+        1024
+      ],
+      "framesScanned": 24,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 38,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1187468,
+      "sha256": "1e076f3c6bf5a5d371b0e12578d44476adaa5566c057d84d4b34b23b9bb2cfff",
+      "pass": true
+    },
+    {
+      "id": "char_knight_hit",
+      "size": [
+        512,
+        1024
+      ],
+      "framesScanned": 8,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 440937,
+      "sha256": "e26d5a969ccdd65617c41d8ef7e46177b5f62bdc461f3f757fbb600a1fbc67a0",
+      "pass": true
+    },
+    {
+      "id": "char_knight_death",
+      "size": [
+        1536,
+        1024
+      ],
+      "framesScanned": 24,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 35,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1237564,
+      "sha256": "209e0b5d32191371ad76b045c8c60e21a413095cee3378e6b70d5685050ed942",
+      "pass": true
+    },
+    {
+      "id": "char_elf_idle",
+      "size": [
+        1024,
+        1024
+      ],
+      "framesScanned": 16,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 919485,
+      "sha256": "1ae203183e9311ba17f3d1b48355465a92ba5b064d0e8a55fe058738c93ce892",
+      "pass": true
+    },
+    {
+      "id": "char_elf_walk",
+      "size": [
+        2048,
+        1024
+      ],
+      "framesScanned": 32,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1834763,
+      "sha256": "13f134bb4a91aef2d3f708534a8a678ea8c893cbcc2d6b9a6240dce77a38fced",
+      "pass": true
+    },
+    {
+      "id": "char_elf_attack",
+      "size": [
+        1536,
+        1024
+      ],
+      "framesScanned": 24,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1254471,
+      "sha256": "a89f3b020602f11960d9abcbb16fd7119858a1a8acb8535cb3c81e1a7174b16f",
+      "pass": true
+    },
+    {
+      "id": "char_elf_hit",
+      "size": [
+        512,
+        1024
+      ],
+      "framesScanned": 8,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 443196,
+      "sha256": "15990105f82cbebdaade99dee282c8225ec96572bc645752fdd473183ebc64c7",
+      "pass": true
+    },
+    {
+      "id": "char_elf_death",
+      "size": [
+        1536,
+        1024
+      ],
+      "framesScanned": 24,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 34,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1367985,
+      "sha256": "322858711f24d726ac9904bec2fcf667569eb759697418eb3e0f53af282bb42b",
+      "pass": true
+    },
+    {
+      "id": "char_mage_idle",
+      "size": [
+        1024,
+        1024
+      ],
+      "framesScanned": 16,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 905177,
+      "sha256": "760ebea109cceff3e04ec7d28b3bf0b8f3bd5b131675d4fe9a2cdf6f760f243d",
+      "pass": true
+    },
+    {
+      "id": "char_mage_walk",
+      "size": [
+        2048,
+        1024
+      ],
+      "framesScanned": 32,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1760327,
+      "sha256": "d0cec1874cd5bc32441413c6d109450f59afc2e2ac4eddc33b6bcd6e77e58abf",
+      "pass": true
+    },
+    {
+      "id": "char_mage_attack",
+      "size": [
+        1536,
+        1024
+      ],
+      "framesScanned": 24,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1343486,
+      "sha256": "49ddee0c35ebff6742b3f7ede357e7e33f2659c0a07ffa849748e448d0a047e3",
+      "pass": true
+    },
+    {
+      "id": "char_mage_hit",
+      "size": [
+        512,
+        1024
+      ],
+      "framesScanned": 8,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 443242,
+      "sha256": "7406d34b35bdbb74d7b1f66261e70cad40c3a018a9af5feee8197644a34052ab",
+      "pass": true
+    },
+    {
+      "id": "char_mage_death",
+      "size": [
+        1536,
+        1024
+      ],
+      "framesScanned": 24,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 39,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 1322044,
+      "sha256": "261ae1a92cb9ae051ac01c555571f24a45b894d438b533267cd9f6f8795db6e1",
+      "pass": true
+    },
+    {
+      "id": "mon_green_slime",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 24,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 4865039,
+      "sha256": "479c755e76d42050aeaf35bb6ec925b743fb2e3fde5932b1295cb3013527a5b1",
+      "pass": true
+    },
+    {
+      "id": "mon_hare",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 40,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 5652643,
+      "sha256": "76bd9973b68cfee6e303547c5f73b0f775b3b2b03845124d5e4569ea73b0b5ed",
+      "pass": true
+    },
+    {
+      "id": "mon_goblin",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 35,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 5443977,
+      "sha256": "16432d46720063c9074b35113afe8deb2573e8415d2558561034dce8d3f96516",
+      "pass": true
+    },
+    {
+      "id": "mon_grey_wolf",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 25,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 5261741,
+      "sha256": "f09277acba39108307d32183b48a66966d3a7eee90c1b0da9a5a9a7937458336",
+      "pass": true
+    },
+    {
+      "id": "mon_redcap_goblin",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 33,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 5358140,
+      "sha256": "b938984c1faa8a7f329de3c5812d1bec5263f22e00f6e57143b06f6718577863",
+      "pass": true
+    },
+    {
+      "id": "mon_orc_warrior",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 35,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 5371320,
+      "sha256": "15a976dc7cbd6a8bd02b61e36176413f655003c8078ea05a6180afb0ca83cd39",
+      "pass": true
+    },
+    {
+      "id": "mon_yeti",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 31,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 4743664,
+      "sha256": "bf126d5ed93a2c56df1ae04e26a4115b66253e7b16d560905d78987ecc3b6252",
+      "pass": true
+    },
+    {
+      "id": "mon_skeleton",
+      "size": [
+        2048,
+        3328
+      ],
+      "framesScanned": 104,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 29,
+      "visibleBottomRange": [
+        216,
+        216
+      ],
+      "fullyTransparentPixels": 5593092,
+      "sha256": "0cad3280b58ff78a5b6f289d0977e2b2a1be77ba84dbef0ca9dc61e5bea2b952",
+      "pass": true
+    },
+    {
+      "id": "npc_silvermoon_torey",
+      "size": [
+        2112,
+        170
+      ],
+      "framesScanned": 12,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 21,
+      "visibleBottomRange": [
+        147,
+        147
+      ],
+      "fullyTransparentPixels": 311097,
+      "sha256": "b96faab7f542ca138250dbaeb814c5e4ac943a35bf457823e1ae7b33e180b22a",
+      "pass": true
+    },
+    {
+      "id": "npc_silvermoon_bald",
+      "size": [
+        2112,
+        170
+      ],
+      "framesScanned": 12,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 21,
+      "visibleBottomRange": [
+        147,
+        147
+      ],
+      "fullyTransparentPixels": 289956,
+      "sha256": "85047107eab7b5590d7cb3375384a90ef5e1f7e73bf0d0278aa9401a70efc375",
+      "pass": true
+    },
+    {
+      "id": "npc_silvermoon_elisa",
+      "size": [
+        2112,
+        170
+      ],
+      "framesScanned": 12,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 21,
+      "visibleBottomRange": [
+        147,
+        147
+      ],
+      "fullyTransparentPixels": 314630,
+      "sha256": "a9cc1a5829645215b4c75797e2a6b92bf308b6bd879b26e4cb52972f300bb927",
+      "pass": true
+    },
+    {
+      "id": "npc_silvermoon_hardin",
+      "size": [
+        2112,
+        170
+      ],
+      "framesScanned": 12,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 21,
+      "visibleBottomRange": [
+        147,
+        147
+      ],
+      "fullyTransparentPixels": 306408,
+      "sha256": "9b78ff1d8d359c0ab46e04dcd499ce97d7a8b66b41d0e84bba9a8f157fecc5f2",
+      "pass": true
+    },
+    {
+      "id": "eq_000_short_sword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6256,
+      "sha256": "a784174d84bcdae19d3b3d8d7debbbdc6047ab9e3a0f9ca71ed81c2de5c7e4b7",
+      "pass": true
+    },
+    {
+      "id": "eq_001_dagger",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7723,
+      "sha256": "23937149e8a39b52feeb293bb94182b7499960a73325dd0f2a298e69ed46a5a2",
+      "pass": true
+    },
+    {
+      "id": "eq_002_long_sword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8301,
+      "sha256": "56dc584a2bda264f807160f29dc6d2f5dd56733e4e27ccd49a25e3d1b298012f",
+      "pass": true
+    },
+    {
+      "id": "eq_003_katana",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        85,
+        85
+      ],
+      "fullyTransparentPixels": 8495,
+      "sha256": "083acb33058fcf825c906bdd5724ab95727f3458b97b37cf845c39d0880cb5d8",
+      "pass": true
+    },
+    {
+      "id": "eq_004_twohand_sword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8259,
+      "sha256": "a9cee332c2ae74e913b1d88107d6f461e3f23757e922839c773477a08d5e0f39",
+      "pass": true
+    },
+    {
+      "id": "eq_005_knight_greatsword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8047,
+      "sha256": "0d1bdc37c4c001d46f4a1520838e40f4eb740ff4bff8b132a9e180fd8c9e63f6",
+      "pass": true
+    },
+    {
+      "id": "eq_006_silver_longsword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8258,
+      "sha256": "81b1483f7c3c8c849cb54b35c90c872b72e3988210ace463c28cee81c536df61",
+      "pass": true
+    },
+    {
+      "id": "eq_007_mithril_longsword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8356,
+      "sha256": "5f9272c5af81e6e554f610f87d3dedcaa73514434e4f7b533c8569366e1304c6",
+      "pass": true
+    },
+    {
+      "id": "eq_008_demon_sword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7905,
+      "sha256": "662c6f0701d1821cd587606f786261e1e4115c64bb54d25a1e5ff2fd00488d6d",
+      "pass": true
+    },
+    {
+      "id": "eq_009_flame_blade",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7864,
+      "sha256": "a259eedb34e6af77166402599dd1349c578a8910024a3a5d226d3e944e404767",
+      "pass": true
+    },
+    {
+      "id": "eq_010_dragonslayer",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7719,
+      "sha256": "5fcc6ee720fc87dbddcd05251585afa29c02f8604451d2e8e3d3f2f6be51bfff",
+      "pass": true
+    },
+    {
+      "id": "eq_011_short_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8276,
+      "sha256": "8b26dfde712ff42b2908c38e7ce51567b095227e06825657b0f3815734d8d032",
+      "pass": true
+    },
+    {
+      "id": "eq_012_long_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6759,
+      "sha256": "9bd99ad1113bed0d46755d796fb0090bed9c7d8d46f31c1001842e7af70ba6c5",
+      "pass": true
+    },
+    {
+      "id": "eq_013_hunter_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8464,
+      "sha256": "c3483c645bbbfc98bd636af03b6ce5e0d054e8a8ac002a42a39943e74cd1326b",
+      "pass": true
+    },
+    {
+      "id": "eq_014_elf_shortbow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8212,
+      "sha256": "b98b034c755539df6892c1d9c127415230e135b155f46965a5dd4e9e32c092d3",
+      "pass": true
+    },
+    {
+      "id": "eq_015_elf_longbow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8360,
+      "sha256": "efc9d099245873a51209228f67b6f9950acfba912d4143fa58e39bfaf66151d2",
+      "pass": true
+    },
+    {
+      "id": "eq_016_mithril_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8345,
+      "sha256": "e31c99bc88c679e463f376ff8351d43f69fd4a134dcf8cbb671fd0e270bfc2d2",
+      "pass": true
+    },
+    {
+      "id": "eq_017_gale_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8182,
+      "sha256": "6de58361560f7da989913140df01bc63c1d146b49018a89763c0cdd077cee60c",
+      "pass": true
+    },
+    {
+      "id": "eq_018_fairy_queen_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8108,
+      "sha256": "86341f2179b02e078e790912325a75d25b39990f75b13493b174c11c9ba7a6ae",
+      "pass": true
+    },
+    {
+      "id": "eq_019_storm_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8033,
+      "sha256": "b357b09c849290bdb5e1f76129f78baf738549aaa120eb016d035a65e5af69f0",
+      "pass": true
+    },
+    {
+      "id": "eq_020_wood_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8586,
+      "sha256": "c8be9de1e3fd1efc0a1e87955cd129be2a2301d4aedabb0b271fc352eb82b8db",
+      "pass": true
+    },
+    {
+      "id": "eq_021_oak_wand",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8422,
+      "sha256": "0edd75a0658aa2bfbfeeea929e0d7073efc39f9c825dc42673b1e5d537942a63",
+      "pass": true
+    },
+    {
+      "id": "eq_022_crystal_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8523,
+      "sha256": "c8c6949d7d74be76ab434bcd3de78be9f74af0acba94793060fed05d2a82197c",
+      "pass": true
+    },
+    {
+      "id": "eq_023_mana_wand",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8257,
+      "sha256": "c4825f23938f3477b4db55d0c0c81828b0f263a8470476289fa45c8ccf0a3e9c",
+      "pass": true
+    },
+    {
+      "id": "eq_024_sage_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8297,
+      "sha256": "bb15b06d579256e5413f9164ec512e4af0dca5a3072a3b8bd075b60bf25a50bc",
+      "pass": true
+    },
+    {
+      "id": "eq_025_mithril_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8422,
+      "sha256": "b65fc35d84d1bdad2c51631b82c5638c3f357d60b3ad4fd36a82f04a57f264f5",
+      "pass": true
+    },
+    {
+      "id": "eq_026_ice_queen_scepter",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8030,
+      "sha256": "ef105b75b0f15fe1227a41ed07ed1a87ca0b6773cb81555efc917fb6e67b3589",
+      "pass": true
+    },
+    {
+      "id": "eq_027_abyss_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8090,
+      "sha256": "74fe7352fd3c0315513b96d2d82c9adf0079b039459623ed49f2bbfc9455d225",
+      "pass": true
+    },
+    {
+      "id": "eq_028_leather_cap",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        79,
+        79
+      ],
+      "fullyTransparentPixels": 5578,
+      "sha256": "a1e6410de7f68f4d0a3faf3a697841475f0b36f58beeb78863fb6651dc3ffcb3",
+      "pass": true
+    },
+    {
+      "id": "eq_029_iron_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5876,
+      "sha256": "254684db792a4d052d750b9fe177d11b4006ddd5755ecfc224c1b842ab75d226",
+      "pass": true
+    },
+    {
+      "id": "eq_030_elf_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6080,
+      "sha256": "20c29318828fb8e7f4f5a34cc51e23f019ad29563c0c5718c4b29b5dea344a3c",
+      "pass": true
+    },
+    {
+      "id": "eq_031_magic_hat",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        83,
+        83
+      ],
+      "fullyTransparentPixels": 6275,
+      "sha256": "b8bba5f7e5b4a9f8f53904da72eda6dfe6f749e4ce926d1f625834214e3ed2d4",
+      "pass": true
+    },
+    {
+      "id": "eq_032_knight_visor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5385,
+      "sha256": "f0aeb54edb3343b51568dcfb3199ee5e1f483cf0589369c9bed4926d4e785908",
+      "pass": true
+    },
+    {
+      "id": "eq_033_steel_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5508,
+      "sha256": "3052889907ed2992afcc6bee74397504a373b9bb6325c0ed8f21634bfc1d0a2f",
+      "pass": true
+    },
+    {
+      "id": "eq_034_giant_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5041,
+      "sha256": "607dba3cdb05e166b973bec51b257d618b4546c651057e99e40e7deac128c1d9",
+      "pass": true
+    },
+    {
+      "id": "eq_035_wisdom_crown",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        77,
+        77
+      ],
+      "fullyTransparentPixels": 6501,
+      "sha256": "da041b56162b3e5469321df0e5a19467ecdc47c5b9708dc3a7e557b81d0937ed",
+      "pass": true
+    },
+    {
+      "id": "eq_036_dark_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6071,
+      "sha256": "b3f93d9875c6b5f23b641f81f131b53e2a4fef4454e24af44d2eb067f06d7ca9",
+      "pass": true
+    },
+    {
+      "id": "eq_037_leather_vest",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5441,
+      "sha256": "3a8a50abf45fdcf31fc775810002b45522f631890478a0c9c79b8ca3069a65c9",
+      "pass": true
+    },
+    {
+      "id": "eq_038_leather_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5942,
+      "sha256": "36396afaff72eecee04c8dc4cfb43fe0610720ff45fc1cfbb4d03d0a28963059",
+      "pass": true
+    },
+    {
+      "id": "eq_039_mage_robe",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6315,
+      "sha256": "7449d7d8538d9131d1439c702686edcc1c22fb490900f5154042ebd4ba888f21",
+      "pass": true
+    },
+    {
+      "id": "eq_040_chain_mail",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5484,
+      "sha256": "298f14db8357b2de59fa3da01bc3a6c17591e01f4a08db2f0da4fbce828da705",
+      "pass": true
+    },
+    {
+      "id": "eq_041_elf_chain",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5823,
+      "sha256": "c923f26bdc762fa23c1a7f350603b3092c97437469550b71a202e6c2b05123c3",
+      "pass": true
+    },
+    {
+      "id": "eq_042_ring_mail",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5023,
+      "sha256": "eda830575502cb0de440ffe51eb248696b64fc5761f618dc2c84c8c53b142b45",
+      "pass": true
+    },
+    {
+      "id": "eq_043_steel_plate",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5536,
+      "sha256": "ba2b376f1c5a0c8381ce1fd3214c6980ddc1d9dc600fde0985eedc1b589ac4bd",
+      "pass": true
+    },
+    {
+      "id": "eq_044_sage_robe",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6393,
+      "sha256": "b69ee9b80740298830263fd6c8e4a08dcee6cf6dd4bbb6f18adf58c5883062b9",
+      "pass": true
+    },
+    {
+      "id": "eq_045_mithril_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5759,
+      "sha256": "b3330e81e7234328ad45d304c86a94e46429619327d72f6a7980713d9264b070",
+      "pass": true
+    },
+    {
+      "id": "eq_046_dark_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5673,
+      "sha256": "2bdee33a2cd8549b64a39c8d519ccab44c8edd72946bc8ecfe24232d7ebea9d0",
+      "pass": true
+    },
+    {
+      "id": "eq_047_elf_queen_dress",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6116,
+      "sha256": "e8eb142e685b0d03261353d6e8f8643ab91b0e3500ca56b5241ed43f0ad2ff52",
+      "pass": true
+    },
+    {
+      "id": "eq_048_demon_king_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5781,
+      "sha256": "60c8291af6c53d7488c1922edffe7adb04c26b0edaab3a190b130f7fcdaa3b8a",
+      "pass": true
+    },
+    {
+      "id": "eq_049_cloth_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5913,
+      "sha256": "a3cce481e57bdecbb3ed5baeb99e94a4a1a9a4f1c1ed3880faf618bc4e14a9ae",
+      "pass": true
+    },
+    {
+      "id": "eq_050_elf_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6207,
+      "sha256": "d655cc21382652190ff1e508fbbdbdd6eb31198296380831780c5541967f3db5",
+      "pass": true
+    },
+    {
+      "id": "eq_051_protector_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5482,
+      "sha256": "a7f549126606d1ffd22047ec25a4e456cddc84089688cad92da3d31f5c1f4e10",
+      "pass": true
+    },
+    {
+      "id": "eq_052_mana_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5543,
+      "sha256": "1d113cbe19647f3cc9f0f46e08d82c1f1bb4240030ed16d0233498e898f0347e",
+      "pass": true
+    },
+    {
+      "id": "eq_053_magic_resist_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5466,
+      "sha256": "e0c9ca22884a5927de4c7cca6e3d3d097900e027f55d0ca5ceadc0c39328f3cf",
+      "pass": true
+    },
+    {
+      "id": "eq_054_invisibility_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5300,
+      "sha256": "5883264688660580bff6ae046ab8a49df649218138f1fa5f3d75ef8de54d561d",
+      "pass": true
+    },
+    {
+      "id": "eq_055_dark_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6089,
+      "sha256": "5bc71a3e9d2bcb8bd17f6cf88e9ee4744957d93dd24d69f026997f85efbdae88",
+      "pass": true
+    },
+    {
+      "id": "eq_056_leather_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        84,
+        84
+      ],
+      "fullyTransparentPixels": 5407,
+      "sha256": "f2643dfacbd9228fe2350f46c9a9baa674599433d40f0a22b732802bf4d160f9",
+      "pass": true
+    },
+    {
+      "id": "eq_057_iron_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        86,
+        86
+      ],
+      "fullyTransparentPixels": 5171,
+      "sha256": "5a054b744a48f56ce138d4f174db06252d72b48f40a44364fe0e1d07a812c3ac",
+      "pass": true
+    },
+    {
+      "id": "eq_058_elf_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6068,
+      "sha256": "938e2ed15a470cc7881e2bf2224d3be452e9943b197943b019ef5dc7cc145979",
+      "pass": true
+    },
+    {
+      "id": "eq_059_magic_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5535,
+      "sha256": "fef16b5e0ee4bccf25027abfbeefb7c45028b3f5ca75e394a6934d3f644add89",
+      "pass": true
+    },
+    {
+      "id": "eq_060_power_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        86,
+        86
+      ],
+      "fullyTransparentPixels": 5473,
+      "sha256": "608e35c97370c5559570eb522a6d2dcf9b0feb975dbc697544b0a0c98df01d39",
+      "pass": true
+    },
+    {
+      "id": "eq_061_agility_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5715,
+      "sha256": "c9a3199dc9a69221f5f80c0f7af605a04b5cbfeac099ce8a1280f90eaaeb7298",
+      "pass": true
+    },
+    {
+      "id": "eq_062_leather_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6236,
+      "sha256": "28c79b9883eee4a89e7f85bbcbb10f8195c60169c5a347716582ed2064941720",
+      "pass": true
+    },
+    {
+      "id": "eq_063_iron_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6102,
+      "sha256": "23a973c350c3582ec8c33193e2e960dc6ecfbacba7d43ef30aa94108ce5d03c6",
+      "pass": true
+    },
+    {
+      "id": "eq_064_elf_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6551,
+      "sha256": "7acef7901ca42e3cb3d2388881431a135c35bdcf01757c322f4cc9d5f1ef1931",
+      "pass": true
+    },
+    {
+      "id": "eq_065_tall_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6537,
+      "sha256": "386a39b18071c27df7a0787d0c98bb7ec95889618dc7cdb2ced1d5004969118f",
+      "pass": true
+    },
+    {
+      "id": "eq_066_wind_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6259,
+      "sha256": "7caed3637f800a55516855216c5abf87f693699d2ba2af25aae6406ccc8c924d",
+      "pass": true
+    },
+    {
+      "id": "eq_067_dark_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6274,
+      "sha256": "c63ba0a192bef2c20b8a6ce6a4360a8dcab079887aae5aead1246de08f49036f",
+      "pass": true
+    },
+    {
+      "id": "eq_068_buckler",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 4423,
+      "sha256": "7857d1f33fd95427ddaf2f16d7c105375387c41928adb4f5c8588b17fe5bff22",
+      "pass": true
+    },
+    {
+      "id": "eq_069_wood_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 4886,
+      "sha256": "979b4fe7fd81c409b33769abcfa7a0897815ffd250cea316e6acd18d005e3c31",
+      "pass": true
+    },
+    {
+      "id": "eq_070_elf_bracer",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6910,
+      "sha256": "6dddda32f279f05e8b3b07009354f874ce3da7aca80c87ace026d47458931582",
+      "pass": true
+    },
+    {
+      "id": "eq_071_steel_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5508,
+      "sha256": "f7788e6d8406abfcd09d1e2838da7d1169e375ee10e1d9cec5c71b8b8664d013",
+      "pass": true
+    },
+    {
+      "id": "eq_072_knight_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5864,
+      "sha256": "006cef7de8659462154644282410057fc2a4193a342c442837bd1e7e5d9df677",
+      "pass": true
+    },
+    {
+      "id": "eq_073_mithril_bracer",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6409,
+      "sha256": "8bbb49597c2f64c54a372f0e3df78b2f58cc2ddde88eb26ac0f51df754eb8142",
+      "pass": true
+    },
+    {
+      "id": "eq_074_tower_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6508,
+      "sha256": "578fbf35293103baf1ef8774d6f6ec247e8c5412507ad922ac48194f2456e917",
+      "pass": true
+    },
+    {
+      "id": "eq_075_holy_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6225,
+      "sha256": "29ee4b340ce65e39996e9854036b42ed9298de3599a2bfba5ca05b37c58fb49f",
+      "pass": true
+    },
+    {
+      "id": "eq_076_tshirt_white",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5181,
+      "sha256": "7d420e4e1e1329fb2ef8b5ca5ebaa6e9ef85b560abc7a6501e1214e36b532f60",
+      "pass": true
+    },
+    {
+      "id": "eq_077_tshirt_blue",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5315,
+      "sha256": "54564fb77e85073226406bb2a06a87a2090de94ab1dcae17c9623e755cdd5ebf",
+      "pass": true
+    },
+    {
+      "id": "eq_078_tshirt_red",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5385,
+      "sha256": "3b29096b38fab6c334bcaaba667235e8aacc554966d51809b51eb3424242cf2d",
+      "pass": true
+    },
+    {
+      "id": "eq_079_tshirt_black",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5194,
+      "sha256": "f57ee34ae3dec48489553475f1c7757b27d78a7bc367baea231db5961d29446f",
+      "pass": true
+    },
+    {
+      "id": "eq_080_leather_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        71,
+        71
+      ],
+      "fullyTransparentPixels": 6590,
+      "sha256": "eb7890ca984ab69f6efb267c864be1588fcb0c698dd44acd68f05ba0e6c96d2a",
+      "pass": true
+    },
+    {
+      "id": "eq_081_power_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        72,
+        72
+      ],
+      "fullyTransparentPixels": 6255,
+      "sha256": "33fd664046956807a4eebbe6911857e5364be8eaad9585e5121e51e1fdc3cb99",
+      "pass": true
+    },
+    {
+      "id": "eq_082_mana_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        80,
+        80
+      ],
+      "fullyTransparentPixels": 6205,
+      "sha256": "97705026a88f2ef4914618017b2777840adf53bdd0fe8b1f973b0bfa8b6fdf95",
+      "pass": true
+    },
+    {
+      "id": "eq_083_titan_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        75,
+        75
+      ],
+      "fullyTransparentPixels": 5775,
+      "sha256": "0b375a48fdad8843b449c734bad6dc4037ba3fbf004fa62776cdc7fd33222050",
+      "pass": true
+    },
+    {
+      "id": "eq_084_copper_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        79,
+        79
+      ],
+      "fullyTransparentPixels": 6297,
+      "sha256": "d1bd4bfff5eb7876822522f88173268a1e72b65d60ae906fa7fdf8ae0ee2d4ca",
+      "pass": true
+    },
+    {
+      "id": "eq_085_silver_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        84,
+        84
+      ],
+      "fullyTransparentPixels": 5908,
+      "sha256": "bf4aca35c61baca94bd5065ad18a425f9399efdcfaa5243abea7d37240c74513",
+      "pass": true
+    },
+    {
+      "id": "eq_086_power_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        84,
+        84
+      ],
+      "fullyTransparentPixels": 5892,
+      "sha256": "c6fc996f40e89a4928a16d31b406e46890b9686054ce9c8cf0b5087317e52aa9",
+      "pass": true
+    },
+    {
+      "id": "eq_087_agility_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5913,
+      "sha256": "5b17d646233b518a681da3b3b85f2da27aa876c6766e6115b7e81d8524ad2610",
+      "pass": true
+    },
+    {
+      "id": "eq_088_intel_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        84,
+        84
+      ],
+      "fullyTransparentPixels": 6009,
+      "sha256": "31b430517766c81b8e68c6e2caebaef3a8877ff622dbe18833077fedea4253cf",
+      "pass": true
+    },
+    {
+      "id": "eq_089_con_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        85,
+        85
+      ],
+      "fullyTransparentPixels": 5519,
+      "sha256": "3444292c2edf26c6eade3b63221c8b7fce258301d6233e7b92b23b5cfea47e56",
+      "pass": true
+    },
+    {
+      "id": "eq_090_guard_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        81,
+        81
+      ],
+      "fullyTransparentPixels": 5711,
+      "sha256": "72ec756cd3df8931edab14726e5ac0dddac4364203bbd7563226744bc5b00348",
+      "pass": true
+    },
+    {
+      "id": "eq_091_summon_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5213,
+      "sha256": "f18fdb8f1be446b6c650c389988d8a862e175fa172c81720291793e221729fad",
+      "pass": true
+    },
+    {
+      "id": "eq_092_vampire_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5507,
+      "sha256": "ade2d2203b8f5e43f67f56262a0c5c890aee66ed3d80af60f1f3814e84eb5c8b",
+      "pass": true
+    },
+    {
+      "id": "eq_093_king_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5317,
+      "sha256": "e41dd262f0557e09e08be4fb32d2b3ff165991088fb5b6208fc64da250a56e17",
+      "pass": true
+    },
+    {
+      "id": "eq_094_courage_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7554,
+      "sha256": "771563ff4563b4291863056a11076d51d77620e7c9f6a21ee2f0f404e3c7bb34",
+      "pass": true
+    },
+    {
+      "id": "eq_095_wisdom_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8081,
+      "sha256": "adb66238825745857e44d93ea02b9e1a6f0d9795f42112515feba9353a5177f9",
+      "pass": true
+    },
+    {
+      "id": "eq_096_guard_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7608,
+      "sha256": "a637d573fd54789301bea2bae977ec253f24da1c422c6c8aa162763803a25f05",
+      "pass": true
+    },
+    {
+      "id": "eq_097_life_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7511,
+      "sha256": "6e8ce61109fdb2a492b89e2e8414a22dc76091fca6ab7da65cc7224826d24646",
+      "pass": true
+    },
+    {
+      "id": "eq_098_mana_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7569,
+      "sha256": "502cce7d08d83892e844cb55baddb0ab340ecd220b96ec47221384c8ceec5a60",
+      "pass": true
+    },
+    {
+      "id": "eq_099_earth_dragon_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6683,
+      "sha256": "737dd43b8d6f11ce0a79ac4a81c5c73521a375b2e3296569298f0cb6bb9df419",
+      "pass": true
+    },
+    {
+      "id": "eq_100_copper_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7310,
+      "sha256": "ee757824bd2f91e750d3998ef33143a2f1093b469c9a24e6c830bffa3be081d3",
+      "pass": true
+    },
+    {
+      "id": "eq_101_silver_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7279,
+      "sha256": "018561b76ca33ab7690054ad110a273cda15b17483dc265bc6496db3393d49f3",
+      "pass": true
+    },
+    {
+      "id": "eq_102_life_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6965,
+      "sha256": "1f2bbdecf2e568acecc3f94e918e846ba1224317ed6497990357505d45fc6644",
+      "pass": true
+    },
+    {
+      "id": "eq_103_mana_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7379,
+      "sha256": "a228ca2c34eae74829bc07a5bbaf00871dc4803be102026ce5e919ab4e46a4a1",
+      "pass": true
+    },
+    {
+      "id": "eq_104_wind_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7518,
+      "sha256": "ba5b4ce3f357d5894cbbbce68e28f92c98fb4194bde4231cd0ed567a5da629f6",
+      "pass": true
+    },
+    {
+      "id": "eq_105_dark_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7597,
+      "sha256": "98038be11314b1650dd1cab1e7f7e385dd16eea5b64bf5aca76ce025e0f75099",
+      "pass": true
+    },
+    {
+      "id": "eq_106_akh_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5585,
+      "sha256": "3c73066bbefa6844a4f73170d6ec2893bdd514d173bca38a63ed584c18d7bf46",
+      "pass": true
+    },
+    {
+      "id": "eq_107_akh_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5596,
+      "sha256": "52ad1b1bdefe2e94eb9d73cc63e1042b5ece48fbd4cf72e5475b2ea647410ef1",
+      "pass": true
+    },
+    {
+      "id": "eq_108_akh_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6220,
+      "sha256": "c7e34149877a4d7b0759e084ad9e418f6c0ee28578fd4ec707638d06981445a3",
+      "pass": true
+    },
+    {
+      "id": "eq_109_akh_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5262,
+      "sha256": "7e410e526342128e7373b9fb00ad8f650c04b95d4592edc9ca4243870c4ed2c5",
+      "pass": true
+    },
+    {
+      "id": "eq_110_orcis_shortsword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8027,
+      "sha256": "44e53671860569548a7588545dfd411319e7f88d56969e07efe4b97bc7c59be7",
+      "pass": true
+    },
+    {
+      "id": "eq_111_orcis_shortbow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8319,
+      "sha256": "298fcacfdee560bfb94f66d78de6a1052e8d4268556dde2068aca7f8c15fd672",
+      "pass": true
+    },
+    {
+      "id": "eq_112_orcis_wand",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8411,
+      "sha256": "9d4e4fc3eb887fb1effb2db2260f32cd05391d0b2556e8a7c694025fd9dd354c",
+      "pass": true
+    },
+    {
+      "id": "eq_113_dk_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5822,
+      "sha256": "177b1056ce74d347fcf517ece3d6f4adfe4a35d59c84fa1bf59548cdc769608e",
+      "pass": true
+    },
+    {
+      "id": "eq_114_dk_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6469,
+      "sha256": "766c33f4c521872ca0e0c3881caf5861cec2ca4aef7ad68a8d382c93f298f727",
+      "pass": true
+    },
+    {
+      "id": "eq_115_dk_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5528,
+      "sha256": "aae7588757d96382242ce6bca77ae87e1ec8f6ed0243554024551c97c291c7e0",
+      "pass": true
+    },
+    {
+      "id": "eq_116_dk_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5578,
+      "sha256": "e94dd6f4d8307330dbe8961bafe38a85bb71b4e34efe51af3b850e0753d9c704",
+      "pass": true
+    },
+    {
+      "id": "eq_117_dk_flame_sword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7916,
+      "sha256": "b631f1adf765b69d16c9769fd7de6c095b975082993ebcd555a1debf2de99904",
+      "pass": true
+    },
+    {
+      "id": "eq_118_demon_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6011,
+      "sha256": "8b141ec650ab506f40a37684fa86be8742fdc192eac487a7bcc5f55e2e3d53c4",
+      "pass": true
+    },
+    {
+      "id": "eq_119_demon_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6028,
+      "sha256": "40363aca4b2723a5feb9d1b9daa2e53085fdcada0003c27828ec949495c5c581",
+      "pass": true
+    },
+    {
+      "id": "eq_120_antaras_scale",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5684,
+      "sha256": "b447fba81e7b1811567e62af15d725ac06bb1648300f3ad66b20907aa8be1f78",
+      "pass": true
+    },
+    {
+      "id": "eq_121_antaras_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8024,
+      "sha256": "43cf012e6e083d4a165b13f56b6b67354a9a98617465e66bb33aabac64773887",
+      "pass": true
+    },
+    {
+      "id": "eq_122_valakas_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8151,
+      "sha256": "9cc558939ad0c105df50fb7d426d3b7ce0da9c7cc79144f1cae3b8395b8e2984",
+      "pass": true
+    },
+    {
+      "id": "eq_123_valakas_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5835,
+      "sha256": "2419259bb3c2212090ca438c516d692c5437abc20bea392b762f4c86b1ab1ff6",
+      "pass": true
+    },
+    {
+      "id": "eq_124_antaras_heart",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7080,
+      "sha256": "696fe22283e9bd76dc989a71297c048beb75aa9ec896dc73eb739aa381b3a512",
+      "pass": true
+    },
+    {
+      "id": "eq_125_damascus",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        87,
+        87
+      ],
+      "fullyTransparentPixels": 7969,
+      "sha256": "ee598369c3695e4c13aa07872758d5caae2437bfd8f8d1fd80d48f464a4f5619",
+      "pass": true
+    },
+    {
+      "id": "eq_126_knight_captain_sword",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8135,
+      "sha256": "fd4601f908be9b301a4c0896ac7c1e0c53732f1df709a9df9a8a8eea055ba91b",
+      "pass": true
+    },
+    {
+      "id": "eq_127_silver_dagger",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8012,
+      "sha256": "b90f6d37e6f3d7f3698d70cb8de9edd1d62f7c4c832a9c1d1325685d1e4e8655",
+      "pass": true
+    },
+    {
+      "id": "eq_128_mithril_dagger",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7995,
+      "sha256": "e9e7c6b432a17f6312912ccd5beb5662bde2a86865dd7a0eee53332e41c92da4",
+      "pass": true
+    },
+    {
+      "id": "eq_129_assassin_knife",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        86,
+        86
+      ],
+      "fullyTransparentPixels": 7774,
+      "sha256": "a4fa10aeea9abc5b8ae2ee82a41a2b77ca0fa39d401be5faa7c225f0d55f9287",
+      "pass": true
+    },
+    {
+      "id": "eq_130_composite_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6478,
+      "sha256": "9d877114b6408ab8a8c320bdbd9ba27f67d7f84732687a70328aefa350898e15",
+      "pass": true
+    },
+    {
+      "id": "eq_131_elf_greatbow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8423,
+      "sha256": "2d941605c25da61418cfcd8a8ced17b97e91150c56798c4eabdd65190a4b7615",
+      "pass": true
+    },
+    {
+      "id": "eq_132_sky_bow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8064,
+      "sha256": "07f5e0888a4df7c1a7a564af2663a007cbd84fe9069216f7029d907e969bef07",
+      "pass": true
+    },
+    {
+      "id": "eq_133_elf_wand",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8460,
+      "sha256": "420d98e96e8d278230306e5cd2209db6711efd1c29f068a4c7e16480dbfca331",
+      "pass": true
+    },
+    {
+      "id": "eq_134_archmage_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8037,
+      "sha256": "a860efbb70cf864a1cee718c4f4054a20630183df8f0952f69a39157532249d4",
+      "pass": true
+    },
+    {
+      "id": "eq_135_star_staff",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8312,
+      "sha256": "993503fd1243acd8fb3ac9398517827bd22a98b43ffb6f69bf47d489f102c49c",
+      "pass": true
+    },
+    {
+      "id": "eq_136_gold_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5891,
+      "sha256": "6fa65517bf1e8755c4de078e5c03ba8d126d33cb4976e07b618ebb969a7fe776",
+      "pass": true
+    },
+    {
+      "id": "eq_137_dragonscale_helm",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6173,
+      "sha256": "98d47dca3ae5ab232f79557f15cfa63b485f9bdb3d287e64ee5427da627aaad7",
+      "pass": true
+    },
+    {
+      "id": "eq_138_gold_plate",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5033,
+      "sha256": "5117afc05b0421208fef67f030e8eaf05936a7d217f05369cf1256d6fa60b0b2",
+      "pass": true
+    },
+    {
+      "id": "eq_139_dragonscale_armor",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5736,
+      "sha256": "147cc086f3f574784c1dfa6790c7ba6adbea141f804109d8716346c6cf28716b",
+      "pass": true
+    },
+    {
+      "id": "eq_140_traveler_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5576,
+      "sha256": "7c006dfbda8b0102780d05c04a9cf9f2ac0fc87110a19ccaae2d091a8a0293af",
+      "pass": true
+    },
+    {
+      "id": "eq_141_hunter_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5905,
+      "sha256": "43843b6861c822170bb4b5229b56e9e3a35ebaf246ff3badd122796045168f24",
+      "pass": true
+    },
+    {
+      "id": "eq_142_mage_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5943,
+      "sha256": "ba307accfd20877c9c45bc85373126d36326e814efe5658d78232c028caa744d",
+      "pass": true
+    },
+    {
+      "id": "eq_143_guardian_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5432,
+      "sha256": "dcf1d04d4444415ed3a9b0d915e58fdcde074dd7f9e1dce05df87d11bdc1a38b",
+      "pass": true
+    },
+    {
+      "id": "eq_144_king_cloak",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5123,
+      "sha256": "1833432b94d7c0c13a8a7f01d3538051005b9334f22cbb6ff8c3d3d6cca0f5da",
+      "pass": true
+    },
+    {
+      "id": "eq_145_cloth_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        86,
+        86
+      ],
+      "fullyTransparentPixels": 5134,
+      "sha256": "4bce691c01b085f4cd848bb5f4db7dd773d781797765bf7d7d7ec3ccfd658ffe",
+      "pass": true
+    },
+    {
+      "id": "eq_146_steel_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        87,
+        87
+      ],
+      "fullyTransparentPixels": 5449,
+      "sha256": "8cf4c9da1a56806d99c4bc4fcb1a7aa6198933764d00d4ccaad1bd4132aff37b",
+      "pass": true
+    },
+    {
+      "id": "eq_147_mithril_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5274,
+      "sha256": "f80aa2fe7d6cbfe98b90ce9db9be932ab7612f7af43d0d1da3d6e50cbd973f60",
+      "pass": true
+    },
+    {
+      "id": "eq_148_gold_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        87,
+        87
+      ],
+      "fullyTransparentPixels": 5410,
+      "sha256": "a317c69dadb6f21b4ba7f0e7e9514ebcbebeed36176fba868ed70f978925b4b0",
+      "pass": true
+    },
+    {
+      "id": "eq_149_dragonscale_gloves",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5468,
+      "sha256": "845c20663b725110e9a3d32602244e1f9e777a5cef9be681984ed7a9667da595",
+      "pass": true
+    },
+    {
+      "id": "eq_150_cloth_shoes",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        81,
+        81
+      ],
+      "fullyTransparentPixels": 5744,
+      "sha256": "97106fbf746d3e74f5b20ef604a19f72508ec413f1a94d1a7f5405e0a72650e5",
+      "pass": true
+    },
+    {
+      "id": "eq_151_mithril_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6487,
+      "sha256": "c5cabcd00d0482a46333d05d4c9f4b8beed16c4deaa44b922cd3986cbeebef1e",
+      "pass": true
+    },
+    {
+      "id": "eq_152_gold_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6359,
+      "sha256": "94034a3099e97f15d3288aad73fe9748e282eaaed3e6fe7ed2fdd59c184f5204",
+      "pass": true
+    },
+    {
+      "id": "eq_153_dragonscale_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6147,
+      "sha256": "114255f46b9b563bc06d001cea7042ea707020128fa17b8fbf954abb2241fe41",
+      "pass": true
+    },
+    {
+      "id": "eq_154_valakas_boots",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6343,
+      "sha256": "e82e6bf2484d05e9b992e30ab752f66b417c758da83d7efa771a1a078c55c08c",
+      "pass": true
+    },
+    {
+      "id": "eq_155_kite_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6703,
+      "sha256": "71d90899e815d13e55f9aeb41c08a425a0b872cab4bda34b11b8b719709b6763",
+      "pass": true
+    },
+    {
+      "id": "eq_156_gold_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5916,
+      "sha256": "f2e449d584de6cf604364cf965f75bea8df2f41447c16ff578ed25f6581240c8",
+      "pass": true
+    },
+    {
+      "id": "eq_157_dragonscale_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5976,
+      "sha256": "2faa4663f46bb75cf467bdf4204a8b2c9bc629be1e2d4ed55e40b9b72a208116",
+      "pass": true
+    },
+    {
+      "id": "eq_158_dk_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6287,
+      "sha256": "67f2923dd04ec482170bb2cd6b70957babe3f51b2a9038d2d66acd3ab71816d7",
+      "pass": true
+    },
+    {
+      "id": "eq_159_antaras_shield",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6508,
+      "sha256": "17f5fd69fd5ff31a7afd37a01ddea82846d39ae03e69ecff480f53e9dc2eaf24",
+      "pass": true
+    },
+    {
+      "id": "eq_160_tshirt_grey",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5301,
+      "sha256": "dea8fed06493a596d658f654da8ca7f1b3f77f5d4428abb0fe299204e99c119c",
+      "pass": true
+    },
+    {
+      "id": "eq_161_tshirt_green",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5208,
+      "sha256": "b92b38c0115deefd6fa5df864105728e2a154d883845c376ba0afd0701865339",
+      "pass": true
+    },
+    {
+      "id": "eq_162_tshirt_yellow",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5358,
+      "sha256": "359d16ba98c1019aa18eb356a4f0002092295001ab11e91975a50c298150d544",
+      "pass": true
+    },
+    {
+      "id": "eq_163_tshirt_purple",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5245,
+      "sha256": "4e69f7fe6b6f49e6ad5b7216f4c9b89a1c227d3d318ac112cc5ce6e6fcb9f083",
+      "pass": true
+    },
+    {
+      "id": "eq_164_tshirt_silver",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5069,
+      "sha256": "897f59f81accfe9a140201d653f571d0e65d45df1a617d9fd9d6912503c45de6",
+      "pass": true
+    },
+    {
+      "id": "eq_165_tshirt_gold",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5253,
+      "sha256": "d3f457328af704648f4214619cff68c49aa74e08fcdf6b7334899bbc799944d3",
+      "pass": true
+    },
+    {
+      "id": "eq_166_tshirt_platinum",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5201,
+      "sha256": "14780075d646b7f8b2be5a5ac227a7cc6cb74b29666ed4a09dae29a8c785793c",
+      "pass": true
+    },
+    {
+      "id": "eq_167_tshirt_dragon",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5129,
+      "sha256": "56150a4f240410a0b0c6ab36760179c0f35bf9a1108ae6a25e0d61a4a5dfc88a",
+      "pass": true
+    },
+    {
+      "id": "eq_168_tshirt_antaras",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5334,
+      "sha256": "84f301dc6582fdad05dbb0c948356dca29944ac077ae18866946ca5a5b4690c2",
+      "pass": true
+    },
+    {
+      "id": "eq_169_cloth_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        79,
+        79
+      ],
+      "fullyTransparentPixels": 5851,
+      "sha256": "f1afbeb03d0d44fd00b1027748605c1c4223fb96c2e59ea8c4c23e8c4d98a73b",
+      "pass": true
+    },
+    {
+      "id": "eq_170_iron_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        69,
+        69
+      ],
+      "fullyTransparentPixels": 6703,
+      "sha256": "2ba4f6560dfbce9e9df19f1577e3f61453b6873f0f010dd90357da67eac156e3",
+      "pass": true
+    },
+    {
+      "id": "eq_171_guard_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        75,
+        75
+      ],
+      "fullyTransparentPixels": 6174,
+      "sha256": "f31cb390681ae93d8fef5acbbfea648db2550bb73dd487da66469628a8108072",
+      "pass": true
+    },
+    {
+      "id": "eq_172_agility_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        79,
+        79
+      ],
+      "fullyTransparentPixels": 6392,
+      "sha256": "72dc57ba5844518f174415f18453920d549847bfd6a5ac6d330776ed98ebbf6d",
+      "pass": true
+    },
+    {
+      "id": "eq_173_gold_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        71,
+        71
+      ],
+      "fullyTransparentPixels": 6615,
+      "sha256": "f06f7fc72054976e00dcf8b090417cac9f6e29a7521c5371fcd71d3cea222e8b",
+      "pass": true
+    },
+    {
+      "id": "eq_174_dragonhide_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        71,
+        71
+      ],
+      "fullyTransparentPixels": 6452,
+      "sha256": "99add462b88c42e57fecb006ef51760fe3637fe5887e1ee4c631dda4e49c458b",
+      "pass": true
+    },
+    {
+      "id": "eq_175_dk_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        80,
+        80
+      ],
+      "fullyTransparentPixels": 5979,
+      "sha256": "0e0bf086b96adbc467312797a7003b249fc12ad92aa24aca8711a5b8d1ca19b2",
+      "pass": true
+    },
+    {
+      "id": "eq_176_valakas_belt",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        73,
+        73
+      ],
+      "fullyTransparentPixels": 6482,
+      "sha256": "5e0e62925367356708611408135db23a3cf1cad42750945396ffb50eb5618919",
+      "pass": true
+    },
+    {
+      "id": "eq_177_gold_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        85,
+        85
+      ],
+      "fullyTransparentPixels": 5401,
+      "sha256": "58822229f703f3cae46a8aa5d13beba7b3436ac98ea941934423094d3150b397",
+      "pass": true
+    },
+    {
+      "id": "eq_178_dragon_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5986,
+      "sha256": "51a6f1e447bc213484e6c6df3f129fa5bef6c0f6d2f733727ee3b637ae6fc062",
+      "pass": true
+    },
+    {
+      "id": "eq_179_antaras_ring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 5467,
+      "sha256": "2f637e9ab1d0d359d22d317264d25bb7fae829fc23bbfaeead9cdc8fc115fa4d",
+      "pass": true
+    },
+    {
+      "id": "eq_180_copper_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7789,
+      "sha256": "6b164364b478ad42019dbad3d6ac671eaef4d7904b9958b4b9bfdcbd2abc3e6a",
+      "pass": true
+    },
+    {
+      "id": "eq_181_silver_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 8107,
+      "sha256": "29b3a44bd211d00b79777dc6a587e2e49aa8df6306f6761cfa22ba66120312b0",
+      "pass": true
+    },
+    {
+      "id": "eq_182_agility_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7683,
+      "sha256": "9d6401acd9081e3964544adbcce72f5ea1569b2bc2b5dce2698c152f64e9f137",
+      "pass": true
+    },
+    {
+      "id": "eq_183_gold_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7589,
+      "sha256": "da653bf7828c196c2b3a8c0f92149b4811ff530971b0f2020ebf6bcd8faee550",
+      "pass": true
+    },
+    {
+      "id": "eq_184_dragon_tooth_necklace",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6842,
+      "sha256": "0bd1e9249b5c214a08cca68332379624d3f9ab705ee9eb9716e44d13140b0cf0",
+      "pass": true
+    },
+    {
+      "id": "eq_185_valakas_flame",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7153,
+      "sha256": "97fec953981411c132725212682c71125e49462c95f25bbc9327f685e8e848d2",
+      "pass": true
+    },
+    {
+      "id": "eq_186_bone_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7711,
+      "sha256": "7cc0ec458f97e05d590b0a3dd8c3a8720779a9e068852c60d710f382d1f76616",
+      "pass": true
+    },
+    {
+      "id": "eq_187_elf_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7280,
+      "sha256": "44e767c126470faf1b9862c1ea299511b50d176a8cca4b9c28f7d408804abdb2",
+      "pass": true
+    },
+    {
+      "id": "eq_188_mithril_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7451,
+      "sha256": "88c55ef67aa30eff7311af08f80fce08fc4d9d32eef31fda02662938a8da32d0",
+      "pass": true
+    },
+    {
+      "id": "eq_189_gold_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 6734,
+      "sha256": "55e6505ef021f56534899b75ebcb98e3721a065e743f405a1b86639783e92d2e",
+      "pass": true
+    },
+    {
+      "id": "eq_190_dragon_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7262,
+      "sha256": "8b86e10e57844aebf7adacf8b76d25bc9df468d8707ce6bf97048f64cfb0e6b7",
+      "pass": true
+    },
+    {
+      "id": "eq_191_dk_earring",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7378,
+      "sha256": "46fbb3dc806dcd2e4a7ada2f1f989e66865a1a20cb2d7aaf347cb99e84e3f40b",
+      "pass": true
+    },
+    {
+      "id": "eq_192_fafurion_tear",
+      "size": [
+        96,
+        96
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        88,
+        88
+      ],
+      "fullyTransparentPixels": 7069,
+      "sha256": "5fb97a7137c7f6999338e3c74c58b2a9aecea07b220b6f7d5052859fc548372c",
+      "pass": true
+    },
+    {
+      "id": "tile_grass",
+      "size": [
+        1024,
+        256
+      ],
+      "framesScanned": 4,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 4,
+      "minimumVisibleMargin": 0,
+      "visibleBottomRange": [
+        256,
+        256
+      ],
+      "fullyTransparentPixels": 0,
+      "sha256": "1428b9af42c32a0a2201543661b2efa83a8f81061f21eed0b80e20c79db944d4",
+      "pass": true
+    },
+    {
+      "id": "tile_cobble",
+      "size": [
+        1024,
+        256
+      ],
+      "framesScanned": 4,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 4,
+      "minimumVisibleMargin": 0,
+      "visibleBottomRange": [
+        256,
+        256
+      ],
+      "fullyTransparentPixels": 0,
+      "sha256": "b19f3e58ff2699a76ef8831008f9077027abb7d818a91631bb8abb720bcdf95b",
+      "pass": true
+    },
+    {
+      "id": "tile_town_wall",
+      "size": [
+        1024,
+        256
+      ],
+      "framesScanned": 4,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 4,
+      "minimumVisibleMargin": 0,
+      "visibleBottomRange": [
+        256,
+        256
+      ],
+      "fullyTransparentPixels": 0,
+      "sha256": "041972a631f5f3002adeac2348e80a1c1c2e4c4c228d54b8afa59dee0637c88b",
+      "pass": true
+    },
+    {
+      "id": "tile_dirt_path",
+      "size": [
+        1024,
+        256
+      ],
+      "framesScanned": 4,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 4,
+      "minimumVisibleMargin": 0,
+      "visibleBottomRange": [
+        256,
+        256
+      ],
+      "fullyTransparentPixels": 0,
+      "sha256": "141d2a536ff56bc6570cd407498fd57e8b32b3c356ed8b3eeb6dc49f6c160764",
+      "pass": true
+    },
+    {
+      "id": "tile_plaza",
+      "size": [
+        1024,
+        256
+      ],
+      "framesScanned": 4,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 4,
+      "minimumVisibleMargin": 0,
+      "visibleBottomRange": [
+        256,
+        256
+      ],
+      "fullyTransparentPixels": 0,
+      "sha256": "40061f5904189318b4299f7ba0aeba14d98c15d293b2b002844b8cd99dba2a1f",
+      "pass": true
+    },
+    {
+      "id": "bld_silvermoon_shop",
+      "size": [
+        152,
+        128
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 6,
+      "visibleBottomRange": [
+        122,
+        122
+      ],
+      "fullyTransparentPixels": 6884,
+      "sha256": "b41ef856d6d7a9fead46757da0b7a26322bf38074ffc71e57031aa238d1c4025",
+      "pass": true
+    },
+    {
+      "id": "bld_silvermoon_smith",
+      "size": [
+        152,
+        128
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 6,
+      "visibleBottomRange": [
+        122,
+        122
+      ],
+      "fullyTransparentPixels": 9054,
+      "sha256": "0e63b58f7730a299284315979e93f9898d3f2f7884c52ec5c28b811947c224a4",
+      "pass": true
+    },
+    {
+      "id": "bld_silvermoon_magic",
+      "size": [
+        152,
+        128
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 6,
+      "visibleBottomRange": [
+        122,
+        122
+      ],
+      "fullyTransparentPixels": 12779,
+      "sha256": "a045f0123c322aa6aa61525dcedcee0cd9a2ef77c27aba404c5adb31f5bb7d91",
+      "pass": true
+    },
+    {
+      "id": "bld_silvermoon_warehouse",
+      "size": [
+        152,
+        128
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 6,
+      "visibleBottomRange": [
+        122,
+        122
+      ],
+      "fullyTransparentPixels": 9712,
+      "sha256": "f4dc8318e99de44c8367ca7a213106bc53d483c05720f34f4f3e5f938982b7f0",
+      "pass": true
+    },
+    {
+      "id": "bld_silvermoon_temple",
+      "size": [
+        184,
+        220
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 6,
+      "visibleBottomRange": [
+        214,
+        214
+      ],
+      "fullyTransparentPixels": 23366,
+      "sha256": "3a059e71f102901eb9f971fd9d7e75e2900f019250226e0db046f6400242e2d3",
+      "pass": true
+    },
+    {
+      "id": "prop_tree_oak",
+      "size": [
+        96,
+        128
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        120,
+        120
+      ],
+      "fullyTransparentPixels": 7622,
+      "sha256": "e7d3262d9780fd3cc657e5a71d4d4fa10e1452b5d99b55788573488742188989",
+      "pass": true
+    },
+    {
+      "id": "prop_tree_apple",
+      "size": [
+        96,
+        128
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        120,
+        120
+      ],
+      "fullyTransparentPixels": 7943,
+      "sha256": "769a7f41789cf207c514fcbf08ca30c25804bb9baabaa604f9519d86b9632a57",
+      "pass": true
+    },
+    {
+      "id": "prop_lamp",
+      "size": [
+        64,
+        72
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 4,
+      "visibleBottomRange": [
+        68,
+        68
+      ],
+      "fullyTransparentPixels": 4037,
+      "sha256": "9e54bd00da16b4097b0b58a9f9eb69d0db629e3d7d7a9780bf23cb0ce19bf41a",
+      "pass": true
+    },
+    {
+      "id": "prop_barrel",
+      "size": [
+        64,
+        72
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 4,
+      "visibleBottomRange": [
+        68,
+        68
+      ],
+      "fullyTransparentPixels": 2517,
+      "sha256": "8caa6240bb10204401e55190efc728a38498bf0b92b56c674f53c7013ea4bfc6",
+      "pass": true
+    },
+    {
+      "id": "prop_crate",
+      "size": [
+        64,
+        72
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 4,
+      "visibleBottomRange": [
+        68,
+        68
+      ],
+      "fullyTransparentPixels": 2335,
+      "sha256": "489d90e7def06f43e68d047f6905d6a8d112cbee241365122dd3f9445a721348",
+      "pass": true
+    },
+    {
+      "id": "prop_fountain",
+      "size": [
+        160,
+        160
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        148,
+        148
+      ],
+      "fullyTransparentPixels": 15225,
+      "sha256": "9dc0ac94bdfc8150dc2737fc91e2d3a2657df41a3f8672e883bee68b7b2e88dd",
+      "pass": true
+    },
+    {
+      "id": "prop_stall",
+      "size": [
+        64,
+        72
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 4,
+      "visibleBottomRange": [
+        68,
+        68
+      ],
+      "fullyTransparentPixels": 2505,
+      "sha256": "d05517e599a9407085b91dd3436753e106547b6eee4b1c6e59ea2f3581b97bb1",
+      "pass": true
+    },
+    {
+      "id": "prop_statue",
+      "size": [
+        200,
+        260
+      ],
+      "framesScanned": 1,
+      "emptyFrames": 0,
+      "visibleFramesTouchingEdge": 0,
+      "minimumVisibleMargin": 8,
+      "visibleBottomRange": [
+        236,
+        236
+      ],
+      "fullyTransparentPixels": 27422,
+      "sha256": "35585853c3d12abfa07d5ca692df6b39bab6306eaaf9230110c7f764045700b3",
+      "pass": true
+    }
+  ],
+  "gifs": [
+    {
+      "file": "char_elf_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_elf_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_elf_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_elf_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_elf_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_knight_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_knight_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_knight_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_knight_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_knight_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_mage_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_mage_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_mage_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_mage_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "char_mage_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_goblin_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_goblin_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_goblin_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_goblin_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_goblin_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_green_slime_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_green_slime_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_green_slime_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_green_slime_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_green_slime_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_grey_wolf_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_grey_wolf_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_grey_wolf_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_grey_wolf_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_grey_wolf_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_hare_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_hare_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_hare_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_hare_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_hare_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_orc_warrior_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_orc_warrior_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_orc_warrior_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_orc_warrior_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_orc_warrior_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_redcap_goblin_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_redcap_goblin_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_redcap_goblin_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_redcap_goblin_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_redcap_goblin_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_skeleton_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_skeleton_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_skeleton_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_skeleton_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_skeleton_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_yeti_attack.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_yeti_death.gif",
+      "frames": 24,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_yeti_hit.gif",
+      "frames": 8,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_yeti_idle.gif",
+      "frames": 16,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "mon_yeti_walk.gif",
+      "frames": 32,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "npc_silvermoon_bald.gif",
+      "frames": 12,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "npc_silvermoon_elisa.gif",
+      "frames": 12,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "npc_silvermoon_hardin.gif",
+      "frames": 12,
+      "width": 384,
+      "height": 300
+    },
+    {
+      "file": "npc_silvermoon_torey.gif",
+      "frames": 12,
+      "width": 384,
+      "height": 300
+    }
+  ]
+}

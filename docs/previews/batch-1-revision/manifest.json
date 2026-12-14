@@ -1,0 +1,5924 @@
+[
+  {
+    "id": "bld_silvermoon_magic",
+    "file": "buildings/silvermoon/magic_shop.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "transparentPixels": 12779,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 6,
+    "bottomRange": [
+      122,
+      122
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a045f0123c322aa6aa61525dcedcee0cd9a2ef77c27aba404c5adb31f5bb7d91"
+  },
+  {
+    "id": "bld_silvermoon_shop",
+    "file": "buildings/silvermoon/shop.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "transparentPixels": 6884,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 6,
+    "bottomRange": [
+      122,
+      122
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b41ef856d6d7a9fead46757da0b7a26322bf38074ffc71e57031aa238d1c4025"
+  },
+  {
+    "id": "bld_silvermoon_smith",
+    "file": "buildings/silvermoon/smith.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "transparentPixels": 9054,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 6,
+    "bottomRange": [
+      122,
+      122
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "0e63b58f7730a299284315979e93f9898d3f2f7884c52ec5c28b811947c224a4"
+  },
+  {
+    "id": "bld_silvermoon_temple",
+    "file": "buildings/silvermoon/temple.png",
+    "cell": [
+      184,
+      220
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      184,
+      220
+    ],
+    "transparentPixels": 23366,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 6,
+    "bottomRange": [
+      214,
+      214
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3a059e71f102901eb9f971fd9d7e75e2900f019250226e0db046f6400242e2d3"
+  },
+  {
+    "id": "bld_silvermoon_warehouse",
+    "file": "buildings/silvermoon/warehouse.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "transparentPixels": 9712,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 6,
+    "bottomRange": [
+      122,
+      122
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f4dc8318e99de44c8367ca7a213106bc53d483c05720f34f4f3e5f938982b7f0"
+  },
+  {
+    "id": "char_elf_attack",
+    "file": "characters/elf/elf_attack.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1254471,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a89f3b020602f11960d9abcbb16fd7119858a1a8acb8535cb3c81e1a7174b16f"
+  },
+  {
+    "id": "char_elf_death",
+    "file": "characters/elf/elf_death.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1367985,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 34,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "322858711f24d726ac9904bec2fcf667569eb759697418eb3e0f53af282bb42b"
+  },
+  {
+    "id": "char_elf_hit",
+    "file": "characters/elf/elf_hit.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 443196,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "15990105f82cbebdaade99dee282c8225ec96572bc645752fdd473183ebc64c7"
+  },
+  {
+    "id": "char_elf_idle",
+    "file": "characters/elf/elf_idle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 919485,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1ae203183e9311ba17f3d1b48355465a92ba5b064d0e8a55fe058738c93ce892"
+  },
+  {
+    "id": "char_elf_walk",
+    "file": "characters/elf/elf_walk.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1834763,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "13f134bb4a91aef2d3f708534a8a678ea8c893cbcc2d6b9a6240dce77a38fced"
+  },
+  {
+    "id": "char_knight_attack",
+    "file": "characters/knight/knight_attack.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1187468,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 38,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1e076f3c6bf5a5d371b0e12578d44476adaa5566c057d84d4b34b23b9bb2cfff"
+  },
+  {
+    "id": "char_knight_death",
+    "file": "characters/knight/knight_death.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1237564,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 35,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "209e0b5d32191371ad76b045c8c60e21a413095cee3378e6b70d5685050ed942"
+  },
+  {
+    "id": "char_knight_hit",
+    "file": "characters/knight/knight_hit.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 440937,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e26d5a969ccdd65617c41d8ef7e46177b5f62bdc461f3f757fbb600a1fbc67a0"
+  },
+  {
+    "id": "char_knight_idle",
+    "file": "characters/knight/knight_idle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 817774,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a3bfc9b18de216aeeab6c222da79d4ffc1b50c5197758d222078f0eb46e1a12f"
+  },
+  {
+    "id": "char_knight_walk",
+    "file": "characters/knight/knight_walk.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1671037,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3ba23cb9c9da6a97ef627dd78e49ec2f82bbf29c3c780e60885a28f1d8449797"
+  },
+  {
+    "id": "char_mage_attack",
+    "file": "characters/mage/mage_attack.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1343486,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "49ddee0c35ebff6742b3f7ede357e7e33f2659c0a07ffa849748e448d0a047e3"
+  },
+  {
+    "id": "char_mage_death",
+    "file": "characters/mage/mage_death.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "size": [
+      1536,
+      1024
+    ],
+    "transparentPixels": 1322044,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 39,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "261ae1a92cb9ae051ac01c555571f24a45b894d438b533267cd9f6f8795db6e1"
+  },
+  {
+    "id": "char_mage_hit",
+    "file": "characters/mage/mage_hit.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "size": [
+      512,
+      1024
+    ],
+    "transparentPixels": 443242,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7406d34b35bdbb74d7b1f66261e70cad40c3a018a9af5feee8197644a34052ab"
+  },
+  {
+    "id": "char_mage_idle",
+    "file": "characters/mage/mage_idle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "size": [
+      1024,
+      1024
+    ],
+    "transparentPixels": 905177,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "760ebea109cceff3e04ec7d28b3bf0b8f3bd5b131675d4fe9a2cdf6f760f243d"
+  },
+  {
+    "id": "char_mage_walk",
+    "file": "characters/mage/mage_walk.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "size": [
+      2048,
+      1024
+    ],
+    "transparentPixels": 1760327,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 40,
+    "bottomRange": [
+      216,
+      216
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "d0cec1874cd5bc32441413c6d109450f59afc2e2ac4eddc33b6bcd6e77e58abf"
+  },
+  {
+    "id": "eq_000_short_sword",
+    "file": "equipment/short_sword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6256,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a784174d84bcdae19d3b3d8d7debbbdc6047ab9e3a0f9ca71ed81c2de5c7e4b7"
+  },
+  {
+    "id": "eq_001_dagger",
+    "file": "equipment/dagger.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7723,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "23937149e8a39b52feeb293bb94182b7499960a73325dd0f2a298e69ed46a5a2"
+  },
+  {
+    "id": "eq_002_long_sword",
+    "file": "equipment/long_sword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8301,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "56dc584a2bda264f807160f29dc6d2f5dd56733e4e27ccd49a25e3d1b298012f"
+  },
+  {
+    "id": "eq_003_katana",
+    "file": "equipment/katana.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8495,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      85,
+      85
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "083acb33058fcf825c906bdd5724ab95727f3458b97b37cf845c39d0880cb5d8"
+  },
+  {
+    "id": "eq_004_twohand_sword",
+    "file": "equipment/twohand_sword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8259,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a9cee332c2ae74e913b1d88107d6f461e3f23757e922839c773477a08d5e0f39"
+  },
+  {
+    "id": "eq_005_knight_greatsword",
+    "file": "equipment/knight_greatsword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8047,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "0d1bdc37c4c001d46f4a1520838e40f4eb740ff4bff8b132a9e180fd8c9e63f6"
+  },
+  {
+    "id": "eq_006_silver_longsword",
+    "file": "equipment/silver_longsword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8258,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "81b1483f7c3c8c849cb54b35c90c872b72e3988210ace463c28cee81c536df61"
+  },
+  {
+    "id": "eq_007_mithril_longsword",
+    "file": "equipment/mithril_longsword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8356,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5f9272c5af81e6e554f610f87d3dedcaa73514434e4f7b533c8569366e1304c6"
+  },
+  {
+    "id": "eq_008_demon_sword",
+    "file": "equipment/demon_sword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7905,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "662c6f0701d1821cd587606f786261e1e4115c64bb54d25a1e5ff2fd00488d6d"
+  },
+  {
+    "id": "eq_009_flame_blade",
+    "file": "equipment/flame_blade.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7864,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a259eedb34e6af77166402599dd1349c578a8910024a3a5d226d3e944e404767"
+  },
+  {
+    "id": "eq_010_dragonslayer",
+    "file": "equipment/dragonslayer.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7719,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5fcc6ee720fc87dbddcd05251585afa29c02f8604451d2e8e3d3f2f6be51bfff"
+  },
+  {
+    "id": "eq_011_short_bow",
+    "file": "equipment/short_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8276,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "8b26dfde712ff42b2908c38e7ce51567b095227e06825657b0f3815734d8d032"
+  },
+  {
+    "id": "eq_012_long_bow",
+    "file": "equipment/long_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6759,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9bd99ad1113bed0d46755d796fb0090bed9c7d8d46f31c1001842e7af70ba6c5"
+  },
+  {
+    "id": "eq_013_hunter_bow",
+    "file": "equipment/hunter_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8464,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c3483c645bbbfc98bd636af03b6ce5e0d054e8a8ac002a42a39943e74cd1326b"
+  },
+  {
+    "id": "eq_014_elf_shortbow",
+    "file": "equipment/elf_shortbow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8212,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b98b034c755539df6892c1d9c127415230e135b155f46965a5dd4e9e32c092d3"
+  },
+  {
+    "id": "eq_015_elf_longbow",
+    "file": "equipment/elf_longbow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8360,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "efc9d099245873a51209228f67b6f9950acfba912d4143fa58e39bfaf66151d2"
+  },
+  {
+    "id": "eq_016_mithril_bow",
+    "file": "equipment/mithril_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8345,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e31c99bc88c679e463f376ff8351d43f69fd4a134dcf8cbb671fd0e270bfc2d2"
+  },
+  {
+    "id": "eq_017_gale_bow",
+    "file": "equipment/gale_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8182,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "6de58361560f7da989913140df01bc63c1d146b49018a89763c0cdd077cee60c"
+  },
+  {
+    "id": "eq_018_fairy_queen_bow",
+    "file": "equipment/fairy_queen_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8108,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "86341f2179b02e078e790912325a75d25b39990f75b13493b174c11c9ba7a6ae"
+  },
+  {
+    "id": "eq_019_storm_bow",
+    "file": "equipment/storm_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8033,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b357b09c849290bdb5e1f76129f78baf738549aaa120eb016d035a65e5af69f0"
+  },
+  {
+    "id": "eq_020_wood_staff",
+    "file": "equipment/wood_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8586,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c8be9de1e3fd1efc0a1e87955cd129be2a2301d4aedabb0b271fc352eb82b8db"
+  },
+  {
+    "id": "eq_021_oak_wand",
+    "file": "equipment/oak_wand.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8422,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "0edd75a0658aa2bfbfeeea929e0d7073efc39f9c825dc42673b1e5d537942a63"
+  },
+  {
+    "id": "eq_022_crystal_staff",
+    "file": "equipment/crystal_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8523,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c8c6949d7d74be76ab434bcd3de78be9f74af0acba94793060fed05d2a82197c"
+  },
+  {
+    "id": "eq_023_mana_wand",
+    "file": "equipment/mana_wand.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8257,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c4825f23938f3477b4db55d0c0c81828b0f263a8470476289fa45c8ccf0a3e9c"
+  },
+  {
+    "id": "eq_024_sage_staff",
+    "file": "equipment/sage_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8297,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "bb15b06d579256e5413f9164ec512e4af0dca5a3072a3b8bd075b60bf25a50bc"
+  },
+  {
+    "id": "eq_025_mithril_staff",
+    "file": "equipment/mithril_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8422,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b65fc35d84d1bdad2c51631b82c5638c3f357d60b3ad4fd36a82f04a57f264f5"
+  },
+  {
+    "id": "eq_026_ice_queen_scepter",
+    "file": "equipment/ice_queen_scepter.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8030,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ef105b75b0f15fe1227a41ed07ed1a87ca0b6773cb81555efc917fb6e67b3589"
+  },
+  {
+    "id": "eq_027_abyss_staff",
+    "file": "equipment/abyss_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8090,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "74fe7352fd3c0315513b96d2d82c9adf0079b039459623ed49f2bbfc9455d225"
+  },
+  {
+    "id": "eq_028_leather_cap",
+    "file": "equipment/leather_cap.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5578,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      79,
+      79
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a1e6410de7f68f4d0a3faf3a697841475f0b36f58beeb78863fb6651dc3ffcb3"
+  },
+  {
+    "id": "eq_029_iron_helm",
+    "file": "equipment/iron_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5876,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "254684db792a4d052d750b9fe177d11b4006ddd5755ecfc224c1b842ab75d226"
+  },
+  {
+    "id": "eq_030_elf_helm",
+    "file": "equipment/elf_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6080,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "20c29318828fb8e7f4f5a34cc51e23f019ad29563c0c5718c4b29b5dea344a3c"
+  },
+  {
+    "id": "eq_031_magic_hat",
+    "file": "equipment/magic_hat.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6275,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      83,
+      83
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b8bba5f7e5b4a9f8f53904da72eda6dfe6f749e4ce926d1f625834214e3ed2d4"
+  },
+  {
+    "id": "eq_032_knight_visor",
+    "file": "equipment/knight_visor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5385,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f0aeb54edb3343b51568dcfb3199ee5e1f483cf0589369c9bed4926d4e785908"
+  },
+  {
+    "id": "eq_033_steel_helm",
+    "file": "equipment/steel_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5508,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3052889907ed2992afcc6bee74397504a373b9bb6325c0ed8f21634bfc1d0a2f"
+  },
+  {
+    "id": "eq_034_giant_helm",
+    "file": "equipment/giant_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5041,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "607dba3cdb05e166b973bec51b257d618b4546c651057e99e40e7deac128c1d9"
+  },
+  {
+    "id": "eq_035_wisdom_crown",
+    "file": "equipment/wisdom_crown.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6501,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      77,
+      77
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "da041b56162b3e5469321df0e5a19467ecdc47c5b9708dc3a7e557b81d0937ed"
+  },
+  {
+    "id": "eq_036_dark_helm",
+    "file": "equipment/dark_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6071,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b3f93d9875c6b5f23b641f81f131b53e2a4fef4454e24af44d2eb067f06d7ca9"
+  },
+  {
+    "id": "eq_037_leather_vest",
+    "file": "equipment/leather_vest.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5441,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3a8a50abf45fdcf31fc775810002b45522f631890478a0c9c79b8ca3069a65c9"
+  },
+  {
+    "id": "eq_038_leather_armor",
+    "file": "equipment/leather_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5942,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "36396afaff72eecee04c8dc4cfb43fe0610720ff45fc1cfbb4d03d0a28963059"
+  },
+  {
+    "id": "eq_039_mage_robe",
+    "file": "equipment/mage_robe.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6315,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7449d7d8538d9131d1439c702686edcc1c22fb490900f5154042ebd4ba888f21"
+  },
+  {
+    "id": "eq_040_chain_mail",
+    "file": "equipment/chain_mail.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5484,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "298f14db8357b2de59fa3da01bc3a6c17591e01f4a08db2f0da4fbce828da705"
+  },
+  {
+    "id": "eq_041_elf_chain",
+    "file": "equipment/elf_chain.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5823,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c923f26bdc762fa23c1a7f350603b3092c97437469550b71a202e6c2b05123c3"
+  },
+  {
+    "id": "eq_042_ring_mail",
+    "file": "equipment/ring_mail.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5023,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "eda830575502cb0de440ffe51eb248696b64fc5761f618dc2c84c8c53b142b45"
+  },
+  {
+    "id": "eq_043_steel_plate",
+    "file": "equipment/steel_plate.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5536,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ba2b376f1c5a0c8381ce1fd3214c6980ddc1d9dc600fde0985eedc1b589ac4bd"
+  },
+  {
+    "id": "eq_044_sage_robe",
+    "file": "equipment/sage_robe.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6393,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b69ee9b80740298830263fd6c8e4a08dcee6cf6dd4bbb6f18adf58c5883062b9"
+  },
+  {
+    "id": "eq_045_mithril_armor",
+    "file": "equipment/mithril_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5759,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b3330e81e7234328ad45d304c86a94e46429619327d72f6a7980713d9264b070"
+  },
+  {
+    "id": "eq_046_dark_armor",
+    "file": "equipment/dark_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5673,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "2bdee33a2cd8549b64a39c8d519ccab44c8edd72946bc8ecfe24232d7ebea9d0"
+  },
+  {
+    "id": "eq_047_elf_queen_dress",
+    "file": "equipment/elf_queen_dress.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6116,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e8eb142e685b0d03261353d6e8f8643ab91b0e3500ca56b5241ed43f0ad2ff52"
+  },
+  {
+    "id": "eq_048_demon_king_armor",
+    "file": "equipment/demon_king_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5781,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "60c8291af6c53d7488c1922edffe7adb04c26b0edaab3a190b130f7fcdaa3b8a"
+  },
+  {
+    "id": "eq_049_cloth_cloak",
+    "file": "equipment/cloth_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5913,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a3cce481e57bdecbb3ed5baeb99e94a4a1a9a4f1c1ed3880faf618bc4e14a9ae"
+  },
+  {
+    "id": "eq_050_elf_cloak",
+    "file": "equipment/elf_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6207,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "d655cc21382652190ff1e508fbbdbdd6eb31198296380831780c5541967f3db5"
+  },
+  {
+    "id": "eq_051_protector_cloak",
+    "file": "equipment/protector_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5482,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a7f549126606d1ffd22047ec25a4e456cddc84089688cad92da3d31f5c1f4e10"
+  },
+  {
+    "id": "eq_052_mana_cloak",
+    "file": "equipment/mana_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5543,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1d113cbe19647f3cc9f0f46e08d82c1f1bb4240030ed16d0233498e898f0347e"
+  },
+  {
+    "id": "eq_053_magic_resist_cloak",
+    "file": "equipment/magic_resist_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5466,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e0c9ca22884a5927de4c7cca6e3d3d097900e027f55d0ca5ceadc0c39328f3cf"
+  },
+  {
+    "id": "eq_054_invisibility_cloak",
+    "file": "equipment/invisibility_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5300,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5883264688660580bff6ae046ab8a49df649218138f1fa5f3d75ef8de54d561d"
+  },
+  {
+    "id": "eq_055_dark_cloak",
+    "file": "equipment/dark_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6089,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5bc71a3e9d2bcb8bd17f6cf88e9ee4744957d93dd24d69f026997f85efbdae88"
+  },
+  {
+    "id": "eq_056_leather_gloves",
+    "file": "equipment/leather_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5407,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      84,
+      84
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f2643dfacbd9228fe2350f46c9a9baa674599433d40f0a22b732802bf4d160f9"
+  },
+  {
+    "id": "eq_057_iron_gloves",
+    "file": "equipment/iron_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5171,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      86,
+      86
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5a054b744a48f56ce138d4f174db06252d72b48f40a44364fe0e1d07a812c3ac"
+  },
+  {
+    "id": "eq_058_elf_gloves",
+    "file": "equipment/elf_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6068,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "938e2ed15a470cc7881e2bf2224d3be452e9943b197943b019ef5dc7cc145979"
+  },
+  {
+    "id": "eq_059_magic_gloves",
+    "file": "equipment/magic_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5535,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "fef16b5e0ee4bccf25027abfbeefb7c45028b3f5ca75e394a6934d3f644add89"
+  },
+  {
+    "id": "eq_060_power_gloves",
+    "file": "equipment/power_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5473,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      86,
+      86
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "608e35c97370c5559570eb522a6d2dcf9b0feb975dbc697544b0a0c98df01d39"
+  },
+  {
+    "id": "eq_061_agility_gloves",
+    "file": "equipment/agility_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5715,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c9a3199dc9a69221f5f80c0f7af605a04b5cbfeac099ce8a1280f90eaaeb7298"
+  },
+  {
+    "id": "eq_062_leather_boots",
+    "file": "equipment/leather_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6236,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "28c79b9883eee4a89e7f85bbcbb10f8195c60169c5a347716582ed2064941720"
+  },
+  {
+    "id": "eq_063_iron_boots",
+    "file": "equipment/iron_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6102,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "23a973c350c3582ec8c33193e2e960dc6ecfbacba7d43ef30aa94108ce5d03c6"
+  },
+  {
+    "id": "eq_064_elf_boots",
+    "file": "equipment/elf_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6551,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7acef7901ca42e3cb3d2388881431a135c35bdcf01757c322f4cc9d5f1ef1931"
+  },
+  {
+    "id": "eq_065_tall_boots",
+    "file": "equipment/tall_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6537,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "386a39b18071c27df7a0787d0c98bb7ec95889618dc7cdb2ced1d5004969118f"
+  },
+  {
+    "id": "eq_066_wind_boots",
+    "file": "equipment/wind_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6259,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7caed3637f800a55516855216c5abf87f693699d2ba2af25aae6406ccc8c924d"
+  },
+  {
+    "id": "eq_067_dark_boots",
+    "file": "equipment/dark_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6274,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c63ba0a192bef2c20b8a6ce6a4360a8dcab079887aae5aead1246de08f49036f"
+  },
+  {
+    "id": "eq_068_buckler",
+    "file": "equipment/buckler.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 4423,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7857d1f33fd95427ddaf2f16d7c105375387c41928adb4f5c8588b17fe5bff22"
+  },
+  {
+    "id": "eq_069_wood_shield",
+    "file": "equipment/wood_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 4886,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "979b4fe7fd81c409b33769abcfa7a0897815ffd250cea316e6acd18d005e3c31"
+  },
+  {
+    "id": "eq_070_elf_bracer",
+    "file": "equipment/elf_bracer.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6910,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "6dddda32f279f05e8b3b07009354f874ce3da7aca80c87ace026d47458931582"
+  },
+  {
+    "id": "eq_071_steel_shield",
+    "file": "equipment/steel_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5508,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f7788e6d8406abfcd09d1e2838da7d1169e375ee10e1d9cec5c71b8b8664d013"
+  },
+  {
+    "id": "eq_072_knight_shield",
+    "file": "equipment/knight_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5864,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "006cef7de8659462154644282410057fc2a4193a342c442837bd1e7e5d9df677"
+  },
+  {
+    "id": "eq_073_mithril_bracer",
+    "file": "equipment/mithril_bracer.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6409,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "8bbb49597c2f64c54a372f0e3df78b2f58cc2ddde88eb26ac0f51df754eb8142"
+  },
+  {
+    "id": "eq_074_tower_shield",
+    "file": "equipment/tower_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6508,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "578fbf35293103baf1ef8774d6f6ec247e8c5412507ad922ac48194f2456e917"
+  },
+  {
+    "id": "eq_075_holy_shield",
+    "file": "equipment/holy_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6225,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "29ee4b340ce65e39996e9854036b42ed9298de3599a2bfba5ca05b37c58fb49f"
+  },
+  {
+    "id": "eq_076_tshirt_white",
+    "file": "equipment/tshirt_white.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5181,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7d420e4e1e1329fb2ef8b5ca5ebaa6e9ef85b560abc7a6501e1214e36b532f60"
+  },
+  {
+    "id": "eq_077_tshirt_blue",
+    "file": "equipment/tshirt_blue.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5315,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "54564fb77e85073226406bb2a06a87a2090de94ab1dcae17c9623e755cdd5ebf"
+  },
+  {
+    "id": "eq_078_tshirt_red",
+    "file": "equipment/tshirt_red.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5385,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3b29096b38fab6c334bcaaba667235e8aacc554966d51809b51eb3424242cf2d"
+  },
+  {
+    "id": "eq_079_tshirt_black",
+    "file": "equipment/tshirt_black.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5194,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f57ee34ae3dec48489553475f1c7757b27d78a7bc367baea231db5961d29446f"
+  },
+  {
+    "id": "eq_080_leather_belt",
+    "file": "equipment/leather_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6590,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      71,
+      71
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "eb7890ca984ab69f6efb267c864be1588fcb0c698dd44acd68f05ba0e6c96d2a"
+  },
+  {
+    "id": "eq_081_power_belt",
+    "file": "equipment/power_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6255,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      72,
+      72
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "33fd664046956807a4eebbe6911857e5364be8eaad9585e5121e51e1fdc3cb99"
+  },
+  {
+    "id": "eq_082_mana_belt",
+    "file": "equipment/mana_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6205,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      80,
+      80
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "97705026a88f2ef4914618017b2777840adf53bdd0fe8b1f973b0bfa8b6fdf95"
+  },
+  {
+    "id": "eq_083_titan_belt",
+    "file": "equipment/titan_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5775,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      75,
+      75
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "0b375a48fdad8843b449c734bad6dc4037ba3fbf004fa62776cdc7fd33222050"
+  },
+  {
+    "id": "eq_084_copper_ring",
+    "file": "equipment/copper_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6297,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      79,
+      79
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "d1bd4bfff5eb7876822522f88173268a1e72b65d60ae906fa7fdf8ae0ee2d4ca"
+  },
+  {
+    "id": "eq_085_silver_ring",
+    "file": "equipment/silver_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5908,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      84,
+      84
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "bf4aca35c61baca94bd5065ad18a425f9399efdcfaa5243abea7d37240c74513"
+  },
+  {
+    "id": "eq_086_power_ring",
+    "file": "equipment/power_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5892,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      84,
+      84
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c6fc996f40e89a4928a16d31b406e46890b9686054ce9c8cf0b5087317e52aa9"
+  },
+  {
+    "id": "eq_087_agility_ring",
+    "file": "equipment/agility_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5913,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5b17d646233b518a681da3b3b85f2da27aa876c6766e6115b7e81d8524ad2610"
+  },
+  {
+    "id": "eq_088_intel_ring",
+    "file": "equipment/intel_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6009,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      84,
+      84
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "31b430517766c81b8e68c6e2caebaef3a8877ff622dbe18833077fedea4253cf"
+  },
+  {
+    "id": "eq_089_con_ring",
+    "file": "equipment/con_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5519,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      85,
+      85
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3444292c2edf26c6eade3b63221c8b7fce258301d6233e7b92b23b5cfea47e56"
+  },
+  {
+    "id": "eq_090_guard_ring",
+    "file": "equipment/guard_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5711,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      81,
+      81
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "72ec756cd3df8931edab14726e5ac0dddac4364203bbd7563226744bc5b00348"
+  },
+  {
+    "id": "eq_091_summon_ring",
+    "file": "equipment/summon_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5213,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f18fdb8f1be446b6c650c389988d8a862e175fa172c81720291793e221729fad"
+  },
+  {
+    "id": "eq_092_vampire_ring",
+    "file": "equipment/vampire_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5507,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ade2d2203b8f5e43f67f56262a0c5c890aee66ed3d80af60f1f3814e84eb5c8b"
+  },
+  {
+    "id": "eq_093_king_ring",
+    "file": "equipment/king_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5317,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e41dd262f0557e09e08be4fb32d2b3ff165991088fb5b6208fc64da250a56e17"
+  },
+  {
+    "id": "eq_094_courage_necklace",
+    "file": "equipment/courage_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7554,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "771563ff4563b4291863056a11076d51d77620e7c9f6a21ee2f0f404e3c7bb34"
+  },
+  {
+    "id": "eq_095_wisdom_necklace",
+    "file": "equipment/wisdom_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8081,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "adb66238825745857e44d93ea02b9e1a6f0d9795f42112515feba9353a5177f9"
+  },
+  {
+    "id": "eq_096_guard_necklace",
+    "file": "equipment/guard_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7608,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a637d573fd54789301bea2bae977ec253f24da1c422c6c8aa162763803a25f05"
+  },
+  {
+    "id": "eq_097_life_necklace",
+    "file": "equipment/life_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7511,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "6e8ce61109fdb2a492b89e2e8414a22dc76091fca6ab7da65cc7224826d24646"
+  },
+  {
+    "id": "eq_098_mana_necklace",
+    "file": "equipment/mana_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7569,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "502cce7d08d83892e844cb55baddb0ab340ecd220b96ec47221384c8ceec5a60"
+  },
+  {
+    "id": "eq_099_earth_dragon_necklace",
+    "file": "equipment/earth_dragon_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6683,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "737dd43b8d6f11ce0a79ac4a81c5c73521a375b2e3296569298f0cb6bb9df419"
+  },
+  {
+    "id": "eq_100_copper_earring",
+    "file": "equipment/copper_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7310,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ee757824bd2f91e750d3998ef33143a2f1093b469c9a24e6c830bffa3be081d3"
+  },
+  {
+    "id": "eq_101_silver_earring",
+    "file": "equipment/silver_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7279,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "018561b76ca33ab7690054ad110a273cda15b17483dc265bc6496db3393d49f3"
+  },
+  {
+    "id": "eq_102_life_earring",
+    "file": "equipment/life_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6965,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1f2bbdecf2e568acecc3f94e918e846ba1224317ed6497990357505d45fc6644"
+  },
+  {
+    "id": "eq_103_mana_earring",
+    "file": "equipment/mana_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7379,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a228ca2c34eae74829bc07a5bbaf00871dc4803be102026ce5e919ab4e46a4a1"
+  },
+  {
+    "id": "eq_104_wind_earring",
+    "file": "equipment/wind_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7518,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ba5b4ce3f357d5894cbbbce68e28f92c98fb4194bde4231cd0ed567a5da629f6"
+  },
+  {
+    "id": "eq_105_dark_earring",
+    "file": "equipment/dark_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7597,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "98038be11314b1650dd1cab1e7f7e385dd16eea5b64bf5aca76ce025e0f75099"
+  },
+  {
+    "id": "eq_106_akh_armor",
+    "file": "equipment/akh_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5585,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "3c73066bbefa6844a4f73170d6ec2893bdd514d173bca38a63ed584c18d7bf46"
+  },
+  {
+    "id": "eq_107_akh_helm",
+    "file": "equipment/akh_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5596,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "52ad1b1bdefe2e94eb9d73cc63e1042b5ece48fbd4cf72e5475b2ea647410ef1"
+  },
+  {
+    "id": "eq_108_akh_boots",
+    "file": "equipment/akh_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6220,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c7e34149877a4d7b0759e084ad9e418f6c0ee28578fd4ec707638d06981445a3"
+  },
+  {
+    "id": "eq_109_akh_gloves",
+    "file": "equipment/akh_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5262,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7e410e526342128e7373b9fb00ad8f650c04b95d4592edc9ca4243870c4ed2c5"
+  },
+  {
+    "id": "eq_110_orcis_shortsword",
+    "file": "equipment/orcis_shortsword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8027,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "44e53671860569548a7588545dfd411319e7f88d56969e07efe4b97bc7c59be7"
+  },
+  {
+    "id": "eq_111_orcis_shortbow",
+    "file": "equipment/orcis_shortbow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8319,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "298fcacfdee560bfb94f66d78de6a1052e8d4268556dde2068aca7f8c15fd672"
+  },
+  {
+    "id": "eq_112_orcis_wand",
+    "file": "equipment/orcis_wand.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8411,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9d4e4fc3eb887fb1effb2db2260f32cd05391d0b2556e8a7c694025fd9dd354c"
+  },
+  {
+    "id": "eq_113_dk_armor",
+    "file": "equipment/dk_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5822,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "177b1056ce74d347fcf517ece3d6f4adfe4a35d59c84fa1bf59548cdc769608e"
+  },
+  {
+    "id": "eq_114_dk_helm",
+    "file": "equipment/dk_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6469,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "766c33f4c521872ca0e0c3881caf5861cec2ca4aef7ad68a8d382c93f298f727"
+  },
+  {
+    "id": "eq_115_dk_gloves",
+    "file": "equipment/dk_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5528,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "aae7588757d96382242ce6bca77ae87e1ec8f6ed0243554024551c97c291c7e0"
+  },
+  {
+    "id": "eq_116_dk_boots",
+    "file": "equipment/dk_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5578,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e94dd6f4d8307330dbe8961bafe38a85bb71b4e34efe51af3b850e0753d9c704"
+  },
+  {
+    "id": "eq_117_dk_flame_sword",
+    "file": "equipment/dk_flame_sword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7916,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b631f1adf765b69d16c9769fd7de6c095b975082993ebcd555a1debf2de99904"
+  },
+  {
+    "id": "eq_118_demon_armor",
+    "file": "equipment/demon_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6011,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "8b141ec650ab506f40a37684fa86be8742fdc192eac487a7bcc5f55e2e3d53c4"
+  },
+  {
+    "id": "eq_119_demon_helm",
+    "file": "equipment/demon_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6028,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "40363aca4b2723a5feb9d1b9daa2e53085fdcada0003c27828ec949495c5c581"
+  },
+  {
+    "id": "eq_120_antaras_scale",
+    "file": "equipment/antaras_scale.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5684,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b447fba81e7b1811567e62af15d725ac06bb1648300f3ad66b20907aa8be1f78"
+  },
+  {
+    "id": "eq_121_antaras_bow",
+    "file": "equipment/antaras_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8024,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "43cf012e6e083d4a165b13f56b6b67354a9a98617465e66bb33aabac64773887"
+  },
+  {
+    "id": "eq_122_valakas_staff",
+    "file": "equipment/valakas_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8151,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9cc558939ad0c105df50fb7d426d3b7ce0da9c7cc79144f1cae3b8395b8e2984"
+  },
+  {
+    "id": "eq_123_valakas_cloak",
+    "file": "equipment/valakas_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5835,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "2419259bb3c2212090ca438c516d692c5437abc20bea392b762f4c86b1ab1ff6"
+  },
+  {
+    "id": "eq_124_antaras_heart",
+    "file": "equipment/antaras_heart.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7080,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "696fe22283e9bd76dc989a71297c048beb75aa9ec896dc73eb739aa381b3a512"
+  },
+  {
+    "id": "eq_125_damascus",
+    "file": "equipment/damascus.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7969,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      87,
+      87
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ee598369c3695e4c13aa07872758d5caae2437bfd8f8d1fd80d48f464a4f5619"
+  },
+  {
+    "id": "eq_126_knight_captain_sword",
+    "file": "equipment/knight_captain_sword.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8135,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "fd4601f908be9b301a4c0896ac7c1e0c53732f1df709a9df9a8a8eea055ba91b"
+  },
+  {
+    "id": "eq_127_silver_dagger",
+    "file": "equipment/silver_dagger.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8012,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b90f6d37e6f3d7f3698d70cb8de9edd1d62f7c4c832a9c1d1325685d1e4e8655"
+  },
+  {
+    "id": "eq_128_mithril_dagger",
+    "file": "equipment/mithril_dagger.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7995,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e9e7c6b432a17f6312912ccd5beb5662bde2a86865dd7a0eee53332e41c92da4"
+  },
+  {
+    "id": "eq_129_assassin_knife",
+    "file": "equipment/assassin_knife.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7774,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      86,
+      86
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a4fa10aeea9abc5b8ae2ee82a41a2b77ca0fa39d401be5faa7c225f0d55f9287"
+  },
+  {
+    "id": "eq_130_composite_bow",
+    "file": "equipment/composite_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6478,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9d877114b6408ab8a8c320bdbd9ba27f67d7f84732687a70328aefa350898e15"
+  },
+  {
+    "id": "eq_131_elf_greatbow",
+    "file": "equipment/elf_greatbow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8423,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "2d941605c25da61418cfcd8a8ced17b97e91150c56798c4eabdd65190a4b7615"
+  },
+  {
+    "id": "eq_132_sky_bow",
+    "file": "equipment/sky_bow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8064,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "07f5e0888a4df7c1a7a564af2663a007cbd84fe9069216f7029d907e969bef07"
+  },
+  {
+    "id": "eq_133_elf_wand",
+    "file": "equipment/elf_wand.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8460,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "420d98e96e8d278230306e5cd2209db6711efd1c29f068a4c7e16480dbfca331"
+  },
+  {
+    "id": "eq_134_archmage_staff",
+    "file": "equipment/archmage_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8037,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a860efbb70cf864a1cee718c4f4054a20630183df8f0952f69a39157532249d4"
+  },
+  {
+    "id": "eq_135_star_staff",
+    "file": "equipment/star_staff.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8312,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "993503fd1243acd8fb3ac9398517827bd22a98b43ffb6f69bf47d489f102c49c"
+  },
+  {
+    "id": "eq_136_gold_helm",
+    "file": "equipment/gold_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5891,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "6fa65517bf1e8755c4de078e5c03ba8d126d33cb4976e07b618ebb969a7fe776"
+  },
+  {
+    "id": "eq_137_dragonscale_helm",
+    "file": "equipment/dragonscale_helm.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6173,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "98d47dca3ae5ab232f79557f15cfa63b485f9bdb3d287e64ee5427da627aaad7"
+  },
+  {
+    "id": "eq_138_gold_plate",
+    "file": "equipment/gold_plate.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5033,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5117afc05b0421208fef67f030e8eaf05936a7d217f05369cf1256d6fa60b0b2"
+  },
+  {
+    "id": "eq_139_dragonscale_armor",
+    "file": "equipment/dragonscale_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5736,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "147cc086f3f574784c1dfa6790c7ba6adbea141f804109d8716346c6cf28716b"
+  },
+  {
+    "id": "eq_140_traveler_cloak",
+    "file": "equipment/traveler_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5576,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7c006dfbda8b0102780d05c04a9cf9f2ac0fc87110a19ccaae2d091a8a0293af"
+  },
+  {
+    "id": "eq_141_hunter_cloak",
+    "file": "equipment/hunter_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5905,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "43843b6861c822170bb4b5229b56e9e3a35ebaf246ff3badd122796045168f24"
+  },
+  {
+    "id": "eq_142_mage_cloak",
+    "file": "equipment/mage_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5943,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "ba307accfd20877c9c45bc85373126d36326e814efe5658d78232c028caa744d"
+  },
+  {
+    "id": "eq_143_guardian_cloak",
+    "file": "equipment/guardian_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5432,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "dcf1d04d4444415ed3a9b0d915e58fdcde074dd7f9e1dce05df87d11bdc1a38b"
+  },
+  {
+    "id": "eq_144_king_cloak",
+    "file": "equipment/king_cloak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5123,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1833432b94d7c0c13a8a7f01d3538051005b9334f22cbb6ff8c3d3d6cca0f5da"
+  },
+  {
+    "id": "eq_145_cloth_gloves",
+    "file": "equipment/cloth_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5134,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      86,
+      86
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "4bce691c01b085f4cd848bb5f4db7dd773d781797765bf7d7d7ec3ccfd658ffe"
+  },
+  {
+    "id": "eq_146_steel_gloves",
+    "file": "equipment/steel_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5449,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      87,
+      87
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "8cf4c9da1a56806d99c4bc4fcb1a7aa6198933764d00d4ccaad1bd4132aff37b"
+  },
+  {
+    "id": "eq_147_mithril_gloves",
+    "file": "equipment/mithril_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5274,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f80aa2fe7d6cbfe98b90ce9db9be932ab7612f7af43d0d1da3d6e50cbd973f60"
+  },
+  {
+    "id": "eq_148_gold_gloves",
+    "file": "equipment/gold_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5410,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      87,
+      87
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a317c69dadb6f21b4ba7f0e7e9514ebcbebeed36176fba868ed70f978925b4b0"
+  },
+  {
+    "id": "eq_149_dragonscale_gloves",
+    "file": "equipment/dragonscale_gloves.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5468,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "845c20663b725110e9a3d32602244e1f9e777a5cef9be681984ed7a9667da595"
+  },
+  {
+    "id": "eq_150_cloth_shoes",
+    "file": "equipment/cloth_shoes.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5744,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      81,
+      81
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "97106fbf746d3e74f5b20ef604a19f72508ec413f1a94d1a7f5405e0a72650e5"
+  },
+  {
+    "id": "eq_151_mithril_boots",
+    "file": "equipment/mithril_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6487,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "c5cabcd00d0482a46333d05d4c9f4b8beed16c4deaa44b922cd3986cbeebef1e"
+  },
+  {
+    "id": "eq_152_gold_boots",
+    "file": "equipment/gold_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6359,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "94034a3099e97f15d3288aad73fe9748e282eaaed3e6fe7ed2fdd59c184f5204"
+  },
+  {
+    "id": "eq_153_dragonscale_boots",
+    "file": "equipment/dragonscale_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6147,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "114255f46b9b563bc06d001cea7042ea707020128fa17b8fbf954abb2241fe41"
+  },
+  {
+    "id": "eq_154_valakas_boots",
+    "file": "equipment/valakas_boots.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6343,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e82e6bf2484d05e9b992e30ab752f66b417c758da83d7efa771a1a078c55c08c"
+  },
+  {
+    "id": "eq_155_kite_shield",
+    "file": "equipment/kite_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6703,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "71d90899e815d13e55f9aeb41c08a425a0b872cab4bda34b11b8b719709b6763"
+  },
+  {
+    "id": "eq_156_gold_shield",
+    "file": "equipment/gold_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5916,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f2e449d584de6cf604364cf965f75bea8df2f41447c16ff578ed25f6581240c8"
+  },
+  {
+    "id": "eq_157_dragonscale_shield",
+    "file": "equipment/dragonscale_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5976,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "2faa4663f46bb75cf467bdf4204a8b2c9bc629be1e2d4ed55e40b9b72a208116"
+  },
+  {
+    "id": "eq_158_dk_shield",
+    "file": "equipment/dk_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6287,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "67f2923dd04ec482170bb2cd6b70957babe3f51b2a9038d2d66acd3ab71816d7"
+  },
+  {
+    "id": "eq_159_antaras_shield",
+    "file": "equipment/antaras_shield.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6508,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "17f5fd69fd5ff31a7afd37a01ddea82846d39ae03e69ecff480f53e9dc2eaf24"
+  },
+  {
+    "id": "eq_160_tshirt_grey",
+    "file": "equipment/tshirt_grey.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5301,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "dea8fed06493a596d658f654da8ca7f1b3f77f5d4428abb0fe299204e99c119c"
+  },
+  {
+    "id": "eq_161_tshirt_green",
+    "file": "equipment/tshirt_green.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5208,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b92b38c0115deefd6fa5df864105728e2a154d883845c376ba0afd0701865339"
+  },
+  {
+    "id": "eq_162_tshirt_yellow",
+    "file": "equipment/tshirt_yellow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5358,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "359d16ba98c1019aa18eb356a4f0002092295001ab11e91975a50c298150d544"
+  },
+  {
+    "id": "eq_163_tshirt_purple",
+    "file": "equipment/tshirt_purple.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5245,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "4e69f7fe6b6f49e6ad5b7216f4c9b89a1c227d3d318ac112cc5ce6e6fcb9f083"
+  },
+  {
+    "id": "eq_164_tshirt_silver",
+    "file": "equipment/tshirt_silver.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5069,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "897f59f81accfe9a140201d653f571d0e65d45df1a617d9fd9d6912503c45de6"
+  },
+  {
+    "id": "eq_165_tshirt_gold",
+    "file": "equipment/tshirt_gold.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5253,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "d3f457328af704648f4214619cff68c49aa74e08fcdf6b7334899bbc799944d3"
+  },
+  {
+    "id": "eq_166_tshirt_platinum",
+    "file": "equipment/tshirt_platinum.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5201,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "14780075d646b7f8b2be5a5ac227a7cc6cb74b29666ed4a09dae29a8c785793c"
+  },
+  {
+    "id": "eq_167_tshirt_dragon",
+    "file": "equipment/tshirt_dragon.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5129,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "56150a4f240410a0b0c6ab36760179c0f35bf9a1108ae6a25e0d61a4a5dfc88a"
+  },
+  {
+    "id": "eq_168_tshirt_antaras",
+    "file": "equipment/tshirt_antaras.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5334,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "84f301dc6582fdad05dbb0c948356dca29944ac077ae18866946ca5a5b4690c2"
+  },
+  {
+    "id": "eq_169_cloth_belt",
+    "file": "equipment/cloth_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5851,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      79,
+      79
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f1afbeb03d0d44fd00b1027748605c1c4223fb96c2e59ea8c4c23e8c4d98a73b"
+  },
+  {
+    "id": "eq_170_iron_belt",
+    "file": "equipment/iron_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6703,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      69,
+      69
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "2ba4f6560dfbce9e9df19f1577e3f61453b6873f0f010dd90357da67eac156e3"
+  },
+  {
+    "id": "eq_171_guard_belt",
+    "file": "equipment/guard_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6174,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      75,
+      75
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f31cb390681ae93d8fef5acbbfea648db2550bb73dd487da66469628a8108072"
+  },
+  {
+    "id": "eq_172_agility_belt",
+    "file": "equipment/agility_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6392,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      79,
+      79
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "72dc57ba5844518f174415f18453920d549847bfd6a5ac6d330776ed98ebbf6d"
+  },
+  {
+    "id": "eq_173_gold_belt",
+    "file": "equipment/gold_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6615,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      71,
+      71
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "f06f7fc72054976e00dcf8b090417cac9f6e29a7521c5371fcd71d3cea222e8b"
+  },
+  {
+    "id": "eq_174_dragonhide_belt",
+    "file": "equipment/dragonhide_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6452,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      71,
+      71
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "99add462b88c42e57fecb006ef51760fe3637fe5887e1ee4c631dda4e49c458b"
+  },
+  {
+    "id": "eq_175_dk_belt",
+    "file": "equipment/dk_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5979,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      80,
+      80
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "0e0bf086b96adbc467312797a7003b249fc12ad92aa24aca8711a5b8d1ca19b2"
+  },
+  {
+    "id": "eq_176_valakas_belt",
+    "file": "equipment/valakas_belt.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6482,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      73,
+      73
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5e0e62925367356708611408135db23a3cf1cad42750945396ffb50eb5618919"
+  },
+  {
+    "id": "eq_177_gold_ring",
+    "file": "equipment/gold_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5401,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      85,
+      85
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "58822229f703f3cae46a8aa5d13beba7b3436ac98ea941934423094d3150b397"
+  },
+  {
+    "id": "eq_178_dragon_ring",
+    "file": "equipment/dragon_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5986,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "51a6f1e447bc213484e6c6df3f129fa5bef6c0f6d2f733727ee3b637ae6fc062"
+  },
+  {
+    "id": "eq_179_antaras_ring",
+    "file": "equipment/antaras_ring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 5467,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "2f637e9ab1d0d359d22d317264d25bb7fae829fc23bbfaeead9cdc8fc115fa4d"
+  },
+  {
+    "id": "eq_180_copper_necklace",
+    "file": "equipment/copper_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7789,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "6b164364b478ad42019dbad3d6ac671eaef4d7904b9958b4b9bfdcbd2abc3e6a"
+  },
+  {
+    "id": "eq_181_silver_necklace",
+    "file": "equipment/silver_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 8107,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "29b3a44bd211d00b79777dc6a587e2e49aa8df6306f6761cfa22ba66120312b0"
+  },
+  {
+    "id": "eq_182_agility_necklace",
+    "file": "equipment/agility_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7683,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9d6401acd9081e3964544adbcce72f5ea1569b2bc2b5dce2698c152f64e9f137"
+  },
+  {
+    "id": "eq_183_gold_necklace",
+    "file": "equipment/gold_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7589,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "da653bf7828c196c2b3a8c0f92149b4811ff530971b0f2020ebf6bcd8faee550"
+  },
+  {
+    "id": "eq_184_dragon_tooth_necklace",
+    "file": "equipment/dragon_tooth_necklace.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6842,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "0bd1e9249b5c214a08cca68332379624d3f9ab705ee9eb9716e44d13140b0cf0"
+  },
+  {
+    "id": "eq_185_valakas_flame",
+    "file": "equipment/valakas_flame.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7153,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "97fec953981411c132725212682c71125e49462c95f25bbc9327f685e8e848d2"
+  },
+  {
+    "id": "eq_186_bone_earring",
+    "file": "equipment/bone_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7711,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "7cc0ec458f97e05d590b0a3dd8c3a8720779a9e068852c60d710f382d1f76616"
+  },
+  {
+    "id": "eq_187_elf_earring",
+    "file": "equipment/elf_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7280,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "44e767c126470faf1b9862c1ea299511b50d176a8cca4b9c28f7d408804abdb2"
+  },
+  {
+    "id": "eq_188_mithril_earring",
+    "file": "equipment/mithril_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7451,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "88c55ef67aa30eff7311af08f80fce08fc4d9d32eef31fda02662938a8da32d0"
+  },
+  {
+    "id": "eq_189_gold_earring",
+    "file": "equipment/gold_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 6734,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "55e6505ef021f56534899b75ebcb98e3721a065e743f405a1b86639783e92d2e"
+  },
+  {
+    "id": "eq_190_dragon_earring",
+    "file": "equipment/dragon_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7262,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "8b86e10e57844aebf7adacf8b76d25bc9df468d8707ce6bf97048f64cfb0e6b7"
+  },
+  {
+    "id": "eq_191_dk_earring",
+    "file": "equipment/dk_earring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7378,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "46fbb3dc806dcd2e4a7ada2f1f989e66865a1a20cb2d7aaf347cb99e84e3f40b"
+  },
+  {
+    "id": "eq_192_fafurion_tear",
+    "file": "equipment/fafurion_tear.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "transparentPixels": 7069,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      88,
+      88
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "5fb97a7137c7f6999338e3c74c58b2a9aecea07b220b6f7d5052859fc548372c"
+  },
+  {
+    "id": "mon_goblin",
+    "file": "monsters/goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "16432d46720063c9074b35113afe8deb2573e8415d2558561034dce8d3f96516"
+  },
+  {
+    "id": "mon_green_slime",
+    "file": "monsters/green_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "479c755e76d42050aeaf35bb6ec925b743fb2e3fde5932b1295cb3013527a5b1"
+  },
+  {
+    "id": "mon_grey_wolf",
+    "file": "monsters/grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "f09277acba39108307d32183b48a66966d3a7eee90c1b0da9a5a9a7937458336"
+  },
+  {
+    "id": "mon_hare",
+    "file": "monsters/hare.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "76bd9973b68cfee6e303547c5f73b0f775b3b2b03845124d5e4569ea73b0b5ed"
+  },
+  {
+    "id": "mon_orc_warrior",
+    "file": "monsters/orc_warrior.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "15a976dc7cbd6a8bd02b61e36176413f655003c8078ea05a6180afb0ca83cd39"
+  },
+  {
+    "id": "mon_redcap_goblin",
+    "file": "monsters/redcap_goblin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "b938984c1faa8a7f329de3c5812d1bec5263f22e00f6e57143b06f6718577863"
+  },
+  {
+    "id": "mon_skeleton",
+    "file": "monsters/skeleton.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "0cad3280b58ff78a5b6f289d0977e2b2a1be77ba84dbef0ca9dc61e5bea2b952"
+  },
+  {
+    "id": "mon_yeti",
+    "file": "monsters/yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "size": [
+      2048,
+      3328
+    ],
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "status": "exported for art and mobile review",
+    "sha256": "bf126d5ed93a2c56df1ae04e26a4115b66253e7b16d560905d78987ecc3b6252"
+  },
+  {
+    "id": "npc_silvermoon_bald",
+    "file": "npcs/silvermoon/bald.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 289956,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "85047107eab7b5590d7cb3375384a90ef5e1f7e73bf0d0278aa9401a70efc375"
+  },
+  {
+    "id": "npc_silvermoon_elisa",
+    "file": "npcs/silvermoon/elisa.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 314630,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "a9cc1a5829645215b4c75797e2a6b92bf308b6bd879b26e4cb52972f300bb927"
+  },
+  {
+    "id": "npc_silvermoon_hardin",
+    "file": "npcs/silvermoon/hardin.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 306408,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9b78ff1d8d359c0ab46e04dcd499ce97d7a8b66b41d0e84bba9a8f157fecc5f2"
+  },
+  {
+    "id": "npc_silvermoon_torey",
+    "file": "npcs/silvermoon/torey.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "transparentPixels": 311097,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 21,
+    "bottomRange": [
+      147,
+      147
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b96faab7f542ca138250dbaeb814c5e4ac943a35bf457823e1ae7b33e180b22a"
+  },
+  {
+    "id": "prop_barrel",
+    "file": "props/town/barrel.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "transparentPixels": 2517,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 4,
+    "bottomRange": [
+      68,
+      68
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "8caa6240bb10204401e55190efc728a38498bf0b92b56c674f53c7013ea4bfc6"
+  },
+  {
+    "id": "prop_crate",
+    "file": "props/town/crate.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "transparentPixels": 2335,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 4,
+    "bottomRange": [
+      68,
+      68
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "489d90e7def06f43e68d047f6905d6a8d112cbee241365122dd3f9445a721348"
+  },
+  {
+    "id": "prop_fountain",
+    "file": "props/town/fountain.png",
+    "cell": [
+      160,
+      160
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      160,
+      160
+    ],
+    "transparentPixels": 15225,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      148,
+      148
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9dc0ac94bdfc8150dc2737fc91e2d3a2657df41a3f8672e883bee68b7b2e88dd"
+  },
+  {
+    "id": "prop_lamp",
+    "file": "props/town/lamp.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "transparentPixels": 4037,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 4,
+    "bottomRange": [
+      68,
+      68
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "9e54bd00da16b4097b0b58a9f9eb69d0db629e3d7d7a9780bf23cb0ce19bf41a"
+  },
+  {
+    "id": "prop_stall",
+    "file": "props/town/stall.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "transparentPixels": 2505,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 4,
+    "bottomRange": [
+      68,
+      68
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "d05517e599a9407085b91dd3436753e106547b6eee4b1c6e59ea2f3581b97bb1"
+  },
+  {
+    "id": "prop_statue",
+    "file": "props/town/leaderboard_statue.png",
+    "cell": [
+      200,
+      260
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      200,
+      260
+    ],
+    "transparentPixels": 27422,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      236,
+      236
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "35585853c3d12abfa07d5ca692df6b39bab6306eaaf9230110c7f764045700b3"
+  },
+  {
+    "id": "prop_tree_apple",
+    "file": "props/trees/apple.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "transparentPixels": 7943,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      120,
+      120
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "769a7f41789cf207c514fcbf08ca30c25804bb9baabaa604f9519d86b9632a57"
+  },
+  {
+    "id": "prop_tree_oak",
+    "file": "props/trees/oak.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "transparentPixels": 7622,
+    "framesTouchingEdge": 0,
+    "minimumMargin": 8,
+    "bottomRange": [
+      120,
+      120
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "e7d3262d9780fd3cc657e5a71d4d4fa10e1452b5d99b55788573488742188989"
+  },
+  {
+    "id": "tile_cobble",
+    "file": "terrain/tiles/tile_cobble.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "transparentPixels": 0,
+    "framesTouchingEdge": 4,
+    "minimumMargin": 0,
+    "bottomRange": [
+      256,
+      256
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "b19f3e58ff2699a76ef8831008f9077027abb7d818a91631bb8abb720bcdf95b"
+  },
+  {
+    "id": "tile_dirt_path",
+    "file": "terrain/tiles/tile_dirt_path.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "transparentPixels": 0,
+    "framesTouchingEdge": 4,
+    "minimumMargin": 0,
+    "bottomRange": [
+      256,
+      256
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "141d2a536ff56bc6570cd407498fd57e8b32b3c356ed8b3eeb6dc49f6c160764"
+  },
+  {
+    "id": "tile_grass",
+    "file": "terrain/tiles/tile_grass.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "transparentPixels": 0,
+    "framesTouchingEdge": 4,
+    "minimumMargin": 0,
+    "bottomRange": [
+      256,
+      256
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "1428b9af42c32a0a2201543661b2efa83a8f81061f21eed0b80e20c79db944d4"
+  },
+  {
+    "id": "tile_plaza",
+    "file": "terrain/tiles/tile_plaza.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "transparentPixels": 0,
+    "framesTouchingEdge": 4,
+    "minimumMargin": 0,
+    "bottomRange": [
+      256,
+      256
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "40061f5904189318b4299f7ba0aeba14d98c15d293b2b002844b8cd99dba2a1f"
+  },
+  {
+    "id": "tile_town_wall",
+    "file": "terrain/tiles/tile_town_wall.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "transparentPixels": 0,
+    "framesTouchingEdge": 4,
+    "minimumMargin": 0,
+    "bottomRange": [
+      256,
+      256
+    ],
+    "status": "technical export; visual and animation review required",
+    "sha256": "041972a631f5f3002adeac2348e80a1c1c2e4c4c228d54b8afa59dee0637c88b"
+  }
+]
