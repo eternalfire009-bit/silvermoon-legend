@@ -1,0 +1,4013 @@
+[
+  {
+    "id": "bld_windwood_magic",
+    "name": "風木城·魔法商店",
+    "priority": "P2",
+    "category": "buildings",
+    "file": "buildings/windwood/magic_shop.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "anchor": [
+      76,
+      122
+    ],
+    "sha256": "d1f61097c836796285c82a581694eed5f5aff302d69f0e5ee1e84d17badff2f9"
+  },
+  {
+    "id": "bld_windwood_shop",
+    "name": "風木城·雜貨店",
+    "priority": "P2",
+    "category": "buildings",
+    "file": "buildings/windwood/shop.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "anchor": [
+      76,
+      122
+    ],
+    "sha256": "550ec3ac034f2f23aea2f0548bcb2d55a7dfff971d6c5d58cfcaeef91011d99e"
+  },
+  {
+    "id": "bld_windwood_smith",
+    "name": "風木城·鐵匠鋪",
+    "priority": "P2",
+    "category": "buildings",
+    "file": "buildings/windwood/smith.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "anchor": [
+      76,
+      122
+    ],
+    "sha256": "d82aec06dffee050fc97cea28c83dcdd1f2bab8eaa62190bece93aa81be17c3b"
+  },
+  {
+    "id": "bld_windwood_temple",
+    "name": "風木城·神殿",
+    "priority": "P2",
+    "category": "buildings",
+    "file": "buildings/windwood/temple.png",
+    "cell": [
+      216,
+      220
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      216,
+      220
+    ],
+    "anchor": [
+      108,
+      214
+    ],
+    "sha256": "f479a5872cd1dd550fb1743a284077b9c594bc13501f29ee9f33355f8b2d740b"
+  },
+  {
+    "id": "bld_windwood_warehouse",
+    "name": "風木城·倉庫",
+    "priority": "P2",
+    "category": "buildings",
+    "file": "buildings/windwood/warehouse.png",
+    "cell": [
+      152,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      152,
+      128
+    ],
+    "anchor": [
+      76,
+      122
+    ],
+    "sha256": "2b33020c9abbc77cae7278e55942ee4477a2f1240b83715c877f575d8c5deccd"
+  },
+  {
+    "id": "boss_abyss_lord",
+    "name": "深淵魔王",
+    "priority": "P2",
+    "category": "bosses",
+    "file": "bosses/abyss_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "a5f1a638df534cc3cc71f4bf7ce388fdbee0895ff6fda314a78896842663109d"
+  },
+  {
+    "id": "boss_casta",
+    "name": "妖魔王 卡司特",
+    "priority": "P2",
+    "category": "bosses",
+    "file": "bosses/casta.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "647b95b027524e5cee6ea8fa9d0c2480b57a7ba2cdd9f35b783a6d9a57471dab"
+  },
+  {
+    "id": "boss_flame_lord",
+    "name": "炎魔王",
+    "priority": "P2",
+    "category": "bosses",
+    "file": "bosses/flame_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "c0a8b101ba164b2a4fdc93c09fe44ba0cb09f1c6520e3eed4510a6e2f156f806"
+  },
+  {
+    "id": "boss_snowfield_king",
+    "name": "雪原之王",
+    "priority": "P2",
+    "category": "bosses",
+    "file": "bosses/snowfield_king.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "434cad5825e448d6656986deebc6ad76cc4c8c7b41aa97423eec21d4c7e824dd"
+  },
+  {
+    "id": "buff_bless",
+    "name": "神聖祝福",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/holy_bless.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "ab196e654214ebd76f8a2833013d5e0c344f33883c2b76e23d5ed5f2c2312c99"
+  },
+  {
+    "id": "buff_class_elf",
+    "name": "精靈餅乾",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/class_elf.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "5c33bc29cb2ee92f67e86dc985c3993b10c3c7df313d944337e2ab7ce49d1422"
+  },
+  {
+    "id": "buff_class_knight",
+    "name": "勇敢藥水",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/class_knight.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "9b146e9970da1d2f7fbffb98b0c9235eb452b52c5e30f4ccffcea86775a5b017"
+  },
+  {
+    "id": "buff_class_mage",
+    "name": "慎重藥水",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/class_mage.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "6a402cf13f2ae6ac929648220d5ab35ff86ab95cfb058acc33772180382e27a1"
+  },
+  {
+    "id": "buff_exp_15",
+    "name": "經驗加成 +15%",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/exp_15.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "996f8aa3aa4b1601c48687970afb78df85976602524bfefb5f09e0702a8d8e65"
+  },
+  {
+    "id": "buff_exp_20",
+    "name": "經驗加成 +20%",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/exp_20.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "5f0a23eca776cfd2f4dad8e42d5ba45c788fc286e767e674807b0355954e356a"
+  },
+  {
+    "id": "buff_exp_25",
+    "name": "經驗加成 +25%",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/exp_25.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "741468d8a17b460896fb034989d2a5f0fdf8aaf01e3de226c6276cc68b06a6cf"
+  },
+  {
+    "id": "buff_haste_green",
+    "name": "綠色加速",
+    "priority": "P2",
+    "category": "buffs",
+    "file": "buffs/haste_green.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "095332ff5c708e7e0cea794113192ad3ebfabfd253b2fe4be3eae9158fcb79e6"
+  },
+  {
+    "id": "cave_demon",
+    "name": "妖魔洞窟入口",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/caves/yaomo.png",
+    "cell": [
+      300,
+      170
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      300,
+      170
+    ],
+    "anchor": [
+      150,
+      150
+    ],
+    "sha256": "fcca93821bae60f5e8f867142b7af93baa421f0d577ac64ed9508c90c335f36e"
+  },
+  {
+    "id": "folk_silvermoon_anna",
+    "name": "村民 安娜",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/folk_anna.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "3b6dbe67e489c5ae392c292c5e9165b98fbea1ed283ecfd851987531d8663f31"
+  },
+  {
+    "id": "folk_silvermoon_bruno",
+    "name": "農夫 布魯",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/folk_bruno.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "8b0604f26fb2869ff94f0e5ebf6ca61a44145b8ff17c24cf2cdf218e2f3e9d07"
+  },
+  {
+    "id": "folk_silvermoon_finn",
+    "name": "吟遊詩人 費恩",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/folk_finn.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "cdb837c9f1cef68319d3e4ed1bdbdc7e0dd45612d3221fcfe68568783933816a"
+  },
+  {
+    "id": "folk_silvermoon_mori",
+    "name": "旅人 莫里",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/folk_mori.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "e398f15c535df798b02c6da7be6aea36db4b98c0207deb442ec8797f1d700736"
+  },
+  {
+    "id": "folk_silvermoon_rex",
+    "name": "衛兵 雷克斯",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/folk_rex.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "4416af6a2a4a4d7dbc9b03b1d8edf4f9c975daa108fb1e9a66bf636322d5ecc3"
+  },
+  {
+    "id": "folk_silvermoon_tim",
+    "name": "小孩 提姆",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/folk_tim.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "fd67b483cebd3c51a4f5ade1905a1e0f4fec699b8353d3284363e7c3c9ba1e5a"
+  },
+  {
+    "id": "item_blue_potion",
+    "name": "藍色藥水",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/potion_blue.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "0792f531396966d9b44c9df5671c77d21c5227205894fffd7dd96e155fdeaceb"
+  },
+  {
+    "id": "item_brave_potion",
+    "name": "勇敢藥水",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/potion_brave.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "20253151f6d469e8c31ab81cff51bd67cd1c9eed0ab6e7ba66423310cf03253b"
+  },
+  {
+    "id": "item_careful_potion",
+    "name": "慎重藥水",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/potion_careful.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "a5fa03b70f6b03e3a98cc4fdcd538bf2f0137fc68728d30d6d98e851e886f161"
+  },
+  {
+    "id": "item_diamond",
+    "name": "鑽石",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/diamond.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "be3a1a49cf107ce44932bf2c7c6185473cb8807775587c108b96739c9c3b9b7a"
+  },
+  {
+    "id": "item_elf_cookie",
+    "name": "精靈餅乾",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/elf_cookie.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "c4ac2a7764ccb18108f36b45718e7e236f0130031a4d1527afaa6695a17b3475"
+  },
+  {
+    "id": "item_exp_scroll_15",
+    "name": "經驗卷軸 +15%",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_exp_15.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "bc68277e473680737c3b9873f4c17b01b61bf012ace6345437a608119a269073"
+  },
+  {
+    "id": "item_exp_scroll_20",
+    "name": "經驗卷軸 +20%",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_exp_20.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "4b642806a2a38a8d4072645c45ecdfaa932b4bf22ee99d3b233a4f40664ab130"
+  },
+  {
+    "id": "item_exp_scroll_25",
+    "name": "經驗卷軸 +25%",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_exp_25.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "f96a24dedafe1832dc328a5c68d65f30a2462f69cf6866c0e2f1aee71d13dbd1"
+  },
+  {
+    "id": "item_gold_coin",
+    "name": "金幣",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/gold_coin.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "e99bad5c3c95bcda8de1f681d3025fd70ec65116e395127d244f5575f1fb0928"
+  },
+  {
+    "id": "item_green_potion",
+    "name": "綠色加速藥水",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/potion_green.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "b320b2d6420c679311795fbd85d239b42a91c9702f2d667824c13057b5938951"
+  },
+  {
+    "id": "item_mat_crystal",
+    "name": "魔法水晶",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/mat_crystal.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "82d15b71483470bccfbe1e17dc8a092d3d890fdb9480caf88b30e6600e03a431"
+  },
+  {
+    "id": "item_mat_feather",
+    "name": "精靈之羽",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/mat_feather.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "c5dfe2a04739904767a697a164783c975899fa233b52a8bc310c4d1ace5e44c0"
+  },
+  {
+    "id": "item_mat_hide",
+    "name": "獸皮",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/mat_hide.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "ee8e0e333d55be3760f52d264af193835880ff095d78afb5803125d38f7d5a1d"
+  },
+  {
+    "id": "item_mat_iron",
+    "name": "鐵礦石",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/mat_iron.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "8b61f7e719f3cb9f1fb1a8dd3b56c5e1cdb5bc6fa84f0454779fedf6c5fd495d"
+  },
+  {
+    "id": "item_mat_scale",
+    "name": "龍鱗",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/mat_scale.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "55cac4fb275390d8034be9d5dde9fa7a40814cb68a2bfbe8203783838499f3e9"
+  },
+  {
+    "id": "item_recall_scroll",
+    "name": "回城卷軸",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_recall.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "6b32af8c425a94ab574388714733b442bb6a1defe45cae009d11bc40d8e2471f"
+  },
+  {
+    "id": "item_red_potion",
+    "name": "紅色藥水",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/potion_red.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "b428fd6d13a2ddc9f61a8d449c92b030247e8fccb1176c1ddfe8b8759ed49ebc"
+  },
+  {
+    "id": "item_reroll_stone",
+    "name": "洗鍊石",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/reroll_stone.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "2ccf794c18ff7517340608e1bcd0cc5413dcd74424ee121613dd13c68c772c88"
+  },
+  {
+    "id": "item_scroll_antibreak",
+    "name": "防爆卷軸",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_antibreak.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "a624ffcafb20543c5dcfc7f171552bdfdd4db1a8db8113c8e953e23923e179bc"
+  },
+  {
+    "id": "item_scroll_armor",
+    "name": "防具強化卷軸",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "82e8acb6d078ac5a5616800794077c1f2834b01176967bd8a38b4ed3661799c8"
+  },
+  {
+    "id": "item_scroll_armor_bless",
+    "name": "祝福的防具強化卷軸",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_armor_bless.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "590c62830818d513b0e0f1b57e0ad79fafaca5b3cacfe6a7e13d7045d1fad588"
+  },
+  {
+    "id": "item_scroll_weapon",
+    "name": "武器強化卷軸",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_weapon.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "b50fd4bfcf05ac2b41ead28ed5163c1acf49e691f93032edb94518358324b312"
+  },
+  {
+    "id": "item_scroll_weapon_bless",
+    "name": "祝福的武器強化卷軸",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/scroll_weapon_bless.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "7f9127efaaaf48e516e3f7eb6e93e98fac5d888c98318265e2e94a6d960604cc"
+  },
+  {
+    "id": "item_skillbook",
+    "name": "技能書",
+    "priority": "P2",
+    "category": "items",
+    "file": "items/skillbook.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "f4d26b44f0ceee94518c6a5804a595240a62ee14c50a60fdc9af8f067963415b"
+  },
+  {
+    "id": "mon_desert_scorpion",
+    "name": "沙漠蠍",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/desert_scorpion.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "8b02d3b3c366492fd70c415502dadb3a67576357138c7a3aea3e8f64558028ef"
+  },
+  {
+    "id": "mon_dune_wolf",
+    "name": "沙丘狼",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/dune_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "25b6264cd39a48c18ccb714fabd98b093ad4de6c1578e7a094ff9a2b2da93ab4"
+  },
+  {
+    "id": "mon_flame_demon",
+    "name": "炎魔",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "2482198d13f2a393db5303f4a743cd3fef8f605f9445680aa22268fb8c1971b8"
+  },
+  {
+    "id": "mon_flame_slime",
+    "name": "火焰史萊姆",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/flame_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "729a3877683d8b69f5b046ae970da810e45981e1a1ee6b920569017b59bac6f3"
+  },
+  {
+    "id": "mon_gargoyle",
+    "name": "石像鬼",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/gargoyle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "97f6040d7181ae40f4f37b19f479fa5e9d1cae4bd01e38c4b160f685fb5edbab"
+  },
+  {
+    "id": "mon_hellhound",
+    "name": "地獄犬",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/hellhound.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "8036119c4f801ff3ac2b4955920770eb0d105f766a4906a7f4ed45dbd2f7c72a"
+  },
+  {
+    "id": "mon_ice_golem",
+    "name": "冰晶魔像",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/ice_golem.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "21d61e6272513f3f9a6665a700172d2b0a5ad0310f514c825ec0ab5231f23d10"
+  },
+  {
+    "id": "mon_ice_wolf",
+    "name": "冰狼",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/ice_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "5a375b8737781e6d17d024c599a577ac07e45c56fa5a4d5331b0ea8d3f0f4b9b"
+  },
+  {
+    "id": "mon_lizardman",
+    "name": "蜥蜴人",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/lizardman.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "cd94d663bcf153690c4f2729a8a71a0148091cd4c7844f55565210fd8cec99a9"
+  },
+  {
+    "id": "mon_orc_chief",
+    "name": "獸人酋長",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "5932825a2cf69ff252eef78d26f6a620fe7854094562bee511550a4c9f9a87b6"
+  },
+  {
+    "id": "mon_poison_spider",
+    "name": "毒蜘蛛",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/poison_spider.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "b1f39fc0e15737324bd2f6e3f6fe1e5cd3d7c25adf4b8d4cf80876fac4ec763b"
+  },
+  {
+    "id": "mon_rotwood_treant",
+    "name": "腐木樹妖",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/rotwood_treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "9df5256746fe29e6b6868741a5b23af8547eecea49ff97bb850974f3562acdb1"
+  },
+  {
+    "id": "mon_swamp_slime",
+    "name": "沼澤史萊姆",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/swamp_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "12554462b7a42ec14c39b83bd8d9b81dc82041816549249256a04bd230188b6f"
+  },
+  {
+    "id": "mon_treant",
+    "name": "樹精",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "643ef35c63a7e408b76c140a72116dc6073859e6a34854201bd2760e603e6508"
+  },
+  {
+    "id": "mon_werewolf",
+    "name": "狼人",
+    "priority": "P2",
+    "category": "monsters",
+    "file": "monsters/werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "sha256": "4724af41148ab6737f40b803897c88bd42b1fd1f70cc4de3ddad25d86d462c3f"
+  },
+  {
+    "id": "npc_silvermoon_duke",
+    "name": "倉庫管理員 杜克",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/duke.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "6fdcaec3ebde8aa33d026c819f30f847477f31b293674aacee320f9a49f4215b"
+  },
+  {
+    "id": "npc_silvermoon_grey",
+    "name": "聲望官 葛雷",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/grey.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "70d7f28f04ae7645ac399fb42262f920297c052c65e9f7f28af81301c1826e71"
+  },
+  {
+    "id": "npc_silvermoon_jimmy",
+    "name": "寵物・變身商 吉米",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/jimmy.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "84578a561258d8c6ddd07b244db2e26304d65692322195c53559f3c762b593ee"
+  },
+  {
+    "id": "npc_silvermoon_lina",
+    "name": "飾品商人 莉娜",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/lina.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "ef228132ece2bd8049b1ccb74c5b065826d7ef65d5e1d8efac9ae7a5f93225fd"
+  },
+  {
+    "id": "npc_silvermoon_lucia",
+    "name": "傳送師 露西亞",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/lucia.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "463e6751f473cc5809c7b2418c09dffbf120533b5860f5ab8b7089c3f69acb83"
+  },
+  {
+    "id": "npc_silvermoon_marian",
+    "name": "祭司 瑪麗安",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/marian.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "9b0411459d8f43f78fc8c8a5d7ecf31cd216552b64d96b8d73a18ff189484d7a"
+  },
+  {
+    "id": "npc_silvermoon_nata",
+    "name": "副本管理員 娜塔",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/nata.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "4790a8d3e96e061da286284b494634581c7f6baadec643d9407a7caaff2e72f1"
+  },
+  {
+    "id": "npc_silvermoon_owen",
+    "name": "工匠 歐文",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/owen.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "69dbd5c5168e3d7e43792afce78cd7eb43e0dd6e40589680ea5e748f8734f5b4"
+  },
+  {
+    "id": "npc_silvermoon_philis",
+    "name": "兌換商 菲莉絲",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/silvermoon/philis.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "775679756a491781c5e7a811f033cde70c95e8285bd3d20dc67b5e86674f7253"
+  },
+  {
+    "id": "npc_windwood_carlo",
+    "name": "雜貨商 卡洛",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/carlo.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "9ad71abbe8c5bdc5c06d8ef19d8e16d178b041b3ac5e1a1c36f7401ebb8f82ab"
+  },
+  {
+    "id": "npc_windwood_erin",
+    "name": "祭司 艾琳",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/erin.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "c0535337345a6e7fe3ec9d7d822ed416307aa1a5ea8c1987076f0a3ff5cafae7"
+  },
+  {
+    "id": "npc_windwood_glenn",
+    "name": "鐵匠 葛倫",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/glenn.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "768026c729a3386cff4881ac799d6a79fc97888735fe9c9e9454ca3db624a2c6"
+  },
+  {
+    "id": "npc_windwood_leo",
+    "name": "城主 雷歐",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/leo.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "62a423768561d3b4efe9b02cee8134a8cb82da05cf3214bdba7ebcce6bdb58b7"
+  },
+  {
+    "id": "npc_windwood_nova",
+    "name": "傳送師 諾娃",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/nova.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "dac9d18e5782a93e5471c74add3c6ccfd23b94a859fd68b5767088a78c1d9207"
+  },
+  {
+    "id": "npc_windwood_porter",
+    "name": "倉庫管理員 波特",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/porter.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "0fd040b3f674d3c4977e76d856331893686afc801c62f299c99e7c0177d33fbe"
+  },
+  {
+    "id": "npc_windwood_sephir",
+    "name": "魔法商人 賽菲爾",
+    "priority": "P2",
+    "category": "npcs",
+    "file": "npcs/windwood/sephir.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1,
+    "size": [
+      2112,
+      170
+    ],
+    "anchor": [
+      88,
+      147
+    ],
+    "sha256": "fc4a26fca14e818312c9ac85d207e62549f6dedc061569cf6ff67945ca847594"
+  },
+  {
+    "id": "pet_baby_dragon",
+    "name": "幼龍",
+    "priority": "P2",
+    "category": "pets",
+    "file": "pets/baby_dragon.png",
+    "cell": [
+      230,
+      230
+    ],
+    "frames": 8,
+    "directions": 1,
+    "size": [
+      1840,
+      230
+    ],
+    "anchor": [
+      115,
+      193
+    ],
+    "sha256": "307820d9438273014f21583b4ad51fc8981c368bbfef0ee06bd490962b1ab007"
+  },
+  {
+    "id": "pet_shiba",
+    "name": "柴犬",
+    "priority": "P2",
+    "category": "pets",
+    "file": "pets/shiba.png",
+    "cell": [
+      176,
+      176
+    ],
+    "frames": 8,
+    "directions": 1,
+    "size": [
+      1408,
+      176
+    ],
+    "anchor": [
+      88,
+      148
+    ],
+    "sha256": "1fbf682d1cde8ce7fc06b489b6d9268c8e5af15ce0950641614a77164f4a600b"
+  },
+  {
+    "id": "poly_dragonkin",
+    "name": "變身·龍人戰士",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_dragonkin.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "reuseOf": "monsters/dragonkin.png",
+    "sha256": "ad1bf464b403971f7aff567942bdfb647b625632b57a7b65bf5325a30bb546d3"
+  },
+  {
+    "id": "poly_flame_demon",
+    "name": "變身·炎魔",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "reuseOf": "monsters/flame_demon.png",
+    "sha256": "2482198d13f2a393db5303f4a743cd3fef8f605f9445680aa22268fb8c1971b8"
+  },
+  {
+    "id": "poly_grey_wolf",
+    "name": "變身·灰狼",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_grey_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "reuseOf": "monsters/grey_wolf.png",
+    "sha256": "f09277acba39108307d32183b48a66966d3a7eee90c1b0da9a5a9a7937458336"
+  },
+  {
+    "id": "poly_orc_chief",
+    "name": "變身·獸人酋長",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "reuseOf": "monsters/orc_chief.png",
+    "sha256": "5932825a2cf69ff252eef78d26f6a620fe7854094562bee511550a4c9f9a87b6"
+  },
+  {
+    "id": "poly_werewolf",
+    "name": "變身·狼人",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "reuseOf": "monsters/werewolf.png",
+    "sha256": "4724af41148ab6737f40b803897c88bd42b1fd1f70cc4de3ddad25d86d462c3f"
+  },
+  {
+    "id": "poly_wyrmling",
+    "name": "變身·小飛龍",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_wyrmling.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6
+      }
+    ],
+    "reuseOf": "monsters/wyrmling.png",
+    "sha256": "8cf0c932afe63f532b19242d5c69fb34b31358d90849731ef6b8ba9b66108d8f"
+  },
+  {
+    "id": "poly_yeti",
+    "name": "變身·雪怪",
+    "priority": "P2",
+    "category": "characters",
+    "file": "characters/polymorph/poly_yeti.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 104,
+    "directions": 4,
+    "atlasColumns": 8,
+    "atlasRows": 13,
+    "size": [
+      2048,
+      3328
+    ],
+    "anchor": [
+      128,
+      216
+    ],
+    "actions": [
+      {
+        "action": "idle",
+        "firstFrame": 0,
+        "framesPerDirection": 4,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "walk",
+        "firstFrame": 16,
+        "framesPerDirection": 8,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "attack",
+        "firstFrame": 48,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "hit",
+        "firstFrame": 72,
+        "framesPerDirection": 2,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "action": "death",
+        "firstFrame": 80,
+        "framesPerDirection": 6,
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "reuseOf": "monsters/yeti.png",
+    "sha256": "bf126d5ed93a2c56df1ae04e26a4115b66253e7b16d560905d78987ecc3b6252"
+  },
+  {
+    "id": "prop_bench",
+    "name": "長椅",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/bench.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "anchor": [
+      32,
+      68
+    ],
+    "sha256": "eba3e1517969836f9edf559aeaf91ae3d7b443accac68587d83e2679b2406c28"
+  },
+  {
+    "id": "prop_fence_h",
+    "name": "橫向圍籬",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/fence_h.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "anchor": [
+      32,
+      68
+    ],
+    "sha256": "c82d6b658eda6b099ecbce976206e023ada963c605c42e028a774a02e7482af7"
+  },
+  {
+    "id": "prop_fence_post",
+    "name": "圍籬柱",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/fence_post.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "anchor": [
+      32,
+      68
+    ],
+    "sha256": "201afe41c4706eafe36d35cea28458f30b3963474c0d343631238527d3005099"
+  },
+  {
+    "id": "prop_flag_blue",
+    "name": "藍旗",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/flag_blue.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "anchor": [
+      32,
+      68
+    ],
+    "sha256": "f8c0dd8ce33112b34cda1b315988183f54a8e4c59cb5624d41bf441352fae274"
+  },
+  {
+    "id": "prop_flag_red",
+    "name": "紅旗",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/flag_red.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "anchor": [
+      32,
+      68
+    ],
+    "sha256": "23a533a5acab14f106203ff59fa50293811de74b7e5ccefb3ba3dbd4d953fba5"
+  },
+  {
+    "id": "prop_flowerbed",
+    "name": "花圃",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/flowerbed.png",
+    "cell": [
+      64,
+      72
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      72
+    ],
+    "anchor": [
+      32,
+      68
+    ],
+    "sha256": "54884c30ecb47f46cb22e49d4281ab52d8190fac578634ba9ca912bb36c62382"
+  },
+  {
+    "id": "prop_rock_desert",
+    "name": "沙漠岩石",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/rocks/desert.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      64
+    ],
+    "anchor": [
+      32,
+      -1
+    ],
+    "sha256": "3f4d9f5a196a295c9b19620559b81661d26603c6e97b0a77fad5f598f0da4f5b"
+  },
+  {
+    "id": "prop_rock_grass",
+    "name": "草原岩石",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/rocks/grass.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      64
+    ],
+    "anchor": [
+      32,
+      -1
+    ],
+    "sha256": "a14dbb609a3293b41ec61ed4454a94ca0b830185e54481ead37d1e16d92d9c30"
+  },
+  {
+    "id": "prop_rock_snow",
+    "name": "雪地岩石",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/rocks/snow.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      64
+    ],
+    "anchor": [
+      32,
+      -1
+    ],
+    "sha256": "7ff72294d3bcd211a22853d4c8d0ca853bb0e138727d517384663c7428a7862a"
+  },
+  {
+    "id": "prop_rock_volcanic",
+    "name": "火山岩石",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/rocks/volcanic.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      64
+    ],
+    "anchor": [
+      32,
+      -1
+    ],
+    "sha256": "fc43d9fbd68e852ee5754229c41a34ad71a458cf46a1a90f5f98687451fe3147"
+  },
+  {
+    "id": "prop_teleporter",
+    "name": "傳送陣",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/town/teleporter.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "1ee645cfec073a58e46174e0406fe4039b6b19ff4b3f76a6960112cc050e8720"
+  },
+  {
+    "id": "prop_tree_charred",
+    "name": "焦木",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/trees/charred.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "anchor": [
+      48,
+      120
+    ],
+    "sha256": "32c3a2b3b236c6309cd5b328180e257ce495dcfcb287f49b9e12f4b35fe853f1"
+  },
+  {
+    "id": "prop_tree_desert",
+    "name": "沙漠樹",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/trees/desert.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "anchor": [
+      48,
+      120
+    ],
+    "sha256": "ac5e43182b959b0a6bfaa8944a00e5e9993cbb7c6d3390c38e7da526a8619788"
+  },
+  {
+    "id": "prop_tree_forest_oak",
+    "name": "密林橡樹",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/trees/forest_oak.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "anchor": [
+      48,
+      120
+    ],
+    "sha256": "82bb0b7d88db8ad97a13d5014c821c90b3f9355b1551bdf3404c923e95bc6d2d"
+  },
+  {
+    "id": "prop_tree_snow_spruce",
+    "name": "雪杉",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/trees/snow_spruce.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "anchor": [
+      48,
+      120
+    ],
+    "sha256": "640a7b9165b9a75b801bc92042aee508e6b291b3c7d2526bb49848e413b457a4"
+  },
+  {
+    "id": "prop_tree_spruce",
+    "name": "雲杉",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/trees/spruce.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "anchor": [
+      48,
+      120
+    ],
+    "sha256": "22b7a850dd302ec921bec03f10f8046ffef87e45f8e0b88c2088931fedf63360"
+  },
+  {
+    "id": "prop_tree_willow",
+    "name": "垂柳",
+    "priority": "P2",
+    "category": "props",
+    "file": "props/trees/willow.png",
+    "cell": [
+      96,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      128
+    ],
+    "anchor": [
+      48,
+      120
+    ],
+    "sha256": "a63e0bc69f4b10565dd081b76518b4a62e66a70e9436d886eee606f8e6a824f9"
+  },
+  {
+    "id": "skill_00_bash",
+    "name": "猛擊",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/bash.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "24521613379ea4ae7b8b9c0ba1ed337fc37b0cf688c0994c29a9339290ed8f7e"
+  },
+  {
+    "id": "skill_01_tough_armor",
+    "name": "堅韌護甲",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/tough_armor.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "92a3b4021608aead6d5e6cbd817f08af6d39f2076c1d60674f57b52b7c3a0649"
+  },
+  {
+    "id": "skill_02_berserk",
+    "name": "狂暴",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/berserk.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "26ce8274da90b3097c2e8daa9eb4914b20fe35bab04fee76980c5350336c6663"
+  },
+  {
+    "id": "skill_03_stun_smash",
+    "name": "衝擊之暈",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/stun_smash.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "a06981275a692fc1ea7646b570c00c3ee145404ed03e2ab84f889cb9f0c35b7f"
+  },
+  {
+    "id": "skill_04_whirlwind",
+    "name": "旋風斬",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/whirlwind.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "06245bfaee2cde7c1e160a5d64e4e78b3c81bb6576a8aab804a5719ba691deb9"
+  },
+  {
+    "id": "skill_05_stand_fast",
+    "name": "堅守",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/stand_fast.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "9a9fe6ae8c05f1ac6da85c92c7c45ea833b6f3dbe0bfe812f9bab4f639434da3"
+  },
+  {
+    "id": "skill_06_triple_arrow",
+    "name": "三連箭",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/triple_arrow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "3e94e83fcb88582593164b8fdd57f68314a3c170231cfb4f156820f918b1dfbb"
+  },
+  {
+    "id": "skill_07_wind_dash",
+    "name": "風之疾走",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/wind_dash.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "6da5d5d5ba6104a814f34fa5a135abdeeb2d25f4ad758bef90901e3e60f8dc79"
+  },
+  {
+    "id": "skill_08_fire_arrow",
+    "name": "火焰箭",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/fire_arrow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "e7d0708972774101949e574011ce0aa397d8f4fdcaa13a54c694f7caad74d029"
+  },
+  {
+    "id": "skill_09_earth_barrier",
+    "name": "大地屏障",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/earth_barrier.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "cc2be234300ca28a621449063da6ef9f42adc0b37c69073ea59e64457322e127"
+  },
+  {
+    "id": "skill_10_frost_arrow",
+    "name": "冰霜之箭",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/frost_arrow.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "fb0c0b324661abd50abb3e9fa57ff414952dbf42594f3b6d1b11feb8592093af"
+  },
+  {
+    "id": "skill_11_arrow_rain",
+    "name": "箭雨",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/arrow_rain.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "ca887884e99f659734cd977e7df5e78f3cbebe48b107028e1e973318d353bf35"
+  },
+  {
+    "id": "skill_12_life_spring",
+    "name": "生命之泉",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/life_spring.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "44052d964e70d0050e88f104ff028dc2bb71bccf5c47bf4a54a5cfb21557e6a8"
+  },
+  {
+    "id": "skill_13_heal",
+    "name": "治癒術",
+    "priority": "P2",
+    "category": "skills",
+    "file": "skills/heal.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "9d467e34168b2fce0f325f51f133f52df74e8d339ac43cc255d8c11cff77656b"
+  },
+  {
+    "id": "tile_dry_grass",
+    "name": "荒原乾草",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_dry_grass.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "da5c2db71a4e61ffcd6ed1ef296c0b32ce10b47595d58c8ff0b03f578508d6f9"
+  },
+  {
+    "id": "tile_forest_floor",
+    "name": "森林地面",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_forest_floor.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "e6d254138526870be4d3078edfa70a710d7036ae3601d45a7f36e8abc779a32e"
+  },
+  {
+    "id": "tile_grass_treebase",
+    "name": "樹下草地",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_grass_treebase.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "25049218546de56f50bfbc225031df9fa64711b062d955c15e9e2b0508126de9"
+  },
+  {
+    "id": "tile_lava",
+    "name": "熔岩",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_lava.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "a8c4756b7ba174a2f93c6941816c0b82376b1184c9b30f29480c1eca2fdfdd32"
+  },
+  {
+    "id": "tile_rock_ground",
+    "name": "岩石地",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_rock_ground.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "b23275ca68d27d476bfe989b6a61c9410ccfa8c5abf923502eaf7d2e3a9bd18e"
+  },
+  {
+    "id": "tile_ruin_stone",
+    "name": "遺跡地面",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_ruin_stone.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "d9e2afd047ebcebbf760b58a01daadf0ed99497e2566e50ffaacc036677493b4"
+  },
+  {
+    "id": "tile_sand",
+    "name": "沙漠砂地",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_sand.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "456ca8374dbd13a7b8dc67a89c879d287ebc34dd420e94a50a9fda6936bcaccc"
+  },
+  {
+    "id": "tile_snow",
+    "name": "雪地",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_snow.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "f77012a76b6e1b4b2bbff0ed5de44ea57579b56443b17b7385666d8a1cbe25aa"
+  },
+  {
+    "id": "tile_stairs_down",
+    "name": "向下階梯",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_stairs_down.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "bc03f2322acf9bb350c3607586e4ca847be2dba63b0603bf8f4d75cf5fc42766"
+  },
+  {
+    "id": "tile_stairs_up",
+    "name": "向上階梯",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_stairs_up.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "559e7640415522a2a29271c6fd5ba52fa693810af0f0d40334ef823bba274dc4"
+  },
+  {
+    "id": "tile_swamp",
+    "name": "沼澤地",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_swamp.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "2ca56677fac3332f5c01b1d4c3b1b7942a7854d9b111765aad5cd0ec36465765"
+  },
+  {
+    "id": "tile_volcanic",
+    "name": "火山岩地",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_volcanic.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "3634aa4d18dd50477a149c538db7b457781bd0e66acec8185f477e0f8020269f"
+  },
+  {
+    "id": "tile_water",
+    "name": "水面",
+    "priority": "P2",
+    "category": "terrain",
+    "file": "terrain/tiles/tile_water.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 1,
+    "size": [
+      1024,
+      256
+    ],
+    "anchor": [
+      128,
+      -1
+    ],
+    "sha256": "3ad9edfe3411ed875e49adee780094a6e582052496d38edc11152cb3bf3a53c5"
+  },
+  {
+    "id": "ui_counterattack",
+    "name": "反擊雙劍",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/counterattack_swords.png",
+    "cell": [
+      128,
+      128
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      128,
+      128
+    ],
+    "anchor": [
+      64,
+      -1
+    ],
+    "sha256": "b62b2ed7bc0e09c69867734426b681f6cf348da5244e8b98a738990eaeb3aed9"
+  },
+  {
+    "id": "ui_diamond_hud",
+    "name": "HUD 鑽石",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/hud_diamond.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      32,
+      32
+    ],
+    "anchor": [
+      16,
+      -1
+    ],
+    "sha256": "febc030d0da14e6eca62c0db5e33d738d772a23a92909b163fd68ff9b726626e"
+  },
+  {
+    "id": "ui_frame_blue",
+    "name": "藍色欄位外框",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/frames/rarity_blue.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "73c1b454fb9c27e4abd022c9f23dbf57b06626f80f76f03b6e1e8468ece85b0c"
+  },
+  {
+    "id": "ui_frame_gold",
+    "name": "金色欄位外框",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/frames/rarity_gold.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "1e913b585fa40d2cee82ca20ed9a6e501ce61a0b0293cf596c8b3ff3b4d4b210"
+  },
+  {
+    "id": "ui_frame_green",
+    "name": "綠色欄位外框",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/frames/rarity_green.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "3129730574ef62fa54d6f8a5dda5e31e88d9dc4aede1accc472637fe9c35e0bb"
+  },
+  {
+    "id": "ui_frame_purple",
+    "name": "紫色欄位外框",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/frames/rarity_purple.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "4dc4de8ddf46372c2a3db669fc88edc259e9f73f08173a2794cfc14d0934cecf"
+  },
+  {
+    "id": "ui_frame_red",
+    "name": "紅色欄位外框",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/frames/rarity_red.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "1a6721d69284b48f1a5627b7dd514adcf98a289676e85a1bd08106b5371bd1ef"
+  },
+  {
+    "id": "ui_frame_white",
+    "name": "白色欄位外框",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/frames/rarity_white.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "7cae4e4385ff1e017043db6e18bb90e124fe69c636f92fe3136c1ff688f3d378"
+  },
+  {
+    "id": "ui_gold_hud",
+    "name": "HUD 金幣",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/hud_gold.png",
+    "cell": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      32,
+      32
+    ],
+    "anchor": [
+      16,
+      -1
+    ],
+    "sha256": "fbf4114a2e96a05d47caa0dbd4744488ffa6b88d9e5a00803f5b7a44a6a8cf97"
+  },
+  {
+    "id": "ui_hotbar_slot",
+    "name": "快捷欄空格",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/hotbar_slot.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "520fd3da4f77bef42c45465d66fb53ed1bcc4e903b61536faf7c910c0f84f29d"
+  },
+  {
+    "id": "ui_icon_craft",
+    "name": "合成按鈕",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/icon_craft.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "2df45032d45c5514ec5886bfc841dd438c0334c8cf15f6ac9285b669d8532c5a"
+  },
+  {
+    "id": "ui_icon_mall",
+    "name": "商城按鈕",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/icon_mall.png",
+    "cell": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      96,
+      96
+    ],
+    "anchor": [
+      48,
+      -1
+    ],
+    "sha256": "46e5027072c14a3f7bd8c289238ad6003b5be523a037780207524583ae8a4b38"
+  },
+  {
+    "id": "ui_quest_bang",
+    "name": "任務驚嘆號",
+    "priority": "P2",
+    "category": "ui",
+    "file": "ui/quest_bang.png",
+    "cell": [
+      64,
+      64
+    ],
+    "frames": 1,
+    "directions": 1,
+    "size": [
+      64,
+      64
+    ],
+    "anchor": [
+      32,
+      -1
+    ],
+    "sha256": "d0e882b2b3781f83b838d9d82f2dfe4bb003802f1d209bc50276d17cead02b27"
+  }
+]

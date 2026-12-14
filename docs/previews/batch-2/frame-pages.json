@@ -1,0 +1,217 @@
+[
+  {
+    "id": "boss_abyss_lord",
+    "frames": 104,
+    "file": "frames/boss_abyss_lord.png"
+  },
+  {
+    "id": "boss_casta",
+    "frames": 104,
+    "file": "frames/boss_casta.png"
+  },
+  {
+    "id": "boss_flame_lord",
+    "frames": 104,
+    "file": "frames/boss_flame_lord.png"
+  },
+  {
+    "id": "boss_snowfield_king",
+    "frames": 104,
+    "file": "frames/boss_snowfield_king.png"
+  },
+  {
+    "id": "folk_silvermoon_anna",
+    "frames": 12,
+    "file": "frames/folk_silvermoon_anna.png"
+  },
+  {
+    "id": "folk_silvermoon_bruno",
+    "frames": 12,
+    "file": "frames/folk_silvermoon_bruno.png"
+  },
+  {
+    "id": "folk_silvermoon_finn",
+    "frames": 12,
+    "file": "frames/folk_silvermoon_finn.png"
+  },
+  {
+    "id": "folk_silvermoon_mori",
+    "frames": 12,
+    "file": "frames/folk_silvermoon_mori.png"
+  },
+  {
+    "id": "folk_silvermoon_rex",
+    "frames": 12,
+    "file": "frames/folk_silvermoon_rex.png"
+  },
+  {
+    "id": "folk_silvermoon_tim",
+    "frames": 12,
+    "file": "frames/folk_silvermoon_tim.png"
+  },
+  {
+    "id": "mon_desert_scorpion",
+    "frames": 104,
+    "file": "frames/mon_desert_scorpion.png"
+  },
+  {
+    "id": "mon_dune_wolf",
+    "frames": 104,
+    "file": "frames/mon_dune_wolf.png"
+  },
+  {
+    "id": "mon_flame_demon",
+    "frames": 104,
+    "file": "frames/mon_flame_demon.png"
+  },
+  {
+    "id": "mon_flame_slime",
+    "frames": 104,
+    "file": "frames/mon_flame_slime.png"
+  },
+  {
+    "id": "mon_gargoyle",
+    "frames": 104,
+    "file": "frames/mon_gargoyle.png"
+  },
+  {
+    "id": "mon_hellhound",
+    "frames": 104,
+    "file": "frames/mon_hellhound.png"
+  },
+  {
+    "id": "mon_ice_golem",
+    "frames": 104,
+    "file": "frames/mon_ice_golem.png"
+  },
+  {
+    "id": "mon_ice_wolf",
+    "frames": 104,
+    "file": "frames/mon_ice_wolf.png"
+  },
+  {
+    "id": "mon_lizardman",
+    "frames": 104,
+    "file": "frames/mon_lizardman.png"
+  },
+  {
+    "id": "mon_orc_chief",
+    "frames": 104,
+    "file": "frames/mon_orc_chief.png"
+  },
+  {
+    "id": "mon_poison_spider",
+    "frames": 104,
+    "file": "frames/mon_poison_spider.png"
+  },
+  {
+    "id": "mon_rotwood_treant",
+    "frames": 104,
+    "file": "frames/mon_rotwood_treant.png"
+  },
+  {
+    "id": "mon_swamp_slime",
+    "frames": 104,
+    "file": "frames/mon_swamp_slime.png"
+  },
+  {
+    "id": "mon_treant",
+    "frames": 104,
+    "file": "frames/mon_treant.png"
+  },
+  {
+    "id": "mon_werewolf",
+    "frames": 104,
+    "file": "frames/mon_werewolf.png"
+  },
+  {
+    "id": "npc_silvermoon_duke",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_duke.png"
+  },
+  {
+    "id": "npc_silvermoon_grey",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_grey.png"
+  },
+  {
+    "id": "npc_silvermoon_jimmy",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_jimmy.png"
+  },
+  {
+    "id": "npc_silvermoon_lina",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_lina.png"
+  },
+  {
+    "id": "npc_silvermoon_lucia",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_lucia.png"
+  },
+  {
+    "id": "npc_silvermoon_marian",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_marian.png"
+  },
+  {
+    "id": "npc_silvermoon_nata",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_nata.png"
+  },
+  {
+    "id": "npc_silvermoon_owen",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_owen.png"
+  },
+  {
+    "id": "npc_silvermoon_philis",
+    "frames": 12,
+    "file": "frames/npc_silvermoon_philis.png"
+  },
+  {
+    "id": "npc_windwood_carlo",
+    "frames": 12,
+    "file": "frames/npc_windwood_carlo.png"
+  },
+  {
+    "id": "npc_windwood_erin",
+    "frames": 12,
+    "file": "frames/npc_windwood_erin.png"
+  },
+  {
+    "id": "npc_windwood_glenn",
+    "frames": 12,
+    "file": "frames/npc_windwood_glenn.png"
+  },
+  {
+    "id": "npc_windwood_leo",
+    "frames": 12,
+    "file": "frames/npc_windwood_leo.png"
+  },
+  {
+    "id": "npc_windwood_nova",
+    "frames": 12,
+    "file": "frames/npc_windwood_nova.png"
+  },
+  {
+    "id": "npc_windwood_porter",
+    "frames": 12,
+    "file": "frames/npc_windwood_porter.png"
+  },
+  {
+    "id": "npc_windwood_sephir",
+    "frames": 12,
+    "file": "frames/npc_windwood_sephir.png"
+  },
+  {
+    "id": "pet_baby_dragon",
+    "frames": 8,
+    "file": "frames/pet_baby_dragon.png"
+  },
+  {
+    "id": "pet_shiba",
+    "frames": 8,
+    "file": "frames/pet_shiba.png"
+  }
+]
