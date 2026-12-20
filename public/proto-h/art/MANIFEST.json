@@ -355,6 +355,1272 @@
       "path": "docs/proto-h-art/previews/batch-1.png",
       "bytes": 561542,
       "sha256": "33af2f19e534f2f1a60104037a41bdc66ac62c830b6dbf1e81906f40559b6f11"
+    },
+    {
+      "id": "bld_goldmine",
+      "path": "art-src/proto-h/bld_goldmine.py",
+      "bytes": 254,
+      "sha256": "cd6b93f9b86ba421349c27ae34be533e7df16e19f94d8045ecd094a752a1e335"
+    },
+    {
+      "id": "bld_guild",
+      "path": "art-src/proto-h/bld_guild.py",
+      "bytes": 248,
+      "sha256": "d69ab1c912d46288fea6ee70e46e9b34c70c4f525d12b32c63ee236f1def10a8"
+    },
+    {
+      "id": "bld_hospital",
+      "path": "art-src/proto-h/bld_hospital.py",
+      "bytes": 254,
+      "sha256": "35e1445e66e1c64e6e76f1a4473adc71a41002d5613c68358d0b657480eb88ea"
+    },
+    {
+      "id": "ic_tile_farm",
+      "path": "art-src/proto-h/ic_tile_farm.py",
+      "bytes": 272,
+      "sha256": "6da446e416a06cb178020e877313d1d2b6b065ca6ba13b9e80200715fbf25e06"
+    },
+    {
+      "id": "ic_tile_gold",
+      "path": "art-src/proto-h/ic_tile_gold.py",
+      "bytes": 272,
+      "sha256": "d8162cd3dc826f22546d1821fe2fdff991055e5723cc8f8f1f1f13a34b292ff4"
+    },
+    {
+      "id": "ic_tile_lv1",
+      "path": "art-src/proto-h/ic_tile_lv1.py",
+      "bytes": 270,
+      "sha256": "6eb1e1efbd987d841382d5268dcbcc59f2e6525eee04762280b09f13c45a4234"
+    },
+    {
+      "id": "ic_tile_lv2",
+      "path": "art-src/proto-h/ic_tile_lv2.py",
+      "bytes": 270,
+      "sha256": "151d200e6938ee5595d78921203c12898eca06c91cca5b493e4ba71ea984cc33"
+    },
+    {
+      "id": "ic_tile_lv3",
+      "path": "art-src/proto-h/ic_tile_lv3.py",
+      "bytes": 270,
+      "sha256": "e60f1a97b5b3ea09753bee9111e4a3e0d8fd2d7a91bd7a40bf4a0d889d492599"
+    },
+    {
+      "id": "ic_tile_lv4",
+      "path": "art-src/proto-h/ic_tile_lv4.py",
+      "bytes": 270,
+      "sha256": "7370014e76b6df3705f2f370f195f2fdecd6ef09883208cf36ce9801a33e97a0"
+    },
+    {
+      "id": "ic_tile_lv5",
+      "path": "art-src/proto-h/ic_tile_lv5.py",
+      "bytes": 270,
+      "sha256": "ffec288fccec3eb563f896df768cdae148a8a527efadc0fd91301be9eaa924a7"
+    },
+    {
+      "id": "ic_tile_wood",
+      "path": "art-src/proto-h/ic_tile_wood.py",
+      "bytes": 272,
+      "sha256": "ae09387cacc19ba40b10b44f17697bb2de0f004ae1cb8043932558a5fb46835f"
+    },
+    {
+      "id": "ic_ui_critical",
+      "path": "art-src/proto-h/ic_ui_critical.py",
+      "bytes": 276,
+      "sha256": "db14c2f45940d9d71abe397c5eb7cda9e5f4a881f60828bc39fa00e78d1ebeba"
+    },
+    {
+      "id": "ic_ui_hospital",
+      "path": "art-src/proto-h/ic_ui_hospital.py",
+      "bytes": 276,
+      "sha256": "9b0a4972af24dfd7a67d49ab2bbda5b68c58d250dc9add8efbf1dae8abf2b8ce"
+    },
+    {
+      "id": "ic_ui_house_pop",
+      "path": "art-src/proto-h/ic_ui_house_pop.py",
+      "bytes": 278,
+      "sha256": "6b78b2508f42a49fe6a46fd20fa5d09d08a876c13ff4cb1a8e5d09baedeef59c"
+    },
+    {
+      "id": "ic_ui_promote",
+      "path": "art-src/proto-h/ic_ui_promote.py",
+      "bytes": 274,
+      "sha256": "4ae8a6b2bbcbfd2e747d68627b146cfc9339efeadee906a4dccf289fe432e756"
+    },
+    {
+      "id": "ic_ui_quest_next",
+      "path": "art-src/proto-h/ic_ui_quest_next.py",
+      "bytes": 280,
+      "sha256": "00fcadde6760124314c692d8183ecbfc47776488b17f055068fa1715397acdc8"
+    },
+    {
+      "id": "ic_ui_wound",
+      "path": "art-src/proto-h/ic_ui_wound.py",
+      "bytes": 270,
+      "sha256": "79bd53c5434f7e67cfe807e281eb7c1614a605df5a24e4efa39cf8b2c73fc409"
+    },
+    {
+      "id": "ic_ui_wound_empty",
+      "path": "art-src/proto-h/ic_ui_wound_empty.py",
+      "bytes": 282,
+      "sha256": "fb942912e346f82c319f24b8bc8026c19fe6a0aa9faa99a7d2e247c37db0a2a6"
+    },
+    {
+      "id": "ptr_bld_goldmine",
+      "path": "art-src/proto-h/ptr_bld_goldmine.py",
+      "bytes": 280,
+      "sha256": "73ba72f19032ea32651309599fb096a788301740787fd99022911a12b0319ae0"
+    },
+    {
+      "id": "ptr_bld_guild",
+      "path": "art-src/proto-h/ptr_bld_guild.py",
+      "bytes": 274,
+      "sha256": "b995d08fe5e62233473f9ec4fe4067fe0af9956b04524daba3d9926492f6a3d6"
+    },
+    {
+      "id": "ptr_bld_hospital",
+      "path": "art-src/proto-h/ptr_bld_hospital.py",
+      "bytes": 280,
+      "sha256": "22e1f50491a9f219a72869deb6dbedcff03ab11bde30a7c540e14bda846f930b"
+    },
+    {
+      "id": "ptr_unit_lcav",
+      "path": "art-src/proto-h/ptr_unit_lcav.py",
+      "bytes": 274,
+      "sha256": "72faf846add582104ce40a38436978b9e644964fd0ff98a1010827bf1b04df7d"
+    },
+    {
+      "id": "ptr_unit_rattan",
+      "path": "art-src/proto-h/ptr_unit_rattan.py",
+      "bytes": 278,
+      "sha256": "2100cddb8a1af6b047dfd8808c536faf793a44dfc1ae8d1e381340edae294624"
+    },
+    {
+      "id": "ptr_unit_rogue",
+      "path": "art-src/proto-h/ptr_unit_rogue.py",
+      "bytes": 276,
+      "sha256": "7ee5180451a1d09147309bceb4bdb0c6a91ba2467de3ec85718ba00d80756c37"
+    },
+    {
+      "id": "ptr_unit_scout",
+      "path": "art-src/proto-h/ptr_unit_scout.py",
+      "bytes": 276,
+      "sha256": "cdf1aab1c4005319add7f03f365401cdff76999ff3050ea082c62589eb5ebbda"
+    },
+    {
+      "id": "ptr_unit_xbow",
+      "path": "art-src/proto-h/ptr_unit_xbow.py",
+      "bytes": 274,
+      "sha256": "34e284edca01d253cc892c56b55b6cbf67d167e6ebb863a5ac0dbb0cc4bf46f6"
+    },
+    {
+      "id": "terr_lv1",
+      "path": "art-src/proto-h/terr_lv1.py",
+      "bytes": 246,
+      "sha256": "05d375ed52a5165986a19baf9c8991c1dbfaa3c378822a923f76dbad8f23e8fc"
+    },
+    {
+      "id": "terr_lv2",
+      "path": "art-src/proto-h/terr_lv2.py",
+      "bytes": 246,
+      "sha256": "c36d6987bbe8d5913d65f1c2e1fcb0247963cf6d32293b32ecd58f2982f59dc4"
+    },
+    {
+      "id": "terr_lv3",
+      "path": "art-src/proto-h/terr_lv3.py",
+      "bytes": 246,
+      "sha256": "ce9a4726328cd5ceb8f336511f740cf58ff0304559eba525675980578339b174"
+    },
+    {
+      "id": "terr_lv4",
+      "path": "art-src/proto-h/terr_lv4.py",
+      "bytes": 246,
+      "sha256": "0d405f923891525f4cd963c9c6551fea440a51fe169dd222a2442041b3a66fb0"
+    },
+    {
+      "id": "terr_lv5",
+      "path": "art-src/proto-h/terr_lv5.py",
+      "bytes": 246,
+      "sha256": "d3334559630fd77315a867d90da8634afd7835aff55461126dd849da8ddf8341"
+    },
+    {
+      "id": "tile_res_farm",
+      "path": "art-src/proto-h/tile_res_farm.py",
+      "bytes": 274,
+      "sha256": "39f6584fe460c21681542de18a2a79e9596257c69a9f4b7f929ec7f1df13c4cb"
+    },
+    {
+      "id": "tile_res_forest",
+      "path": "art-src/proto-h/tile_res_forest.py",
+      "bytes": 278,
+      "sha256": "e07822976c5ebf87a042f936d9de275dcb01d7ddcaad3041821164636552c0b2"
+    },
+    {
+      "id": "tile_res_gold",
+      "path": "art-src/proto-h/tile_res_gold.py",
+      "bytes": 274,
+      "sha256": "f8611921b2c9ea0c9bee6e641ca4370b4840b69df713b898560ee0ef0b6a6ab9"
+    },
+    {
+      "id": "tile_res_iron",
+      "path": "art-src/proto-h/tile_res_iron.py",
+      "bytes": 274,
+      "sha256": "aaa0956f035892bcb50ecc213b724108c593a50b129cfffd220d08d04c81a9b3"
+    },
+    {
+      "id": "tile_res_stone",
+      "path": "art-src/proto-h/tile_res_stone.py",
+      "bytes": 276,
+      "sha256": "9865286fd1be05a177c34937d87763ccfcdb7aef7bffa1e4c407e99f66e229cf"
+    },
+    {
+      "id": "ui_bg_guild",
+      "path": "art-src/proto-h/ui_bg_guild.py",
+      "bytes": 270,
+      "sha256": "79061a5f118542080ae9f120deb04f48386ce7345a1a1841e294ea72243db8d3"
+    },
+    {
+      "id": "ui_bg_hospital",
+      "path": "art-src/proto-h/ui_bg_hospital.py",
+      "bytes": 276,
+      "sha256": "79ed98c66a4ac2d5f02ab49531975c40fb07d8feb6cbb7d10cb645decc54d819"
+    },
+    {
+      "id": "ui_quest_bar",
+      "path": "art-src/proto-h/ui_quest_bar.py",
+      "bytes": 272,
+      "sha256": "a3c36d2c013f47e50ec43dce41af3743f532314fc6bb36b84c41bcc345782803"
+    },
+    {
+      "id": "unit_lcav",
+      "path": "art-src/proto-h/unit_lcav.py",
+      "bytes": 251,
+      "sha256": "216779efa49c20fd7798bd0d38061946007f986c990e46300bf449985f666cd4"
+    },
+    {
+      "id": "unit_rattan",
+      "path": "art-src/proto-h/unit_rattan.py",
+      "bytes": 255,
+      "sha256": "d9d08c332f3a0b8307f0f9d231f7bf14f78e7bc5af08d416bb1fd1b36cf4832a"
+    },
+    {
+      "id": "unit_rogue",
+      "path": "art-src/proto-h/unit_rogue.py",
+      "bytes": 253,
+      "sha256": "2733e94bb8dc0cddb1db6084638ecf7e70cde2abe0b6d3cc3c886bc533352cca"
+    },
+    {
+      "id": "unit_scout",
+      "path": "art-src/proto-h/unit_scout.py",
+      "bytes": 253,
+      "sha256": "d49379eb02ebe7e7d623c3feaefb43c6f61a53244019ee409fd4aec639be11a7"
+    },
+    {
+      "id": "unit_xbow",
+      "path": "art-src/proto-h/unit_xbow.py",
+      "bytes": 251,
+      "sha256": "ff8bd00fc346c7b90f2ad4b46cf3b7edc87ef29d3943a9f40d7aa55eb0467244"
+    },
+    {
+      "id": "c2b_cast",
+      "path": "art-src/proto-h/v11/c2b_cast.py",
+      "bytes": 14006,
+      "sha256": "1f38fcc2383019840fd5eb3a516d2980f1b1778ab8452cb8346d3ef15a3fbfce"
+    },
+    {
+      "id": "c2b_mesh",
+      "path": "art-src/proto-h/v11/c2b_mesh.py",
+      "bytes": 13412,
+      "sha256": "7d0db3e5a1d7d697f1352939d2dc9eddb4104b9473e124911c75834668c5e66a"
+    },
+    {
+      "id": "c2b_motion",
+      "path": "art-src/proto-h/v11/c2b_motion.py",
+      "bytes": 15218,
+      "sha256": "67ef1ac76b9e3be7c27d2f1b74da30888b3e9187060d76363e644e5c185ae28f"
+    },
+    {
+      "id": "c2b_proof",
+      "path": "art-src/proto-h/v11/c2b_proof.py",
+      "bytes": 11895,
+      "sha256": "46205aff1b2cbe0940ba671413ec6ad11e2ff743ef431552960dcf2225729431"
+    },
+    {
+      "id": "c2b_rig",
+      "path": "art-src/proto-h/v11/c2b_rig.py",
+      "bytes": 1412,
+      "sha256": "daecdb84dc3b35271c899b8ade3527626ef8ea14e4694180c811ef1d4d3e005d"
+    },
+    {
+      "id": "characters",
+      "path": "art-src/proto-h/v11/characters.py",
+      "bytes": 19688,
+      "sha256": "7b305c6c025a9fb88c1345bf8ef4385261a0f740e98612183702b38b5b4c6413"
+    },
+    {
+      "id": "inventory1",
+      "path": "art-src/proto-h/v11/inventory1.json",
+      "bytes": 15051,
+      "sha256": "b3573f7cd002470ed3bfd3c9cf86827976bb569e5f5ab5e01dfa2e99ddf255e0"
+    },
+    {
+      "id": "ic_tile_farm",
+      "path": "art-src/proto-h/v11/painted/ic_tile_farm.png",
+      "bytes": 251888,
+      "sha256": "70e80e4ef588b23028e299ae0be6c62b1981e14ab4ce4769f2d6b36179b0450d"
+    },
+    {
+      "id": "ic_tile_gold",
+      "path": "art-src/proto-h/v11/painted/ic_tile_gold.png",
+      "bytes": 250946,
+      "sha256": "97c083cb6afe50b2aceb1ad9640ff36a22045202036fac0062b0cd343dc3a1d0"
+    },
+    {
+      "id": "ic_tile_wood",
+      "path": "art-src/proto-h/v11/painted/ic_tile_wood.png",
+      "bytes": 254320,
+      "sha256": "fe9596993e8eba3cfb093cd778143ef96dbc979a7c6de3ab1f310b4158536d89"
+    },
+    {
+      "id": "ic_ui_critical",
+      "path": "art-src/proto-h/v11/painted/ic_ui_critical.png",
+      "bytes": 261943,
+      "sha256": "00eba488f7775024840b652f993b512cd363d7df63ade2dcd0c0854348c21e0e"
+    },
+    {
+      "id": "ic_ui_hospital",
+      "path": "art-src/proto-h/v11/painted/ic_ui_hospital.png",
+      "bytes": 209339,
+      "sha256": "eca825f36f02edb423e12847120d6eadc6c70be77108c46e144937e2f1d4c770"
+    },
+    {
+      "id": "ic_ui_house_pop",
+      "path": "art-src/proto-h/v11/painted/ic_ui_house_pop.png",
+      "bytes": 282550,
+      "sha256": "879369580d72765b37c8eac9f1f52f935adc430e3ce3eb1c702dc738d964bfbd"
+    },
+    {
+      "id": "ic_ui_promote",
+      "path": "art-src/proto-h/v11/painted/ic_ui_promote.png",
+      "bytes": 199595,
+      "sha256": "f865ea0cbb1db8f2154e61e54ba8383cd390be8bf845c44ac31eb2b9359b2cef"
+    },
+    {
+      "id": "ic_ui_quest_next",
+      "path": "art-src/proto-h/v11/painted/ic_ui_quest_next.png",
+      "bytes": 264909,
+      "sha256": "0552d3d9e0d52abcb1ab2b9a1b03f8467917dae76dcbbc604c46062b00813f70"
+    },
+    {
+      "id": "ui_bg_guild",
+      "path": "art-src/proto-h/v11/painted/ui_bg_guild.webp",
+      "bytes": 547068,
+      "sha256": "c116f4de54b7135e6bb03bfb759cbe7698790efb9a1cab1ffdbcd6b501958f3e"
+    },
+    {
+      "id": "ui_bg_hospital",
+      "path": "art-src/proto-h/v11/painted/ui_bg_hospital.webp",
+      "bytes": 523686,
+      "sha256": "933a7d32a5f403d82f8868413dc3ae2f9d0f7191b430b3dacf494b42b56a31ed"
+    },
+    {
+      "id": "pictures",
+      "path": "art-src/proto-h/v11/pictures.py",
+      "bytes": 10228,
+      "sha256": "6b7d61497a44ef0a8fbdd58c3b16484745bf270907250f31f2eddddbf734a2d2"
+    },
+    {
+      "id": "plates",
+      "path": "art-src/proto-h/v11/plates.py",
+      "bytes": 1404,
+      "sha256": "3cb0195d14d0d11ca49c1a5bf0d765af29d8da57a2b1284e6a8006aa154a554a"
+    },
+    {
+      "id": "README",
+      "path": "art-src/proto-h/v11/README.md",
+      "bytes": 1431,
+      "sha256": "93f2d158186b1726a8ae7a065e597cb9b8429fb3610637fa8c8d9a173501841a"
+    },
+    {
+      "id": "studio",
+      "path": "art-src/proto-h/v11/studio.py",
+      "bytes": 5177,
+      "sha256": "7aefcf08572a833f301b542fb0c3cbf7a69c20d311b7cfed8fa1028c677063e0"
+    },
+    {
+      "id": "towns",
+      "path": "art-src/proto-h/v11/towns.py",
+      "bytes": 15775,
+      "sha256": "8d4c0ffd96b27a481e265a56aff00c21bf0b5469d125b61e08db37f1007c014c"
+    },
+    {
+      "id": "v11-p1-validation",
+      "path": "docs/proto-h-art/previews/v11-p1-validation.json",
+      "bytes": 57770,
+      "sha256": "84fa0137eb6019229ed9aebe6d87e420efcb08dcd15534b47f423545743aad50"
+    },
+    {
+      "id": "v11-p1",
+      "path": "docs/proto-h-art/previews/v11-p1.png",
+      "bytes": 2956325,
+      "sha256": "980a16ec488169a4935dc702dd8b76f269302c69d0906ab14ea9d9cbd55d4936"
+    },
+    {
+      "id": "bld_goldmine_game",
+      "path": "public/proto-h/art/_previews/bld_goldmine_game.png",
+      "bytes": 29565,
+      "sha256": "83a603f6b6070065ea83ef89c11397cb0855181e319e3296c0862bd13a2b516f"
+    },
+    {
+      "id": "bld_goldmine_turn",
+      "path": "public/proto-h/art/_previews/bld_goldmine_turn.png",
+      "bytes": 81200,
+      "sha256": "c4d87de23eb43d0d3e1148cffe407a51bb0ffc7a767d61a32fdc6b28e1108d19"
+    },
+    {
+      "id": "bld_guild_game",
+      "path": "public/proto-h/art/_previews/bld_guild_game.png",
+      "bytes": 22140,
+      "sha256": "873551f3f340d77f0fecfefb3b5252552f685091e5ffaf0aa543389742073590"
+    },
+    {
+      "id": "bld_guild_turn",
+      "path": "public/proto-h/art/_previews/bld_guild_turn.png",
+      "bytes": 70889,
+      "sha256": "8a53432d3f49320c491157bf215d496ded13ecf57c659e221bc1479e1e0ba2a9"
+    },
+    {
+      "id": "bld_hospital_game",
+      "path": "public/proto-h/art/_previews/bld_hospital_game.png",
+      "bytes": 18380,
+      "sha256": "16bd304970566c699c0af8d4a0c757af331735124a11aa9e4a5f281531bf03c9"
+    },
+    {
+      "id": "bld_hospital_turn",
+      "path": "public/proto-h/art/_previews/bld_hospital_turn.png",
+      "bytes": 62578,
+      "sha256": "3973ff731de0047f2527514d60dac2b4976a89c526032cefcbe82a567b0bd289"
+    },
+    {
+      "id": "ic_tile_farm_game",
+      "path": "public/proto-h/art/_previews/ic_tile_farm_game.png",
+      "bytes": 31742,
+      "sha256": "4b4fb09595761a3a06000bc80e47fe5a9eb3b15b662c8ef6af90c9e269efb210"
+    },
+    {
+      "id": "ic_tile_farm_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_farm_turn.png",
+      "bytes": 114827,
+      "sha256": "587058928868422566e9026e38cc82bfe3052d13005c51b9ccc0d74b4ea44412"
+    },
+    {
+      "id": "ic_tile_gold_game",
+      "path": "public/proto-h/art/_previews/ic_tile_gold_game.png",
+      "bytes": 33552,
+      "sha256": "95a37c7566f1c4917d80f6d3b97485271986ff4c064e8c7613858aec49833db1"
+    },
+    {
+      "id": "ic_tile_gold_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_gold_turn.png",
+      "bytes": 110782,
+      "sha256": "63a23ecacc99e15a158253136f73238ed19fc2635b37863bfc867d609b56e7ed"
+    },
+    {
+      "id": "ic_tile_lv1_game",
+      "path": "public/proto-h/art/_previews/ic_tile_lv1_game.png",
+      "bytes": 11779,
+      "sha256": "a5eccd7037cde2865157de40783cbfc210cec9b15419a30c81a8974ecee757a1"
+    },
+    {
+      "id": "ic_tile_lv1_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_lv1_turn.png",
+      "bytes": 40712,
+      "sha256": "d276988d7689516d159d2f4124b42e4db21cf9e028742cdb3f6e8db204275279"
+    },
+    {
+      "id": "ic_tile_lv2_game",
+      "path": "public/proto-h/art/_previews/ic_tile_lv2_game.png",
+      "bytes": 12320,
+      "sha256": "b9e2b6bcc9bb2b87dc3fcd24db76297b2eeb0c60b35511c1baa2ed1f9c401c53"
+    },
+    {
+      "id": "ic_tile_lv2_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_lv2_turn.png",
+      "bytes": 39812,
+      "sha256": "fc882c8d8d9cbf89d00d858ac16159fd77cd89d09119a9e563caf5dbc40e1265"
+    },
+    {
+      "id": "ic_tile_lv3_game",
+      "path": "public/proto-h/art/_previews/ic_tile_lv3_game.png",
+      "bytes": 11198,
+      "sha256": "254128693f2ccfb5c2008c08db576847d7793657173148eac62780ccd105948d"
+    },
+    {
+      "id": "ic_tile_lv3_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_lv3_turn.png",
+      "bytes": 34321,
+      "sha256": "3d2d830221bb59ecd237177cc3f88f69536d0449abe00bd08b727cdf63902401"
+    },
+    {
+      "id": "ic_tile_lv4_game",
+      "path": "public/proto-h/art/_previews/ic_tile_lv4_game.png",
+      "bytes": 9043,
+      "sha256": "cc4ff8498e4dbdac794187863e41b612123c954b3e03bcd61c5f8e85a63bf501"
+    },
+    {
+      "id": "ic_tile_lv4_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_lv4_turn.png",
+      "bytes": 27898,
+      "sha256": "e5fc750b66ce2656983cea5ac75a96a7b5c0bd4b169c31af363903b99b361724"
+    },
+    {
+      "id": "ic_tile_lv5_game",
+      "path": "public/proto-h/art/_previews/ic_tile_lv5_game.png",
+      "bytes": 8762,
+      "sha256": "3da351f1488becd515cf4983ecd2bff02cba6ebafa0f079330dad794806177a4"
+    },
+    {
+      "id": "ic_tile_lv5_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_lv5_turn.png",
+      "bytes": 29120,
+      "sha256": "94229ca33297384ada2b99b25b4bb997dffbfaf01a12a246020a5f6ac5ee9bcc"
+    },
+    {
+      "id": "ic_tile_wood_game",
+      "path": "public/proto-h/art/_previews/ic_tile_wood_game.png",
+      "bytes": 34174,
+      "sha256": "64f1840e4928b62f662a63d776bc2d50a8bbbb8b3efa4b02a5c491cd6890ea44"
+    },
+    {
+      "id": "ic_tile_wood_turn",
+      "path": "public/proto-h/art/_previews/ic_tile_wood_turn.png",
+      "bytes": 123625,
+      "sha256": "9295be39c5664df0b26682b876a4a216aeb4d876ab022a0e52167585bebba2fe"
+    },
+    {
+      "id": "ic_ui_critical_game",
+      "path": "public/proto-h/art/_previews/ic_ui_critical_game.png",
+      "bytes": 30824,
+      "sha256": "ff47a00527d5d26eb93f9c0ea429acebf24c76da7a5811d2520c3982011f70a8"
+    },
+    {
+      "id": "ic_ui_critical_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_critical_turn.png",
+      "bytes": 77555,
+      "sha256": "6f7d3fd884a7193b9435f1e59c343b1bd1d907381e0af257b23671e675c93719"
+    },
+    {
+      "id": "ic_ui_hospital_game",
+      "path": "public/proto-h/art/_previews/ic_ui_hospital_game.png",
+      "bytes": 27476,
+      "sha256": "3d73d0d85758a480d6d9ada3ce077cbacb140a33bb9349812b70dd1e1c2bcb9c"
+    },
+    {
+      "id": "ic_ui_hospital_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_hospital_turn.png",
+      "bytes": 68113,
+      "sha256": "21b553d2e783bc7afa73b7a71a13b32c89438919fbc5dda3cf9e096557e3d552"
+    },
+    {
+      "id": "ic_ui_house_pop_game",
+      "path": "public/proto-h/art/_previews/ic_ui_house_pop_game.png",
+      "bytes": 33918,
+      "sha256": "5e29bcec288bb995474c27506a8b701fe80de79ced6d98610cc031dc4cde1884"
+    },
+    {
+      "id": "ic_ui_house_pop_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_house_pop_turn.png",
+      "bytes": 85317,
+      "sha256": "eb3c0bc6a614102fa31e0721df13cee26b0f4281ba96d7cf11e73551edcb31f8"
+    },
+    {
+      "id": "ic_ui_promote_game",
+      "path": "public/proto-h/art/_previews/ic_ui_promote_game.png",
+      "bytes": 26920,
+      "sha256": "8364559cf33ac0746784f763e03de589bce699bdb689c03db49540f17ab45c86"
+    },
+    {
+      "id": "ic_ui_promote_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_promote_turn.png",
+      "bytes": 66487,
+      "sha256": "5c09e322a9736e63331f64fb032fd204b40b25769c1ffd3da7087528169f76c2"
+    },
+    {
+      "id": "ic_ui_quest_next_game",
+      "path": "public/proto-h/art/_previews/ic_ui_quest_next_game.png",
+      "bytes": 32263,
+      "sha256": "48c8a516f59a4c20628fccc1e13b9490a05aa19a4561dcbca9119bd0c21ef1ef"
+    },
+    {
+      "id": "ic_ui_quest_next_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_quest_next_turn.png",
+      "bytes": 78746,
+      "sha256": "f11aa310f22886c0eb3559555ee543c0c8158c5829569f9cd956b6510ae4a333"
+    },
+    {
+      "id": "ic_ui_wound_empty_game",
+      "path": "public/proto-h/art/_previews/ic_ui_wound_empty_game.png",
+      "bytes": 23192,
+      "sha256": "ce6eaf78dcbd96ae3525a8cd5d2f7cd17dded609ea7cdbee3ac6af6f10deaa87"
+    },
+    {
+      "id": "ic_ui_wound_empty_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_wound_empty_turn.png",
+      "bytes": 77687,
+      "sha256": "f129f176b0d3e91b14886ba9efa250f084ab085b6e7e0f25689a940270c1146e"
+    },
+    {
+      "id": "ic_ui_wound_game",
+      "path": "public/proto-h/art/_previews/ic_ui_wound_game.png",
+      "bytes": 32197,
+      "sha256": "e914963f624063295332148e65578e4ebce77e265564f4e325f15b59d397d18d"
+    },
+    {
+      "id": "ic_ui_wound_turn",
+      "path": "public/proto-h/art/_previews/ic_ui_wound_turn.png",
+      "bytes": 90192,
+      "sha256": "c965b7ffd34c2c92c06e93c866f9184be1ad5ad336a9d7924b62a1cf043ffc41"
+    },
+    {
+      "id": "ptr_bld_goldmine_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_goldmine_game.png",
+      "bytes": 17582,
+      "sha256": "f07b217be0865ca7b9b5be8b5b3aa8acf53581878a32c2b34160f676c66e8f22"
+    },
+    {
+      "id": "ptr_bld_goldmine_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_goldmine_turn.png",
+      "bytes": 51698,
+      "sha256": "266c2d748c06be41143285b99aa18c8afeb8c02c967510fbb5367189781ffcaa"
+    },
+    {
+      "id": "ptr_bld_guild_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_guild_game.png",
+      "bytes": 18750,
+      "sha256": "4b078ba955472ba507ebb4d3cbeb2d74862c4cf5b3b7825517f44a7f8e1728fc"
+    },
+    {
+      "id": "ptr_bld_guild_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_guild_turn.png",
+      "bytes": 55775,
+      "sha256": "ecd5251fa81bbd008004d2c61f8d6d440bfd9cb1a7661c63fa258a2675a8fada"
+    },
+    {
+      "id": "ptr_bld_hospital_game",
+      "path": "public/proto-h/art/_previews/ptr_bld_hospital_game.png",
+      "bytes": 18977,
+      "sha256": "534012d01631679b91e4efc92e6981d47149985eacc8ed5e73bab79312a3694e"
+    },
+    {
+      "id": "ptr_bld_hospital_turn",
+      "path": "public/proto-h/art/_previews/ptr_bld_hospital_turn.png",
+      "bytes": 56098,
+      "sha256": "43ba0ce83fd98115ce640cbb9f45789e880da253c1af404ab088b8762033dcfc"
+    },
+    {
+      "id": "ptr_unit_lcav_game",
+      "path": "public/proto-h/art/_previews/ptr_unit_lcav_game.png",
+      "bytes": 19504,
+      "sha256": "60bbb5f594eea4f7b4493018417c2b33232cf5e41e989ff018a0367ebd4d062e"
+    },
+    {
+      "id": "ptr_unit_lcav_turn",
+      "path": "public/proto-h/art/_previews/ptr_unit_lcav_turn.png",
+      "bytes": 57829,
+      "sha256": "d9a476c101e41cd01722cf31d4fcb092e6172b53530e09eac587e1b1d4418fb8"
+    },
+    {
+      "id": "ptr_unit_rattan_game",
+      "path": "public/proto-h/art/_previews/ptr_unit_rattan_game.png",
+      "bytes": 22354,
+      "sha256": "440ae0c847c70a236a987eb86830080862a8b7a8129e0d833dd86c28c0026b40"
+    },
+    {
+      "id": "ptr_unit_rattan_turn",
+      "path": "public/proto-h/art/_previews/ptr_unit_rattan_turn.png",
+      "bytes": 64819,
+      "sha256": "6417646794bde1ead482e38d1600fdf66ef8095426024913d225fb4235781f7d"
+    },
+    {
+      "id": "ptr_unit_rogue_game",
+      "path": "public/proto-h/art/_previews/ptr_unit_rogue_game.png",
+      "bytes": 21336,
+      "sha256": "a604c5b7482293204e5b372843bfc5e3d465bf492c3495f25cabc0acd86344af"
+    },
+    {
+      "id": "ptr_unit_rogue_turn",
+      "path": "public/proto-h/art/_previews/ptr_unit_rogue_turn.png",
+      "bytes": 61412,
+      "sha256": "d9041cf9b16bbb8cbb257e531b87e728ef60b7c70a8d057046c8068459acd19a"
+    },
+    {
+      "id": "ptr_unit_scout_game",
+      "path": "public/proto-h/art/_previews/ptr_unit_scout_game.png",
+      "bytes": 17616,
+      "sha256": "5e3315463c78e68d1cb1ebb36763f2f74ff5202db1262c07083916ff78cd91c6"
+    },
+    {
+      "id": "ptr_unit_scout_turn",
+      "path": "public/proto-h/art/_previews/ptr_unit_scout_turn.png",
+      "bytes": 52387,
+      "sha256": "ad4c6ece08e4a2bda64acfc1be34839e64a54e46bdcd2de2ae3ccc1ff657eac0"
+    },
+    {
+      "id": "ptr_unit_xbow_game",
+      "path": "public/proto-h/art/_previews/ptr_unit_xbow_game.png",
+      "bytes": 18358,
+      "sha256": "03bb3852306d0b513b65566da23790207137cfe6ecde979dbed6b566c35a76cd"
+    },
+    {
+      "id": "ptr_unit_xbow_turn",
+      "path": "public/proto-h/art/_previews/ptr_unit_xbow_turn.png",
+      "bytes": 53600,
+      "sha256": "5e78870aac6a64147a711230ebcb23540aa33d6814409c5b3cce1ec11dda54f9"
+    },
+    {
+      "id": "terr_lv1_game",
+      "path": "public/proto-h/art/_previews/terr_lv1_game.png",
+      "bytes": 7600,
+      "sha256": "f7849de9fbf64157e48dc2a0976a115062b2533624183d8a8fa881ab684547ff"
+    },
+    {
+      "id": "terr_lv1_turn",
+      "path": "public/proto-h/art/_previews/terr_lv1_turn.png",
+      "bytes": 32206,
+      "sha256": "51d8fe668e17c31fe6dc62486be212882c9751eab1e5e574f21a7710bc0eab7d"
+    },
+    {
+      "id": "terr_lv2_game",
+      "path": "public/proto-h/art/_previews/terr_lv2_game.png",
+      "bytes": 6539,
+      "sha256": "4740fba12311eede22d794039dac9928473d312eb4d8410d7462ec6c6bda970f"
+    },
+    {
+      "id": "terr_lv2_turn",
+      "path": "public/proto-h/art/_previews/terr_lv2_turn.png",
+      "bytes": 34431,
+      "sha256": "960d30c9e9488207c40f481ab6e19f50d3146ce83eb014bad404cf4b8f57b0ef"
+    },
+    {
+      "id": "terr_lv3_game",
+      "path": "public/proto-h/art/_previews/terr_lv3_game.png",
+      "bytes": 5986,
+      "sha256": "a9f5750e6573cbefecfbce9ab86052f7b11fec86871e56d33826603299132827"
+    },
+    {
+      "id": "terr_lv3_turn",
+      "path": "public/proto-h/art/_previews/terr_lv3_turn.png",
+      "bytes": 29839,
+      "sha256": "45ebcd605854a20982feb2c311191dd7dfd9e962d85b48ec42ab57aecd145178"
+    },
+    {
+      "id": "terr_lv4_game",
+      "path": "public/proto-h/art/_previews/terr_lv4_game.png",
+      "bytes": 4910,
+      "sha256": "e54103e17199900539b39d3c72a54721726ec798b9b318d377de35e737439aa8"
+    },
+    {
+      "id": "terr_lv4_turn",
+      "path": "public/proto-h/art/_previews/terr_lv4_turn.png",
+      "bytes": 23042,
+      "sha256": "0e7b4df7ecbed880d2f38300829a9b19eeca9d7d33b6ab7ee2d792d13b143a51"
+    },
+    {
+      "id": "terr_lv5_game",
+      "path": "public/proto-h/art/_previews/terr_lv5_game.png",
+      "bytes": 5006,
+      "sha256": "60b792dcbb6c4d516f703823fde868ee20b06c1319b7cc2a86cfaafd1b5dcc52"
+    },
+    {
+      "id": "terr_lv5_turn",
+      "path": "public/proto-h/art/_previews/terr_lv5_turn.png",
+      "bytes": 21207,
+      "sha256": "a7d3307c78aea9ed39fe54b7d51eefbb95aaea9053077bcea48147a2130476f8"
+    },
+    {
+      "id": "tile_res_farm_game",
+      "path": "public/proto-h/art/_previews/tile_res_farm_game.png",
+      "bytes": 35947,
+      "sha256": "0d0950726b87690b779e5df068993095c5f631fbf7939dbc3d5bca5b3f718c43"
+    },
+    {
+      "id": "tile_res_farm_turn",
+      "path": "public/proto-h/art/_previews/tile_res_farm_turn.png",
+      "bytes": 181803,
+      "sha256": "6235370796e8ed1623afa36acc4e35f86033b7bac26948368d4e42b95d053f27"
+    },
+    {
+      "id": "tile_res_forest_game",
+      "path": "public/proto-h/art/_previews/tile_res_forest_game.png",
+      "bytes": 37741,
+      "sha256": "bf1f803f111d06c4a8a2383012ef14c696eee5a00a6cdda32fa3d262142d6a42"
+    },
+    {
+      "id": "tile_res_forest_turn",
+      "path": "public/proto-h/art/_previews/tile_res_forest_turn.png",
+      "bytes": 196857,
+      "sha256": "71a74520dc56164ff2939e94d0827cd6c13e9e2eb03e0cc5737ce7b35fc4d37f"
+    },
+    {
+      "id": "tile_res_gold_game",
+      "path": "public/proto-h/art/_previews/tile_res_gold_game.png",
+      "bytes": 35505,
+      "sha256": "aa200246e339ce6189445a208b9b47dfce112b1aee1e42d5d535fefa5bba4952"
+    },
+    {
+      "id": "tile_res_gold_turn",
+      "path": "public/proto-h/art/_previews/tile_res_gold_turn.png",
+      "bytes": 182518,
+      "sha256": "bc6a906455f32f2ac9a0e7d9db8af9d284654d9ee8414c63dd00b1626fa67b68"
+    },
+    {
+      "id": "tile_res_iron_game",
+      "path": "public/proto-h/art/_previews/tile_res_iron_game.png",
+      "bytes": 33918,
+      "sha256": "3c18eba3982fd8df5926d60dffdf8b09d0d8f6b6167fa0623745cf548fea891d"
+    },
+    {
+      "id": "tile_res_iron_turn",
+      "path": "public/proto-h/art/_previews/tile_res_iron_turn.png",
+      "bytes": 170388,
+      "sha256": "97f6281704b430550424412f7dd2a734747d80b3b2f280c7308bbef862f997e1"
+    },
+    {
+      "id": "tile_res_stone_game",
+      "path": "public/proto-h/art/_previews/tile_res_stone_game.png",
+      "bytes": 31151,
+      "sha256": "335ab7ba329248586130fa6b34d03bbb932afeb40e48ecb1e59424ac3e6b7031"
+    },
+    {
+      "id": "tile_res_stone_turn",
+      "path": "public/proto-h/art/_previews/tile_res_stone_turn.png",
+      "bytes": 167394,
+      "sha256": "afff84da70b1eb01d71a1879e9ecac391b294e9c1aeab995796a1dffa7217a06"
+    },
+    {
+      "id": "ui_bg_guild_game",
+      "path": "public/proto-h/art/_previews/ui_bg_guild_game.png",
+      "bytes": 72373,
+      "sha256": "3e4e74e176e3399ebb81a2b3c5fca7241232cc3f422df9744ef3ff58c2467ca8"
+    },
+    {
+      "id": "ui_bg_guild_turn",
+      "path": "public/proto-h/art/_previews/ui_bg_guild_turn.png",
+      "bytes": 228645,
+      "sha256": "96c1c4cf17f037d7004b7222e3ae678f15d3eaa8d7a2bd788952c2c372f974d6"
+    },
+    {
+      "id": "ui_bg_hospital_game",
+      "path": "public/proto-h/art/_previews/ui_bg_hospital_game.png",
+      "bytes": 68066,
+      "sha256": "09be404b542eff3a231f9219afc11408476dd0805a8527c9f8534854b2899c7f"
+    },
+    {
+      "id": "ui_bg_hospital_turn",
+      "path": "public/proto-h/art/_previews/ui_bg_hospital_turn.png",
+      "bytes": 213331,
+      "sha256": "b3f7427f1f11da777bade18679c7a3ee4f5d2e8419efab1c41972bbaafb5bedd"
+    },
+    {
+      "id": "ui_quest_bar_game",
+      "path": "public/proto-h/art/_previews/ui_quest_bar_game.png",
+      "bytes": 7785,
+      "sha256": "9f88a5d910b9adacb1b1fdbfcf0d0c4a222310107cbf74a00d1d82894d43fb1f"
+    },
+    {
+      "id": "ui_quest_bar_turn",
+      "path": "public/proto-h/art/_previews/ui_quest_bar_turn.png",
+      "bytes": 3205,
+      "sha256": "75e9e6234edc97e3ce46842147b913de1cec18181a712a34be461eda6796887e"
+    },
+    {
+      "id": "unit_lcav_game",
+      "path": "public/proto-h/art/_previews/unit_lcav_game.png",
+      "bytes": 12163,
+      "sha256": "b6183f3edc16c0c07e5e40a3fe8888d70b817b2e9cc09f7b8f3e6253d6af61d2"
+    },
+    {
+      "id": "unit_lcav_turn",
+      "path": "public/proto-h/art/_previews/unit_lcav_turn.png",
+      "bytes": 68349,
+      "sha256": "9b6a4c7957ed80fd2a545f0a4736c4786b71461bdec6b0e6a855cecad4c72c29"
+    },
+    {
+      "id": "unit_rattan_game",
+      "path": "public/proto-h/art/_previews/unit_rattan_game.png",
+      "bytes": 8544,
+      "sha256": "731bd329f383f3ec3fab0d06c6982a35f6cb14f8a4cffbae29bf6812ae07cff2"
+    },
+    {
+      "id": "unit_rattan_turn",
+      "path": "public/proto-h/art/_previews/unit_rattan_turn.png",
+      "bytes": 79429,
+      "sha256": "0672d88ffc256cb7f02ccd8557469fce12875be0ce011d1decc75b6fdcd179e6"
+    },
+    {
+      "id": "unit_rogue_game",
+      "path": "public/proto-h/art/_previews/unit_rogue_game.png",
+      "bytes": 8830,
+      "sha256": "d5146a191c1526253b58e0e832438f49f9903a471ebf425c363bcb0b6ad0cb61"
+    },
+    {
+      "id": "unit_rogue_turn",
+      "path": "public/proto-h/art/_previews/unit_rogue_turn.png",
+      "bytes": 61666,
+      "sha256": "e2b7dc6512e4e34c1663f0b02b524626b525f4124aefa5e509728fe88e5d33aa"
+    },
+    {
+      "id": "unit_scout_game",
+      "path": "public/proto-h/art/_previews/unit_scout_game.png",
+      "bytes": 7437,
+      "sha256": "539e1202eb2d514b01da382c28deac274c31f216fdd123f752270c6a628116f2"
+    },
+    {
+      "id": "unit_scout_turn",
+      "path": "public/proto-h/art/_previews/unit_scout_turn.png",
+      "bytes": 59944,
+      "sha256": "f3b36771f56bde9744a70059e790a1f968e7b97da22e8f4b08e2f5ea07f27366"
+    },
+    {
+      "id": "unit_xbow_game",
+      "path": "public/proto-h/art/_previews/unit_xbow_game.png",
+      "bytes": 9478,
+      "sha256": "8f8940bedd5c2d8ab1c8855ac92901a98e71df33ea54675617f0a876ba709da2"
+    },
+    {
+      "id": "unit_xbow_turn",
+      "path": "public/proto-h/art/_previews/unit_xbow_turn.png",
+      "bytes": 66140,
+      "sha256": "2f675d3aa5270f58c19dac720ffa5f01640901f655692a029c3246cac85c8cbf"
+    },
+    {
+      "id": "ptr_bld_goldmine",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_goldmine.webp",
+      "bytes": 30156,
+      "sha256": "a66b754d8fb55a6d1bf387af8551a6bb08e5235c718c5b8c2d010d7aace9e699"
+    },
+    {
+      "id": "ptr_bld_guild",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_guild.webp",
+      "bytes": 34140,
+      "sha256": "04f2000b0becb1d12ea2db781dd9b7dd8a0df540b7600f544aeec279375c6847"
+    },
+    {
+      "id": "ptr_bld_hospital",
+      "path": "public/proto-h/art/icons/portraits/ptr_bld_hospital.webp",
+      "bytes": 34062,
+      "sha256": "c69b4033af9af7708c612e28517358ad496cc7b10113789b4a6d5fd277ce2cf7"
+    },
+    {
+      "id": "ptr_unit_lcav",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_lcav.webp",
+      "bytes": 36276,
+      "sha256": "c03e7dfef8cb98ad7b95c63d48dc12dab8b3169a0425d648d79120d68f021780"
+    },
+    {
+      "id": "ptr_unit_lcav_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_lcav_256.webp",
+      "bytes": 36326,
+      "sha256": "790e982a17dba671f660032f7f8f4413cae8162e65d6c12d94bb02139cf56b8c"
+    },
+    {
+      "id": "ptr_unit_rattan",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_rattan.webp",
+      "bytes": 40358,
+      "sha256": "952a741e0060311e18c139f87101d102e9526ee2dbaf50075bdd823c587eaf0c"
+    },
+    {
+      "id": "ptr_unit_rattan_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_rattan_256.webp",
+      "bytes": 40360,
+      "sha256": "f92aece894b9b591606946ba670524e7af79a633bdbe97ac0d8c50ac973751d1"
+    },
+    {
+      "id": "ptr_unit_rogue",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_rogue.webp",
+      "bytes": 38656,
+      "sha256": "f1fb3d5489a8cdde5a29c76662828ed3cf09bd1d6c6a30631d329294335880f9"
+    },
+    {
+      "id": "ptr_unit_rogue_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_rogue_256.webp",
+      "bytes": 38658,
+      "sha256": "3e8395fe9ee838e11d270a980a3426ff23863e8fa1faeb8bf9613b8eca9a9258"
+    },
+    {
+      "id": "ptr_unit_scout",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_scout.webp",
+      "bytes": 33108,
+      "sha256": "237c2fdccb73125bb00450267ed7ee8efa3beef04b4b7327a4f27a61d5701475"
+    },
+    {
+      "id": "ptr_unit_scout_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_scout_256.webp",
+      "bytes": 33118,
+      "sha256": "997777619dd4fb4003138dee7a3441acd3b8b5ff588a73b0ae29dce720fe9f8b"
+    },
+    {
+      "id": "ptr_unit_xbow",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_xbow.webp",
+      "bytes": 33890,
+      "sha256": "fc668454ddc81d245809b532c7d777aa31f68daad9ce960aea54276830b5f5a8"
+    },
+    {
+      "id": "ptr_unit_xbow_256",
+      "path": "public/proto-h/art/icons/portraits/ptr_unit_xbow_256.webp",
+      "bytes": 33890,
+      "sha256": "fc668454ddc81d245809b532c7d777aa31f68daad9ce960aea54276830b5f5a8"
+    },
+    {
+      "id": "ic_tile_farm",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_farm.webp",
+      "bytes": 7272,
+      "sha256": "e5b741f2f0e8f9d0d63d32d904b798092aeee49cac8bed3e47fefdb7366b7e53"
+    },
+    {
+      "id": "ic_tile_gold",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_gold.webp",
+      "bytes": 7160,
+      "sha256": "83f668da1c2678f524824a74b5cc7a245b435a6e5998a7871ea3844bce8d4fb5"
+    },
+    {
+      "id": "ic_tile_wood",
+      "path": "public/proto-h/art/icons/tiles/ic_tile_wood.webp",
+      "bytes": 7616,
+      "sha256": "3f8020721d8ae9d22340fdd345c287e0de96877b1753d83a53593ef4379812bc"
+    },
+    {
+      "id": "ic_ui_critical",
+      "path": "public/proto-h/art/icons/ui/ic_ui_critical.webp",
+      "bytes": 17282,
+      "sha256": "38ba6f1e43893b52e7e65c8dc84b2f96c1b431ac31f2b731ff3c3b1bbeb92585"
+    },
+    {
+      "id": "ic_ui_critical_256",
+      "path": "public/proto-h/art/icons/ui/ic_ui_critical_256.webp",
+      "bytes": 50234,
+      "sha256": "5c5a7d7ebc314eb3671e008fd5d6fc91f115d96ee524401aba938c175a441649"
+    },
+    {
+      "id": "ic_ui_hospital",
+      "path": "public/proto-h/art/icons/ui/ic_ui_hospital.webp",
+      "bytes": 14752,
+      "sha256": "93b69f6e0ffa4c6845192c1f20f53de0b6fd8bf661f4ec6148175cdbfd64b684"
+    },
+    {
+      "id": "ic_ui_hospital_256",
+      "path": "public/proto-h/art/icons/ui/ic_ui_hospital_256.webp",
+      "bytes": 41106,
+      "sha256": "fafad1bc052cee96b2ab01273066903fc15f4aff6189f470e10a02c23876ffac"
+    },
+    {
+      "id": "ic_ui_house_pop",
+      "path": "public/proto-h/art/icons/ui/ic_ui_house_pop.webp",
+      "bytes": 19588,
+      "sha256": "65114a4ef43c2ac112b98a24604bfee98b893405dd4c5d56696c0cdf20689ed2"
+    },
+    {
+      "id": "ic_ui_house_pop_256",
+      "path": "public/proto-h/art/icons/ui/ic_ui_house_pop_256.webp",
+      "bytes": 54726,
+      "sha256": "8c0b413c565db9e684d5e276cbcdd04c8242a1a2438c5e9a668d2da20ecf1b4b"
+    },
+    {
+      "id": "ic_ui_promote",
+      "path": "public/proto-h/art/icons/ui/ic_ui_promote.webp",
+      "bytes": 13704,
+      "sha256": "34e611031342be385a7cbbf888a177c8e9b0ca40ebcac0d05e2cce08a2bb04e3"
+    },
+    {
+      "id": "ic_ui_promote_256",
+      "path": "public/proto-h/art/icons/ui/ic_ui_promote_256.webp",
+      "bytes": 36902,
+      "sha256": "c88bb32004b2fe16add9ef94418e3bdb496a40dc8d7f766da3ee8cf5295fba74"
+    },
+    {
+      "id": "ic_ui_quest_next",
+      "path": "public/proto-h/art/icons/ui/ic_ui_quest_next.webp",
+      "bytes": 16990,
+      "sha256": "e234f83b0f6e789f68a3380eafe22146cc58c4daebaeee14013f0249791164cc"
+    },
+    {
+      "id": "ic_ui_quest_next_256",
+      "path": "public/proto-h/art/icons/ui/ic_ui_quest_next_256.webp",
+      "bytes": 49454,
+      "sha256": "b1ab7fc7641cdb84e50a6487263d11931a7b65fe20cfc90d4006ce1a428843bc"
+    },
+    {
+      "id": "ic_ui_wound",
+      "path": "public/proto-h/art/icons/ui/ic_ui_wound.webp",
+      "bytes": 5540,
+      "sha256": "c4edf6ef21a673105bd4fda9261bc604a731972d91e00e4e955fca6351ff09ca"
+    },
+    {
+      "id": "ic_ui_wound_empty",
+      "path": "public/proto-h/art/icons/ui/ic_ui_wound_empty.webp",
+      "bytes": 4152,
+      "sha256": "cd3cca6ba1c963ca022fd86aead79ab803a0503ad54a7aa8deac1d116d3ba968"
+    },
+    {
+      "id": "bld_goldmine",
+      "path": "public/proto-h/art/models/buildings/bld_goldmine.glb",
+      "bytes": 33156,
+      "sha256": "02223a8e3f3931509ad6188eff498fa67a61f4f64e19163bee25cea45b8433bf"
+    },
+    {
+      "id": "bld_guild",
+      "path": "public/proto-h/art/models/buildings/bld_guild.glb",
+      "bytes": 30684,
+      "sha256": "4af2590b584694a9a7a22f07f4eefb998f3a6306e2b2dd262bb2cdd20c860271"
+    },
+    {
+      "id": "bld_hospital",
+      "path": "public/proto-h/art/models/buildings/bld_hospital.glb",
+      "bytes": 33960,
+      "sha256": "bb763b371b250c226530ae50178b68f7ab1cf4aa13fa936fa715c7c211180cda"
+    },
+    {
+      "id": "terr_lv1",
+      "path": "public/proto-h/art/models/props/terr_lv1.glb",
+      "bytes": 6972,
+      "sha256": "eb2bc1d9ece4bb765400b1ed755a5c34e68c91b7f62e1e48938f782c55c62cba"
+    },
+    {
+      "id": "terr_lv2",
+      "path": "public/proto-h/art/models/props/terr_lv2.glb",
+      "bytes": 6508,
+      "sha256": "20b5bb46a96a26410a52940ba43d51876a039356e92c4278c7b90ea43d331d0b"
+    },
+    {
+      "id": "terr_lv3",
+      "path": "public/proto-h/art/models/props/terr_lv3.glb",
+      "bytes": 5848,
+      "sha256": "c95835ba701fc2a5e2ce82f6892160ae0002f54a7b37e17bd6202fd4c0bbe69f"
+    },
+    {
+      "id": "terr_lv4",
+      "path": "public/proto-h/art/models/props/terr_lv4.glb",
+      "bytes": 5096,
+      "sha256": "ce9cc50b9ea9a16ccdff23416fcaa29f6b0121f728b65d907c6d960917dc27ea"
+    },
+    {
+      "id": "terr_lv5",
+      "path": "public/proto-h/art/models/props/terr_lv5.glb",
+      "bytes": 4864,
+      "sha256": "abd4752310818c93d7e4e7dc77a953d8b354fde3a77794fda942f912ec6f1747"
+    },
+    {
+      "id": "unit_lcav",
+      "path": "public/proto-h/art/models/units/unit_lcav.glb",
+      "bytes": 189412,
+      "sha256": "f5e023b18fd585742910d47e8a0c3edb5bdacc94a037d9d8cec1e9566c30caff"
+    },
+    {
+      "id": "unit_rattan",
+      "path": "public/proto-h/art/models/units/unit_rattan.glb",
+      "bytes": 149844,
+      "sha256": "055b2ce56c4d96012509dff0abacaaa85a984f1594d39dc0c25ce3f5565637c2"
+    },
+    {
+      "id": "unit_rogue",
+      "path": "public/proto-h/art/models/units/unit_rogue.glb",
+      "bytes": 147228,
+      "sha256": "f5a58ea09eabf90fdb0c10f7085f5d24f46ad7b5768e94c15df67cdbbb87bf48"
+    },
+    {
+      "id": "unit_scout",
+      "path": "public/proto-h/art/models/units/unit_scout.glb",
+      "bytes": 130960,
+      "sha256": "36ce015cb527b18c76ab26e64f8942f14bbe1a5c7ed053c321ec65ebad5c5ae3"
+    },
+    {
+      "id": "unit_xbow",
+      "path": "public/proto-h/art/models/units/unit_xbow.glb",
+      "bytes": 135780,
+      "sha256": "7109a84cec025c63776635013a658c47d0ad3bb9157fa5dd1b3ad1e6b4f415b4"
+    },
+    {
+      "id": "tile_res_farm",
+      "path": "public/proto-h/art/terrain/tile_res_farm.webp",
+      "bytes": 157342,
+      "sha256": "4c3b0d3ca7e7082df03803fd5092925f2a0b04be92e7ad2b6ff97b6c492d3a93"
+    },
+    {
+      "id": "tile_res_forest",
+      "path": "public/proto-h/art/terrain/tile_res_forest.webp",
+      "bytes": 168078,
+      "sha256": "37767bd799f10a8789ba0eab8edfbdec6f43e9a99b8820c0a6b514bcd25b5a5e"
+    },
+    {
+      "id": "tile_res_gold",
+      "path": "public/proto-h/art/terrain/tile_res_gold.webp",
+      "bytes": 153530,
+      "sha256": "dcc5d823f6c4b2782b37265da27754f5e54d4271b5a5a5c167195dce4a2a977a"
+    },
+    {
+      "id": "tile_res_iron",
+      "path": "public/proto-h/art/terrain/tile_res_iron.webp",
+      "bytes": 154744,
+      "sha256": "357fcb549935e5e4e954d0f1b19ba1eabcc8f90a614dfe3f4cbb354089b94d39"
+    },
+    {
+      "id": "tile_res_stone",
+      "path": "public/proto-h/art/terrain/tile_res_stone.webp",
+      "bytes": 147590,
+      "sha256": "1c058a278acd8ff75b990c836cadbefdca245025940702c9e583678013d8fc34"
+    },
+    {
+      "id": "ui_bg_guild",
+      "path": "public/proto-h/art/ui/bg/ui_bg_guild.webp",
+      "bytes": 101766,
+      "sha256": "9b4351586d835342dce2b1401821eee9e0d77afe8d8b004f90bc32e704144cb5"
+    },
+    {
+      "id": "ui_bg_hospital",
+      "path": "public/proto-h/art/ui/bg/ui_bg_hospital.webp",
+      "bytes": 90158,
+      "sha256": "bc1a853bc8b677101e5b51297e37f99984da60d09f8916b79e3d993914077026"
+    },
+    {
+      "id": "ui_quest_bar",
+      "path": "public/proto-h/art/ui/hud/ui_quest_bar.webp",
+      "bytes": 506,
+      "sha256": "317b93b55be08f9a74963fe07d14fff2ab536eb7f3b54da159fc0c3037e540cf"
+    },
+    {
+      "id": "ic_tile_lv1",
+      "path": "public/proto-h/art/ui/map/ic_tile_lv1.webp",
+      "bytes": 1714,
+      "sha256": "56750342f9812882f40c3cdb1ea752aa374d77274eead712b6e2c91efef6a96b"
+    },
+    {
+      "id": "ic_tile_lv2",
+      "path": "public/proto-h/art/ui/map/ic_tile_lv2.webp",
+      "bytes": 1632,
+      "sha256": "0b04c6779ab1a26eb246e865d97a0b280e6c98736b1ae036de427b20aa32b594"
+    },
+    {
+      "id": "ic_tile_lv3",
+      "path": "public/proto-h/art/ui/map/ic_tile_lv3.webp",
+      "bytes": 1614,
+      "sha256": "42a28f4ed866598cf41593dfb34c82cbe5a0e997ea3033f1ab00c1e38e7621eb"
+    },
+    {
+      "id": "ic_tile_lv4",
+      "path": "public/proto-h/art/ui/map/ic_tile_lv4.webp",
+      "bytes": 1034,
+      "sha256": "6e4766b4aaaa84aa9638303da2f93679f1b768f4c491d0a4d13baad9baa10afa"
+    },
+    {
+      "id": "ic_tile_lv5",
+      "path": "public/proto-h/art/ui/map/ic_tile_lv5.webp",
+      "bytes": 1276,
+      "sha256": "c64b221ce9cff779eb92185fe031b1a3e173b64410cce68f6287e09b105fe17d"
+    },
+    {
+      "id": "art-assets-v11",
+      "path": "docs/proto-h-art/art-assets-v11.csv",
+      "bytes": 5263,
+      "sha256": "edd1902728b2f02bc8b4ab921e7e2dbaa88bc7ad45aae2b4284c56a5a1cdecf5"
     }
   ]
 }
