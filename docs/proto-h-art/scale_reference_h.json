@@ -467,7 +467,7 @@
   },
   "unit_shield": {
    "height": [
-    1.6,
+    1.48,
     2.0
    ],
    "footprint_max": [
@@ -490,7 +490,7 @@
   "unit_spear": {
    "height": [
     1.6,
-    2.0
+    2.95
    ],
    "footprint_max": [
     1.5,
@@ -501,7 +501,7 @@
   "unit_mage": {
    "height": [
     1.6,
-    2.0
+    2.25
    ],
    "footprint_max": [
     1.5,
@@ -1138,6 +1138,500 @@
    "footprint_max": [
     0.6,
     0.6
+   ]
+  },
+  "unit_knight": {
+   "height": [
+    1.88,
+    2.52
+   ],
+   "footprint_max": [
+    1.65,
+    1.65
+   ]
+  },
+  "unit_engineer": {
+   "height": [
+    1.5299999999999998,
+    1.9
+   ],
+   "footprint_max": [
+    1.65,
+    1.65
+   ]
+  },
+  "unit_militia": {
+   "height": [
+    1.5299999999999998,
+    1.9
+   ],
+   "footprint_max": [
+    1.65,
+    1.65
+   ]
+  },
+  "unit_villager_f": {
+   "height": [
+    1.4300000000000002,
+    1.8
+   ],
+   "footprint_max": [
+    1.65,
+    1.65
+   ]
+  },
+  "tool_axe": {
+   "height": [
+    0.35,
+    1.3
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "tool_pick": {
+   "height": [
+    0.4,
+    1.5
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "tool_hoe": {
+   "height": [
+    0.4,
+    1.6
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "carry_wood": {
+   "height": [
+    0.15,
+    0.8
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "carry_stone": {
+   "height": [
+    0.15,
+    0.75
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "carry_gold": {
+   "height": [
+    0.15,
+    0.8
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "carry_food": {
+   "height": [
+    0.15,
+    0.8
+   ],
+   "footprint_max": [
+    1.5,
+    1.5
+   ]
+  },
+  "mob_sporeling": {
+   "height": [
+    0.55,
+    1.6
+   ],
+   "footprint_max": [
+    2.3,
+    2.3
+   ]
+  },
+  "mob_spitter": {
+   "height": [
+    0.5,
+    1.8
+   ],
+   "footprint_max": [
+    3.6,
+    3.6
+   ]
+  },
+  "mob_bonearcher": {
+   "height": [
+    1.35,
+    2.5
+   ],
+   "footprint_max": [
+    2.6,
+    2.6
+   ]
+  },
+  "mob_bomber": {
+   "height": [
+    0.7,
+    1.9
+   ],
+   "footprint_max": [
+    2.3,
+    2.3
+   ]
+  },
+  "mob_ghoul_shaman": {
+   "height": [
+    1.35,
+    2.9
+   ],
+   "footprint_max": [
+    2.8,
+    2.8
+   ]
+  },
+  "mob_ruin_sentinel": {
+   "height": [
+    1.25,
+    3.2
+   ],
+   "footprint_max": [
+    3.5,
+    3.5
+   ]
+  },
+  "mob_shard_stalker": {
+   "height": [
+    0.65,
+    2.3
+   ],
+   "footprint_max": [
+    4.1,
+    4.1
+   ]
+  },
+  "mob_throne_guard": {
+   "height": [
+    2.1,
+    4.5
+   ],
+   "footprint_max": [
+    4.0,
+    4.0
+   ]
+  },
+  "proj_spit": {
+   "height": [
+    0.08,
+    0.55
+   ],
+   "footprint_max": [
+    0.85,
+    0.85
+   ]
+  },
+  "bld_house": {
+   "height": [
+    2.2,
+    5.5
+   ],
+   "footprint_max": [
+    3.45,
+    3.45
+   ]
+  },
+  "bld_farm": {
+   "height": [
+    1,
+    4.2
+   ],
+   "footprint_max": [
+    5.8,
+    5.8
+   ]
+  },
+  "node_forest_a": {
+   "height": [
+    2,
+    7
+   ],
+   "footprint_max": [
+    7.5,
+    7.5
+   ]
+  },
+  "node_forest_b": {
+   "height": [
+    2,
+    7
+   ],
+   "footprint_max": [
+    7.5,
+    7.5
+   ]
+  },
+  "node_forest_c": {
+   "height": [
+    2,
+    7
+   ],
+   "footprint_max": [
+    7.5,
+    7.5
+   ]
+  },
+  "node_quarry_a": {
+   "height": [
+    0.7,
+    3.4
+   ],
+   "footprint_max": [
+    6.3,
+    6.3
+   ]
+  },
+  "node_quarry_b": {
+   "height": [
+    0.7,
+    3.4
+   ],
+   "footprint_max": [
+    6.3,
+    6.3
+   ]
+  },
+  "node_goldmine_a": {
+   "height": [
+    1.1,
+    4.5
+   ],
+   "footprint_max": [
+    6.3,
+    6.3
+   ]
+  },
+  "node_goldmine_b": {
+   "height": [
+    1.1,
+    4.5
+   ],
+   "footprint_max": [
+    6.3,
+    6.3
+   ]
+  },
+  "node_farmland_a": {
+   "height": [
+    0.15,
+    1.4
+   ],
+   "footprint_max": [
+    7.5,
+    7.5
+   ]
+  },
+  "node_farmland_b": {
+   "height": [
+    0.15,
+    1.4
+   ],
+   "footprint_max": [
+    7.5,
+    7.5
+   ]
+  },
+  "node_farmland_c": {
+   "height": [
+    0.15,
+    1.4
+   ],
+   "footprint_max": [
+    7.5,
+    7.5
+   ]
+  },
+  "tree_oak_a": {
+   "height": [
+    4,
+    5
+   ]
+  },
+  "tree_oak_b": {
+   "height": [
+    5,
+    6.5
+   ]
+  },
+  "tree_pine_b": {
+   "height": [
+    4.5,
+    6
+   ]
+  },
+  "tree_birch": {
+   "height": [
+    3.5,
+    5
+   ]
+  },
+  "tree_palm": {
+   "height": [
+    4,
+    5
+   ]
+  },
+  "tree_dead_b": {
+   "height": [
+    2.8,
+    4.7
+   ]
+  },
+  "cactus_a": {
+   "height": [
+    1.5,
+    2.5
+   ]
+  },
+  "cactus_b": {
+   "height": [
+    0.5,
+    0.9
+   ]
+  },
+  "bush_a": {
+   "height": [
+    0.8,
+    1.2
+   ]
+  },
+  "bush_b": {
+   "height": [
+    0.8,
+    1.25
+   ]
+  },
+  "grass_tuft": {
+   "height": [
+    0.4,
+    0.7
+   ]
+  },
+  "flower_patch": {
+   "height": [
+    0.4,
+    0.62
+   ]
+  },
+  "mushroom_cluster": {
+   "height": [
+    0.3,
+    0.6
+   ]
+  },
+  "stump": {
+   "height": [
+    0.4,
+    0.65
+   ]
+  },
+  "log_pile": {
+   "height": [
+    0.4,
+    1.0
+   ]
+  },
+  "rock_d": {
+   "height": [
+    0.5,
+    0.9
+   ]
+  },
+  "rock_e": {
+   "height": [
+    0.55,
+    1.35
+   ]
+  },
+  "rock_f": {
+   "height": [
+    0.7,
+    1.8
+   ]
+  },
+  "rock_sand": {
+   "height": [
+    0.65,
+    1.6
+   ]
+  },
+  "rock_dark": {
+   "height": [
+    0.65,
+    1.6
+   ]
+  },
+  "pebbles": {
+   "height": [
+    0.07,
+    0.32
+   ]
+  },
+  "boulder_big": {
+   "height": [
+    2.5,
+    3.5
+   ]
+  },
+  "bone_pile": {
+   "height": [
+    0.25,
+    0.85
+   ]
+  },
+  "ribcage": {
+   "height": [
+    2.1,
+    2.9
+   ]
+  },
+  "crystal_deco": {
+   "height": [
+    0.8,
+    2
+   ]
+  },
+  "ruin_arch": {
+   "height": [
+    3.9,
+    5.1
+   ]
+  },
+  "ruin_wall": {
+   "height": [
+    1.2,
+    2.0
+   ]
+  },
+  "obsidian_shard": {
+   "height": [
+    1,
+    2.5
+   ]
+  },
+  "signpost": {
+   "height": [
+    1.4,
+    1.8
    ]
   }
  }

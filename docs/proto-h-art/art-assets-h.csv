@@ -481,3 +481,63 @@ ptr_unit_spear_p,2D 頭像,槍兵（晉升後）,兵營面板（晉升單位）,
 ptr_unit_mage_p,2D 頭像,法師兵（晉升後）,兵營面板（晉升單位）,2D,P1,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_mage_p.webp,
 ptr_unit_healer_p,2D 頭像,治療兵（晉升後）,兵營面板（晉升單位）,2D,P1,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**,新畫,icons/portraits/ptr_unit_healer_p.webp,
 ptr_unit_villager_p,2D 頭像,村民（晉升後）,兵營面板（晉升單位）,2D,P3,B2,256×256 WebP（透明）；用 Promoted_Add 顯示後渲染；不重畫；**主體需佔畫面 80–90%（半身／近景裁切，非全身小人）**；villager 無晉升，此項可略,新畫,icons/portraits/ptr_unit_villager_p.webp,
+unit_knight,3D 士兵,重裝騎士,unit_knight,3D,P1,pass2-2,2000–4000 tris,新畫,models/units/unit_knight.glb,"C2b, shared joints, same-skin LOD1 and promoted form."
+ptr_unit_knight,2D 頭像,重裝騎士,ptr_unit_knight,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_knight.webp,Blender bust render; alpha; 80–90% subject fill.
+ptr_unit_knight_p,2D 頭像,重裝騎士・晉升,ptr_unit_knight_p,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_knight_p.webp,Blender bust render; alpha; 80–90% subject fill.
+unit_engineer,3D 士兵,工兵,unit_engineer,3D,P1,pass2-2,2000–4000 tris,新畫,models/units/unit_engineer.glb,"C2b, shared joints, same-skin LOD1 and promoted form."
+ptr_unit_engineer,2D 頭像,工兵,ptr_unit_engineer,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_engineer.webp,Blender bust render; alpha; 80–90% subject fill.
+ptr_unit_engineer_p,2D 頭像,工兵・晉升,ptr_unit_engineer_p,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_engineer_p.webp,Blender bust render; alpha; 80–90% subject fill.
+unit_militia,3D 士兵,民兵,unit_militia,3D,P1,pass2-2,2000–4000 tris,新畫,models/units/unit_militia.glb,"C2b, shared joints, same-skin LOD1 and promoted form."
+ptr_unit_militia,2D 頭像,民兵,ptr_unit_militia,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_militia.webp,Blender bust render; alpha; 80–90% subject fill.
+ptr_unit_militia_p,2D 頭像,民兵・晉升,ptr_unit_militia_p,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_militia_p.webp,Blender bust render; alpha; 80–90% subject fill.
+unit_villager_f,3D 士兵,女村民,unit_villager_f,3D,P1,pass2-2,1500–3000 tris,新畫,models/units/unit_villager_f.glb,"C2b, shared joints, same-skin LOD1 and promoted form."
+ptr_unit_villager_f,2D 頭像,女村民,ptr_unit_villager_f,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_villager_f.webp,Blender bust render; alpha; 80–90% subject fill.
+ptr_unit_villager_f_p,2D 頭像,女村民・晉升,ptr_unit_villager_f_p,2D,P1,pass2-2,256×256 WebP,新畫,icons/portraits/ptr_unit_villager_f_p.webp,Blender bust render; alpha; 80–90% subject fill.
+tool_axe,3D 物件,工作斧,tool_axe,3D,P1,pass2-2,40–200 tris,新畫,models/props/tool_axe.glb,"At grip for tools, bottom centre for cargo."
+tool_pick,3D 物件,十字鎬,tool_pick,3D,P1,pass2-2,40–200 tris,新畫,models/props/tool_pick.glb,"At grip for tools, bottom centre for cargo."
+tool_hoe,3D 物件,鋤頭,tool_hoe,3D,P1,pass2-2,40–200 tris,新畫,models/props/tool_hoe.glb,"At grip for tools, bottom centre for cargo."
+carry_wood,3D 物件,木材束,carry_wood,3D,P1,pass2-2,30–150 tris,新畫,models/props/carry_wood.glb,"At grip for tools, bottom centre for cargo."
+carry_stone,3D 物件,搬運石塊,carry_stone,3D,P1,pass2-2,30–150 tris,新畫,models/props/carry_stone.glb,"At grip for tools, bottom centre for cargo."
+carry_gold,3D 物件,金礦袋,carry_gold,3D,P1,pass2-2,30–150 tris,新畫,models/props/carry_gold.glb,"At grip for tools, bottom centre for cargo."
+carry_food,3D 物件,糧食籃,carry_food,3D,P1,pass2-2,30–150 tris,新畫,models/props/carry_food.glb,"At grip for tools, bottom centre for cargo."
+mob_sporeling,3D 怪物,孢子精,mob_sporeling,3D,P1,pass2-4,800–1800 tris,新畫,models/mobs/mob_sporeling.glb,Heal / Cast; R7–6
+ptr_mob_sporeling,2D 頭像,孢子精,ptr_mob_sporeling,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_sporeling.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_spitter,3D 怪物,吐酸沙蟾,mob_spitter,3D,P1,pass2-4,1500–3200 tris,新畫,models/mobs/mob_spitter.glb,"Acid sac, ranged; R6"
+ptr_mob_spitter,2D 頭像,吐酸沙蟾,ptr_mob_spitter,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_spitter.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_bonearcher,3D 怪物,白骨弓手,mob_bonearcher,3D,P1,pass2-4,2000–3800 tris,新畫,models/mobs/mob_bonearcher.glb,Bone bow; R5
+ptr_mob_bonearcher,2D 頭像,白骨弓手,ptr_mob_bonearcher,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_bonearcher.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_bomber,3D 怪物,火藥小鬼,mob_bomber,3D,P1,pass2-4,800–1800 tris,新畫,models/mobs/mob_bomber.glb,Fuse / Explode; R5–4
+ptr_mob_bomber,2D 頭像,火藥小鬼,ptr_mob_bomber,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_bomber.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_ghoul_shaman,3D 怪物,屍鬼薩滿,mob_ghoul_shaman,3D,P1,pass2-4,2000–3800 tris,新畫,models/mobs/mob_ghoul_shaman.glb,Cast with totem; R4
+ptr_mob_ghoul_shaman,2D 頭像,屍鬼薩滿,ptr_mob_ghoul_shaman,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_ghoul_shaman.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_ruin_sentinel,3D 怪物,遺跡哨兵,mob_ruin_sentinel,3D,P1,pass2-4,2200–4200 tris,新畫,models/mobs/mob_ruin_sentinel.glb,Orbiting slabs; R3
+ptr_mob_ruin_sentinel,2D 頭像,遺跡哨兵,ptr_mob_ruin_sentinel,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_ruin_sentinel.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_shard_stalker,3D 怪物,晶刃獵影,mob_shard_stalker,3D,P1,pass2-4,2200–4500 tris,新畫,models/mobs/mob_shard_stalker.glb,Blade-legged predator; R2
+ptr_mob_shard_stalker,2D 頭像,晶刃獵影,ptr_mob_shard_stalker,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_shard_stalker.webp,Blender bust render; alpha; 80–90% subject fill.
+mob_throne_guard,3D 怪物,王座守衛,mob_throne_guard,3D,P1,pass2-4,2800–4800 tris,新畫,models/mobs/mob_throne_guard.glb,Halberd and shield arm; R1
+ptr_mob_throne_guard,2D 頭像,王座守衛,ptr_mob_throne_guard,2D,P1,pass2-4,256×256 WebP,新畫,icons/portraits/ptr_mob_throne_guard.webp,Blender bust render; alpha; 80–90% subject fill.
+proj_spit,3D 物件,酸液彈,proj_spit,3D,P1,pass2-4,40–150 tris,新畫,models/props/proj_spit.glb,Origin at launch attachment.
+bld_house,3D 建築,村民住宅,bld_house,3D,P1,pass2-5,500–1800 tris,新畫,models/buildings/bld_house.glb,"Door +Z, T1/T2/T3 + unique Ruin."
+ptr_bld_house,2D 頭像,村民住宅,ptr_bld_house,2D,P1,pass2-5,256×256 WebP,新畫,icons/portraits/ptr_bld_house.webp,Blender bust render; alpha; 80–90% subject fill.
+bld_farm,3D 建築,農田,bld_farm,3D,P1,pass2-5,600–2200 tris,新畫,models/buildings/bld_farm.glb,"Door +Z, T1/T2/T3 + unique Ruin."
+ptr_bld_farm,2D 頭像,農田,ptr_bld_farm,2D,P1,pass2-5,256×256 WebP,新畫,icons/portraits/ptr_bld_farm.webp,Blender bust render; alpha; 80–90% subject fill.
+node_forest_a,3D 物件,林地A,node_forest_a,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_forest_a.glb,"Instanced build site, LOD1, optional Marker."
+node_forest_b,3D 物件,林地B,node_forest_b,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_forest_b.glb,"Instanced build site, LOD1, optional Marker."
+node_forest_c,3D 物件,林地C,node_forest_c,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_forest_c.glb,"Instanced build site, LOD1, optional Marker."
+node_quarry_a,3D 物件,採石場A,node_quarry_a,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_quarry_a.glb,"Instanced build site, LOD1, optional Marker."
+node_quarry_b,3D 物件,採石場B,node_quarry_b,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_quarry_b.glb,"Instanced build site, LOD1, optional Marker."
+node_goldmine_a,3D 物件,金礦脈A,node_goldmine_a,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_goldmine_a.glb,"Instanced build site, LOD1, optional Marker."
+node_goldmine_b,3D 物件,金礦脈B,node_goldmine_b,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_goldmine_b.glb,"Instanced build site, LOD1, optional Marker."
+node_farmland_a,3D 物件,良田A,node_farmland_a,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_farmland_a.glb,"Instanced build site, LOD1, optional Marker."
+node_farmland_b,3D 物件,良田B,node_farmland_b,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_farmland_b.glb,"Instanced build site, LOD1, optional Marker."
+node_farmland_c,3D 物件,良田C,node_farmland_c,3D,P1,pass2-6,300–1500 tris,新畫,models/props/node_farmland_c.glb,"Instanced build site, LOD1, optional Marker."
+ic_res_food,2D 圖示・資源,食物,ic_res_food,2D,P1,pass2-7,128×128 WebP,新畫,icons/res/ic_res_food.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_res_food_256,2D 圖示・資源,食物,ic_res_food_256,2D,P1,pass2-7,256×256 WebP,新畫,icons/res/ic_res_food_256.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_res_pop,2D 圖示・資源,人口,ic_res_pop,2D,P1,pass2-7,128×128 WebP,新畫,icons/res/ic_res_pop.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_res_pop_256,2D 圖示・資源,人口,ic_res_pop_256,2D,P1,pass2-7,256×256 WebP,新畫,icons/res/ic_res_pop_256.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_villager,2D 圖示・資源,村民,ic_villager,2D,P1,pass2-7,128×128 WebP,新畫,icons/res/ic_villager.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_villager_256,2D 圖示・資源,村民,ic_villager_256,2D,P1,pass2-7,256×256 WebP,新畫,icons/res/ic_villager_256.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_house,2D 圖示・資源,住宅,ic_house,2D,P1,pass2-7,128×128 WebP,新畫,icons/res/ic_house.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_house_256,2D 圖示・資源,住宅,ic_house_256,2D,P1,pass2-7,256×256 WebP,新畫,icons/res/ic_house_256.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_farm,2D 圖示・資源,農田,ic_farm,2D,P1,pass2-7,128×128 WebP,新畫,icons/res/ic_farm.webp,Opaque warm yellow ui_plate; designed to read at 32 px.
+ic_farm_256,2D 圖示・資源,農田,ic_farm_256,2D,P1,pass2-7,256×256 WebP,新畫,icons/res/ic_farm_256.webp,Opaque warm yellow ui_plate; designed to read at 32 px.

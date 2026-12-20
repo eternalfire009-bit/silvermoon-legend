@@ -1,0 +1,94 @@
+{
+  "tests": [
+    {
+      "case": "B2 unskinned heroic LOD",
+      "expected": "reject",
+      "detected": [
+        "LOD1: different or missing LOD1 skeleton"
+      ]
+    },
+    {
+      "case": "B2 copied core clips",
+      "expected": "reject",
+      "detected": [
+        {
+          "a": "hero_archer",
+          "b": "hero_knight",
+          "clip": "Death",
+          "degrees": 0.0,
+          "identical": false
+        },
+        {
+          "a": "hero_archer",
+          "b": "hero_knight",
+          "clip": "Hit",
+          "degrees": 0.0,
+          "identical": true
+        },
+        {
+          "a": "hero_archer",
+          "b": "hero_knight",
+          "clip": "Idle",
+          "degrees": 0.0,
+          "identical": true
+        },
+        {
+          "a": "hero_archer",
+          "b": "hero_knight",
+          "clip": "Run",
+          "degrees": 0.0,
+          "identical": true
+        },
+        {
+          "a": "hero_archer",
+          "b": "hero_knight",
+          "clip": "Walk",
+          "degrees": 0.0,
+          "identical": true
+        }
+      ]
+    },
+    {
+      "case": "old B5 icon lookalikes",
+      "expected": "reject",
+      "detected": [
+        {
+          "a": "ic_eq_astaff",
+          "b": "ic_eq_cstaff",
+          "correlation": 0.946025,
+          "category": "items"
+        },
+        {
+          "a": "ic_eq_cbow",
+          "b": "ic_eq_ebow",
+          "correlation": 0.887391,
+          "category": "items"
+        },
+        {
+          "a": "ic_eq_ebow",
+          "b": "ic_eq_mbow",
+          "correlation": 0.872678,
+          "category": "items"
+        },
+        {
+          "a": "ic_eq_ecloak",
+          "b": "ic_eq_mcloak",
+          "correlation": 0.912456,
+          "category": "items"
+        },
+        {
+          "a": "ic_eq_ecloak",
+          "b": "ic_eq_tcloak",
+          "correlation": 0.917395,
+          "category": "items"
+        },
+        {
+          "a": "ic_tile_iron",
+          "b": "ic_tile_stone",
+          "correlation": 0.992285,
+          "category": "tiles"
+        }
+      ]
+    }
+  ]
+}
