@@ -1,0 +1,1501 @@
+[
+  {
+    "id": "mon_treant_idle",
+    "priority": "P2",
+    "file": "monsters/treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_treant_walk",
+    "priority": "P2",
+    "file": "monsters/treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_treant_attack",
+    "priority": "P2",
+    "file": "monsters/treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_treant_hit",
+    "priority": "P2",
+    "file": "monsters/treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_treant_death",
+    "priority": "P2",
+    "file": "monsters/treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_poison_spider_idle",
+    "priority": "P2",
+    "file": "monsters/poison_spider.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_poison_spider_walk",
+    "priority": "P2",
+    "file": "monsters/poison_spider.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_poison_spider_attack",
+    "priority": "P2",
+    "file": "monsters/poison_spider.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_poison_spider_hit",
+    "priority": "P2",
+    "file": "monsters/poison_spider.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_poison_spider_death",
+    "priority": "P2",
+    "file": "monsters/poison_spider.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_werewolf_idle",
+    "priority": "P2",
+    "file": "monsters/werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_werewolf_walk",
+    "priority": "P2",
+    "file": "monsters/werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_werewolf_attack",
+    "priority": "P2",
+    "file": "monsters/werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_werewolf_hit",
+    "priority": "P2",
+    "file": "monsters/werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_werewolf_death",
+    "priority": "P2",
+    "file": "monsters/werewolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_swamp_slime_idle",
+    "priority": "P2",
+    "file": "monsters/swamp_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_swamp_slime_walk",
+    "priority": "P2",
+    "file": "monsters/swamp_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_swamp_slime_attack",
+    "priority": "P2",
+    "file": "monsters/swamp_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_swamp_slime_hit",
+    "priority": "P2",
+    "file": "monsters/swamp_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_swamp_slime_death",
+    "priority": "P2",
+    "file": "monsters/swamp_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_lizardman_idle",
+    "priority": "P2",
+    "file": "monsters/lizardman.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_lizardman_walk",
+    "priority": "P2",
+    "file": "monsters/lizardman.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_lizardman_attack",
+    "priority": "P2",
+    "file": "monsters/lizardman.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_lizardman_hit",
+    "priority": "P2",
+    "file": "monsters/lizardman.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_lizardman_death",
+    "priority": "P2",
+    "file": "monsters/lizardman.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_rotwood_treant_idle",
+    "priority": "P2",
+    "file": "monsters/rotwood_treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_rotwood_treant_walk",
+    "priority": "P2",
+    "file": "monsters/rotwood_treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_rotwood_treant_attack",
+    "priority": "P2",
+    "file": "monsters/rotwood_treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_rotwood_treant_hit",
+    "priority": "P2",
+    "file": "monsters/rotwood_treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_rotwood_treant_death",
+    "priority": "P2",
+    "file": "monsters/rotwood_treant.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_desert_scorpion_idle",
+    "priority": "P2",
+    "file": "monsters/desert_scorpion.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_desert_scorpion_walk",
+    "priority": "P2",
+    "file": "monsters/desert_scorpion.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_desert_scorpion_attack",
+    "priority": "P2",
+    "file": "monsters/desert_scorpion.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_desert_scorpion_hit",
+    "priority": "P2",
+    "file": "monsters/desert_scorpion.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_desert_scorpion_death",
+    "priority": "P2",
+    "file": "monsters/desert_scorpion.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_dune_wolf_idle",
+    "priority": "P2",
+    "file": "monsters/dune_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_dune_wolf_walk",
+    "priority": "P2",
+    "file": "monsters/dune_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_dune_wolf_attack",
+    "priority": "P2",
+    "file": "monsters/dune_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_dune_wolf_hit",
+    "priority": "P2",
+    "file": "monsters/dune_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_dune_wolf_death",
+    "priority": "P2",
+    "file": "monsters/dune_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_chief_idle",
+    "priority": "P2",
+    "file": "monsters/orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_chief_walk",
+    "priority": "P2",
+    "file": "monsters/orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_chief_attack",
+    "priority": "P2",
+    "file": "monsters/orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_chief_hit",
+    "priority": "P2",
+    "file": "monsters/orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_orc_chief_death",
+    "priority": "P2",
+    "file": "monsters/orc_chief.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_wolf_idle",
+    "priority": "P2",
+    "file": "monsters/ice_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_wolf_walk",
+    "priority": "P2",
+    "file": "monsters/ice_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_wolf_attack",
+    "priority": "P2",
+    "file": "monsters/ice_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_wolf_hit",
+    "priority": "P2",
+    "file": "monsters/ice_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_wolf_death",
+    "priority": "P2",
+    "file": "monsters/ice_wolf.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_golem_idle",
+    "priority": "P2",
+    "file": "monsters/ice_golem.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_golem_walk",
+    "priority": "P2",
+    "file": "monsters/ice_golem.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_golem_attack",
+    "priority": "P2",
+    "file": "monsters/ice_golem.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_golem_hit",
+    "priority": "P2",
+    "file": "monsters/ice_golem.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_ice_golem_death",
+    "priority": "P2",
+    "file": "monsters/ice_golem.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_slime_idle",
+    "priority": "P2",
+    "file": "monsters/flame_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_slime_walk",
+    "priority": "P2",
+    "file": "monsters/flame_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_slime_attack",
+    "priority": "P2",
+    "file": "monsters/flame_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_slime_hit",
+    "priority": "P2",
+    "file": "monsters/flame_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_slime_death",
+    "priority": "P2",
+    "file": "monsters/flame_slime.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hellhound_idle",
+    "priority": "P2",
+    "file": "monsters/hellhound.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hellhound_walk",
+    "priority": "P2",
+    "file": "monsters/hellhound.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hellhound_attack",
+    "priority": "P2",
+    "file": "monsters/hellhound.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hellhound_hit",
+    "priority": "P2",
+    "file": "monsters/hellhound.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_hellhound_death",
+    "priority": "P2",
+    "file": "monsters/hellhound.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_demon_idle",
+    "priority": "P2",
+    "file": "monsters/flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_demon_walk",
+    "priority": "P2",
+    "file": "monsters/flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_demon_attack",
+    "priority": "P2",
+    "file": "monsters/flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_demon_hit",
+    "priority": "P2",
+    "file": "monsters/flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_flame_demon_death",
+    "priority": "P2",
+    "file": "monsters/flame_demon.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_gargoyle_idle",
+    "priority": "P2",
+    "file": "monsters/gargoyle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_gargoyle_walk",
+    "priority": "P2",
+    "file": "monsters/gargoyle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_gargoyle_attack",
+    "priority": "P2",
+    "file": "monsters/gargoyle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_gargoyle_hit",
+    "priority": "P2",
+    "file": "monsters/gargoyle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "mon_gargoyle_death",
+    "priority": "P2",
+    "file": "monsters/gargoyle.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_snowfield_king_idle",
+    "priority": "P2",
+    "file": "bosses/snowfield_king.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_snowfield_king_walk",
+    "priority": "P2",
+    "file": "bosses/snowfield_king.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_snowfield_king_attack",
+    "priority": "P2",
+    "file": "bosses/snowfield_king.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_snowfield_king_hit",
+    "priority": "P2",
+    "file": "bosses/snowfield_king.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_snowfield_king_death",
+    "priority": "P2",
+    "file": "bosses/snowfield_king.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_abyss_lord_idle",
+    "priority": "P2",
+    "file": "bosses/abyss_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_abyss_lord_walk",
+    "priority": "P2",
+    "file": "bosses/abyss_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_abyss_lord_attack",
+    "priority": "P2",
+    "file": "bosses/abyss_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_abyss_lord_hit",
+    "priority": "P2",
+    "file": "bosses/abyss_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_abyss_lord_death",
+    "priority": "P2",
+    "file": "bosses/abyss_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_flame_lord_idle",
+    "priority": "P2",
+    "file": "bosses/flame_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_flame_lord_walk",
+    "priority": "P2",
+    "file": "bosses/flame_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_flame_lord_attack",
+    "priority": "P2",
+    "file": "bosses/flame_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_flame_lord_hit",
+    "priority": "P2",
+    "file": "bosses/flame_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_flame_lord_death",
+    "priority": "P2",
+    "file": "bosses/flame_lord.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_casta_idle",
+    "priority": "P2",
+    "file": "bosses/casta.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 4,
+    "directions": 4,
+    "atlasFirstFrame": 0,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_casta_walk",
+    "priority": "P2",
+    "file": "bosses/casta.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 8,
+    "directions": 4,
+    "atlasFirstFrame": 16,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_casta_attack",
+    "priority": "P2",
+    "file": "bosses/casta.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 48,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_casta_hit",
+    "priority": "P2",
+    "file": "bosses/casta.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 2,
+    "directions": 4,
+    "atlasFirstFrame": 72,
+    "atlasColumns": 8
+  },
+  {
+    "id": "boss_casta_death",
+    "priority": "P2",
+    "file": "bosses/casta.png",
+    "cell": [
+      256,
+      256
+    ],
+    "frames": 6,
+    "directions": 4,
+    "atlasFirstFrame": 80,
+    "atlasColumns": 8
+  },
+  {
+    "id": "npc_windwood_carlo",
+    "priority": "P2",
+    "file": "npcs/windwood/carlo.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_windwood_glenn",
+    "priority": "P2",
+    "file": "npcs/windwood/glenn.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_windwood_sephir",
+    "priority": "P2",
+    "file": "npcs/windwood/sephir.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_duke",
+    "priority": "P2",
+    "file": "npcs/silvermoon/duke.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_windwood_porter",
+    "priority": "P2",
+    "file": "npcs/windwood/porter.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_marian",
+    "priority": "P2",
+    "file": "npcs/silvermoon/marian.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_windwood_erin",
+    "priority": "P2",
+    "file": "npcs/windwood/erin.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_lucia",
+    "priority": "P2",
+    "file": "npcs/silvermoon/lucia.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_windwood_nova",
+    "priority": "P2",
+    "file": "npcs/windwood/nova.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_windwood_leo",
+    "priority": "P2",
+    "file": "npcs/windwood/leo.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_lina",
+    "priority": "P2",
+    "file": "npcs/silvermoon/lina.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_owen",
+    "priority": "P2",
+    "file": "npcs/silvermoon/owen.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_philis",
+    "priority": "P2",
+    "file": "npcs/silvermoon/philis.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_jimmy",
+    "priority": "P2",
+    "file": "npcs/silvermoon/jimmy.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_grey",
+    "priority": "P2",
+    "file": "npcs/silvermoon/grey.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "npc_silvermoon_nata",
+    "priority": "P2",
+    "file": "npcs/silvermoon/nata.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "folk_silvermoon_anna",
+    "priority": "P2",
+    "file": "npcs/silvermoon/folk_anna.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "folk_silvermoon_tim",
+    "priority": "P2",
+    "file": "npcs/silvermoon/folk_tim.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "folk_silvermoon_rex",
+    "priority": "P2",
+    "file": "npcs/silvermoon/folk_rex.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "folk_silvermoon_mori",
+    "priority": "P2",
+    "file": "npcs/silvermoon/folk_mori.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "folk_silvermoon_finn",
+    "priority": "P2",
+    "file": "npcs/silvermoon/folk_finn.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "folk_silvermoon_bruno",
+    "priority": "P2",
+    "file": "npcs/silvermoon/folk_bruno.png",
+    "cell": [
+      176,
+      170
+    ],
+    "frames": 12,
+    "directions": 1
+  },
+  {
+    "id": "pet_shiba",
+    "priority": "P2",
+    "file": "pets/shiba.png",
+    "cell": [
+      176,
+      176
+    ],
+    "frames": 8,
+    "directions": 1
+  },
+  {
+    "id": "pet_baby_dragon",
+    "priority": "P2",
+    "file": "pets/baby_dragon.png",
+    "cell": [
+      230,
+      230
+    ],
+    "frames": 8,
+    "directions": 1
+  }
+]

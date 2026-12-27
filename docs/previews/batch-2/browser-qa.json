@@ -1,0 +1,2121 @@
+{
+  "assets": [
+    {
+      "id": "bld_windwood_magic",
+      "decoded": true,
+      "width": 152,
+      "height": 128
+    },
+    {
+      "id": "bld_windwood_shop",
+      "decoded": true,
+      "width": 152,
+      "height": 128
+    },
+    {
+      "id": "bld_windwood_smith",
+      "decoded": true,
+      "width": 152,
+      "height": 128
+    },
+    {
+      "id": "bld_windwood_temple",
+      "decoded": true,
+      "width": 216,
+      "height": 220
+    },
+    {
+      "id": "bld_windwood_warehouse",
+      "decoded": true,
+      "width": 152,
+      "height": 128
+    },
+    {
+      "id": "boss_abyss_lord",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "boss_casta",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "boss_flame_lord",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "boss_snowfield_king",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "buff_bless",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_class_elf",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_class_knight",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_class_mage",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_exp_15",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_exp_20",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_exp_25",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "buff_haste_green",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "cave_demon",
+      "decoded": true,
+      "width": 300,
+      "height": 170
+    },
+    {
+      "id": "folk_silvermoon_anna",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "folk_silvermoon_bruno",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "folk_silvermoon_finn",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "folk_silvermoon_mori",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "folk_silvermoon_rex",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "folk_silvermoon_tim",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "item_blue_potion",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_brave_potion",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_careful_potion",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_diamond",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_elf_cookie",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_exp_scroll_15",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_exp_scroll_20",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_exp_scroll_25",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_gold_coin",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_green_potion",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_mat_crystal",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_mat_feather",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_mat_hide",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_mat_iron",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_mat_scale",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_recall_scroll",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_red_potion",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_reroll_stone",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_scroll_antibreak",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_scroll_armor",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_scroll_armor_bless",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_scroll_weapon",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_scroll_weapon_bless",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "item_skillbook",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "mon_desert_scorpion",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_dune_wolf",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_flame_demon",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_flame_slime",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_gargoyle",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_hellhound",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_ice_golem",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_ice_wolf",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_lizardman",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_orc_chief",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_poison_spider",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_rotwood_treant",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_swamp_slime",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_treant",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "mon_werewolf",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "npc_silvermoon_duke",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_grey",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_jimmy",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_lina",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_lucia",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_marian",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_nata",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_owen",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_silvermoon_philis",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_carlo",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_erin",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_glenn",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_leo",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_nova",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_porter",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "npc_windwood_sephir",
+      "decoded": true,
+      "width": 2112,
+      "height": 170
+    },
+    {
+      "id": "pet_baby_dragon",
+      "decoded": true,
+      "width": 1840,
+      "height": 230
+    },
+    {
+      "id": "pet_shiba",
+      "decoded": true,
+      "width": 1408,
+      "height": 176
+    },
+    {
+      "id": "poly_dragonkin",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "poly_flame_demon",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "poly_grey_wolf",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "poly_orc_chief",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "poly_werewolf",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "poly_wyrmling",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "poly_yeti",
+      "decoded": true,
+      "width": 2048,
+      "height": 3328
+    },
+    {
+      "id": "prop_bench",
+      "decoded": true,
+      "width": 64,
+      "height": 72
+    },
+    {
+      "id": "prop_fence_h",
+      "decoded": true,
+      "width": 64,
+      "height": 72
+    },
+    {
+      "id": "prop_fence_post",
+      "decoded": true,
+      "width": 64,
+      "height": 72
+    },
+    {
+      "id": "prop_flag_blue",
+      "decoded": true,
+      "width": 64,
+      "height": 72
+    },
+    {
+      "id": "prop_flag_red",
+      "decoded": true,
+      "width": 64,
+      "height": 72
+    },
+    {
+      "id": "prop_flowerbed",
+      "decoded": true,
+      "width": 64,
+      "height": 72
+    },
+    {
+      "id": "prop_rock_desert",
+      "decoded": true,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "prop_rock_grass",
+      "decoded": true,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "prop_rock_snow",
+      "decoded": true,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "prop_rock_volcanic",
+      "decoded": true,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "prop_teleporter",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "prop_tree_charred",
+      "decoded": true,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "prop_tree_desert",
+      "decoded": true,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "prop_tree_forest_oak",
+      "decoded": true,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "prop_tree_snow_spruce",
+      "decoded": true,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "prop_tree_spruce",
+      "decoded": true,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "prop_tree_willow",
+      "decoded": true,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "skill_00_bash",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_01_tough_armor",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_02_berserk",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_03_stun_smash",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_04_whirlwind",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_05_stand_fast",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_06_triple_arrow",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_07_wind_dash",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_08_fire_arrow",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_09_earth_barrier",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_10_frost_arrow",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_11_arrow_rain",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_12_life_spring",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "skill_13_heal",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "tile_dry_grass",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_forest_floor",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_grass_treebase",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_lava",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_rock_ground",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_ruin_stone",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_sand",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_snow",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_stairs_down",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_stairs_up",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_swamp",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_volcanic",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "tile_water",
+      "decoded": true,
+      "width": 1024,
+      "height": 256
+    },
+    {
+      "id": "ui_counterattack",
+      "decoded": true,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "ui_diamond_hud",
+      "decoded": true,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "ui_frame_blue",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_frame_gold",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_frame_green",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_frame_purple",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_frame_red",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_frame_white",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_gold_hud",
+      "decoded": true,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "ui_hotbar_slot",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_icon_craft",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_icon_mall",
+      "decoded": true,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "ui_quest_bang",
+      "decoded": true,
+      "width": 64,
+      "height": 64
+    }
+  ],
+  "motions": [
+    {
+      "id": "mon_treant_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_treant_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_treant_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_treant_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_treant_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_poison_spider_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_poison_spider_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_poison_spider_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_poison_spider_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_poison_spider_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_werewolf_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_werewolf_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_werewolf_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_werewolf_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_werewolf_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_swamp_slime_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_swamp_slime_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_swamp_slime_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_swamp_slime_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_swamp_slime_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_lizardman_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_lizardman_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_lizardman_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_lizardman_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_lizardman_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_rotwood_treant_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_rotwood_treant_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_rotwood_treant_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_rotwood_treant_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_rotwood_treant_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_desert_scorpion_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_desert_scorpion_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_desert_scorpion_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_desert_scorpion_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_desert_scorpion_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_dune_wolf_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_dune_wolf_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_dune_wolf_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_dune_wolf_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_dune_wolf_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_orc_chief_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_orc_chief_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_orc_chief_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_orc_chief_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_orc_chief_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_wolf_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_wolf_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_wolf_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_wolf_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_wolf_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_golem_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_golem_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_golem_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_golem_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_ice_golem_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_slime_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_slime_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_slime_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_slime_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_slime_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_hellhound_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_hellhound_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_hellhound_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_hellhound_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_hellhound_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_demon_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_demon_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_demon_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_demon_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_flame_demon_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_gargoyle_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_gargoyle_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_gargoyle_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_gargoyle_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "mon_gargoyle_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_snowfield_king_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_snowfield_king_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_snowfield_king_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_snowfield_king_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_snowfield_king_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_abyss_lord_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_abyss_lord_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_abyss_lord_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_abyss_lord_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_abyss_lord_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_flame_lord_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_flame_lord_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_flame_lord_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_flame_lord_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_flame_lord_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_casta_idle",
+      "frames": 16,
+      "directionUnique": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_casta_walk",
+      "frames": 32,
+      "directionUnique": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_casta_attack",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_casta_hit",
+      "frames": 8,
+      "directionUnique": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "boss_casta_death",
+      "frames": 24,
+      "directionUnique": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_carlo",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_glenn",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_sephir",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_duke",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_porter",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_marian",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_erin",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_lucia",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_nova",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_windwood_leo",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_lina",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_owen",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_philis",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_jimmy",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_grey",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "npc_silvermoon_nata",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "folk_silvermoon_anna",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "folk_silvermoon_tim",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "folk_silvermoon_rex",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "folk_silvermoon_mori",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "folk_silvermoon_finn",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "folk_silvermoon_bruno",
+      "frames": 12,
+      "directionUnique": [
+        12
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "pet_shiba",
+      "frames": 8,
+      "directionUnique": [
+        8
+      ],
+      "notFrozen": true
+    },
+    {
+      "id": "pet_baby_dragon",
+      "frames": 8,
+      "directionUnique": [
+        8
+      ],
+      "notFrozen": true
+    }
+  ],
+  "overflow": false,
+  "viewport": [
+    390,
+    844
+  ],
+  "playbackAdvanced": true,
+  "pageErrors": [],
+  "scope": "Headless Chrome asset viewer at 390x844, all PNG decoding and per-animation distinct-frame check; not physical-phone or live-game acceptance."
+}
