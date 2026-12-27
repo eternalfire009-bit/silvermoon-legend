@@ -1,0 +1,367 @@
+[
+  {
+    "id": "boss_antaras",
+    "frames": 104,
+    "file": "frames/boss_antaras.png"
+  },
+  {
+    "id": "boss_baphomet",
+    "frames": 104,
+    "file": "frames/boss_baphomet.png"
+  },
+  {
+    "id": "boss_chaos_god",
+    "frames": 104,
+    "file": "frames/boss_chaos_god.png"
+  },
+  {
+    "id": "boss_fafurion",
+    "frames": 104,
+    "file": "frames/boss_fafurion.png"
+  },
+  {
+    "id": "boss_flame_dragon_king",
+    "frames": 104,
+    "file": "frames/boss_flame_dragon_king.png"
+  },
+  {
+    "id": "boss_graken",
+    "frames": 104,
+    "file": "frames/boss_graken.png"
+  },
+  {
+    "id": "boss_ice_dragon_queen",
+    "frames": 104,
+    "file": "frames/boss_ice_dragon_queen.png"
+  },
+  {
+    "id": "boss_pride_king",
+    "frames": 104,
+    "file": "frames/boss_pride_king.png"
+  },
+  {
+    "id": "boss_valakas",
+    "frames": 104,
+    "file": "frames/boss_valakas.png"
+  },
+  {
+    "id": "folk_windwood_amy",
+    "frames": 12,
+    "file": "frames/folk_windwood_amy.png"
+  },
+  {
+    "id": "folk_windwood_brown",
+    "frames": 12,
+    "file": "frames/folk_windwood_brown.png"
+  },
+  {
+    "id": "folk_windwood_carter",
+    "frames": 12,
+    "file": "frames/folk_windwood_carter.png"
+  },
+  {
+    "id": "folk_windwood_hawk",
+    "frames": 12,
+    "file": "frames/folk_windwood_hawk.png"
+  },
+  {
+    "id": "folk_windwood_orphe",
+    "frames": 12,
+    "file": "frames/folk_windwood_orphe.png"
+  },
+  {
+    "id": "folk_windwood_shion",
+    "frames": 12,
+    "file": "frames/folk_windwood_shion.png"
+  },
+  {
+    "id": "fx_arrow_rain",
+    "frames": 4,
+    "file": "frames/fx_arrow_rain.png"
+  },
+  {
+    "id": "fx_aura_haste",
+    "frames": 4,
+    "file": "frames/fx_aura_haste.png"
+  },
+  {
+    "id": "fx_counter_barrier",
+    "frames": 4,
+    "file": "frames/fx_counter_barrier.png"
+  },
+  {
+    "id": "fx_crit_flash",
+    "frames": 3,
+    "file": "frames/fx_crit_flash.png"
+  },
+  {
+    "id": "fx_flame_weapon",
+    "frames": 4,
+    "file": "frames/fx_flame_weapon.png"
+  },
+  {
+    "id": "fx_heal",
+    "frames": 4,
+    "file": "frames/fx_heal.png"
+  },
+  {
+    "id": "fx_hit_spark",
+    "frames": 3,
+    "file": "frames/fx_hit_spark.png"
+  },
+  {
+    "id": "fx_holy_ward",
+    "frames": 4,
+    "file": "frames/fx_holy_ward.png"
+  },
+  {
+    "id": "fx_judgment",
+    "frames": 4,
+    "file": "frames/fx_judgment.png"
+  },
+  {
+    "id": "fx_levelup",
+    "frames": 4,
+    "file": "frames/fx_levelup.png"
+  },
+  {
+    "id": "fx_lightning",
+    "frames": 4,
+    "file": "frames/fx_lightning.png"
+  },
+  {
+    "id": "fx_loot_glow",
+    "frames": 4,
+    "file": "frames/fx_loot_glow.png"
+  },
+  {
+    "id": "fx_magic_barrier",
+    "frames": 4,
+    "file": "frames/fx_magic_barrier.png"
+  },
+  {
+    "id": "fx_meteor",
+    "frames": 4,
+    "file": "frames/fx_meteor.png"
+  },
+  {
+    "id": "fx_portal_spin",
+    "frames": 4,
+    "file": "frames/fx_portal_spin.png"
+  },
+  {
+    "id": "fx_precision",
+    "frames": 4,
+    "file": "frames/fx_precision.png"
+  },
+  {
+    "id": "fx_projectile_fireball",
+    "frames": 4,
+    "file": "frames/fx_projectile_fireball.png"
+  },
+  {
+    "id": "fx_projectile_magic",
+    "frames": 4,
+    "file": "frames/fx_projectile_magic.png"
+  },
+  {
+    "id": "fx_smith_smoke",
+    "frames": 4,
+    "file": "frames/fx_smith_smoke.png"
+  },
+  {
+    "id": "fx_water_splash",
+    "frames": 4,
+    "file": "frames/fx_water_splash.png"
+  },
+  {
+    "id": "fx_wind_shot",
+    "frames": 4,
+    "file": "frames/fx_wind_shot.png"
+  },
+  {
+    "id": "mon_abyss_fiend",
+    "frames": 104,
+    "file": "frames/mon_abyss_fiend.png"
+  },
+  {
+    "id": "mon_cave_spider",
+    "frames": 104,
+    "file": "frames/mon_cave_spider.png"
+  },
+  {
+    "id": "mon_chaos_drake",
+    "frames": 104,
+    "file": "frames/mon_chaos_drake.png"
+  },
+  {
+    "id": "mon_chaos_knight",
+    "frames": 104,
+    "file": "frames/mon_chaos_knight.png"
+  },
+  {
+    "id": "mon_dark_elf_mage",
+    "frames": 104,
+    "file": "frames/mon_dark_elf_mage.png"
+  },
+  {
+    "id": "mon_demon_warrior",
+    "frames": 104,
+    "file": "frames/mon_demon_warrior.png"
+  },
+  {
+    "id": "mon_demon_wizard",
+    "frames": 104,
+    "file": "frames/mon_demon_wizard.png"
+  },
+  {
+    "id": "mon_dragonkin",
+    "frames": 104,
+    "file": "frames/mon_dragonkin.png"
+  },
+  {
+    "id": "mon_flame_lizard",
+    "frames": 104,
+    "file": "frames/mon_flame_lizard.png"
+  },
+  {
+    "id": "mon_flamescale_dragonkin",
+    "frames": 104,
+    "file": "frames/mon_flamescale_dragonkin.png"
+  },
+  {
+    "id": "mon_frost_knight",
+    "frames": 104,
+    "file": "frames/mon_frost_knight.png"
+  },
+  {
+    "id": "mon_frost_wolf_king",
+    "frames": 104,
+    "file": "frames/mon_frost_wolf_king.png"
+  },
+  {
+    "id": "mon_ghoul",
+    "frames": 104,
+    "file": "frames/mon_ghoul.png"
+  },
+  {
+    "id": "mon_grudge_spirit",
+    "frames": 104,
+    "file": "frames/mon_grudge_spirit.png"
+  },
+  {
+    "id": "mon_hellfire_hound",
+    "frames": 104,
+    "file": "frames/mon_hellfire_hound.png"
+  },
+  {
+    "id": "mon_ice_colossus",
+    "frames": 104,
+    "file": "frames/mon_ice_colossus.png"
+  },
+  {
+    "id": "mon_iron_gargoyle",
+    "frames": 104,
+    "file": "frames/mon_iron_gargoyle.png"
+  },
+  {
+    "id": "mon_lava_golem",
+    "frames": 104,
+    "file": "frames/mon_lava_golem.png"
+  },
+  {
+    "id": "mon_living_armor",
+    "frames": 104,
+    "file": "frames/mon_living_armor.png"
+  },
+  {
+    "id": "mon_magic_gargoyle",
+    "frames": 104,
+    "file": "frames/mon_magic_gargoyle.png"
+  },
+  {
+    "id": "mon_magma_colossus",
+    "frames": 104,
+    "file": "frames/mon_magma_colossus.png"
+  },
+  {
+    "id": "mon_obsidian_knight",
+    "frames": 104,
+    "file": "frames/mon_obsidian_knight.png"
+  },
+  {
+    "id": "mon_pride_mage",
+    "frames": 104,
+    "file": "frames/mon_pride_mage.png"
+  },
+  {
+    "id": "mon_redwing_drake",
+    "frames": 104,
+    "file": "frames/mon_redwing_drake.png"
+  },
+  {
+    "id": "mon_void_golem",
+    "frames": 104,
+    "file": "frames/mon_void_golem.png"
+  },
+  {
+    "id": "mon_wraith",
+    "frames": 104,
+    "file": "frames/mon_wraith.png"
+  },
+  {
+    "id": "mon_wyrmling",
+    "frames": 104,
+    "file": "frames/mon_wyrmling.png"
+  },
+  {
+    "id": "mon_yuki_onna",
+    "frames": 104,
+    "file": "frames/mon_yuki_onna.png"
+  },
+  {
+    "id": "npc_windwood_bobo",
+    "frames": 12,
+    "file": "frames/npc_windwood_bobo.png"
+  },
+  {
+    "id": "npc_windwood_haro",
+    "frames": 12,
+    "file": "frames/npc_windwood_haro.png"
+  },
+  {
+    "id": "npc_windwood_lena",
+    "frames": 12,
+    "file": "frames/npc_windwood_lena.png"
+  },
+  {
+    "id": "npc_windwood_mia",
+    "frames": 12,
+    "file": "frames/npc_windwood_mia.png"
+  },
+  {
+    "id": "npc_windwood_oscar",
+    "frames": 12,
+    "file": "frames/npc_windwood_oscar.png"
+  },
+  {
+    "id": "npc_windwood_will",
+    "frames": 12,
+    "file": "frames/npc_windwood_will.png"
+  },
+  {
+    "id": "pet_black_panther",
+    "frames": 8,
+    "file": "frames/pet_black_panther.png"
+  },
+  {
+    "id": "pet_fire_fox",
+    "frames": 8,
+    "file": "frames/pet_fire_fox.png"
+  },
+  {
+    "id": "pet_snow_bear",
+    "frames": 8,
+    "file": "frames/pet_snow_bear.png"
+  }
+]

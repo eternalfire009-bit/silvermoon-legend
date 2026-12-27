@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>銀月傳說美術檢查</title>
+<style>*{box-sizing:border-box}body{margin:0 auto;padding:16px;max-width:600px;background:#18232e;color:#eef1f5;font:16px system-ui}h1{font-size:21px}select,button{font:inherit;padding:10px;width:100%;margin:5px 0}canvas{display:block;width:100%;height:auto;background:#263746;border:1px solid #708090;margin:12px 0}p{line-height:1.5;font-size:14px}#status{overflow-wrap:anywhere}.controls{display:flex;gap:8px}.controls button{width:50%}a{color:#9ed4ff}</style>
+<h1>銀月傳說美術檢查</h1>
+<p>正式圖集直接播放；左右為深／淺底。這是素材預覽，並非遊戲實機畫面。</p>
+<label for="asset">選擇資產</label><select id="asset"></select>
+<label for="action">選擇動作</label><select id="action"></select>
+<div class="controls"><button id="prev">上一個</button><button id="next">下一個</button></div>
+<canvas id="stage" width="360" height="240"></canvas>
+<button id="pause">暫停</button><p id="status">載入中</p>
+<script>
+const $=id=>document.getElementById(id);let manifest,animations,current,img,frame=0,playing=true,last=0,renderCount=0;
+const color=['#23303c','#eee9df'];
+function imageLoad(src){return new Promise((resolve,reject)=>{const i=new Image;i.onload=()=>resolve(i);i.onerror=reject;i.src=src})}
+async function choose(){current=manifest[$('asset').value];img=await imageLoad('../../../public/assets/'+current.file);const list=animations.filter(a=>a.file===current.file);$('action').replaceChildren();for(const a of list){const o=new Option(a.id,a.id);$('action').add(o)}if(!list.length)$('action').add(new Option('靜態／地形變體','static'));frame=0;draw();}
+function active(){return animations.find(a=>a.id===$('action').value)}
+function draw(){if(!img)return;const ctx=$('stage').getContext('2d');ctx.clearRect(0,0,360,240);const a=active();const total=a?a.frames*a.directions:(current.category==='terrain'?4:1);const f=frame%total;let sx=0,sy=0,cw=current.cell[0],ch=current.cell[1];if(a?.atlasFirstFrame!==undefined){const n=a.atlasFirstFrame+f;sx=n%8*cw;sy=Math.floor(n/8)*ch;}else{sx=f*cw;}
+ const scale=Math.min(128/cw,140/ch,1);for(let k=0;k<2;k++){ctx.fillStyle=color[k];ctx.fillRect(k*180,0,180,240);ctx.drawImage(img,sx,sy,cw,ch,k*180+(180-cw*scale)/2,190-ch*scale,cw*scale,ch*scale);ctx.fillStyle=k?'#263442':'#fff';ctx.font='13px sans-serif';ctx.fillText(k?'淺底':'深底',k*180+12,22);}
+ $('status').textContent=current.id+' · '+current.name+' · '+(a?.id||'靜態')+' · '+(f+1)+' / '+total;renderCount++;window.auditState={id:current.id,frame:f,total,renderCount};}
+$('asset').onchange=choose;$('action').onchange=()=>{frame=0;draw()};$('pause').onclick=()=>{playing=!playing;$('pause').textContent=playing?'暫停':'播放'};for(const [id,delta] of [['prev',-1],['next',1]])$(id).onclick=()=>{$('asset').selectedIndex=($('asset').selectedIndex+delta+manifest.length)%manifest.length;choose()};
+Promise.all([fetch('manifest.json').then(r=>r.json()),fetch('animation-manifest.json').then(r=>r.json())]).then(async([m,a])=>{manifest=m;animations=a;m.forEach((e,i)=>$('asset').add(new Option(e.name+' · '+e.id,i)));await choose();window.viewerReady=true;});
+requestAnimationFrame(function tick(t){if(playing&&t-last>=120){frame++;draw();last=t}requestAnimationFrame(tick)});
+</script></html>
