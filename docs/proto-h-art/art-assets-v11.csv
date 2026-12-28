@@ -1,0 +1,45 @@
+id,category,name_zh,game_name,type,priority,batch,budget,reuse_sm,path,notes
+unit_xbow,3D 士兵,弓弩手,unit_xbow,3D,P1,v11-p1,2000–4000 tris,新畫,models/units/unit_xbow.glb,LOD1 + 4 sockets
+ptr_unit_xbow,2D 頭像,頭像・弓弩手,ptr_unit_xbow,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_unit_xbow.webp,Includes _256
+unit_rattan,3D 士兵,藤甲兵,unit_rattan,3D,P1,v11-p1,2000–4000 tris,新畫,models/units/unit_rattan.glb,LOD1 + 4 sockets
+ptr_unit_rattan,2D 頭像,頭像・藤甲兵,ptr_unit_rattan,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_unit_rattan.webp,Includes _256
+unit_lcav,3D 士兵,輕騎兵,unit_lcav,3D,P1,v11-p1,3000–6000 tris,新畫,models/units/unit_lcav.glb,LOD1 + 4 sockets
+ptr_unit_lcav,2D 頭像,頭像・輕騎兵,ptr_unit_lcav,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_unit_lcav.webp,Includes _256
+unit_scout,3D 士兵,斥候,unit_scout,3D,P1,v11-p1,2000–4000 tris,新畫,models/units/unit_scout.glb,LOD1 + 4 sockets
+ptr_unit_scout,2D 頭像,頭像・斥候,ptr_unit_scout,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_unit_scout.webp,Includes _256
+unit_rogue,3D 士兵,盜賊,unit_rogue,3D,P1,v11-p1,2000–4000 tris,新畫,models/units/unit_rogue.glb,LOD1 + 4 sockets
+ptr_unit_rogue,2D 頭像,頭像・盜賊,ptr_unit_rogue,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_unit_rogue.webp,Includes _256
+bld_guild,3D 建築,公會,bld_guild,3D,P1,v11-p1,700–3000 tris,新畫,models/buildings/bld_guild.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_guild,2D 頭像,頭像・公會,ptr_bld_guild,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_bld_guild.webp,
+bld_hospital,3D 建築,醫院,bld_hospital,3D,P1,v11-p1,700–3000 tris,新畫,models/buildings/bld_hospital.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_hospital,2D 頭像,頭像・醫院,ptr_bld_hospital,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_bld_hospital.webp,
+bld_goldmine,3D 建築,金礦場,bld_goldmine,3D,P1,v11-p1,700–2500 tris,新畫,models/buildings/bld_goldmine.glb,Base / T2_Add / T3_Add / Ruin
+ptr_bld_goldmine,2D 頭像,頭像・金礦場,ptr_bld_goldmine,2D,P1,v11-p1,256×256,新畫,icons/portraits/ptr_bld_goldmine.webp,
+ui_bg_guild,2D 背景,公會大廳,ui_bg_guild,2D,P1,v11-p1,960×540,新畫,ui/bg/ui_bg_guild.webp,
+ui_bg_hospital,2D 背景,醫院內景,ui_bg_hospital,2D,P1,v11-p1,960×540,新畫,ui/bg/ui_bg_hospital.webp,
+terr_lv5,3D 道具,領地石碑5,terr_lv5,3D,P1,v11-p1,60–250 tris,新畫,models/props/terr_lv5.glb,
+ic_tile_lv5,2D 地圖,領地徽章5,ic_tile_lv5,2D,P1,v11-p1,48×48,新畫,ui/map/ic_tile_lv5.webp,
+terr_lv4,3D 道具,領地石碑4,terr_lv4,3D,P1,v11-p1,60–250 tris,新畫,models/props/terr_lv4.glb,
+ic_tile_lv4,2D 地圖,領地徽章4,ic_tile_lv4,2D,P1,v11-p1,48×48,新畫,ui/map/ic_tile_lv4.webp,
+terr_lv3,3D 道具,領地石碑3,terr_lv3,3D,P1,v11-p1,80–300 tris,新畫,models/props/terr_lv3.glb,
+ic_tile_lv3,2D 地圖,領地徽章3,ic_tile_lv3,2D,P1,v11-p1,48×48,新畫,ui/map/ic_tile_lv3.webp,
+terr_lv2,3D 道具,領地石碑2,terr_lv2,3D,P1,v11-p1,80–300 tris,新畫,models/props/terr_lv2.glb,
+ic_tile_lv2,2D 地圖,領地徽章2,ic_tile_lv2,2D,P1,v11-p1,48×48,新畫,ui/map/ic_tile_lv2.webp,
+terr_lv1,3D 道具,領地石碑1,terr_lv1,3D,P1,v11-p1,100–350 tris,新畫,models/props/terr_lv1.glb,
+ic_tile_lv1,2D 地圖,領地徽章1,ic_tile_lv1,2D,P1,v11-p1,48×48,新畫,ui/map/ic_tile_lv1.webp,
+tile_res_forest,2D 地形,林地,tile_res_forest,2D,P1,v11-p1,512×512 soft edges,新畫,terrain/tile_res_forest.webp,
+tile_res_stone,2D 地形,石場,tile_res_stone,2D,P1,v11-p1,512×512 soft edges,新畫,terrain/tile_res_stone.webp,
+tile_res_iron,2D 地形,鐵礦,tile_res_iron,2D,P1,v11-p1,512×512 soft edges,新畫,terrain/tile_res_iron.webp,
+tile_res_gold,2D 地形,金礦,tile_res_gold,2D,P1,v11-p1,512×512 soft edges,新畫,terrain/tile_res_gold.webp,
+tile_res_farm,2D 地形,農地,tile_res_farm,2D,P1,v11-p1,512×512 soft edges,新畫,terrain/tile_res_farm.webp,
+ic_tile_wood,2D 資源,林地,ic_tile_wood,2D,P1,v11-p1,64×64,新畫,icons/tiles/ic_tile_wood.webp,
+ic_tile_gold,2D 資源,金礦,ic_tile_gold,2D,P1,v11-p1,64×64,新畫,icons/tiles/ic_tile_gold.webp,
+ic_tile_farm,2D 資源,農地,ic_tile_farm,2D,P1,v11-p1,64×64,新畫,icons/tiles/ic_tile_farm.webp,
+ic_ui_promote,2D 介面,晉升,ic_ui_promote,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_promote.webp,Includes _256
+ic_ui_quest_next,2D 介面,下一步,ic_ui_quest_next,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_quest_next.webp,Includes _256
+ic_ui_wound,2D 介面,傷痕,ic_ui_wound,2D,P1,v11-p1,64×64,新畫,icons/ui/ic_ui_wound.webp,
+ic_ui_wound_empty,2D 介面,空傷痕,ic_ui_wound_empty,2D,P1,v11-p1,64×64,新畫,icons/ui/ic_ui_wound_empty.webp,
+ic_ui_critical,2D 介面,重傷,ic_ui_critical,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_critical.webp,Includes _256
+ic_ui_hospital,2D 介面,治療,ic_ui_hospital,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_hospital.webp,Includes _256
+ic_ui_house_pop,2D 介面,民房人口,ic_ui_house_pop,2D,P1,v11-p1,128×128 + 256×256,新畫,icons/ui/ic_ui_house_pop.webp,Includes _256
+ui_quest_bar,2D 介面,主線任務條,ui_quest_bar,2D,P1,v11-p1,512×128 9-slice,新畫,ui/hud/ui_quest_bar.webp,
