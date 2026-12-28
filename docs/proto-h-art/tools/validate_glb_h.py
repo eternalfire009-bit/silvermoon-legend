@@ -7,6 +7,9 @@ v2（2026-12-10）：預算提高、新增 min 三角面、動畫幅度下限、
 退出碼：0 全部通過（可有警告）、1 有失敗。"""
 import sys, os, json, struct, math, argparse
 
+from pathlib import Path
+import pass2_checks_h as pass2
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(os.path.dirname(HERE), 'scale_reference_h.json')
 MATS_OK = {'Atlas', 'Tint', 'Glow', 'Leaf'}
@@ -32,10 +35,20 @@ ID_OVERRIDE = {  # per-id extras（三角面範圍在 tri_budget_h.json）
  'hero_knight': dict(clips=['Idle','Walk','Run','Attack','Hit','Death','Jump']), 'hero_mage': dict(clips=['Idle','Walk','Run','Attack','Cast','Hit','Death','Jump']), 'hero_archer': dict(clips=['Idle','Walk','Run','Attack','Cast','Hit','Death','Jump']),
  'mob_skeleton': dict(), 'mob_mercenary': dict(),
 }
+COMBAT = ['Idle','Walk','Run','Attack','Hit','Death']
+WORK = ['Carry','Chop','Mine','Farm','Build']
+ID_OVERRIDE['hero_knight']['clips'] = COMBAT + ['Cast','Jump']
+for villager in ('unit_villager','unit_villager_f'):
+    ID_OVERRIDE[villager] = dict(clips=COMBAT+WORK, nodes=['HeldDefault','Promoted_Add'])
+ID_OVERRIDE['unit_engineer'] = dict(clips=COMBAT+['Build','Repair'])
+for caster in ('mob_sporeling','mob_ghoul_shaman'):
+    ID_OVERRIDE[caster] = dict(clips=COMBAT+['Cast'])
+ID_OVERRIDE['mob_bomber'] = dict(clips=COMBAT+['Fuse','Explode'])
+ID_OVERRIDE['bld_farm'] = dict(nodes=CAT['building'][3]+['Crop'])
 LOD_NEEDED = ('unit','mob','boss','hero')  # 這些類別（以及 tree_*）必須含 LOD1 節點
 try: TRIB = json.load(open(os.path.join(os.path.dirname(HERE), 'tri_budget_h.json'), encoding='utf8'))
 except Exception: TRIB = {'tris': {}, 'bones_max': {}}
-ALL_CLIPS = {'Idle','Walk','Run','Attack','Cast','Slam','Hit','Death','Jump','Build','Open'}
+ALL_CLIPS = {'Idle','Walk','Run','Attack','Cast','Slam','Hit','Death','Jump','Build','Open','Carry','Chop','Mine','Farm','Repair','Fuse','Explode'}
 COMP = {5120:('b',1),5121:('B',1),5122:('h',2),5123:('H',2),5125:('I',4),5126:('f',4)}
 NCOMP = {'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
 
@@ -191,7 +204,7 @@ def skinned_bbox(js, bin_, nodes, parent, skins, samples, clip, t):
             for k in range(3):
                 v = acc3[k]/tw; mn_[k] = min(mn_[k], v); mx_[k] = max(mx_[k], v)
     return mn_, mx_
-AMP_EXEMPT = {'Attack','Cast','Slam','Jump','Death','Open','Build'}  # 這些剪輯不受包圍盒 ±12% 規則限制（Death／Attack 為規格明訂；其餘為動作本質）
+AMP_EXEMPT = {'Attack','Cast','Slam','Jump','Death','Open','Build','Explode'}  # 這些剪輯不受包圍盒 ±12% 規則限制（Death／Attack 為規格明訂；其餘為動作本質）
 def anim_checks(js, bin_, nodes, parent, anims, aid, cat, ok, warn, fail, res):
     name2id = {}
     for i, n in enumerate(nodes):
@@ -278,6 +291,27 @@ def anim_checks(js, bin_, nodes, parent, anims, aid, cat, ok, warn, fail, res):
                 (ok if min(lows) >= -0.08 else fail)(f"{cn} 全程不陷入地面（最低 y={min(lows):.3f}，下限 -0.08）")
 
 def main():
+    if len(sys.argv)>1 and sys.argv[1] in ('--clip-set','--icons'):
+        mode=sys.argv[1]
+        p=argparse.ArgumentParser(description='Pass 2 cross-asset audit')
+        p.add_argument('inputs', nargs='+' if mode=='--clip-set' else 1)
+        p.add_argument('--out', type=Path)
+        options=p.parse_args(sys.argv[2:])
+        paths=[]
+        if mode=='--clip-set':
+            for item in map(Path,options.inputs):
+                paths.extend(sorted(item.rglob('*.glb')) if item.is_dir() else [item])
+            if not paths: p.error('no GLBs matched')
+            report=pass2.clip_report(paths,sys.modules[__name__])
+            if not report['hashes']: p.error('no animated GLBs')
+        else:
+            report=pass2.icon_report(options.inputs[0])
+            if not any(c['count'] for c in report['categories'].values()): p.error('no icon categories found')
+        encoded=json.dumps(report,ensure_ascii=False,indent=2)
+        if options.out: options.out.write_text(encoded+'\n',encoding='utf8')
+        else: print(encoded)
+        print(f"{len(report['failures'])} FAIL / 0 WARN",file=sys.stderr)
+        sys.exit(int(bool(report['failures'])))
     ap = argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--cat', default=None); ap.add_argument('--id', default=None); ap.add_argument('--json', action='store_true')
     a = ap.parse_args()
     js, bin_, fsize = load(a.glb)
@@ -339,9 +373,14 @@ def main():
                                 for k in range(3): mn[k] = min(mn[k], w[k]); mx[k] = max(mx[k], w[k])
     # ---- tris
     (ok if tris_min <= tris_all <= tris_max else fail)(f"三角面 {tris_all}（範圍 {tris_min}–{tris_max}，不含 Ruin/Damaged/LOD1）" + ("" if tris_all >= tris_min else "：太簡陋，低於下限"))
-    need_lod = cat in LOD_NEEDED or aid.startswith('tree_')
-    if tris_lod: (ok if tris_lod <= 0.35*tris_all else fail)(f"LOD1 三角面 {tris_lod} ≤ 35% 主體（{int(0.35*tris_all)}）")
+    need_lod = cat in LOD_NEEDED or aid.startswith(('tree_','node_forest_','node_goldmine_','node_farmland_','node_quarry_'))
+    if tris_lod: (ok if tris_lod <= 0.30*tris_all else fail)(f"LOD1 三角面 {tris_lod} ≤ 30% 主體（{int(0.30*tris_all)}）")
     elif need_lod: warn("沒有 LOD1 節點（角色／怪／王／樹需要，遠距離切換用；≤30% 三角面）")
+    if js.get('skins') and tris_lod:
+        problems=pass2.lod_skin_errors(js,bin_,mesh_nodes,under,sys.modules[__name__])
+        if problems:
+            for issue in problems: fail(issue)
+        else: ok('LOD1 vertices weighted to the same skeleton as LOD0')
     if tris_ruin: (ok if tris_ruin <= 500 else fail)(f"Ruin 三角面 {tris_ruin}（上限 500）")
     if tris_dmg: (ok if tris_dmg <= 300 else fail)(f"Damaged 三角面 {tris_dmg}（上限 300）")
     # ---- size
@@ -369,7 +408,7 @@ def main():
     if mn[0] < 1e8:
         ext = [mx[k]-mn[k] for k in range(3)]; cx = (mx[0]+mn[0])/2; cz = (mx[2]+mn[2])/2
         res.append(('INFO', f"包圍盒 寬 {ext[0]:.2f} × 高 {ext[1]:.2f} × 深 {ext[2]:.2f} m；底 y={mn[1]:.3f}；中心 x={cx:.2f} z={cz:.2f}"))
-        if cat == 'weapon' or aid.startswith('proj_'): res.append(('INFO', '武器／披風／頭盔／投射物：原點在握把或掛點，略過底部與腳印中心檢查'))
+        if cat == 'weapon' or aid.startswith(('proj_','tool_')): res.append(('INFO', '武器／披風／頭盔／投射物：原點在握把或掛點，略過底部與腳印中心檢查'))
         else:
             (ok if -0.03 <= mn[1] <= 0.06 else fail)(f"底部在 y=0（目前 {mn[1]:.3f}）")
             tolx = max(0.3, ext[0]*0.2); tolz = max(0.3, ext[2]*0.2)
@@ -393,6 +432,9 @@ def main():
             jn = [nodes[j].get('name') for s in skins for j in s['joints']]
             miss = [b for b in HUMANOID if b not in jn]
             (ok if not miss else fail)("人形共用骨名齊全" if not miss else f"缺少共用骨：{miss}")
+    elif aid in ('cloak_tcloak','cloak_ecloak','cloak_mcloak'):
+        nb=max((len(s['joints']) for s in skins),default=0)
+        (ok if nb>=3 else fail)(f'Cloak attachment and at least two secondary joints: {nb} joints')
     elif skins: warn('這個類別通常不需要骨架')
     # ---- animations
     anims = js.get('animations', []); an = [x.get('name') for x in anims]
@@ -412,7 +454,9 @@ def main():
     elif anims: warn(f"這個類別通常沒有動畫（找到 {an}）")
     if anims and (cat in ('unit','mob','boss','hero') or aid.startswith('chest')):
         anim_checks(js, bin_, nodes, parent, anims, aid, cat, ok, warn, fail, res)
-    out = {'file': a.glb, 'id': aid, 'cat': cat, 'tris': tris_all, 'size_kb': round(fsize/1024,1), 'clips': an, 'results': res}
+    clip_hashes={x['name']:pass2.samples(js,bin_,x,sys.modules[__name__])[0] for x in anims}
+    for name,digest in clip_hashes.items(): res.append(('INFO',f'{name} SHA-256 {digest}'))
+    out = {'bones':max((len(s['joints']) for s in skins),default=0),'lod_tris':tris_lod,'bytes':fsize,'clip_hashes':clip_hashes,'file': a.glb, 'id': aid, 'cat': cat, 'tris': tris_all, 'size_kb': round(fsize/1024,1), 'clips': an, 'results': res}
     if a.json: print(json.dumps(out, ensure_ascii=False, indent=1))
     else:
         print(f"== {os.path.basename(a.glb)}  (id={aid}, cat={cat})")

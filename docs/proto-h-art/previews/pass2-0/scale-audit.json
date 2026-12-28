@@ -1,0 +1,265 @@
+[
+  {
+    "id": "tree_oak_a",
+    "tris": 384,
+    "lod_tris": 88,
+    "bytes": 16796,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "tree_oak_b",
+    "tris": 384,
+    "lod_tris": 88,
+    "bytes": 16796,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "tree_pine_b",
+    "tris": 362,
+    "lod_tris": 92,
+    "bytes": 16524,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "tree_birch",
+    "tris": 448,
+    "lod_tris": 92,
+    "bytes": 17940,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "tree_palm",
+    "tris": 508,
+    "lod_tris": 44,
+    "bytes": 19016,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "tree_dead_b",
+    "tris": 428,
+    "lod_tris": 92,
+    "bytes": 13724,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "cactus_a",
+    "tris": 254,
+    "lod_tris": 58,
+    "bytes": 11036,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "cactus_b",
+    "tris": 282,
+    "lod_tris": 84,
+    "bytes": 13148,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "bush_a",
+    "tris": 288,
+    "lod_tris": 60,
+    "bytes": 12788,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "bush_b",
+    "tris": 264,
+    "lod_tris": 60,
+    "bytes": 13128,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "grass_tuft",
+    "tris": 48,
+    "lod_tris": 12,
+    "bytes": 6020,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "flower_patch",
+    "tris": 132,
+    "lod_tris": 34,
+    "bytes": 9180,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "mushroom_cluster",
+    "tris": 240,
+    "lod_tris": 80,
+    "bytes": 9688,
+    "bones": 0,
+    "fail": [
+      "LOD1 三角面 80 ≤ 30% 主體（72）"
+    ],
+    "warn": []
+  },
+  {
+    "id": "stump",
+    "tris": 244,
+    "lod_tris": 36,
+    "bytes": 8928,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "log_pile",
+    "tris": 192,
+    "lod_tris": 24,
+    "bytes": 7812,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "rock_d",
+    "tris": 124,
+    "lod_tris": 36,
+    "bytes": 8728,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "rock_e",
+    "tris": 164,
+    "lod_tris": 26,
+    "bytes": 8368,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "rock_f",
+    "tris": 156,
+    "lod_tris": 36,
+    "bytes": 9788,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "rock_sand",
+    "tris": 124,
+    "lod_tris": 36,
+    "bytes": 8728,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "rock_dark",
+    "tris": 96,
+    "lod_tris": 28,
+    "bytes": 6768,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "pebbles",
+    "tris": 182,
+    "lod_tris": 42,
+    "bytes": 7912,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "boulder_big",
+    "tris": 204,
+    "lod_tris": 26,
+    "bytes": 10792,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "bone_pile",
+    "tris": 258,
+    "lod_tris": 38,
+    "bytes": 10028,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "ribcage",
+    "tris": 500,
+    "lod_tris": 108,
+    "bytes": 15448,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "crystal_deco",
+    "tris": 176,
+    "lod_tris": 40,
+    "bytes": 9412,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "ruin_arch",
+    "tris": 456,
+    "lod_tris": 108,
+    "bytes": 14904,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "ruin_wall",
+    "tris": 312,
+    "lod_tris": 60,
+    "bytes": 11700,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "obsidian_shard",
+    "tris": 176,
+    "lod_tris": 40,
+    "bytes": 9416,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  },
+  {
+    "id": "signpost",
+    "tris": 76,
+    "lod_tris": 20,
+    "bytes": 5720,
+    "bones": 0,
+    "fail": [],
+    "warn": []
+  }
+]
